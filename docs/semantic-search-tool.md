@@ -221,6 +221,16 @@ Follow the existing pattern: keys and validation live in `search/LLM/service_fac
 - Production host and TLS.
 - Whether rapid bootstrap should always include semantic search or only when ES returns weak results.
 
+## Later / to think about
+
+- **Qdrant MCP server for exploration** (not for the site agent): a read-only MCP server over the trial collection,
+  connected to Claude Code / Claude Desktop, to evaluate chunking and model quality interactively. It must embed
+  queries with the same model as the index (check whether `mcp-server-qdrant` can; otherwise a tiny read-only MCP
+  over the embedding service), have writes disabled, and stay on the internal network. Not a substitute for the
+  `semantic_search` tool: calls through MCP bypass the candidate pool, access re-checks, grouping, cancellation,
+  and progress reporting, and provider-side MCP works only for some providers and needs an internet-reachable
+  server.
+
 ## Suggested first steps
 
 1. Implement the tool against a stubbed vector client with tests (schema, filters, grouping, access re-check,
