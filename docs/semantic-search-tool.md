@@ -48,7 +48,9 @@ Name: `semantic_search`. Strict JSON schema (`additionalProperties: false`).
 4. Re-check access in PostgreSQL with the existing public/published rules (`secure = 0`, `published`, file
    `removed_at IS NULL`). The index may lag behind MDB; non-public units must never leak.
 5. Report candidates with `llm.ReportReasoningPartialResults`: `MDBUID`, `ResultType`, `ContentType`, `Title`, `Date`,
-   and `Highlights` built from the matched chunk text (escaped like other highlights).
+   and `Highlights` built from the matched chunk text (escaped like other highlights). Also report the matched
+   chunk text as evidence with `llm.ReportReasoningResultEvidence` (see
+   [Candidate pool and deduplication](#candidate-pool-and-deduplication)).
 6. Return compact JSON to the model: uid, title, content type, date, language, score, chunk snippet(s), and for
    lesson chunks the chapter type (`reading` / `commentary` / `qa`), speaker, and `start`/`end` seconds.
 
@@ -62,12 +64,78 @@ Conventions to keep (see `AGENTS.md`):
 - Propagate the run `ctx` to the embedding call, vector DB call, and SQL. Cancellation is an error, not retry guidance.
 - Never expose raw provider or database errors to clients when `deb=false`.
 
+## Where it runs in the agent loop
+
+Only inside the tool. The loop (`getReasoningResponseWithTools` and its per-provider equivalents) does not know about
+embeddings or Qdrant:
+
+```
+LLM iteration → function_call semantic_search{...}   (possibly in parallel with elasticsearch_search)
+  ExecuteReasoningToolExecutions (search/LLM/reasoning_tools.go)
+    SemanticSearchTool.Execute(ctx, args)
+      1. embedding service: query → vector
+      2. VectorSearcher (Qdrant): vector + filters → chunks with payload, grouped by unit
+      3. MDB: access re-check by uid
+      4. ReportReasoningPartialResults / ReportReasoningResultEvidence → session candidate pool
+      5. JSON back to the model
+```
+
+Drafts, `finish-now`, the rapid classifier, final enrichment, and highlights work on the candidate pool, not on
+Qdrant. Optional later call sites use the same tool handler: the rapid bootstrap search
+(`api/reasoning_search.go`, next to the ES bootstrap) and planner-selected first-iteration tools.
+
+Clients are built once in `common.initLLMRuntime` when `[vector].enabled=true` and passed through
+`AppScopedManagerDeps`, like the other app-scoped dependencies.
+
+## Candidate pool and deduplication
+
+Elasticsearch and semantic search are separate tools; the model decides which to call (or both). Their results meet
+only in the session candidate pool. Scores are not mixed: ES `_score` (BM25) and cosine similarity are not
+comparable; ranking is done by the model, or by the rapid classifier and backend tie-breakers.
+
+Known issue to handle: `ReasoningWorkflowSessionStore.AddPartialResults` keeps the **first** entry per `mdb_uid` and
+drops later ones entirely. If ES reported a lesson first, a later semantic hit in the same lesson would lose its
+chunk highlight. Fix: report the chunk text as lookup evidence (`ReportReasoningResultEvidence`), the same
+mechanism AI reader tools use. The evidence reaches final highlights and also triggers rapid reclassification of
+that candidate. ES behavior stays unchanged.
+
+A single hybrid tool (ES + vector with reciprocal rank fusion) is an alternative. It is deferred: it removes the
+model's choice between exact and semantic search, doubles the cost of every call, and couples the ES tool's
+filters/grammars with the vector store. Revisit if logs show the model nearly always calls both tools.
+
+## Vector store abstraction
+
+Keep the vector database behind a small interface in the tool, like `ElasticsearchSearchEngine` today:
+
+```go
+type VectorSearcher interface {
+	QueryGroups(ctx context.Context, vector []float32, filter VectorFilter, groupBy string, limit int, groupSize int) ([]VectorGroup, error)
+}
+```
+
+The Qdrant implementation uses plain REST over `net/http` (the official Go client is gRPC-based and would force a
+Go/gRPC upgrade beyond the module's `go 1.16`). Tests use an `httptest` stub.
+
+### Elasticsearch upgrade as an alternative
+
+Elasticsearch 8.x/9.x supports `dense_vector` kNN with quantization, filtered kNN, and hybrid BM25 + kNN in one
+query, so with a modern ES a separate vector database would not be strictly necessary. Check licensing for the
+features we would rely on (retriever-based RRF, in-cluster inference on ML nodes); OpenSearch offers k-NN and hybrid
+search under Apache 2.0.
+
+The project runs ES 6 with `olivere/elastic.v6`. Upgrading means migrating through 7.x with full reindexing, a new Go
+client, rewriting the queries in `search/` (grammars, intents, typo suggest, highlights, multi-search), and
+re-validating regular site search. That is a separate project. Decision: build on Qdrant now; if ES is upgraded
+later for other reasons, move vectors there by swapping the `VectorSearcher` implementation. The tool contract does
+not change.
+
 ## Integration points in existing code
 
 | Place | Change |
 | --- | --- |
 | `search/LLM/tools/manager.go` | Optional dependency; register the tool only when `[vector]` is configured and enabled. |
 | `common/common.go` | Build the vector DB client and embedding service inside `initLLMRuntime`. |
+| `search/LLM/reasoning_workflow_sessions.go` / tool code | Semantic chunk text goes to the pool as lookup evidence so it is not lost when ES reported the same unit first. |
 | `search/LLM/reasoning_progress.go` | Progress label for `semantic_search`. |
 | `api/reasoning_search.go` (rapid bootstrap) | Optionally seed rapid gather with ES **and** semantic search in parallel. |
 | `api/reasoning_search.go` (planned tools) | Planned-query injection currently special-cases `elasticsearch_search`; add the same for `semantic_search`. |
