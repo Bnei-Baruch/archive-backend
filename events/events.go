@@ -79,6 +79,11 @@ func RunListener() {
 // subscribe connects to nats and subscribes the handler. When the connection is lost
 // (e.g. nats restarted), it reconnects and resubscribes with the same durable name.
 // Returns a function that closes the connection.
+//
+// TODO: NATS Streaming (STAN) is deprecated and no longer supported.
+// Migrate to NATS JetStream (or a similar durable log, e.g. a Postgres outbox)
+// together with mdb and feed-api. JetStream's nats.go client reconnects on its own,
+// so this manual reconnect loop can then be removed.
 func subscribe(handler stan.MsgHandler) func() {
 	log.Info("Initialize connection to nats")
 	natsURL := viper.GetString("nats.url")
