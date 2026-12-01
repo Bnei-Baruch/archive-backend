@@ -13,8 +13,9 @@ import (
 	"github.com/spf13/viper"
 )
 
-// Needs a local nats-streaming container named in STAN_CONTAINER on 127.0.0.1:24222, cluster test-cluster:
-// docker run -d --name stan_events-nats-reconnect -p 24222:4222 nats-streaming:0.25.6 -cid test-cluster [-store file -dir /data]
+// Needs a local nats-streaming container with a file store (as in prod; a memory store loses the durable
+// on restart), named in STAN_CONTAINER, on 127.0.0.1:24222:
+// docker run -d --name stan_events-nats-reconnect -p 24222:4222 nats-streaming:0.25.6 -cid test-cluster -store file -dir /data
 func TestReconnectAfterNatsRestart(t *testing.T) {
 	const url = "nats://127.0.0.1:24222"
 	viper.Set("nats.url", url)
@@ -72,11 +73,14 @@ func TestReconnectAfterNatsRestart(t *testing.T) {
 	for err := publish("gap"); err != nil; err = publish("gap") {
 		time.Sleep(time.Second)
 	}
-	for i := 0; !received(string(rune('a'+i)), 5*time.Second); i++ {
+	for i := 0; ; i++ {
+		s := string(rune('a' + i%26))
+		if publish(s) == nil && received(s, 5*time.Second) {
+			break
+		}
 		if time.Since(start) > outage+150*time.Second {
 			t.Fatal("delivery did not resume after nats restart")
 		}
-		publish(string(rune('a' + i + 1)))
 	}
 	t.Logf("delivery resumed after %s", time.Since(start).Round(time.Second))
 	if !received("gap", 35*time.Second) { // redelivered after the 30s ack wait if it was sent before we resubscribed

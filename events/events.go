@@ -87,7 +87,7 @@ func subscribe(handler stan.MsgHandler) func() {
 	natsSubject := viper.GetString("nats.subject")
 
 	var startOpt stan.SubscriptionOption
-	if viper.GetBool("nats.durable") == true {
+	if viper.GetBool("nats.durable") {
 		startOpt = stan.DurableName(viper.GetString("nats.durable-name"))
 	} else {
 		startOpt = stan.DeliverAllAvailable()
@@ -98,6 +98,11 @@ func subscribe(handler stan.MsgHandler) func() {
 	closed := false
 	var connect func() error
 	connect = func() error {
+		scMutex.Lock()
+		defer scMutex.Unlock()
+		if closed { // shut down while reconnecting: stop
+			return nil
+		}
 		conn, err := stan.Connect(natsClusterID, natsClientID, stan.NatsURL(natsURL),
 			stan.Pings(10, 6), // Connection is lost after ~1 minute without nats.
 			stan.SetConnectionLostHandler(func(_ stan.Conn, reason error) {
@@ -115,12 +120,6 @@ func subscribe(handler stan.MsgHandler) func() {
 		if _, err = conn.Subscribe(natsSubject, handler, startOpt, stan.SetManualAckMode()); err != nil {
 			conn.Close()
 			return err
-		}
-		scMutex.Lock()
-		defer scMutex.Unlock()
-		if closed {
-			conn.Close()
-			return nil
 		}
 		sc = conn
 		return nil
