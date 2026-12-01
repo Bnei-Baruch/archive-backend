@@ -132,8 +132,13 @@ Embeddings contract:
   503 (retryable). On `/qdrant/*` proxy errors are `{"detail": ...}`, Qdrant's own 4xx/5xx pass through.
 - Upstream timeouts in the proxy: 30 s embeddings, 10 s Qdrant; the backend sets shorter per-call timeouts via `ctx`.
   `Server-Timing: upstream;dur=…, total;dur=…` on responses.
-- Query latency under indexing: the GPU lock is taken per internal sub-batch of 32 (~0.3 s), and short requests
-  (≤ 4 inputs) get the next slot, so a search query waits at most ~0.3 s during a full reindex.
+- Query latency under indexing: the GPU lock is taken per internal sub-batch of 16, and short requests (≤ 4 inputs)
+  get the next slot.
+- Measured on the GPU host (2026-12-01, service live for the indexer; API proxy not deployed yet): bulk batches of
+  256 ~80 chunks/s, ~41k tokens/s (median chunk 526 tokens; GPU shared with another service) → ~3.5 h for ~1 M
+  chunks; single query p50 14 ms idle, p50 175 ms / p95 217 ms while bulk indexing runs; VRAM 1.2 GB idle,
+  2.15 GB peak. The indexer should send `encoding_format=base64` (float JSON is slower and costs CPU that delays
+  queries).
 - Network cost from outside: ~0.35 s for the first call (TLS), ~0.19 s per call on a reused connection (measured
   from a dev machine). A `semantic_search` call makes two calls (embed + query); keep HTTP connections alive.
 
