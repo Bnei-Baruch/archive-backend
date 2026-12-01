@@ -1,6 +1,7 @@
 # Semantic Search Tool for Reasoning Search (design draft)
 
-Status: proposal. Nothing here is implemented yet.
+Status: the tool is implemented behind `[vector].enabled=false` (see [Implementation](#implementation)); the
+embedding service and the production index are not deployed yet.
 
 ## Goal
 
@@ -321,6 +322,32 @@ Follow the existing pattern: keys and validation live in `search/LLM/service_fac
 - Embedding model: hosted API (simple, paid indexing) vs self-hosted on GPU (free, needs capacity).
 - Production host and TLS.
 - Whether rapid bootstrap should always include semantic search or only when ES returns weak results.
+
+## Implementation
+
+| File | |
+| --- | --- |
+| `integration/vector.go` | `EmbeddingClient` (OpenAI `/v1/embeddings`) and `QdrantClient` (`points/query/groups`, direct or via the ai-trns proxy); key sent as `Authorization: Bearer`; upstream errors parsed from OpenAI / Qdrant / proxy shapes into `VectorServiceError`. |
+| `search/LLM/semantic_search_config.go` | `[vector]` config; `nil` when disabled. |
+| `search/LLM/tools/semantic_search_tool.go` | The tool: args validation (recoverable errors), embed → `QueryGroups` (group by `unit_uid`, 2 passages per unit, default 10 / max 20 units) → MDB access re-check of units **and** source files → candidate pool + lookup evidence → JSON for the model. |
+| `search/LLM/tools/manager.go`, `common/common.go` | Registered only when `[vector].enabled=true`. |
+
+Behavior notes:
+
+- An embedding or Qdrant outage does not fail the run: the tool returns `error` + guidance to continue with
+  `elasticsearch_search`; upstream details go to logs only. Cancellation is returned as an error.
+- Model-facing passages are cut to 700 characters; pool highlights and evidence keep up to 1,500.
+- The tool reports progress signals like ES (`lesson` / `source` / `program` / `text`).
+
+Index requirements the tool relies on (for the indexer):
+
+- payload: `unit_uid`, `text`, `language`, `content_type`, optional `file_uid` (enables the file access check),
+  `p_start` / `p_end`, and for archive-stt chunks `start` / `end` / `chapter_type` / `speaker`;
+- payload indexes: keyword on `unit_uid`, `language`, `content_type`, `collection_uids` (array); **datetime** on
+  `date` (the trial collection used keyword, which does not support the date range filter);
+- `collection_uids` must be filled for the `collection_uid` filter to work.
+
+Tests: `go test ./integration ./search/LLM/...` (no network, no GPU).
 
 ## Later / to think about
 

@@ -20,6 +20,8 @@ type AppScopedManagerDeps struct {
 	NewElasticsearchSearchEngine ElasticsearchSearchEngineFactory
 	TimeoutForHighlight          time.Duration
 	PostgreSQLToolCacheTTL       *time.Duration
+	// SemanticSearch is optional: nil ([vector] disabled) means the semantic_search tool is not registered.
+	SemanticSearch *llm.SemanticSearchConfig
 }
 
 func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, error) {
@@ -47,7 +49,7 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 	sourceLookup := newAISourceDocumentLoader(deps.DB, deps.AssetsService)
 	transcriptLookup := newAITranscriptDocumentLoader(deps.DB, deps.AssetsService)
 
-	return llm.NewReasoningToolManager(
+	tools := []llm.ReasoningTool{
 		NewQuerySourceAITool(sourceLookup, deps.AIQueryService, deps.AIQueryConfig),
 		NewQueryTranscriptAITool(transcriptLookup, deps.AIQueryService, deps.AIQueryConfig),
 		NewGetAvailableBooksTool(deps.DB, postgreSQLToolCacheTTL),
@@ -57,5 +59,14 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 		NewGetContentUnitTool(deps.DB, postgreSQLToolCacheTTL),
 		NewGetContentUnitsByCollectionTool(deps.DB, postgreSQLToolCacheTTL),
 		NewElasticsearchSearchToolWithFactory(deps.NewElasticsearchSearchEngine, deps.TimeoutForHighlight),
-	)
+	}
+	if cfg := deps.SemanticSearch; cfg != nil {
+		tools = append(tools, NewSemanticSearchTool(
+			integration.NewEmbeddingClient(cfg.EmbeddingURL, cfg.EmbeddingAPIKey, cfg.EmbeddingModel, cfg.Timeout),
+			integration.NewQdrantClient(cfg.QdrantURL, cfg.QdrantAPIKey, cfg.Timeout),
+			deps.DB,
+			cfg.Collection,
+		))
+	}
+	return llm.NewReasoningToolManager(tools...)
 }

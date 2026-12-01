@@ -89,6 +89,7 @@ Replay-provider sessions use `chat_reasoning_sessions.go`.
 
 ## Tool Lookup and Caches
 - Definitions, schemas, and usage descriptions are the source of truth: `ai_tools.go` (source/transcript reader), `postgresql_tools.go` (book/source/collection/unit lookups), `elasticsearch_search_tool.go` (normalizes filters and runs `search.ESEngine.DoSearch`), under `search/LLM/tools/`.
+- `semantic_search_tool.go` (optional, `[vector].enabled`): embeddings + Qdrant via `integration/vector.go`; re-checks unit and file access in MDB, reports passages as lookup evidence; outages return soft errors. Design: `docs/semantic-search-tool.md`.
 - Source/transcript tools resolve a public file, fetch doc2text, and use the cheaper reader model for relevant excerpts. Every transcript SQL path, including numeric IDs/language fallbacks, requires a public published unit and public published file with `removed_at IS NULL`.
 - AI document cache: 32 MiB byte budget per loader, counting text, chunks, keys, and overhead; text TTL 1 hour, negative TTL 5 minutes. Negative hits skip SQL; positive hits must re-resolve access and match file UID. Expired entries miss; full caches evict arbitrary entries; oversized documents are not cached.
 - PostgreSQL result caches: configured TTL (default 3 hours), 8 MiB per tool. Count keys/values plus overhead, evict when full, skip oversized results. Check expiry/delete under one lock so stale reads cannot delete replacements.

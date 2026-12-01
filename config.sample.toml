@@ -55,6 +55,18 @@ url_template="https://kabbalahmedia.info/imaginary/thumbnail?url=http%%3A%%2F%%2
 [cache]
 refresh-search-stats="5m"
 
+[vector]
+# semantic_search reasoning tool (vector search over lesson passages); used only when llm.enabled=true.
+# Disabled: the tool is not registered and no URLs or keys are needed. See docs/semantic-search-tool.md.
+enabled=false
+embedding-url="" # OpenAI-compatible base ending with /v1, e.g. "https://<ai-trns host>/ai-trns/v1"
+embedding-api-key="" # service key; also used for Qdrant when qdrant-api-key is empty (one ai-trns key serves both)
+embedding-model="bge-m3" # must be the model the collection was indexed with
+qdrant-url="" # Qdrant ("http://<host>:6333") or the read-only ai-trns proxy ("https://<ai-trns host>/ai-trns/qdrant")
+qdrant-api-key=""
+collection="" # e.g. "archive_chunks" (ideally a Qdrant alias)
+timeout="10s" # per HTTP call; the reasoning run context can cancel earlier
+
 [llm]
 enabled=false # opt in to AI initialization and /search/reasoning routes; disabled by default, no AI credentials required
 reasoning-search-mode="both" # "both" (default when unset/empty), "rapid", or "non-rapid"; disabled request modes return HTTP 403
