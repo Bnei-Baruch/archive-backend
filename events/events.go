@@ -111,7 +111,6 @@ func subscribe(handler stan.MsgHandler) func() {
 					log.Errorf("Nats reconnect failed: %v", err)
 					time.Sleep(10 * time.Second)
 				}
-				log.Info("Nats reconnected.")
 			}))
 		if err != nil {
 			return err

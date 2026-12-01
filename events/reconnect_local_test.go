@@ -19,6 +19,9 @@ import (
 // on restart), named in STAN_CONTAINER, on 127.0.0.1:24222:
 // docker run -d --name stan_events-nats-reconnect -p 24222:4222 nats-streaming:0.25.6 -cid test-cluster -store file -dir /data
 func TestReconnectAfterNatsRestart(t *testing.T) {
+	if os.Getenv("STAN_CONTAINER") == "" {
+		t.Skip("STAN_CONTAINER not set")
+	}
 	const url = "nats://127.0.0.1:24222"
 	viper.Set("nats.url", url)
 	viper.Set("nats.client-id", "archive-events-test")
