@@ -103,6 +103,39 @@ A single hybrid tool (ES + vector with reciprocal rank fusion) is an alternative
 model's choice between exact and semantic search, doubles the cost of every call, and couples the ES tool's
 filters/grammars with the vector store. Revisit if logs show the model nearly always calls both tools.
 
+## Embedding service and Qdrant access (ai-trns)
+
+Agreed with ai-trns (contract v1.1, 2026-12-01; draft, not deployed yet). Source of truth: ai-trns
+`TASK-embeddings.md` on its branch `feature/embeddings`.
+
+- **Embedding service** (ai-trns, `python -m ai_trns.embeddings.service`) runs on the GPU host next to the Qdrant
+  stand: `BAAI/bge-m3` pinned to a Hugging Face revision, fp16, kept loaded, offline (a model change is a deliberate
+  step plus a reindex).
+- **archive-backend** reaches both through the public ai-trns API (internal addresses are not reachable from the
+  backend hosts); rollout goes to staging first:
+  - `POST <ai-trns>/v1/embeddings` — OpenAI-compatible, proxied to the embedding service;
+  - `POST <ai-trns>/qdrant/collections/{name}/points/query/groups`, `.../points/query`, `GET .../collections/{name}` —
+    read-only Qdrant pass-through; collection allowlist (also checked in `lookup_from` / `with_lookup`); the Qdrant
+    key stays server-side.
+  - Auth: named ai-trns service key (`Authorization: Bearer` or `X-API-Key`), delivered out of band.
+- **Indexer** calls the embedding service and Qdrant directly inside the network with its own keys. Same service and
+  model, so vectors are identical.
+
+Embeddings contract:
+
+- Request `{"input": str | [str], "model": "bge-m3", "encoding_format": "float" | "base64", "truncate": false}`.
+- Response: OpenAI shape, `data` in input order, 1024-dim L2-normalized float32 (Cosine/Dot), `model` =
+  `BAAI/bge-m3@<revision>` — record it next to the index.
+- Limits → 400 (no silent truncation): ≤ 256 inputs, ≤ 1024 tokens per input, no empty strings; body ≤ 16 MB → 413.
+- Errors on `/v1/*` are OpenAI-shaped (`{"error": {message, type, code}}`), including proxy 502/503/504; CUDA OOM →
+  503 (retryable). On `/qdrant/*` proxy errors are `{"detail": ...}`, Qdrant's own 4xx/5xx pass through.
+- Upstream timeouts in the proxy: 30 s embeddings, 10 s Qdrant; the backend sets shorter per-call timeouts via `ctx`.
+  `Server-Timing: upstream;dur=…, total;dur=…` on responses.
+- Query latency under indexing: the GPU lock is taken per internal sub-batch of 32 (~0.3 s), and short requests
+  (≤ 4 inputs) get the next slot, so a search query waits at most ~0.3 s during a full reindex.
+- Network cost from outside: ~0.35 s for the first call (TLS), ~0.19 s per call on a reused connection (measured
+  from a dev machine). A `semantic_search` call makes two calls (embed + query); keep HTTP connections alive.
+
 ## Vector store abstraction
 
 Keep the vector database behind a small interface in the tool, like `ElasticsearchSearchEngine` today:
