@@ -184,6 +184,8 @@ func initLLMRuntime() {
 			utils.Must(err)
 		}
 	}
+	semanticSearchConfig, err := llm.SemanticSearchConfigFromConfig()
+	utils.Must(err)
 	var postgreSQLToolCacheTTL *time.Duration
 	if viper.IsSet("llm.postgresql-tool-cache-ttl") {
 		ttl := viper.GetDuration("llm.postgresql-tool-cache-ttl")
@@ -205,6 +207,7 @@ func initLLMRuntime() {
 		},
 		TimeoutForHighlight:    viper.GetDuration("elasticsearch.timeout-for-highlight"),
 		PostgreSQLToolCacheTTL: postgreSQLToolCacheTTL,
+		SemanticSearch:         semanticSearchConfig,
 	})
 	utils.Must(err)
 

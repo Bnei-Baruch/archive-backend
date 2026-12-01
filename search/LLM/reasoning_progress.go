@@ -398,6 +398,8 @@ func reasoningProgressToolMessage(toolName string) string {
 	switch toolName {
 	case "elasticsearch_search":
 		return "Searching archive..."
+	case "semantic_search":
+		return "Searching archive by meaning..."
 	case "query_source_ai":
 		return "Checking source text..."
 	case "query_transcript_ai":
