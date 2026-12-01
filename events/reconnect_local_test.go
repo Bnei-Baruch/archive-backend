@@ -58,8 +58,11 @@ func TestReconnectAfterNatsRestart(t *testing.T) {
 	if err := publish("before"); err != nil || !received("before", 5*time.Second) {
 		t.Fatalf("before restart: not received (%v)", err)
 	}
-	// OUTAGE (e.g. 4m) keeps nats down longer than the client's own reconnect attempts (~2 min).
-	outage, _ := time.ParseDuration(os.Getenv("OUTAGE"))
+	// The outage must exceed the ping limit (~1 min) so the connection-lost handler fires.
+	outage, err := time.ParseDuration(os.Getenv("OUTAGE"))
+	if err != nil {
+		outage = 90 * time.Second
+	}
 	start := time.Now()
 	docker := func(cmd string) {
 		if out, err := exec.Command("docker", cmd, os.Getenv("STAN_CONTAINER")).CombinedOutput(); err != nil {
