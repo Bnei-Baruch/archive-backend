@@ -11,10 +11,8 @@ require (
 	github.com/mailru/easyjson v0.0.0-20180606163543-3fdea8d05856 // indirect
 	github.com/manucorporat/sse v0.0.0-20160126180136-ee05b128a739 // indirect
 	github.com/mattn/go-runewidth v0.0.3 // indirect
-	github.com/nats-io/gnatsd v1.4.1 // indirect
-	github.com/nats-io/go-nats v1.3.1-0.20171114232338-f0d9c5988d4c // indirect
-	github.com/nats-io/go-nats-streaming v0.3.5-0.20171114232220-88fd0ce51e45
 	github.com/nats-io/nats-streaming-server v0.22.1 // indirect
+	github.com/nats-io/stan.go v0.10.0
 	github.com/olekukonko/tablewriter v0.0.0-20180912035003-be2c049b30cc // indirect
 	github.com/olivere/elastic v6.1.24+incompatible // indirect
 	github.com/pkg/errors v0.8.1
