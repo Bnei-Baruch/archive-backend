@@ -116,20 +116,57 @@ fixed token windows:
 - **Chapters** — `reading` (source reading; `title` is the reader's announcement), `commentary` (Rav after the
   reading), `qa` (student question and answer; `title` is the question), `other`. A chapter is a natural semantic
   unit and maps directly to user intents ("where Rav explains…", "a question about…").
-- **Paragraphs** — with `speaker` (`rav` / `reader` / `student`) and `start`/`end` seconds. Long chapters are split
-  into windows of whole paragraphs (target ~500 tokens, one-paragraph overlap); short ones stay whole.
-- **Text** — paragraph indices refer to `<p>` elements of the transcript's `doc2html`. Without a transcript the
-  paragraphs carry recognized text (`run.source = "audio"`), so lessons without any transcript become searchable too
-  (archive-stt `GET /cus?lang=` lists them).
+- **Paragraphs** — with `speaker` (`rav` / `reader` / `student`) and `start`/`end` seconds.
 - **Payload additions** for lesson chunks: `chapter_type`, `chapter_title`, `speaker`, `start`, `end`,
   `segmentation_rev`. Re-chunk a lesson when its current segmentation revision changes.
 
-Content without archive-stt markup (sources, articles, lessons not yet processed) falls back to paragraph-based
-windows over the cached text.
+Content without archive-stt markup (sources, articles, lessons not yet processed) falls back to windows of whole
+non-empty paragraphs over the cached text.
 
-Open detail: map `doc2html` `<p>` indices to text reliably. Either take text from archive-stt
-(`/cus/{uid}/text?from=&to=` or its stored alignment) or verify that the cached `doc2text` lines match `doc2html`
-paragraphs (empty paragraphs and headings may shift indices).
+#### Facts from archive-stt (snapshot 2026-12-01)
+
+- **Coverage is small today.** Hebrew only, no translations. Current revisions: 17,351 `CLIP` (all audio, ~2.8 min
+  each) and only 66 `LESSON_PART` (21 from a transcript, 45 audio-only). A running batch marks up ~17k Hebrew
+  lesson parts (days with peimot excerpts), newest first, at ~16x realtime: roughly five weeks. No batch is planned
+  yet for all ~31k lesson parts with transcripts.
+- `source=audio` is common even when a transcript exists somewhere (another language, or added later). A lesson stays
+  audio-based until `POST /cus/{uid}/rebuild`; nothing re-checks automatically.
+- **Sizes differ by source** (small sample, rough):
+  - transcript-based: median 116 paragraphs and 32 chapters per lesson; chapter median 31 s, p90 120 s. Transcripts
+    mark many `שאלה:` / `תלמיד:` turns, so `qa` chapters are short and numerous;
+  - audio-based: median 30 paragraphs and 6 chapters; chapter median 122 s, p90 647 s.
+
+#### Chunking rules
+
+- **Merge** adjacent chapters of the same type up to ~500 tokens (transcript-based lessons have many tiny chapters).
+- **Split** long chapters into windows of whole paragraphs (~500 tokens, one-paragraph overlap), mostly needed for
+  audio-based lessons.
+- A merged chunk keeps the type, the first chapter's title, and the time span from the first start to the last end.
+
+#### Getting the text
+
+- `source=transcript`: `paragraphs[].i` and `chapters[].p_start/p_end` index `<p>` elements of the `doc2html` of
+  `transcript.file_uid` (pandoc), matched with `(?is)<p\b[^>]*>(.*?)</p>` over the whole HTML. Fetch that
+  `doc2html` and slice `<p>[p_start..p_end]` — exact by definition.
+- The cached `doc2text` `.txt` does **not** line up 1:1: it has many empty lines absent from the HTML, the HTML has
+  an empty `<p>` for the logo image, and pandoc footnotes add extra `<p>`. Do not map indices through `.txt` lines.
+- `source=audio`: `i` indexes a diarization paragraph; the served `GET /cus/{uid}/markup` fills paragraph text from
+  the recognized words. `GET /cus/{uid}/content?lang=` serves the same as plain text (paragraphs separated by an
+  empty line) for units listed by `GET /cus?lang=`.
+- Use the public read-only API only. archive-stt's data directory, SQLite DB, and `align/` files are internal and
+  not a contract; there is no bulk export endpoint.
+
+#### Change detection
+
+No events or `since=` endpoint yet. A new current revision appears when a run finishes or on `rebuild` (rare).
+For now poll `GET /cus/{uid}/markup` and compare `segmentation.rev` and `segmentation.created`. A
+`GET /segmentations?since=` endpoint has been proposed to archive-stt but is not confirmed.
+
+#### Reuse
+
+archive-stt annotations (`GET /annotations`, `GET /cus/{uid}/annotations`) place clips and peimot excerpts on lesson
+time spans with Hebrew titles and descriptions. They can serve as chunk metadata or as ready-made high-quality
+chunks. `/cus/{uid}/locate` and `/find` map text back to a time span.
 
 ### Pipeline
 
@@ -175,8 +212,11 @@ Follow the existing pattern: keys and validation live in `search/LLM/service_fac
 
 ## Open questions
 
-- Coverage of archive-stt markup: how many lessons already have chapters/paragraphs, and the plan for the rest.
-- Mapping `doc2html` paragraph indices to text (see [Chunking](#chunking-with-archive-stt)).
+- archive-stt lesson coverage is small today (66 lesson parts): index lessons without markup by paragraph windows
+  first and re-chunk them as markup arrives, or wait for the running batch?
+- Whether to request a markup batch for all ~31k lesson parts with transcripts (archive-stt's call).
+- A `since=` endpoint in archive-stt for change detection instead of polling.
+- Fetching ~70k `doc2html` files for exact paragraph slicing vs. reading cached text (load on archive-unzip).
 - Embedding model: hosted API (simple, paid indexing) vs self-hosted on GPU (free, needs capacity).
 - Production host and TLS.
 - Whether rapid bootstrap should always include semantic search or only when ES returns weak results.
@@ -185,6 +225,7 @@ Follow the existing pattern: keys and validation live in `search/LLM/service_fac
 
 1. Implement the tool against a stubbed vector client with tests (schema, filters, grouping, access re-check,
    partial-result reporting), behind `vector.enabled=false`.
-2. Index a small slice of lessons that already have archive-stt markup (chapter/paragraph chunks) into the
-   experimental Qdrant instance, and measure embedding throughput on the target GPU.
+2. Index a small slice into the experimental Qdrant instance: the lesson parts that already have archive-stt markup
+   (merged/split chapter chunks) plus a set of lessons chunked by paragraph windows, and compare the two. Measure
+   embedding throughput on the target GPU.
 3. Run the evaluation above before investing in full indexing and incremental sync.
