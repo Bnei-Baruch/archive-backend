@@ -1,10 +1,12 @@
 //go:build localnats
+// +build localnats
 
 package events
 
 import (
 	"os"
 	"os/exec"
+	"strconv"
 	"sync"
 	"testing"
 	"time"
@@ -77,7 +79,7 @@ func TestReconnectAfterNatsRestart(t *testing.T) {
 		time.Sleep(time.Second)
 	}
 	for i := 0; ; i++ {
-		s := string(rune('a' + i%26))
+		s := strconv.Itoa(i)
 		if publish(s) == nil && received(s, 5*time.Second) {
 			break
 		}
