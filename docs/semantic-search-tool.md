@@ -363,6 +363,13 @@ Tests: `go test ./integration ./search/LLM/...` (no network, no GPU).
   `semantic_search` tool: calls through MCP bypass the candidate pool, access re-checks, grouping, cancellation,
   and progress reporting, and provider-side MCP works only for some providers and needs an internet-reachable
   server.
+- **Read-only Qdrant key for the ai-trns proxy**: set `service.read_only_api_key` in the Qdrant config (needs a
+  short Qdrant restart) and switch the proxy to it, so the proxy cannot write even if its own route allowlist
+  is bypassed. Today the proxy blocks writes itself (upserts return 404) but holds the full-access key.
+- **Merge title-only chunks**: short chunks that contain only a heading (for example "Baal HaSulam - What Is the
+  Exaltedness of the Creator?") rank high and add noise; merge any chunk under ~60 tokens into its neighbour,
+  not only the last one.
+- **Index files newer than the MDB dump** (~11k) from a fresh dump; the indexer resumes and skips finished files.
 
 ## Suggested first steps
 
