@@ -5,9 +5,11 @@ import (
 	"os"
 	"os/signal"
 	"runtime/debug"
+	"sync"
+	"time"
 
 	log "github.com/Sirupsen/logrus"
-	"github.com/nats-io/go-nats-streaming"
+	"github.com/nats-io/stan.go"
 	"github.com/spf13/viper"
 
 	"github.com/Bnei-Baruch/archive-backend/common"
@@ -18,13 +20,13 @@ import (
 var indexer *es.Indexer
 var indexerQueue WorkQueue
 
-func shutDown(signalChan chan os.Signal, sc stan.Conn, indexerQueue WorkQueue, cleanupDone chan bool) {
+func shutDown(signalChan chan os.Signal, closeNats func(), indexerQueue WorkQueue, cleanupDone chan bool) {
 	for _ = range signalChan {
 		log.Info("Shutting down...")
 
 		log.Info("Closing connection to nats")
 		// Do not unsubscribe a durable on exit, except if asked to.
-		sc.Close()
+		closeNats()
 
 		log.Info("Closing indexer queue")
 		indexerQueue.Close()
@@ -42,25 +44,7 @@ func RunListener() {
 	common.Init()
 	defer common.Shutdown()
 
-	log.Info("Initialize connection to nats")
-	natsURL := viper.GetString("nats.url")
-	natsClientID := viper.GetString("nats.client-id")
-	natsClusterID := viper.GetString("nats.cluster-id")
-	natsSubject := viper.GetString("nats.subject")
-	sc, err := stan.Connect(natsClusterID, natsClientID, stan.NatsURL(natsURL))
-	utils.Must(err)
-	defer sc.Close()
-
-	log.Info("Subscribing to nats subject")
-	var startOpt stan.SubscriptionOption
-	if viper.GetBool("nats.durable") == true {
-		startOpt = stan.DurableName(viper.GetString("nats.durable-name"))
-	} else {
-		startOpt = stan.DeliverAllAvailable()
-	}
-	_, err = sc.Subscribe(natsSubject, msgHandler, startOpt, stan.SetManualAckMode())
-	utils.Must(err)
-
+	// The indexer must be ready before we subscribe: a durable subscription replays the backlog at once.
 	log.Info("Initialize search engine indexer")
 	esc, err := common.ESC.GetClient()
 	if err != nil {
@@ -80,14 +64,78 @@ func RunListener() {
 	indexerQueue = new(IndexerQueue)
 	indexerQueue.Init()
 
+	closeNats := subscribe(msgHandler)
+
 	// wait for kill
 	signalChan := make(chan os.Signal, 1)
 	cleanupDone := make(chan bool)
 	signal.Notify(signalChan, os.Interrupt)
-	go func() { shutDown(signalChan, sc, indexerQueue, cleanupDone) }()
+	go func() { shutDown(signalChan, closeNats, indexerQueue, cleanupDone) }()
 
 	log.Info("Press Ctrl+C to terminate")
 	<-cleanupDone
+}
+
+// subscribe connects to nats and subscribes the handler. When the connection is lost
+// (e.g. nats restarted), it reconnects and resubscribes with the same durable name.
+// Returns a function that closes the connection.
+//
+// TODO: NATS Streaming (STAN) is deprecated and no longer supported.
+// Migrate to NATS JetStream (or a similar durable log, e.g. a Postgres outbox)
+// together with mdb and feed-api. JetStream's nats.go client reconnects on its own,
+// so this manual reconnect loop can then be removed.
+func subscribe(handler stan.MsgHandler) func() {
+	log.Info("Initialize connection to nats")
+	natsURL := viper.GetString("nats.url")
+	natsClientID := viper.GetString("nats.client-id")
+	natsClusterID := viper.GetString("nats.cluster-id")
+	natsSubject := viper.GetString("nats.subject")
+
+	var startOpt stan.SubscriptionOption
+	if viper.GetBool("nats.durable") {
+		startOpt = stan.DurableName(viper.GetString("nats.durable-name"))
+	} else {
+		startOpt = stan.DeliverAllAvailable()
+	}
+
+	var scMutex sync.Mutex
+	var sc stan.Conn
+	closed := false
+	var connect func() error
+	connect = func() error {
+		scMutex.Lock()
+		defer scMutex.Unlock()
+		if closed { // shut down while reconnecting: stop
+			return nil
+		}
+		conn, err := stan.Connect(natsClusterID, natsClientID, stan.NatsURL(natsURL),
+			stan.Pings(10, 6), // Connection is lost after ~1 minute without nats.
+			stan.SetConnectionLostHandler(func(_ stan.Conn, reason error) {
+				log.Errorf("Nats connection lost: %v. Reconnecting.", reason)
+				for err := connect(); err != nil; err = connect() {
+					log.Errorf("Nats reconnect failed: %v", err)
+					time.Sleep(10 * time.Second)
+				}
+			}))
+		if err != nil {
+			return err
+		}
+		log.Info("Subscribing to nats subject")
+		if _, err = conn.Subscribe(natsSubject, handler, startOpt, stan.SetManualAckMode()); err != nil {
+			conn.Close()
+			return err
+		}
+		sc = conn
+		return nil
+	}
+	utils.Must(connect())
+
+	return func() {
+		scMutex.Lock()
+		defer scMutex.Unlock()
+		closed = true
+		sc.Close()
+	}
 }
 
 // Data struct for unmarshaling data from nats
