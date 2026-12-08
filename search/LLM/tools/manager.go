@@ -46,6 +46,8 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 
 	sourceLookup := newAISourceDocumentLoader(deps.DB, deps.AssetsService)
 	transcriptLookup := newAITranscriptDocumentLoader(deps.DB, deps.AssetsService)
+	elasticsearchTool := NewElasticsearchSearchToolWithFactory(deps.NewElasticsearchSearchEngine, deps.TimeoutForHighlight)
+	elasticsearchTool.db = deps.DB
 
 	return llm.NewReasoningToolManager(
 		NewQuerySourceAITool(sourceLookup, deps.AIQueryService, deps.AIQueryConfig),
@@ -56,6 +58,6 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 		NewGetCollectionsTool(deps.DB, postgreSQLToolCacheTTL),
 		NewGetContentUnitTool(deps.DB, postgreSQLToolCacheTTL),
 		NewGetContentUnitsByCollectionTool(deps.DB, postgreSQLToolCacheTTL),
-		NewElasticsearchSearchToolWithFactory(deps.NewElasticsearchSearchEngine, deps.TimeoutForHighlight),
+		elasticsearchTool,
 	)
 }

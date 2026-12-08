@@ -46,7 +46,7 @@ const (
 	reasoningSearchDisplayHighlightMaxRunes     = 450
 	reasoningSearchRapidClassificationBatchSize = 20
 	reasoningSearchRapidGoodResultsThreshold    = 6
-	reasoningSearchRapidBootstrapSize           = 12
+	reasoningSearchRapidSearchSize              = 12
 	defaultReasoningSearchMaxQueryCharacters    = 1600
 	reasoningSearchQueryTooLongErrorCode        = "reasoning_search_query_too_long"
 )
@@ -100,6 +100,7 @@ The summary must say that the user asked for fast results and the answer is base
 
 const reasoningSearchRapidGatherInstruction = `Rapid search gather mode: use archive tools to collect strong Elasticsearch candidates for the user query.
 Do not create final search results for the user. Return only the JSON object required by the schema.
+Use size=%d for Elasticsearch searches. Use from to request another page only when needed.
 Prefer Elasticsearch searches that collect varied candidate types. Use AI source/transcript tools only when they can add useful evidence to candidates already found.
 If you conclude that the archive has no relevant results for the query, return no_results=true.
 Set no_results=false in every other case, including uncertainty or incomplete investigation.`
@@ -1724,6 +1725,7 @@ type reasoningSearchCandidateInput struct {
 	Description      string                              `json:"description,omitempty"`
 	ContentType      string                              `json:"content_type"`
 	ProgramName      string                              `json:"program_name,omitempty"`
+	Lecturers        []llm.ReasoningSearchLecturer       `json:"lecturers,omitempty"`
 	Date             string                              `json:"date,omitempty"`
 	OriginalLanguage string                              `json:"original_language,omitempty"`
 	Reason           string                              `json:"reason,omitempty"`
@@ -1742,6 +1744,7 @@ func reasoningSearchCandidateInputs(results []llm.ReasoningSearchResult) []reaso
 			Description:      result.Description,
 			ContentType:      result.ContentType,
 			ProgramName:      result.ProgramName,
+			Lecturers:        append([]llm.ReasoningSearchLecturer(nil), result.Lecturers...),
 			Date:             result.Date,
 			OriginalLanguage: result.OriginalLanguage,
 			Reason:           result.Reason,
@@ -2645,7 +2648,7 @@ func executeRapidReasoningSearchForSession(ctx context.Context, runtime *llm.Run
 	}
 	systemMessage := llm.GenerateSystemMessageForRapidReasoningSearch(runtime.Tools.Tools(), gatherStage.MaxIterations, gatherStage.MaxFollowups-session.FollowupCount)
 	systemMessage = llm.AppendReasoningSearchOutputLanguage(systemMessage, outputLanguageName)
-	systemMessage += "\n\n" + reasoningSearchRapidGatherInstruction
+	systemMessage += "\n\n" + fmt.Sprintf(reasoningSearchRapidGatherInstruction, reasoningSearchRapidSearchSize)
 	messages := []llm.LLMBotMessage{{Role: "system", Content: systemMessage}}
 	if session.RapidFollowupSeed != nil {
 		messages = append(messages,
@@ -2674,7 +2677,7 @@ func executeRapidReasoningSearchForSession(ctx context.Context, runtime *llm.Run
 			bootstrapArgs, marshalErr := json.Marshal(map[string]interface{}{
 				"query":    bootstrapQuery,
 				"language": r.UILanguage,
-				"size":     reasoningSearchRapidBootstrapSize,
+				"size":     reasoningSearchRapidSearchSize,
 				"sort_by":  consts.SORT_BY_RELEVANCE,
 			})
 			if marshalErr != nil {

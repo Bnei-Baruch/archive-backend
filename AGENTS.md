@@ -71,6 +71,7 @@ Replay-provider sessions use `chat_reasoning_sessions.go`.
 - User-facing highlights come from ES and lookup evidence, not model-generated text; backend ranking/truncation controls display.
 - Regular ES search excludes LIKUTIM; reasoning opts in with `Query.IncludeLikutim`. Preserve this flag in rebuilt highlight queries.
 - ES tool outputs omit internal hit IDs/routing, pagination metadata, profiling, and execution timings. Keep `_score`/`max_score`, public IDs/relationships, `_source`, highlights, and nested result data; retain timeout/shard-failure warnings. This filtering is model-facing only.
+- Model-facing ES output includes `lecturers_by_uid`; PostgreSQL unit tools and rapid/draft/finalizer candidate inputs carry `lecturers`. Resolve lecturer UIDs/names with one batched SQL query per result page using public published units and the `LECTURER` role, with localized names falling back to English/Hebrew. Frontend results do not expose this metadata. Never infer lecturers from source authors or lesson titles.
 - `elasticsearch_search` defaults to and caps `size` at 50 results per call; the model can page with `from`. This tool-specific cap does not change regular-search pagination.
 
 ## Configuration

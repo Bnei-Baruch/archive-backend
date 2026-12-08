@@ -8,6 +8,7 @@ import (
 	"fmt"
 	"net/http"
 	"net/http/httptest"
+	"strings"
 	"sync"
 	"testing"
 	"time"
@@ -26,7 +27,10 @@ type previewGatherService struct {
 func (s *previewGatherService) GetReasoningStructuredOutputWithToolsForSession(ctx context.Context, _ *string, _ *string, _ string, _ string, _ *int, _ []llm.LLMBotMessage, _ []llm.ToolCall, _ map[string]llm.ToolHandler, _ []llm.ToolCall, _ map[string]llm.ToolHandler, _ *string, _ *string, _ bool, _ int, _ interface{}) (string, error) {
 	candidates := make([]llm.ReasoningSearchResult, reasoningSearchRapidClassificationBatchSize+1)
 	for i := range candidates {
-		candidates[i] = llm.ReasoningSearchResult{MDBUID: fmt.Sprintf("uid-%d", i), Title: "Candidate"}
+		candidates[i] = llm.ReasoningSearchResult{
+			MDBUID: fmt.Sprintf("uid-%d", i), Title: "Candidate",
+			Lecturers: []llm.ReasoningSearchLecturer{{UID: "lecturer", Name: "Lesson lecturer"}},
+		}
 	}
 	llm.ReportReasoningPartialResults(ctx, candidates)
 	s.started <- ctx
@@ -111,6 +115,7 @@ func TestRapidPreviewsDuringGatheringDoNotClassifyOnStatusPolls(t *testing.T) {
 	select {
 	case batch := <-classifier.calls:
 		require.Len(t, batch, reasoningSearchRapidClassificationBatchSize)
+		require.Equal(t, []llm.ReasoningSearchLecturer{{UID: "lecturer", Name: "Lesson lecturer"}}, batch[0].Lecturers)
 	case <-ctx.Done():
 		t.Fatal("preview classification did not start during gathering")
 	}
@@ -147,6 +152,9 @@ func TestRapidPreviewsDuringGatheringDoNotClassifyOnStatusPolls(t *testing.T) {
 			}
 			if recorder.Code != http.StatusOK || !response.RapidResultsAvailable || len(response.RapidResults) != reasoningSearchRapidClassificationBatchSize {
 				t.Errorf("missing preview while gathering/classification is running: %s", recorder.Body.String())
+			}
+			if strings.Contains(recorder.Body.String(), `"lecturers"`) {
+				t.Error("model-only lecturer metadata leaked into the status response")
 			}
 		}()
 	}

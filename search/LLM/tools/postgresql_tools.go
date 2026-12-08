@@ -11,6 +11,8 @@ import (
 	"sync"
 	"time"
 
+	"github.com/lib/pq"
+
 	"github.com/Bnei-Baruch/archive-backend/consts"
 	llm "github.com/Bnei-Baruch/archive-backend/search/LLM"
 )
@@ -567,16 +569,17 @@ type collectionsToolResult struct {
 }
 
 type contentUnitToolResult struct {
-	MDBID            int64   `json:"mdb_id"`
-	UID              string  `json:"uid"`
-	ContentType      string  `json:"content_type,omitempty"`
-	Name             string  `json:"name,omitempty"`
-	Description      string  `json:"description,omitempty"`
-	NameInCollection string  `json:"name_in_collection,omitempty"`
-	Position         int     `json:"position"`
-	FilmDate         string  `json:"film_date,omitempty"`
-	OriginalLanguage string  `json:"original_language,omitempty"`
-	Duration         float64 `json:"duration,omitempty"`
+	MDBID            int64                         `json:"mdb_id"`
+	UID              string                        `json:"uid"`
+	ContentType      string                        `json:"content_type,omitempty"`
+	Name             string                        `json:"name,omitempty"`
+	Description      string                        `json:"description,omitempty"`
+	NameInCollection string                        `json:"name_in_collection,omitempty"`
+	Position         int                           `json:"position"`
+	FilmDate         string                        `json:"film_date,omitempty"`
+	OriginalLanguage string                        `json:"original_language,omitempty"`
+	Lecturers        []llm.ReasoningSearchLecturer `json:"lecturers,omitempty"`
+	Duration         float64                       `json:"duration,omitempty"`
 }
 
 type contentUnitsByCollectionToolResult struct {
@@ -929,6 +932,7 @@ Arguments:
 - language: optional language for localized names and descriptions.
 Behavior:
 - Returns JSON with the resolved public content unit, its parent collections, linked sources, and tags.
+- lecturers lists known lecturer UIDs and names, not the authors of the studied texts; it is omitted when unknown.
 - Do not pass source ids to this tool. For source ids, use get_sources_by_source or query_source_ai.
 - This tool does not search transcripts. If you need transcript excerpts, use query_transcript_ai with the same content_unit_id.`
 }
@@ -944,6 +948,7 @@ Arguments:
 - limit: optional maximum number of rows.
 Behavior:
 - Returns JSON with the resolved public collection and its public published content units.
+- Each content unit may include lecturers with known lecturer UIDs and names, not to be confused with the authors of the studied texts.
 - If only content_unit_id is provided, returns guidance and suggested parent collection ids instead of collection members.
 - This tool returns collection members in collection order, not by text-query relevance.
 - If you need the best matching concrete item inside a known collection for a user query, prefer elasticsearch_search with collection filter instead.`
@@ -1347,6 +1352,17 @@ func (t *GetContentUnitsByCollectionTool) Execute(ctx context.Context, arguments
 	if err := rows.Err(); err != nil {
 		return "", fmt.Errorf("get_content_units_by_collection: rows iteration failed: %w", err)
 	}
+	uids := make([]string, len(items))
+	for i := range items {
+		uids[i] = items[i].UID
+	}
+	lecturersByUID, err := loadContentUnitLecturers(ctx, t.db, uids, language)
+	if err != nil {
+		return "", err
+	}
+	for i := range items {
+		items[i].Lecturers = lecturersByUID[items[i].UID]
+	}
 	llm.LogIfDeb(ctx, "get_content_units_by_collection: completed collection_id=%q returned_count=%d", collectionID, len(items))
 
 	result, err := marshalToolResult(contentUnitsByCollectionToolResult{
@@ -1515,8 +1531,51 @@ func loadContentUnitToolResult(ctx context.Context, db *sql.DB, contentUnitID st
 		}
 		return nil, fmt.Errorf("get_content_unit: content unit lookup failed: %w", err)
 	}
+	lecturersByUID, err := loadContentUnitLecturers(ctx, db, []string{item.UID}, language)
+	if err != nil {
+		return nil, err
+	}
+	item.Lecturers = lecturersByUID[item.UID]
 
 	return &item, nil
+}
+
+func loadContentUnitLecturers(ctx context.Context, db *sql.DB, uids []string, language string) (map[string][]llm.ReasoningSearchLecturer, error) {
+	if len(uids) == 0 {
+		return nil, nil
+	}
+	// Resolve the entire page at once; the source author is unrelated to the lecturer role.
+	rows, err := db.QueryContext(ctx, `
+SELECT DISTINCT cu.uid, p.uid, COALESCE(
+    (SELECT NULLIF(BTRIM(name), '') FROM person_i18n WHERE person_id = p.id AND language = $2),
+    (SELECT NULLIF(BTRIM(name), '') FROM person_i18n WHERE person_id = p.id AND language = 'en'),
+    (SELECT NULLIF(BTRIM(name), '') FROM person_i18n WHERE person_id = p.id AND language = 'he'),
+    '')
+FROM content_units cu
+JOIN content_units_persons cup ON cup.content_unit_id = cu.id
+JOIN content_role_types role ON role.id = cup.role_id
+JOIN persons p ON p.id = cup.person_id
+WHERE cu.uid = ANY($1) AND cu.secure = $3 AND cu.published IS TRUE AND role.name = $4
+ORDER BY cu.uid, p.uid`, pq.Array(uids), language, consts.SEC_PUBLIC, consts.CR_LECTURER)
+	if err != nil {
+		return nil, fmt.Errorf("content unit lecturer lookup failed: %w", err)
+	}
+	defer rows.Close()
+	lecturers := map[string][]llm.ReasoningSearchLecturer{}
+	for rows.Next() {
+		var unitUID string
+		var lecturer llm.ReasoningSearchLecturer
+		if err := rows.Scan(&unitUID, &lecturer.UID, &lecturer.Name); err != nil {
+			return nil, fmt.Errorf("content unit lecturer scan failed: %w", err)
+		}
+		if lecturer.Name != "" {
+			lecturers[unitUID] = append(lecturers[unitUID], lecturer)
+		}
+	}
+	if err := rows.Err(); err != nil {
+		return nil, fmt.Errorf("content unit lecturer rows failed: %w", err)
+	}
+	return lecturers, nil
 }
 
 func loadContentUnitCollections(ctx context.Context, db *sql.DB, contentUnitMDBID int64, language string) ([]collectionToolResult, error) {
@@ -1800,6 +1859,7 @@ func reportContentUnitPartialResults(ctx context.Context, items []contentUnitToo
 			ContentType:      item.ContentType,
 			Date:             item.FilmDate,
 			OriginalLanguage: item.OriginalLanguage,
+			Lecturers:        item.Lecturers,
 		})
 	}
 	llm.ReportReasoningPartialResults(ctx, results)

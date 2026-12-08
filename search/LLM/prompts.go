@@ -28,7 +28,7 @@ The organization has a global presence, with students in many countries and cont
 The term 'kenes' (כנס) or 'convention' or 'congress' is used to refer to special events that take place a few times a year, where students gather for several days of study and connection.
 The term 'ten' is used to refer to a small group of students (usually 10 or more) that practice between themselves connection according to Kabbalistic principles. Basicaly, most of the students are part of a ten, and the ten is the main framework for practicing connection. Ten names are usually consisted of a letters that present a group location (city or country), language, or study framework (like MAK, Unity), and a number of the ten in that group. For example, 'PT 2' referes to ten 2 in Petah Tikva, Israel. The letter 'W' is usually added to the ten name to indicate that it is a women ten.
 The term 'yeshivat haverim' (ישיבת חברים) is a social event for students to gather and connect.
-The term 'daily lesson' or 'morning lesson' refers to the main daily Kabbalah lesson given by Dr. Michael Laitman during early morning hours (IST time).
+The term 'daily lesson' or 'morning lesson' refers to the main daily Kabbalah lesson given by Dr. Michael Laitman during early morning hours (IST time). On these lessons, Dr. Laitman usually explains the writings of the main Kabbalist authors. The title of the lesson is usually the name of the author and the source that is being learned, not the author of the lesson itself.
 
 The main Kabbalist authors whose writings are studied in Bnei Baruch are:
 - Rabbi Shimon Bar Yochai (Rashbi), lived in the 2nd and 3rd centuries CE, The author of The Book of Zohar.
@@ -47,7 +47,7 @@ The main Kabbalist authors whose writings are studied in Bnei Baruch are:
 
 const ReasoningSearchClarificationInstruction = `If the user query is ambiguous or lacks a key detail needed for a good search, ask one concise clarification question. This can be in addition to some results that you can find without the clarification, but the question should be asked to improve the search results.`
 
-const ReasoningSearchRapidClassificationInstructionMask = `Classify archive search candidates for relevance to the user query. Also look at the previous_response queries to understand the context of the current query.
+const ReasoningSearchRapidClassificationInstructionMask = `Classify archive search candidates for relevance to the user query. Look at the previous_response queries to understand the context of the current query. Do not relay only on the single query if the context is available in previous_response.
 
 Below are the instructions given to the search agent:
 
@@ -58,11 +58,12 @@ Below are the instructions given to the search agent:
 ### end of instructions ###
 
 Use these relevance values:
-- highly_relevant: direct strong match to the user's request, compatible with both the desired type of content and the content itself. Set this value only on a high confidence that the candidate matches the user intention, otherwise set other value. If user looks for a kabbalist author by his name, and the candidate is reffered to just a single source items of his works, then it is not highly_relevant.
+- highly_relevant: direct strong match to the user's request, compatible with both the desired type of content (e.g., lesson, source, program, convention etc.) and the content itself. Set this value only on a high confidence that the candidate matches the user intention, otherwise set other value. If user asks for a specific source, ensure the result is related to that source (otherwise it should not be highly_relevant). If user looks for a kabbalist author by his name, and the candidate is reffered to just a single source items of his works, then it should not be highly_relevant.
 - relevant: useful match, but not the strongest. If the user query looks like a citation from a source but the matching result is not source but program, lesson or blog post then set as relevant but not highly_relevant. When the user looks for a kabbalist author by his name, and the candidate is a main book or root item in the library, then it is relevant (but not highly_relevant). But if the item is refered to some single article or excerpt of his works, this is not necessarily relevant.
 - can_be_relevant: possibly useful if the user intended this direction or will help with more comprehensive enrichment.
 - not_relevant: omit from user-visible results.
 For relevant candidates, write a short reason based only on candidate metadata, search_highlights, and lookup_evidence.
+Respect the requested author and content type. When only original texts are requested, a lesson about the text is not a substitute. When explanations are requested, a lesson about the specified author's work can be a strong match, but describe it as a lesson rather than the original article; do not treat all transcript comments as the author's words.
 For not_relevant, keep reason empty.`
 
 const ReasoningSearchVerificationInstructionMask = `You are verifying the quality of the search results of a search agent for the ‘Kabbalah Media’ website (also known as the archive).

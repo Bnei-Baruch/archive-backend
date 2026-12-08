@@ -3,6 +3,7 @@ package tools
 import (
 	"context"
 	"crypto/md5"
+	"database/sql"
 	"encoding/json"
 	"fmt"
 	"strings"
@@ -40,6 +41,7 @@ type ElasticsearchSearchEngine interface {
 type ElasticsearchSearchEngineFactory func() (ElasticsearchSearchEngine, error)
 
 type ElasticsearchSearchTool struct {
+	db                  *sql.DB
 	engine              ElasticsearchSearchEngine
 	engineFactory       ElasticsearchSearchEngineFactory
 	timeoutForHighlight time.Duration
@@ -56,14 +58,15 @@ type elasticsearchSearchToolArgs struct {
 }
 
 type elasticsearchSearchToolResult struct {
-	Query          search.Query        `json:"query"`
-	SortBy         string              `json:"sort_by"`
-	From           int                 `json:"from"`
-	Size           int                 `json:"size"`
-	Result         *search.QueryResult `json:"result,omitempty"`
-	Error          string              `json:"error,omitempty"`
-	RetrySuggested bool                `json:"retry_suggested,omitempty"`
-	Guidance       string              `json:"guidance,omitempty"`
+	Query          search.Query                             `json:"query"`
+	SortBy         string                                   `json:"sort_by"`
+	From           int                                      `json:"from"`
+	Size           int                                      `json:"size"`
+	Result         *search.QueryResult                      `json:"result,omitempty"`
+	LecturersByUID map[string][]llm.ReasoningSearchLecturer `json:"lecturers_by_uid,omitempty"`
+	Error          string                                   `json:"error,omitempty"`
+	RetrySuggested bool                                     `json:"retry_suggested,omitempty"`
+	Guidance       string                                   `json:"guidance,omitempty"`
 }
 
 func NewElasticsearchSearchTool(engine ElasticsearchSearchEngine, timeoutForHighlight time.Duration) *ElasticsearchSearchTool {
@@ -220,6 +223,7 @@ Returned data:
 - result.typo_suggest: optional typo suggestion string.
 - result.search_result.hits.total_hits: total number of matching results.
 - result.search_result.hits.hits: the actual page of results. Each hit is a raw Elasticsearch hit.
+- lecturers_by_uid: optional map from content-unit UID to lecturers (uid and name), resolved from the LECTURER role. These are the lesson's lecturers, not the authors of the studied texts. Missing entries mean unknown; do not infer the lecturer from the title.
 - For each hit, inspect _source.result_type when _source is a normal object, and also inspect hit.type because some grouped/synthetic results are identified by hit.type:
   - units: individual content items such as lesson parts, lectures, clips, event parts, articles, and similar searchable media/text items.
   - sources: library/source texts such as books, articles, volumes, and chapters from the Library section.
@@ -338,9 +342,29 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 	if result != nil {
 		resultLanguage = result.Language
 	}
+	var lecturersByUID map[string][]llm.ReasoningSearchLecturer
+	if t.db != nil && elasticsearchSearchHasAnyResults(result) {
+		unitUIDs := []string{}
+		for _, hit := range result.SearchResult.Hits.Hits {
+			if hit.Type != "result" || hit.Source == nil {
+				continue
+			}
+			var source es.Result
+			if json.Unmarshal(*hit.Source, &source) == nil && source.ResultType == consts.ES_RESULT_TYPE_UNITS && strings.TrimSpace(source.MDB_UID) != "" {
+				unitUIDs = append(unitUIDs, strings.TrimSpace(source.MDB_UID))
+			}
+		}
+		lecturersByUID, err = loadContentUnitLecturers(ctx, t.db, unitUIDs, language)
+		if err != nil {
+			return "", err
+		}
+	}
 	if elasticsearchSearchHasAnyResults(result) {
 		llm.ReportReasoningProgressSearchResults(ctx, elasticsearchSearchPotentiallyGoodResultSignals(result))
 		partialResults, unhandledUIDs := elasticsearchSearchPartialResults(result)
+		for i := range partialResults {
+			partialResults[i].Lecturers = lecturersByUID[partialResults[i].MDBUID]
+		}
 		llm.ReportReasoningPartialResults(ctx, partialResults)
 		if len(unhandledUIDs) > 0 {
 			llm.AddToolDebugInfo(ctx, &llm.ReasoningSearchDebugInfo{
@@ -351,11 +375,12 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 	llm.LogIfDeb(ctx, "elasticsearch_search: completed language=%q hits=%d", resultLanguage, hitCount)
 
 	return marshalToolResult(elasticsearchSearchToolResult{
-		Query:  query,
-		SortBy: sortBy,
-		From:   from,
-		Size:   size,
-		Result: result,
+		Query:          query,
+		SortBy:         sortBy,
+		From:           from,
+		Size:           size,
+		Result:         result,
+		LecturersByUID: lecturersByUID,
 	})
 }
 

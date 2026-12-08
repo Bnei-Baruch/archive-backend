@@ -66,6 +66,11 @@ type ReasoningSearchResultEvidence struct {
 	SupportingSnippet string `json:"supporting_snippet,omitempty"`
 }
 
+type ReasoningSearchLecturer struct {
+	UID  string `json:"uid"`
+	Name string `json:"name"`
+}
+
 type ReasoningSearchResult struct {
 	MDBUID           string                     `json:"mdb_uid"`
 	Origin           string                     `json:"origin,omitempty"`
@@ -83,6 +88,7 @@ type ReasoningSearchResult struct {
 	CollectionUID    string                     `json:"-"`
 	BaalSulamArticle bool                       `json:"-"`
 	ConnectingSource bool                       `json:"-"`
+	Lecturers        []ReasoningSearchLecturer  `json:"-"` // Model input only, not frontend metadata.
 	// LookupEvidence is internal lookup input only and is cleared before responses are stored.
 	LookupEvidence []ReasoningSearchResultEvidence `json:"lookup_evidence,omitempty"`
 }

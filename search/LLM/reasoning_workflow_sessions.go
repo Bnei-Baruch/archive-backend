@@ -945,6 +945,7 @@ func cloneReasoningSearchResults(results []ReasoningSearchResult) []ReasoningSea
 func cloneReasoningSearchResult(result ReasoningSearchResult) ReasoningSearchResult {
 	result.Highlights = append([]ReasoningSearchHighlight(nil), result.Highlights...)
 	result.LookupEvidence = append([]ReasoningSearchResultEvidence(nil), result.LookupEvidence...)
+	result.Lecturers = append([]ReasoningSearchLecturer(nil), result.Lecturers...)
 	return result
 }
 
