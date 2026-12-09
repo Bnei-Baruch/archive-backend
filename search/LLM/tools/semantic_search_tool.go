@@ -10,6 +10,7 @@ import (
 	"regexp"
 	"strings"
 	"time"
+	"unicode"
 	"unicode/utf8"
 
 	"github.com/lib/pq"
@@ -23,7 +24,12 @@ const (
 	semanticSearchToolName            = "semantic_search"
 	semanticSearchDefaultSize         = 10
 	semanticSearchMaxSize             = 20
-	semanticSearchPassagesPerUnit     = 2
+	semanticSearchPassagesPerUnit     = 2 // fetched per unit; all go to the candidate pool and lookup evidence
+	semanticSearchModelPassages       = 1 // passages per unit in the model-facing output
+	semanticSearchOverfetchFactor     = 2 // extra groups so that dropped duplicates can be replaced
+	semanticSearchDuplicateShingle    = 3 // words per shingle for duplicate detection
+	semanticSearchDuplicateMaxWords   = 200
+	semanticSearchDuplicateThreshold  = 0.5 // shared shingles relative to the shorter passage
 	semanticSearchMaxQueryRunes       = 1000
 	semanticSearchMaxPassageRunes     = 700  // per passage in the model-facing output
 	semanticSearchMaxEvidenceRunes    = 1500 // per passage stored as lookup evidence
@@ -117,13 +123,14 @@ type semanticSearchToolUnit struct {
 }
 
 type semanticSearchToolResult struct {
-	Query          string                    `json:"query"`
-	Filters        semanticSearchToolFilters `json:"filters"`
-	Size           int                       `json:"size"`
-	Results        []semanticSearchToolUnit  `json:"results"`
-	Error          string                    `json:"error,omitempty"`
-	RetrySuggested bool                      `json:"retry_suggested,omitempty"`
-	Guidance       string                    `json:"guidance,omitempty"`
+	Query             string                    `json:"query"`
+	Filters           semanticSearchToolFilters `json:"filters"`
+	Size              int                       `json:"size"`
+	Results           []semanticSearchToolUnit  `json:"results"`
+	OmittedDuplicates int                       `json:"omitted_duplicates,omitempty"`
+	Error             string                    `json:"error,omitempty"`
+	RetrySuggested    bool                      `json:"retry_suggested,omitempty"`
+	Guidance          string                    `json:"guidance,omitempty"`
 }
 
 func (t *SemanticSearchTool) Definition() llm.ReasoningToolDefinition {
@@ -184,10 +191,12 @@ When to use which search tool:
 Arguments: query (required); optional language (passage language; omit to search across languages), content_types,
 collection_uid, start_date / end_date (yyyy-MM-dd), size (default %d, max %d).
 Returned data: results[] — one entry per content unit, best first: mdb_uid, title, content_type, date, score
-(cosine similarity, higher is closer; compare only within one call) and passages[] — the matching text, with paragraph
-range and, for marked-up lessons, start/end seconds, chapter type and speaker.
-Coverage: only indexed content (mainly lesson transcripts) is searchable here; an empty result does not mean the
-archive has nothing — check with elasticsearch_search.`, semanticSearchDefaultSize, semanticSearchMaxSize)
+(cosine similarity, higher is closer; compare only within one call) and passages[] — the best matching text, with
+paragraph range and, for marked-up lessons, start/end seconds, chapter type and speaker. Units that repeat a passage
+already shown (the same quote in several excerpt collections) are left out and counted in omitted_duplicates.
+Coverage: only indexed content (mainly lesson transcripts) is searchable here, and the index can lag behind the
+archive, so the newest lessons may be missing; an empty result does not mean the archive has nothing — check with
+elasticsearch_search.`, semanticSearchDefaultSize, semanticSearchMaxSize)
 }
 
 func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMessage) (string, error) {
@@ -245,7 +254,7 @@ func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMess
 			DateTo:        filters.EndDate,
 		},
 		GroupBy:   "unit_uid",
-		Limit:     size,
+		Limit:     size * semanticSearchOverfetchFactor,
 		GroupSize: semanticSearchPassagesPerUnit,
 	})
 	if ctx.Err() != nil {
@@ -263,9 +272,11 @@ func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMess
 		}
 		return "", fmt.Errorf("semantic_search: access check: %w", err)
 	}
+	units, duplicates := dropSemanticSearchDuplicates(units, size)
 	result.Results = units
-	llm.LogIfDeb(ctx, "semantic_search: completed model=%q groups=%d returned=%d removed_unavailable=%d embed_ms=%d query_ms=%d",
-		model, len(groups), len(units), removed, embedLatency.Milliseconds(), queryLatency.Milliseconds())
+	result.OmittedDuplicates = duplicates
+	llm.LogIfDeb(ctx, "semantic_search: completed model=%q groups=%d returned=%d removed_unavailable=%d omitted_duplicates=%d embed_ms=%d query_ms=%d",
+		model, len(groups), len(units), removed, duplicates, embedLatency.Milliseconds(), queryLatency.Milliseconds())
 
 	reportSemanticSearchResults(ctx, queryText, units)
 	return marshalToolResult(result)
@@ -402,6 +413,76 @@ func (t *SemanticSearchTool) loadAccessibleUnits(ctx context.Context, groups []i
 	return results, removed, nil
 }
 
+// dropSemanticSearchDuplicates keeps at most size units, skipping units whose best passage repeats a passage of a
+// unit already kept (the same quote appears in many excerpt collections and repeated preparation lessons).
+func dropSemanticSearchDuplicates(units []semanticSearchToolUnit, size int) ([]semanticSearchToolUnit, int) {
+	kept := make([]semanticSearchToolUnit, 0, size)
+	keptShingles := []map[string]struct{}{}
+	duplicates := 0
+	for _, unit := range units {
+		if len(kept) >= size {
+			break
+		}
+		shingles := semanticSearchShingles(unit.Passages[0].Text)
+		duplicate := false
+		for _, other := range keptShingles {
+			if semanticSearchOverlap(shingles, other) >= semanticSearchDuplicateThreshold {
+				duplicate = true
+				break
+			}
+		}
+		if duplicate {
+			duplicates++
+			continue
+		}
+		kept = append(kept, unit)
+		for _, passage := range unit.Passages {
+			keptShingles = append(keptShingles, semanticSearchShingles(passage.Text))
+		}
+	}
+	return kept, duplicates
+}
+
+// semanticSearchShingles returns word n-grams of the normalized text. Numbering and punctuation are dropped, so
+// "3. Rabash..." and "8. Rabash..." with the same body match.
+func semanticSearchShingles(text string) map[string]struct{} {
+	words := strings.FieldsFunc(strings.ToLower(text), func(r rune) bool {
+		return !unicode.IsLetter(r)
+	})
+	if len(words) > semanticSearchDuplicateMaxWords {
+		words = words[:semanticSearchDuplicateMaxWords]
+	}
+	shingles := map[string]struct{}{}
+	if len(words) < semanticSearchDuplicateShingle {
+		if len(words) > 0 {
+			shingles[strings.Join(words, " ")] = struct{}{}
+		}
+		return shingles
+	}
+	for i := 0; i+semanticSearchDuplicateShingle <= len(words); i++ {
+		shingles[strings.Join(words[i:i+semanticSearchDuplicateShingle], " ")] = struct{}{}
+	}
+	return shingles
+}
+
+// semanticSearchOverlap is the share of the smaller shingle set found in the other one, so a chunk that is cut at a
+// different offset from the same text still counts as a repeat.
+func semanticSearchOverlap(a, b map[string]struct{}) float64 {
+	if len(a) == 0 || len(b) == 0 {
+		return 0
+	}
+	if len(a) > len(b) {
+		a, b = b, a
+	}
+	shared := 0
+	for shingle := range a {
+		if _, ok := b[shingle]; ok {
+			shared++
+		}
+	}
+	return float64(shared) / float64(len(a))
+}
+
 // reportSemanticSearchResults adds units to the session candidate pool and stores the matched passages as lookup
 // evidence. Evidence is attached even when Elasticsearch reported the same unit earlier (the pool keeps the first
 // entry per uid), so the passage still reaches drafts, rapid reclassification and final highlights.
@@ -466,6 +547,16 @@ func semanticSearchResultCategory(contentType string) string {
 	}
 }
 
+// MarshalJSON shows the model only the best passages of a unit; the pool and evidence keep all fetched passages.
+func (u semanticSearchToolUnit) MarshalJSON() ([]byte, error) {
+	type unit semanticSearchToolUnit
+	short := unit(u)
+	if len(short.Passages) > semanticSearchModelPassages {
+		short.Passages = short.Passages[:semanticSearchModelPassages]
+	}
+	return json.Marshal(short)
+}
+
 // MarshalJSON keeps model-facing passages short; the pool and evidence get the longer text.
 func (p semanticSearchToolPassage) MarshalJSON() ([]byte, error) {
 	type passage semanticSearchToolPassage
@@ -517,9 +608,34 @@ SELECT
 	cu.uid,
 	COALESCE(ct.name, '') AS content_type,
 	COALESCE(
-		(SELECT name FROM content_unit_i18n WHERE content_unit_id = cu.id AND language = $1),
-		(SELECT name FROM content_unit_i18n WHERE content_unit_id = cu.id AND language = 'en'),
-		(SELECT name FROM content_unit_i18n WHERE content_unit_id = cu.id AND language = 'he'),
+		NULLIF(COALESCE(
+			(SELECT name FROM content_unit_i18n WHERE content_unit_id = cu.id AND language = $1),
+			(SELECT name FROM content_unit_i18n WHERE content_unit_id = cu.id AND language = 'en'),
+			(SELECT name FROM content_unit_i18n WHERE content_unit_id = cu.id AND language = 'he')
+		), ''),
+		-- SOURCE units have no names of their own: they share the uid of a source, so build
+		-- "Author > ... > Source" from the source tree, like the Elasticsearch titles.
+		(WITH RECURSIVE path AS (
+			SELECT s.id, s.parent_id, 0 AS depth FROM sources s WHERE s.uid = cu.uid
+			UNION ALL
+			SELECT p.id, p.parent_id, path.depth + 1 FROM sources p JOIN path ON p.id = path.parent_id
+		)
+		SELECT string_agg(part, ' > ' ORDER BY ord DESC) FROM (
+			SELECT path.depth AS ord, COALESCE(
+				(SELECT name FROM source_i18n WHERE source_id = path.id AND language = $1),
+				(SELECT name FROM source_i18n WHERE source_id = path.id AND language = 'en'),
+				(SELECT name FROM source_i18n WHERE source_id = path.id AND language = 'he')
+			) AS part
+			FROM path
+			UNION ALL
+			SELECT 1000, COALESCE(
+				(SELECT name FROM author_i18n WHERE author_id = aus.author_id AND language = $1),
+				(SELECT name FROM author_i18n WHERE author_id = aus.author_id AND language = 'en'),
+				(SELECT name FROM author_i18n WHERE author_id = aus.author_id AND language = 'he')
+			)
+			FROM path JOIN authors_sources aus ON aus.source_id = path.id
+			WHERE path.parent_id IS NULL
+		) parts WHERE part IS NOT NULL AND part <> ''),
 		''
 	) AS name,
 	COALESCE(cu.properties->>'film_date', '') AS film_date,
