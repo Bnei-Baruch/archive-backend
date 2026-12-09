@@ -29,6 +29,7 @@ const (
 	defaultReasoningSearchMaxFollowups               = 2
 	defaultReasoningSearchPlanningEffort             = "medium"
 	defaultReasoningSearchPlanningMaxTokens          = 1500
+	defaultClaudeReasoningSearchPlanningMaxTokens    = 8000
 	defaultReasoningSearchVerificationMaxInputTokens = 20000
 	defaultAIToolsEffort                             = "low"
 	defaultAIToolsMaxTokens                          = 1500
@@ -1282,7 +1283,8 @@ func reasoningSearchPlanningConfigFromProvider(provider string, fallbackEffort s
 		}
 		maxTokens := viper.GetInt("claude.reasoning-search-planning-max-output-tokens")
 		if maxTokens <= 0 {
-			maxTokens = defaultReasoningSearchPlanningMaxTokens
+			// Claude 5.x thinks by default and its output limit includes thinking; 1500 tokens fail with max_tokens.
+			maxTokens = defaultClaudeReasoningSearchPlanningMaxTokens
 		}
 		return &ReasoningSearchPlanningConfig{Provider: provider, Model: model, Effort: effort, MaxTokens: maxTokens}, nil
 	case ProviderCohere:
