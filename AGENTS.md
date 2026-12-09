@@ -66,6 +66,7 @@ Replay-provider sessions use `chat_reasoning_sessions.go`.
 ## Rapid Search
 - Gather candidates with the main reasoning model; classify with a separate model in batches; optionally finalize. Batch size and sorting rules live in `api/reasoning_search.go`.
 - One classifier worker per run receives candidate/evidence notifications and stores each completed batch for previews during gathering. Reclassify candidates only when their lookup evidence changes.
+- A classifier batch with unparseable JSON is retried once. Candidates the model leaves out of a batch are sent once more as one smaller batch; candidates still missing become `not_relevant`. Claude schemas keep their property order (`relevance` before `reason`) when no keyword had to be removed.
 - Status reads stored labels only; it must not call the classifier. Stop/join the preview worker before the final classification pass.
 - Without the finalizer, return classifier-sorted results and `summary=null`. Sort by relevance first, then backend tie-breakers (type, evidence, language, freshness, source/collection boosts).
 - User-facing highlights come from ES and lookup evidence, not model-generated text; backend ranking/truncation controls display.
