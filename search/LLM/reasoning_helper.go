@@ -3,6 +3,7 @@ package llm
 import (
 	"bytes"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"io"
 	"log"
@@ -285,10 +286,10 @@ func validateJSONRequiredTopLevelFields(content string, jsonSchema string) error
 	for _, field := range schema.Required {
 		value, ok := payload[field]
 		if !ok {
-			return fmt.Errorf("structured output is missing required field %q", field)
+			return &InvalidStructuredOutputError{Err: fmt.Errorf("structured output is missing required field %q", field)}
 		}
 		if strings.TrimSpace(string(value)) == "null" {
-			return fmt.Errorf("structured output field %q is null", field)
+			return &InvalidStructuredOutputError{Err: fmt.Errorf("structured output field %q is null", field)}
 		}
 	}
 	return nil
@@ -314,7 +315,7 @@ func unmarshalLLMJSONContent(content string, output interface{}) error {
 		// valid JSON, but keep rejecting arbitrary trailing garbage.
 		decoder := json.NewDecoder(strings.NewReader(content))
 		if err := decoder.Decode(output); err != nil {
-			return originalErr
+			return &InvalidStructuredOutputError{Err: originalErr}
 		}
 
 		var extra json.RawMessage
@@ -323,8 +324,25 @@ func unmarshalLLMJSONContent(content string, output interface{}) error {
 			return nil
 		}
 
-		return originalErr
+		return &InvalidStructuredOutputError{Err: originalErr}
 	}
+}
+
+// InvalidStructuredOutputError marks model output that does not parse as the requested JSON (malformed JSON, code
+// fences, missing required fields). Callers may retry the same request; provider and transport errors are not
+// wrapped in it. Error() keeps the original message.
+type InvalidStructuredOutputError struct {
+	Err error
+}
+
+func (e *InvalidStructuredOutputError) Error() string { return e.Err.Error() }
+
+func (e *InvalidStructuredOutputError) Unwrap() error { return e.Err }
+
+// IsInvalidStructuredOutput reports whether err comes from unparseable structured model output.
+func IsInvalidStructuredOutput(err error) bool {
+	var target *InvalidStructuredOutputError
+	return errors.As(err, &target)
 }
 
 func repairDuplicateTopLevelJSONFields(content string) ([]byte, bool) {

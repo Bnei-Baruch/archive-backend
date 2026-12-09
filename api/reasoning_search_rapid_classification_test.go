@@ -263,3 +263,74 @@ func TestRapidOldRunCleanupDoesNotClearRetry(t *testing.T) {
 		})
 	}
 }
+
+type flakyJSONRapidClassifier struct {
+	llm.Service
+	calls    int
+	failures int
+	err      error
+}
+
+func (s *flakyJSONRapidClassifier) GetStructuredOutputWithDebugInfo(_ context.Context, _ string, _ string, _ *int, messages []llm.LLMBotMessage, _ *string, _ *string, _ bool, output interface{}) (*llm.ReasoningSearchDebugInfo, error) {
+	s.calls++
+	if s.calls <= s.failures {
+		return nil, s.err
+	}
+	var payload struct {
+		Results []reasoningSearchCandidateInput `json:"results"`
+	}
+	if err := json.Unmarshal([]byte(messages[len(messages)-1].Content), &payload); err != nil {
+		return nil, err
+	}
+	response := output.(*rapidClassificationResponse)
+	for _, candidate := range payload.Results {
+		response.Results = append(response.Results, llm.ReasoningSearchRapidClassification{MDBUID: candidate.MDBUID, Relevance: "relevant", Reason: "ok"})
+	}
+	return &llm.ReasoningSearchDebugInfo{TotalTokens: 1}, nil
+}
+
+func newRapidClassificationRetryTest(t *testing.T, classifier llm.Service) (*llm.Runtime, string) {
+	t.Helper()
+	workflow := llm.NewReasoningWorkflowSessionStore(time.Minute)
+	t.Cleanup(func() { _ = workflow.Close() })
+	sessionID, err := workflow.Create(llm.ReasoningWorkflowStageReasoning, llm.ReasoningWorkflowStageSession{})
+	require.NoError(t, err)
+	require.NoError(t, workflow.SetRapid(sessionID, true))
+	_, _, err = workflow.AddPartialResults(sessionID, []llm.ReasoningSearchResult{{MDBUID: "uid-1", Title: "Candidate"}})
+	require.NoError(t, err)
+	return &llm.Runtime{
+		Workflow:    workflow,
+		RapidConfig: &llm.ReasoningSearchRapidConfig{Classifier: llm.ReasoningSearchRapidStageConfig{Provider: "classifier", Model: "classifier-model"}},
+		Services:    map[string]llm.Service{"classifier": classifier},
+	}, sessionID
+}
+
+func TestRapidClassificationRetriesOnceOnInvalidJSON(t *testing.T) {
+	invalid := &llm.InvalidStructuredOutputError{Err: errors.New(`invalid character '×' after object key:value pair`)}
+	classifier := &flakyJSONRapidClassifier{failures: 1, err: invalid}
+	runtime, sessionID := newRapidClassificationRetryTest(t, classifier)
+
+	require.NoError(t, ensureRapidClassifications(context.Background(), runtime, sessionID, "query", "en", false))
+	require.Equal(t, 2, classifier.calls)
+	session, err := runtime.Workflow.Get(sessionID)
+	require.NoError(t, err)
+	require.Equal(t, "relevant", session.RapidClassifications["uid-1"].Relevance)
+}
+
+func TestRapidClassificationGivesUpAfterSecondInvalidJSON(t *testing.T) {
+	invalid := &llm.InvalidStructuredOutputError{Err: errors.New("invalid character '`' looking for beginning of value")}
+	classifier := &flakyJSONRapidClassifier{failures: 5, err: invalid}
+	runtime, sessionID := newRapidClassificationRetryTest(t, classifier)
+
+	err := ensureRapidClassifications(context.Background(), runtime, sessionID, "query", "en", false)
+	require.True(t, llm.IsInvalidStructuredOutput(err), "%v", err)
+	require.Equal(t, reasoningSearchRapidClassificationAttempts, classifier.calls)
+}
+
+func TestRapidClassificationDoesNotRetryProviderErrors(t *testing.T) {
+	classifier := &flakyJSONRapidClassifier{failures: 5, err: errors.New("claude API 529 overloaded")}
+	runtime, sessionID := newRapidClassificationRetryTest(t, classifier)
+
+	require.Error(t, ensureRapidClassifications(context.Background(), runtime, sessionID, "query", "en", false))
+	require.Equal(t, 1, classifier.calls)
+}

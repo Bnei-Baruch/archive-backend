@@ -45,6 +45,7 @@ const (
 	reasoningSearchDisplayHighlightMaxItems     = 3
 	reasoningSearchDisplayHighlightMaxRunes     = 450
 	reasoningSearchRapidClassificationBatchSize = 20
+	reasoningSearchRapidClassificationAttempts  = 2
 	reasoningSearchRapidGoodResultsThreshold    = 6
 	reasoningSearchRapidBootstrapSize           = 12
 	defaultReasoningSearchMaxQueryCharacters    = 1600
@@ -1928,20 +1929,30 @@ func ensureRapidClassifications(ctx context.Context, runtime *llm.Runtime, sessi
 			fmt.Sprintf("reasoning-search-rapid-classifier:m=%s:e=%s", stage.Model, stage.ReasoningEffort),
 			sessionID,
 		)
-		debug, err := service.GetStructuredOutputWithDebugInfo(
-			ctx,
-			llm.ReasoningSearchRapidClassificationResponseJSONSchema,
-			stage.Model,
-			&stage.MaxTokens,
-			[]llm.LLMBotMessage{
-				{Role: "system", Content: classifierSystemMessage},
-				{Role: "user", Content: strings.TrimSpace(input.String())},
-			},
-			&promptCacheKey,
-			&stage.ReasoningEffort,
-			deb,
-			&response,
-		)
+		var debug *llm.ReasoningSearchDebugInfo
+		// One retry when the model returns unparseable JSON (code fences, an unescaped quote such as in רב"ש):
+		// a malformed batch must not fail the whole run. Provider errors and cancellation are not retried here.
+		for attempt := 1; attempt <= reasoningSearchRapidClassificationAttempts; attempt++ {
+			response = rapidClassificationResponse{}
+			debug, err = service.GetStructuredOutputWithDebugInfo(
+				ctx,
+				llm.ReasoningSearchRapidClassificationResponseJSONSchema,
+				stage.Model,
+				&stage.MaxTokens,
+				[]llm.LLMBotMessage{
+					{Role: "system", Content: classifierSystemMessage},
+					{Role: "user", Content: strings.TrimSpace(input.String())},
+				},
+				&promptCacheKey,
+				&stage.ReasoningEffort,
+				deb,
+				&response,
+			)
+			if err == nil || !llm.IsInvalidStructuredOutput(err) || ctx.Err() != nil || attempt == reasoningSearchRapidClassificationAttempts {
+				break
+			}
+			log.Warnf("Rapid Reasoning Search classifier returned invalid JSON session=%s attempt=%d, retrying: %v", sessionID, attempt, err)
+		}
 		if err != nil {
 			return err
 		}
