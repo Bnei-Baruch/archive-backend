@@ -343,10 +343,12 @@ func ReasoningSearchCacheHandler(c *gin.Context) {
 		return
 	}
 	reasoningStage := workflowSession.Stages[llm.ReasoningWorkflowStageReasoning]
+	started := time.Now()
 	if err := storeReasoningSearchCachedResponse(runtime, db, r, sessionID, cachedEntry, reasoningStage.MaxFollowups); err != nil {
 		NewInternalError(err).Abort(c)
 		return
 	}
+	logReasoningSearchRun(runtime, r, sessionID, "cache", started, nil)
 
 	c.JSON(http.StatusOK, gin.H{
 		"cache_hit":  true,
@@ -2561,10 +2563,14 @@ func executeReasoningSearchForSessionByMode(ctx context.Context, runtime *llm.Ru
 	if err != nil {
 		return err
 	}
+	started := time.Now()
 	if session.Rapid {
-		return executeRapidReasoningSearchForSession(ctx, runtime, db, r, responseSessionID)
+		err = executeRapidReasoningSearchForSession(ctx, runtime, db, r, responseSessionID)
+	} else {
+		err = executeReasoningSearchForSession(ctx, runtime, db, r, responseSessionID, enableDraft)
 	}
-	return executeReasoningSearchForSession(ctx, runtime, db, r, responseSessionID, enableDraft)
+	logReasoningSearchRun(runtime, r, responseSessionID, "run", started, err)
+	return err
 }
 
 func executeRapidReasoningSearchForSession(ctx context.Context, runtime *llm.Runtime, db *sql.DB, r ReasoningSearchRequest, responseSessionID string) (err error) {
