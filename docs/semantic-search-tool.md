@@ -363,6 +363,7 @@ Tests: `go test ./integration ./search/LLM/...` (no network, no GPU).
   `semantic_search` tool: calls through MCP bypass the candidate pool, access re-checks, grouping, cancellation,
   and progress reporting, and provider-side MCP works only for some providers and needs an internet-reachable
   server.
+- **Public archive MCP server for end users**: separate task, see [mcp-server-todo.md](mcp-server-todo.md).
 - **Read-only Qdrant key for the ai-trns proxy**: set `service.read_only_api_key` in the Qdrant config (needs a
   short Qdrant restart) and switch the proxy to it, so the proxy cannot write even if its own route allowlist
   is bypassed. Today the proxy blocks writes itself (upserts return 404) but holds the full-access key.

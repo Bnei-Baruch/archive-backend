@@ -14,3 +14,6 @@ archive-backend
 assets/
 
 .DS_Store
+
+# local evaluation runs (results, logs)
+misc/semantic_eval/

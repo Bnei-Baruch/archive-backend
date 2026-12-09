@@ -107,7 +107,7 @@ func TestSemanticSearchKeepsOnlyAccessibleUnitsAndPassages(t *testing.T) {
 	if len(embedder.inputs) != 1 || embedder.inputs[0] != "מה ההבדל בין רצון לקבל לרצון להשפיע" {
 		t.Fatalf("unexpected embed inputs %q", embedder.inputs)
 	}
-	if searcher.collection != "archive_chunks" || searcher.query.GroupBy != "unit_uid" || searcher.query.Limit != semanticSearchDefaultSize || searcher.query.GroupSize != semanticSearchPassagesPerUnit {
+	if searcher.collection != "archive_chunks" || searcher.query.GroupBy != "unit_uid" || searcher.query.Limit != semanticSearchDefaultSize*semanticSearchOverfetchFactor || searcher.query.GroupSize != semanticSearchPassagesPerUnit {
 		t.Fatalf("unexpected query %+v in %q", searcher.query, searcher.collection)
 	}
 	if f := searcher.query.Filter; f.Language != "he" || len(f.ContentTypes) != 1 || f.ContentTypes[0] != "LESSON_PART" || f.DateFrom != "2020-01-01" {
@@ -122,7 +122,7 @@ func TestSemanticSearchKeepsOnlyAccessibleUnitsAndPassages(t *testing.T) {
 		t.Fatalf("expected only unitA, got %+v", result.Results)
 	}
 	unit := result.Results[0]
-	if unit.MDBUID != "unitA" || unit.Title != "Lesson A" || unit.Date != "2024-02-11" || len(unit.Passages) != 2 || unit.Passages[0].Text != "passage one" {
+	if unit.MDBUID != "unitA" || unit.Title != "Lesson A" || unit.Date != "2024-02-11" || len(unit.Passages) != semanticSearchModelPassages || unit.Passages[0].Text != "passage one" {
 		t.Fatalf("unexpected unit %+v", unit)
 	}
 	if unit.Passages[0].ParagraphStart == nil || *unit.Passages[0].ParagraphStart != 3 {
@@ -194,8 +194,60 @@ func TestSemanticSearchClampsSize(t *testing.T) {
 	if _, err := newTestSemanticSearchTool(searcher, &fakeSemanticEmbedder{}).Execute(context.Background(), json.RawMessage(`{"query":"q","size":500}`)); err != nil {
 		t.Fatal(err)
 	}
-	if searcher.query.Limit != semanticSearchMaxSize {
-		t.Fatalf("expected limit %d, got %d", semanticSearchMaxSize, searcher.query.Limit)
+	if want := semanticSearchMaxSize * semanticSearchOverfetchFactor; searcher.query.Limit != want {
+		t.Fatalf("expected limit %d, got %d", want, searcher.query.Limit)
+	}
+}
+
+func TestSemanticSearchOmitsRepeatedPassagesAndRefillsFromOverfetch(t *testing.T) {
+	quote := "Necessary is a society so that all become a great force and can work together to cancel the will to receive"
+	searcher := &fakeSemanticSearcher{groups: []integration.VectorGroup{
+		{ID: "u1", Hits: []integration.VectorHit{semanticHit("u1", "", "3. Rabash. Article 1. "+quote+" in order to reach adhesion", 0.70)}},
+		{ID: "u2", Hits: []integration.VectorHit{semanticHit("u2", "", "8. Rabash, Article 1: "+quote, 0.69)}},              // same quote, other numbering
+		{ID: "u3", Hits: []integration.VectorHit{semanticHit("u3", "", "Reader: "+quote+" ... and so on, said Rav", 0.68)}}, // same quote, other cut
+		{ID: "u4", Hits: []integration.VectorHit{semanticHit("u4", "", "A different answer about envy between friends in the ten", 0.67)}},
+		{ID: "u5", Hits: []integration.VectorHit{semanticHit("u5", "", "Yet another idea about joy in descents and ascents", 0.66)}},
+	}}
+	units := map[string]semanticSearchUnit{}
+	for _, uid := range []string{"u1", "u2", "u3", "u4", "u5"} {
+		units[uid] = semanticSearchUnit{UID: uid, ContentType: "LIKUTIM", Name: uid}
+	}
+	tool := newTestSemanticSearchTool(searcher, &fakeSemanticEmbedder{})
+	tool.units = &fakeSemanticUnits{units: units}
+	ctx, store, sessionID := newTestReasoningContext(t)
+
+	output, err := tool.Execute(ctx, json.RawMessage(`{"query":"q","size":2}`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	var result semanticSearchToolResult
+	if err := json.Unmarshal([]byte(output), &result); err != nil {
+		t.Fatal(err)
+	}
+	if len(result.Results) != 2 || result.Results[0].MDBUID != "u1" || result.Results[1].MDBUID != "u4" || result.OmittedDuplicates != 2 {
+		t.Fatalf("expected u1 and u4 with 2 omitted duplicates, got %+v", result)
+	}
+	session, _ := store.Get(sessionID)
+	if len(session.PartialResults) != 2 {
+		t.Fatalf("omitted duplicates and overfetched units must not enter the pool: %+v", session.PartialResults)
+	}
+}
+
+func TestSemanticSearchShowsBestPassageButKeepsAllAsEvidence(t *testing.T) {
+	searcher := &fakeSemanticSearcher{groups: []integration.VectorGroup{
+		{ID: "unitA", Hits: []integration.VectorHit{semanticHit("unitA", "fileA", "best passage", 0.8), semanticHit("unitA", "fileA", "second passage", 0.7)}},
+	}}
+	ctx, store, sessionID := newTestReasoningContext(t)
+	output, err := newTestSemanticSearchTool(searcher, &fakeSemanticEmbedder{}).Execute(ctx, json.RawMessage(`{"query":"q"}`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if strings.Contains(output, "second passage") || !strings.Contains(output, "best passage") {
+		t.Fatalf("model output should contain only the best passage: %s", output)
+	}
+	session, _ := store.Get(sessionID)
+	if evidence := session.PartialLookupEvidence["unitA"]; len(evidence) != 2 {
+		t.Fatalf("both passages should stay as evidence: %+v", evidence)
 	}
 }
 
