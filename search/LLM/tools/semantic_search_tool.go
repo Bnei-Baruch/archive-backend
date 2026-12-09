@@ -5,7 +5,6 @@ import (
 	"database/sql"
 	"encoding/json"
 	"fmt"
-	"html"
 	"log"
 	"regexp"
 	"strings"
@@ -24,15 +23,16 @@ const (
 	semanticSearchToolName            = "semantic_search"
 	semanticSearchDefaultSize         = 10
 	semanticSearchMaxSize             = 20
-	semanticSearchPassagesPerUnit     = 2 // fetched per unit; all go to the candidate pool and lookup evidence
+	semanticSearchPassagesPerUnit     = 2 // fetched per unit; all are used for duplicate detection
+	semanticSearchEvidencePassages    = 1 // passages per unit stored as lookup evidence
 	semanticSearchModelPassages       = 1 // passages per unit in the model-facing output
 	semanticSearchOverfetchFactor     = 2 // extra groups so that dropped duplicates can be replaced
 	semanticSearchDuplicateShingle    = 3 // words per shingle for duplicate detection
 	semanticSearchDuplicateMaxWords   = 200
 	semanticSearchDuplicateThreshold  = 0.5 // shared shingles relative to the shorter passage
 	semanticSearchMaxQueryRunes       = 1000
-	semanticSearchMaxPassageRunes     = 700  // per passage in the model-facing output
-	semanticSearchMaxEvidenceRunes    = 1500 // per passage stored as lookup evidence
+	semanticSearchMaxPassageRunes     = 700 // per passage in the model-facing output
+	semanticSearchMaxEvidenceRunes    = 600 // per passage stored as lookup evidence (classifier input, display highlights)
 	semanticSearchUnavailableGuidance = "Semantic search is temporarily unavailable. Continue with elasticsearch_search and the other tools; do not retry semantic_search in this run unless a different query is essential."
 )
 
@@ -483,10 +483,11 @@ func semanticSearchOverlap(a, b map[string]struct{}) float64 {
 	return float64(shared) / float64(len(a))
 }
 
-// reportSemanticSearchResults adds units to the session candidate pool and stores the matched passages as lookup
+// reportSemanticSearchResults adds units to the session candidate pool and stores the best passage as lookup
 // evidence. Evidence is attached even when Elasticsearch reported the same unit earlier (the pool keeps the first
 // entry per uid), so the passage still reaches drafts, rapid reclassification and final highlights.
-// The full passage text is used here; the model-facing output is truncated afterwards by the caller's marshal.
+// The passage text goes only into evidence, not into pool highlights: the rapid classifier reads both, and display
+// highlights are built from evidence anyway, so a copy in highlights would only double the classifier input.
 func reportSemanticSearchResults(ctx context.Context, query string, units []semanticSearchToolUnit) {
 	if len(units) == 0 {
 		return
@@ -494,13 +495,6 @@ func reportSemanticSearchResults(ctx context.Context, query string, units []sema
 	partial := make([]llm.ReasoningSearchResult, 0, len(units))
 	signals := []llm.ReasoningProgressResultSignal{}
 	for _, unit := range units {
-		highlights := []llm.ReasoningSearchHighlight{}
-		for _, passage := range unit.Passages {
-			highlights = append(highlights, llm.ReasoningSearchHighlight{
-				Field: "content",
-				Text:  html.EscapeString(truncateRunes(passage.Text, semanticSearchMaxEvidenceRunes)),
-			})
-		}
 		partial = append(partial, llm.ReasoningSearchResult{
 			MDBUID:           unit.MDBUID,
 			Origin:           llm.ReasoningSearchResultOriginOriginal,
@@ -509,7 +503,7 @@ func reportSemanticSearchResults(ctx context.Context, query string, units []sema
 			ContentType:      unit.ContentType,
 			Date:             unit.Date,
 			OriginalLanguage: unit.OriginalLanguage,
-			Highlights:       highlights,
+			Highlights:       []llm.ReasoningSearchHighlight{},
 		})
 		if category := semanticSearchResultCategory(unit.ContentType); category != "" {
 			signals = append(signals, llm.ReasoningProgressResultSignal{Key: unit.MDBUID, Category: category})
@@ -518,8 +512,12 @@ func reportSemanticSearchResults(ctx context.Context, query string, units []sema
 	llm.ReportReasoningProgressSearchResults(ctx, signals)
 	llm.ReportReasoningPartialResults(ctx, partial)
 	for _, unit := range units {
-		evidence := make([]llm.ReasoningSearchResultEvidence, 0, len(unit.Passages))
-		for _, passage := range unit.Passages {
+		passages := unit.Passages
+		if len(passages) > semanticSearchEvidencePassages {
+			passages = passages[:semanticSearchEvidencePassages]
+		}
+		evidence := make([]llm.ReasoningSearchResultEvidence, 0, len(passages))
+		for _, passage := range passages {
 			evidence = append(evidence, llm.ReasoningSearchResultEvidence{
 				ToolName:     semanticSearchToolName,
 				DocumentType: "content_unit",

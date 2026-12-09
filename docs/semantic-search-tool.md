@@ -49,8 +49,8 @@ Name: `semantic_search`. Strict JSON schema (`additionalProperties: false`).
 4. Re-check access in PostgreSQL with the existing public/published rules (`secure = 0`, `published`, file
    `removed_at IS NULL`). The index may lag behind MDB; non-public units must never leak.
 5. Report candidates with `llm.ReportReasoningPartialResults`: `MDBUID`, `ResultType`, `ContentType`, `Title`, `Date`,
-   and `Highlights` built from the matched chunk text (escaped like other highlights). Also report the matched
-   chunk text as evidence with `llm.ReportReasoningResultEvidence` (see
+   with empty `Highlights`. Report the best matched chunk text as evidence with `llm.ReportReasoningResultEvidence`
+   only: the rapid classifier reads both highlights and evidence, and display highlights are built from evidence (see
    [Candidate pool and deduplication](#candidate-pool-and-deduplication)).
 6. Return compact JSON to the model: uid, title, content type, date, language, score, chunk snippet(s), and for
    lesson chunks the chapter type (`reading` / `commentary` / `qa`), speaker, and `start`/`end` seconds.
@@ -341,7 +341,10 @@ Behavior notes:
 
 - An embedding or Qdrant outage does not fail the run: the tool returns `error` + guidance to continue with
   `elasticsearch_search`; upstream details go to logs only. Cancellation is returned as an error.
-- Model-facing passages are cut to 700 characters; pool highlights and evidence keep up to 1,500.
+- Model-facing output shows the best passage per unit, cut to 700 characters. Evidence keeps only the best passage,
+  cut to 600 characters; pool highlights stay empty. The second fetched passage is used only for duplicate
+  detection. This keeps the rapid classifier input close to an ES candidate (A/B 2026-12-02: semantic candidates
+  had ~2× the classifier tokens with 2 × 1,500 characters in both highlights and evidence).
 - The tool reports progress signals like ES (`lesson` / `source` / `program` / `text`).
 
 Index requirements the tool relies on (for the indexer):

@@ -139,7 +139,10 @@ func TestSemanticSearchKeepsOnlyAccessibleUnitsAndPassages(t *testing.T) {
 	if len(session.PartialResults) != 1 || session.PartialResults[0].MDBUID != "unitA" || session.PartialResults[0].ResultType != "units" {
 		t.Fatalf("unexpected candidate pool %+v", session.PartialResults)
 	}
-	if evidence := session.PartialLookupEvidence["unitA"]; len(evidence) != 2 || evidence[0].ToolName != semanticSearchToolName {
+	if len(session.PartialResults[0].Highlights) != 0 {
+		t.Fatalf("passage text must go only to evidence, not to pool highlights: %+v", session.PartialResults[0].Highlights)
+	}
+	if evidence := session.PartialLookupEvidence["unitA"]; len(evidence) != semanticSearchEvidencePassages || evidence[0].ToolName != semanticSearchToolName || evidence[0].Content != "passage one" {
 		t.Fatalf("unexpected evidence %+v", session.PartialLookupEvidence)
 	}
 }
@@ -233,7 +236,7 @@ func TestSemanticSearchOmitsRepeatedPassagesAndRefillsFromOverfetch(t *testing.T
 	}
 }
 
-func TestSemanticSearchShowsBestPassageButKeepsAllAsEvidence(t *testing.T) {
+func TestSemanticSearchKeepsOnlyBestPassageForModelAndEvidence(t *testing.T) {
 	searcher := &fakeSemanticSearcher{groups: []integration.VectorGroup{
 		{ID: "unitA", Hits: []integration.VectorHit{semanticHit("unitA", "fileA", "best passage", 0.8), semanticHit("unitA", "fileA", "second passage", 0.7)}},
 	}}
@@ -246,8 +249,8 @@ func TestSemanticSearchShowsBestPassageButKeepsAllAsEvidence(t *testing.T) {
 		t.Fatalf("model output should contain only the best passage: %s", output)
 	}
 	session, _ := store.Get(sessionID)
-	if evidence := session.PartialLookupEvidence["unitA"]; len(evidence) != 2 {
-		t.Fatalf("both passages should stay as evidence: %+v", evidence)
+	if evidence := session.PartialLookupEvidence["unitA"]; len(evidence) != 1 || evidence[0].Content != "best passage" {
+		t.Fatalf("only the best passage should be stored as evidence: %+v", evidence)
 	}
 }
 
@@ -279,8 +282,8 @@ func TestSemanticSearchReturnsCancellation(t *testing.T) {
 	}
 }
 
-func TestSemanticSearchTruncatesModelPassagesButKeepsLongerEvidence(t *testing.T) {
-	long := strings.Repeat("ש", semanticSearchMaxEvidenceRunes+100)
+func TestSemanticSearchTruncatesModelPassagesAndEvidence(t *testing.T) {
+	long := strings.Repeat("ש", semanticSearchMaxPassageRunes+semanticSearchMaxEvidenceRunes)
 	searcher := &fakeSemanticSearcher{groups: []integration.VectorGroup{
 		{ID: "unitA", Hits: []integration.VectorHit{semanticHit("unitA", "fileA", long, 0.8)}},
 	}}
