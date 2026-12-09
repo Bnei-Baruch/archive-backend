@@ -1358,7 +1358,11 @@ func (t *GetContentUnitsByCollectionTool) Execute(ctx context.Context, arguments
 	}
 	lecturersByUID, err := loadContentUnitLecturers(ctx, t.db, uids, language)
 	if err != nil {
-		return "", err
+		if ctx.Err() != nil {
+			return "", ctx.Err()
+		}
+		llm.LogIfDeb(ctx, "get_content_units_by_collection: lecturer lookup failed, continuing without lecturers: %v", err)
+		lecturersByUID = nil
 	}
 	for i := range items {
 		items[i].Lecturers = lecturersByUID[items[i].UID]
@@ -1533,7 +1537,11 @@ func loadContentUnitToolResult(ctx context.Context, db *sql.DB, contentUnitID st
 	}
 	lecturersByUID, err := loadContentUnitLecturers(ctx, db, []string{item.UID}, language)
 	if err != nil {
-		return nil, err
+		if ctx.Err() != nil {
+			return nil, ctx.Err()
+		}
+		llm.LogIfDeb(ctx, "get_content_unit: lecturer lookup failed, continuing without lecturers: %v", err)
+		lecturersByUID = nil
 	}
 	item.Lecturers = lecturersByUID[item.UID]
 

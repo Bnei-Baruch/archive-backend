@@ -356,7 +356,11 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 		}
 		lecturersByUID, err = loadContentUnitLecturers(ctx, t.db, unitUIDs, language)
 		if err != nil {
-			return "", err
+			if ctx.Err() != nil {
+				return "", ctx.Err()
+			}
+			llm.LogIfDeb(ctx, "elasticsearch_search: lecturer lookup failed, continuing without lecturers: %v", err)
+			lecturersByUID = nil
 		}
 	}
 	if elasticsearchSearchHasAnyResults(result) {

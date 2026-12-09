@@ -24,6 +24,35 @@ func (e *lecturerSearchEngine) DoSearch(context.Context, search.Query, string, i
 	return e.result, nil
 }
 
+func TestElasticsearchSearchKeepsHitsWhenLecturerLookupFails(t *testing.T) {
+	db, err := sql.Open("postgres", "")
+	require.NoError(t, err)
+	require.NoError(t, db.Close()) // Force a lookup error without a database server.
+	result := elasticsearchSearchQueryResultWithHits(elasticsearchSearchTestHit{
+		MDBUID: "public01", ResultType: consts.ES_RESULT_TYPE_UNITS, ContentType: consts.CT_LESSON_PART,
+	})
+	tool := NewElasticsearchSearchTool(&lecturerSearchEngine{result: result}, time.Second)
+	tool.db = db
+	workflow := llm.NewReasoningWorkflowSessionStore(time.Minute)
+	defer workflow.Close()
+	id, err := workflow.Create(llm.ReasoningWorkflowStageReasoning, llm.ReasoningWorkflowStageSession{})
+	require.NoError(t, err)
+	ctx := llm.ContextWithReasoningDraftState(context.Background(), workflow, id, nil)
+	output, err := tool.Execute(ctx, json.RawMessage(`{"query":"screen","language":"en"}`))
+	require.NoError(t, err)
+	var payload elasticsearchSearchToolResult
+	require.NoError(t, json.Unmarshal([]byte(output), &payload))
+	require.Len(t, payload.Result.SearchResult.Hits.Hits, 1)
+	require.Empty(t, payload.LecturersByUID)
+	require.Empty(t, payload.Error)
+	require.NotContains(t, output, "database is closed")
+	session, err := workflow.Get(id)
+	require.NoError(t, err)
+	require.Len(t, session.PartialResults, 1)
+	require.Equal(t, "public01", session.PartialResults[0].MDBUID)
+	require.Empty(t, session.PartialResults[0].Lecturers)
+}
+
 func TestElasticsearchSearchLecturersUsePublicUnitsAndLecturerRole(t *testing.T) {
 	dsn := os.Getenv("REASONING_TOOLS_TEST_POSTGRES_DSN")
 	if dsn == "" {
@@ -109,6 +138,44 @@ INSERT INTO collections_content_units VALUES (1, 1, '', 1), (1, 2, '', 2), (1, 3
 		require.Len(t, payload.Items, 1)
 		require.Equal(t, "public01", payload.Items[0].UID)
 		require.Equal(t, unit.Lecturers, payload.Items[0].Lecturers)
+		_, err = db.ExecContext(ctx, "ALTER TABLE persons RENAME COLUMN uid TO unavailable_uid")
+		require.NoError(t, err)
+		defer func() {
+			_, err := db.ExecContext(ctx, "ALTER TABLE persons RENAME COLUMN unavailable_uid TO uid")
+			require.NoError(t, err)
+		}()
+		unit, err = loadContentUnitToolResult(ctx, db, "public01", "he")
+		require.NoError(t, err)
+		require.Equal(t, "public01", unit.UID)
+		require.Empty(t, unit.Lecturers)
+		output, err = NewGetContentUnitsByCollectionTool(db, 0).Execute(ctx, json.RawMessage(`{"collection_id":"collect1","language":"he"}`))
+		require.NoError(t, err)
+		var withoutLecturers contentUnitsByCollectionToolResult
+		require.NoError(t, json.Unmarshal([]byte(output), &withoutLecturers))
+		require.Len(t, withoutLecturers.Items, 1)
+		require.Equal(t, "public01", withoutLecturers.Items[0].UID)
+		require.Empty(t, withoutLecturers.Items[0].Lecturers)
+	})
+	t.Run("cancel-in-flight-enrichment", func(t *testing.T) {
+		connection, err := db.Conn(ctx)
+		require.NoError(t, err)
+		defer connection.Close()
+		lookupCtx, cancelLookup := context.WithCancel(ctx)
+		defer cancelLookup()
+		done := make(chan error, 1)
+		waits := db.Stats().WaitCount
+		go func() {
+			_, err := tool.Execute(lookupCtx, json.RawMessage(`{"query":"screen","language":"en"}`))
+			done <- err
+		}()
+		require.Eventually(t, func() bool { return db.Stats().WaitCount > waits }, time.Second, time.Millisecond)
+		cancelLookup()
+		select {
+		case err := <-done:
+			require.ErrorIs(t, err, context.Canceled)
+		case <-time.After(time.Second):
+			t.Fatal("lecturer enrichment did not stop after cancellation")
+		}
 	})
 	cancel()
 	_, err = loadContentUnitLecturers(ctx, db, []string{"public01"}, "en")
