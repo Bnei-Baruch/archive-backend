@@ -274,3 +274,14 @@ func TestInvalidStructuredOutputIsMarkedForRetry(t *testing.T) {
 		t.Fatalf("missing required field should be retryable, got %v", err)
 	}
 }
+
+func TestClaudeStructuredOutputSchemaKeepsPropertyOrder(t *testing.T) {
+	schema, ok := claudeStructuredOutputSchema(ReasoningSearchRapidClassificationResponseJSONSchema)
+	if !ok {
+		t.Fatal("classifier schema must be strict")
+	}
+	text := string(schema)
+	if !(strings.Index(text, `"mdb_uid"`) < strings.Index(text, `"relevance"`) && strings.Index(text, `"relevance"`) < strings.Index(text, `"reason"`)) {
+		t.Fatalf("property order changed: %s", text)
+	}
+}

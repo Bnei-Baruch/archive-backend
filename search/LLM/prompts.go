@@ -61,7 +61,9 @@ Use these relevance values:
 - highly_relevant: direct strong match to the user's request, compatible with both the desired type of content and the content itself. Set this value only on a high confidence that the candidate matches the user intention, otherwise set other value. If user looks for a kabbalist author by his name, and the candidate is reffered to just a single source items of his works, then it is not highly_relevant.
 - relevant: useful match, but not the strongest. If the user query looks like a citation from a source but the matching result is not source but program, lesson or blog post then set as relevant but not highly_relevant. When the user looks for a kabbalist author by his name, and the candidate is a main book or root item in the library, then it is relevant (but not highly_relevant). But if the item is refered to some single article or excerpt of his works, this is not necessarily relevant.
 - can_be_relevant: possibly useful if the user intended this direction or will help with more comprehensive enrichment.
-- not_relevant: omit from user-visible results.
+- not_relevant: off topic for the user query. Such candidates are hidden from the user by the backend.
+Return exactly one item for every candidate in the input, in any order, including not_relevant ones. Never skip a candidate: a skipped candidate is treated as not_relevant.
+A candidate whose title, search_highlights, or lookup_evidence discuss the subject of the user query, even as one question within a longer lesson, is at least relevant. Use highly_relevant when that discussion directly answers the user's request.
 For relevant candidates, write a short reason based only on candidate metadata, search_highlights, and lookup_evidence.
 For not_relevant, keep reason empty.`
 

@@ -651,12 +651,24 @@ func claudeStructuredOutputSchema(jsonSchema string) (json.RawMessage, bool) {
 	if err := json.Unmarshal([]byte(jsonSchema), &schema); err != nil {
 		return nil, false
 	}
+	original, err := json.Marshal(schema)
+	if err != nil {
+		return nil, false
+	}
 	if !strictClaudeSchemaNode(schema) {
 		return nil, false
 	}
 	payload, err := json.Marshal(schema)
 	if err != nil {
 		return nil, false
+	}
+	// Re-marshaling sorts object keys, and the model writes properties in schema order. Send the original text
+	// when nothing had to change, so e.g. relevance stays before reason.
+	if bytes.Equal(original, payload) {
+		var compacted bytes.Buffer
+		if err := json.Compact(&compacted, []byte(jsonSchema)); err == nil {
+			return compacted.Bytes(), true
+		}
 	}
 	return payload, true
 }
