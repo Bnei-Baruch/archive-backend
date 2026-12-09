@@ -94,6 +94,7 @@ reasoning-search-planning-provider="openai" # "openai", "openrouter", "ollama", 
 reasoning-search-verification-enabled=false
 reasoning-search-verification-provider="openai" # "openai", "openrouter", "ollama", "xai", "zai", "arcee", "deepseek", "claude", "cohere", "stub"; defaults to llm.provider when empty
 reasoning-search-verification-max-input-tokens=20000 # skip verification when accumulated reasoning/planning tokens are >= this value
+# NOTE (2026-12-09): real runs use ~40k-75k tokens (Claude Haiku 5.5), so with 20000 verification is skipped on practically every run. Raise it (e.g. 150000) if verification should run.
 
 [openai]
 token="sk-..."
