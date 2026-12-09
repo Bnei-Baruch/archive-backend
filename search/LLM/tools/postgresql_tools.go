@@ -1862,7 +1862,7 @@ func isPrefacesAvailableBookParent(parentEN string, parentHE string) bool {
 }
 
 func marshalToolResult(v interface{}) (string, error) {
-	payload, err := json.Marshal(v)
+	payload, err := llm.MarshalModelJSON(v)
 	if err != nil {
 		return "", fmt.Errorf("failed to marshal tool result: %w", err)
 	}

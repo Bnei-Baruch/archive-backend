@@ -112,7 +112,7 @@ func TestElasticsearchSearchToolExecuteExactPhrase(t *testing.T) {
 	if engine.from != 0 {
 		t.Fatalf("unexpected from: %d", engine.from)
 	}
-	if engine.size != 50 {
+	if engine.size != 15 {
 		t.Fatalf("unexpected size: %d", engine.size)
 	}
 	if engine.preference == "" {
@@ -172,7 +172,7 @@ func TestElasticsearchSearchToolExecuteMergesParsedFilters(t *testing.T) {
 	if engine.sortBy != consts.SORT_BY_RELEVANCE {
 		t.Fatalf("unexpected default sort_by: %s", engine.sortBy)
 	}
-	if engine.from != 0 || engine.size != 50 {
+	if engine.from != 0 || engine.size != 15 {
 		t.Fatalf("unexpected paging: from=%d size=%d", engine.from, engine.size)
 	}
 }
@@ -182,15 +182,15 @@ func TestElasticsearchSearchToolPageSizeLimit(t *testing.T) {
 		name                 string
 		size, from, wantSize int
 	}{
-		{"omitted", 0, 0, 50},
-		{"zero", 0, 0, 50},
-		{"negative", -1, 0, 50},
+		{"omitted", 0, 0, 15},
+		{"zero", 0, 0, 15},
+		{"negative", -1, 0, 15},
 		{"small", 10, 0, 10},
-		{"maximum", 50, 0, 50},
-		{"over-maximum", 51, 0, 50},
-		{"large", 1000, 0, 50},
-		{"next-page", 50, 50, 50},
-		{"next-page-clamped", 1000, 100, 50},
+		{"maximum", 15, 0, 15},
+		{"over-maximum", 16, 0, 15},
+		{"large", 1000, 0, 15},
+		{"next-page", 15, 15, 15},
+		{"next-page-clamped", 1000, 30, 15},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			engine := &fakeElasticsearchSearchEngine{}
@@ -229,11 +229,11 @@ func TestElasticsearchSearchToolDocumentsPagingLimit(t *testing.T) {
 	parameters := tool.Definition().Parameters.(map[string]interface{})
 	properties := parameters["properties"].(map[string]interface{})
 	size := properties["size"].(map[string]interface{})
-	if size["maximum"] != 50 {
-		t.Fatalf("expected schema maximum 50, got %v", size["maximum"])
+	if size["maximum"] != 15 {
+		t.Fatalf("expected schema maximum 15, got %v", size["maximum"])
 	}
 	usage := tool.UsageExplanation()
-	if !strings.Contains(usage, "maximum 50 results per call") || !strings.Contains(usage, "from=50") {
+	if !strings.Contains(usage, "maximum 15 results per call") || !strings.Contains(usage, "from=15") {
 		t.Fatal("model instructions must explain the page size limit and from pagination")
 	}
 }

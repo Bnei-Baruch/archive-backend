@@ -17,8 +17,9 @@ import (
 )
 
 const (
-	elasticsearchSearchMaxPartialResults = 12
-	elasticsearchSearchMaxPageSize       = 50
+	// The model reads every hit of a page, so every hit of a page becomes a pool candidate.
+	elasticsearchSearchMaxPageSize       = 15
+	elasticsearchSearchMaxPartialResults = elasticsearchSearchMaxPageSize
 )
 
 type ElasticsearchSearchEngine interface {
@@ -113,12 +114,12 @@ func (t *ElasticsearchSearchTool) Definition() llm.ReasoningToolDefinition {
 				},
 				"from": map[string]interface{}{
 					"type":        "integer",
-					"description": "Zero-based result offset. Request another page using from (e.g. from=50 with size=50).",
+					"description": "Zero-based result offset. Request another page using from (e.g. from=15 with size=15).",
 					"minimum":     0,
 				},
 				"size": map[string]interface{}{
 					"type":        "integer",
-					"description": "Results per page, default and maximum 50. Use from to request another page.",
+					"description": "Results per page, default and maximum 15. Use from to request another page.",
 					"minimum":     1,
 					"maximum":     elasticsearchSearchMaxPageSize,
 				},
@@ -205,8 +206,8 @@ Arguments:
 - filters: optional structured filters as described above.
 - language: optional UI language used for language ordering. Example values: en, ru, es, he. If not specified or invalid, defaults to en. Note that the search results may contain content in various languages regardless of this parameter, since it is only used for language ordering based on detected language and language filters.
 - sort_by: optional result sort.
-- from: optional zero-based offset. Request another page using from; with size=50, use from=0, then from=50, then from=100, and so on. Keep the same query, filters, language, and sort when paging.
-- size: optional page size, default 50 and maximum 50 results per call. Larger values are clamped to 50. Use smaller pages when sufficient; use from if you need more results.
+- from: optional zero-based offset. Request another page using from; with size=15, use from=0, then from=15, then from=30, and so on. Keep the same query, filters, language, and sort when paging.
+- size: optional page size, default 15 and maximum 15 results per call. Larger values are clamped to 15. Use smaller pages when sufficient; use from if you need more results.
 - exact_phrase: optional boolean. When true, the full query is treated as one exact phrase and requires a non-empty query.
 Behavior:
 - Returns JSON with the normalized search query, selected sort, pagination, and Elasticsearch result payload.
@@ -218,7 +219,7 @@ Returned data:
 - result: a search.QueryResult object.
 - result.language: the language used for search ordering.
 - result.typo_suggest: optional typo suggestion string.
-- result.search_result.hits.total_hits: total number of matching results.
+- result.search_result.hits.total: total number of matching results.
 - result.search_result.hits.hits: the actual page of results. Each hit is a raw Elasticsearch hit.
 - For each hit, inspect _source.result_type when _source is a normal object, and also inspect hit.type because some grouped/synthetic results are identified by hit.type:
   - units: individual content items such as lesson parts, lectures, clips, event parts, articles, and similar searchable media/text items.
@@ -241,7 +242,7 @@ Returned data:
   - If the user intent is broad exploration, browsing, or discovery, it can be appropriate to present a collection, tag, grouped lesson-series hit, or grouped tweet hit as a useful answer, but explain that it is a group/bundle and not one specific content item.
   - If both direct content hits and grouping hits are relevant, prefer direct content for final recommendations and use grouping hits as supporting navigation or refinement hints.
 - Useful _source fields usually include mdb_uid, title, full_title, description, content, effective_date, and typed_uids.
-- Some hits may also contain highlight fragments under hit.highlight. Use those to explain why the hit matched.`
+- Some hits may also contain highlight fragments under hit.highlight. Use those to explain why the hit matched. Fragments are plain text without match markup; fragments of language-analyzed fields (e.g. content.language) are merged into the base field (content), and fragments repeating the title are omitted.`
 }
 
 func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.RawMessage) (string, error) {

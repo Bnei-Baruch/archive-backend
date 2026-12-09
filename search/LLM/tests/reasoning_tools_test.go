@@ -201,9 +201,10 @@ func TestReasoningToolManagerFiltersESMetadataButPreservesResultData(t *testing.
 		require.NotContains(t, hit, key)
 	}
 	originalHit := original["result"].(map[string]interface{})["search_result"].(map[string]interface{})["hits"].(map[string]interface{})["hits"].([]interface{})[0].(map[string]interface{})
-	for _, key := range []string{"_source", "_score", "highlight", "fields"} {
+	for _, key := range []string{"_source", "_score", "fields"} {
 		require.Equal(t, originalHit[key], hit[key])
 	}
+	require.Equal(t, map[string]interface{}{"content": []interface{}{"Evidence"}}, hit["highlight"])
 	nested := hit["inner_hits"].(map[string]interface{})["related"].(map[string]interface{})["hits"].(map[string]interface{})["hits"].([]interface{})[0].(map[string]interface{})
 	require.NotContains(t, nested, "_id")
 	require.Equal(t, float64(6), nested["_score"])

@@ -70,8 +70,9 @@ Replay-provider sessions use `chat_reasoning_sessions.go`.
 - Without the finalizer, return classifier-sorted results and `summary=null`. Sort by relevance first, then backend tie-breakers (type, evidence, language, freshness, source/collection boosts).
 - User-facing highlights come from ES and lookup evidence, not model-generated text; backend ranking/truncation controls display.
 - Regular ES search excludes LIKUTIM; reasoning opts in with `Query.IncludeLikutim`. Preserve this flag in rebuilt highlight queries.
-- ES tool outputs omit internal hit IDs/routing, pagination metadata, profiling, and execution timings. Keep `_score`/`max_score`, public IDs/relationships, `_source`, highlights, and nested result data; retain timeout/shard-failure warnings. This filtering is model-facing only.
-- `elasticsearch_search` defaults to and caps `size` at 50 results per call; the model can page with `from`. This tool-specific cap does not change regular-search pagination.
+- ES tool outputs omit internal hit IDs/routing, pagination metadata, profiling, and execution timings. Keep `_score`/`max_score` (rounded), public IDs/relationships, `_source`, highlights, and nested result data; retain timeout/shard-failure warnings. Highlights drop `<em>` markup, merge `*.language` fragments into the base field, and skip fragments repeating the title; nulls/empty values and `title_suggest` are dropped. This filtering is model-facing only (`search/LLM/reasoning_tool_output.go`).
+- `elasticsearch_search` defaults to and caps `size` at 15 results per call; the model can page with `from`. Every hit of a page becomes a pool candidate (same cap). This tool-specific cap does not change regular-search pagination.
+- Model-facing tool JSON is marshaled without HTML escaping (`llm.MarshalModelJSON`). One tool output is capped at 40,000 bytes: the last items of its largest list are dropped with a `truncation_note`, or the output is replaced by a retryable `tool_output_too_large` error. This keeps requests below long-context price tiers.
 
 ## Configuration
 - `[llm].provider` defaults to `openai`. Exact keys, defaults, fallback rules, and validation live in `search/LLM/service_factory.go` and `config.sample.toml`.

@@ -552,7 +552,7 @@ func (u semanticSearchToolUnit) MarshalJSON() ([]byte, error) {
 	if len(short.Passages) > semanticSearchModelPassages {
 		short.Passages = short.Passages[:semanticSearchModelPassages]
 	}
-	return json.Marshal(short)
+	return llm.MarshalModelJSON(short)
 }
 
 // MarshalJSON keeps model-facing passages short; the pool and evidence get the longer text.
@@ -560,7 +560,7 @@ func (p semanticSearchToolPassage) MarshalJSON() ([]byte, error) {
 	type passage semanticSearchToolPassage
 	short := passage(p)
 	short.Text = truncateRunes(p.Text, semanticSearchMaxPassageRunes)
-	return json.Marshal(short)
+	return llm.MarshalModelJSON(short)
 }
 
 func normalizeSemanticSearchDate(value string) string {

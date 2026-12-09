@@ -130,7 +130,7 @@ func elasticsearchSearchQueryResultWithHits(testHits ...elasticsearchSearchTestH
 
 func TestElasticsearchSearchPartialResultsReportsUnhandledUIDs(t *testing.T) {
 	hits := []elasticsearchSearchTestHit{}
-	for i := 0; i < 14; i++ {
+	for i := 0; i < elasticsearchSearchMaxPartialResults+2; i++ {
 		hits = append(hits, elasticsearchSearchTestHit{
 			ResultType:  consts.ES_RESULT_TYPE_UNITS,
 			ContentType: consts.CT_ARTICLE,
@@ -140,10 +140,10 @@ func TestElasticsearchSearchPartialResultsReportsUnhandledUIDs(t *testing.T) {
 
 	partialResults, unhandledUIDs := elasticsearchSearchPartialResults(elasticsearchSearchQueryResultWithHits(hits...))
 
-	if len(partialResults) != 12 {
-		t.Fatalf("expected 12 handled partial results, got %d", len(partialResults))
+	if len(partialResults) != elasticsearchSearchMaxPartialResults {
+		t.Fatalf("expected %d handled partial results, got %d", elasticsearchSearchMaxPartialResults, len(partialResults))
 	}
-	expected := []string{"uid-12", "uid-13"}
+	expected := []string{fmt.Sprintf("uid-%02d", elasticsearchSearchMaxPartialResults), fmt.Sprintf("uid-%02d", elasticsearchSearchMaxPartialResults+1)}
 	if !reflect.DeepEqual(unhandledUIDs, expected) {
 		t.Fatalf("unexpected unhandled UIDs: got %#v want %#v", unhandledUIDs, expected)
 	}
