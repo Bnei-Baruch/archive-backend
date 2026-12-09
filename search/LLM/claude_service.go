@@ -34,7 +34,14 @@ type ClaudeMessageRequest struct {
 }
 
 type ClaudeOutputConfig struct {
-	Effort string `json:"effort"`
+	Effort string              `json:"effort,omitempty"`
+	Format *ClaudeOutputFormat `json:"format,omitempty"`
+}
+
+// ClaudeOutputFormat is native structured output: the API constrains the response to the JSON schema.
+type ClaudeOutputFormat struct {
+	Type   string          `json:"type"`
+	Schema json.RawMessage `json:"schema"`
 }
 
 type ClaudeCacheControl struct {
@@ -315,6 +322,7 @@ func (s *ClaudeService) getChatResponseWithUsage(ctx context.Context, model stri
 	}
 	if jsonSchema != nil {
 		system = appendStructuredOutputInstruction(system, jsonSchema)
+		outputConfig = withClaudeOutputFormat(outputConfig, model, *jsonSchema)
 	}
 	req := ClaudeMessageRequest{Model: model, Messages: anthropicMessages, MaxTokens: maxTokens, OutputConfig: outputConfig, Stream: false}
 	if system != "" {
@@ -592,6 +600,123 @@ func claudeOutputConfig(model string, reasoningEffort *string) (*ClaudeOutputCon
 		return nil, fmt.Errorf("unsupported Claude reasoning effort %q; use low, medium, high, xhigh, or max where supported", effort)
 	}
 	return &ClaudeOutputConfig{Effort: effort}, nil
+}
+
+// withClaudeOutputFormat adds native structured output for one-shot JSON calls when the model supports it and the
+// schema can be expressed strictly. Otherwise the prompt instruction alone stays, as before.
+func withClaudeOutputFormat(config *ClaudeOutputConfig, model string, jsonSchema string) *ClaudeOutputConfig {
+	if !claudeSupportsStructuredOutputs(model) {
+		return config
+	}
+	schema, ok := claudeStructuredOutputSchema(jsonSchema)
+	if !ok {
+		log.Printf("Claude structured output: schema not expressible as a strict JSON schema, using prompt instruction only")
+		return config
+	}
+	if config == nil {
+		config = &ClaudeOutputConfig{}
+	} else {
+		copied := *config
+		config = &copied
+	}
+	config.Format = &ClaudeOutputFormat{Type: "json_schema", Schema: schema}
+	return config
+}
+
+func claudeSupportsStructuredOutputs(model string) bool {
+	model = strings.ToLower(strings.TrimSpace(model))
+	for _, prefix := range []string{
+		"claude-fable-5", "claude-mythos-5", "claude-opus-5", "claude-sonnet-5", "claude-haiku-5",
+		"claude-opus-4-8", "claude-opus-4-7", "claude-opus-4-6", "claude-opus-4-5", "claude-sonnet-4-6", "claude-haiku-4-5",
+	} {
+		if strings.HasPrefix(model, prefix) {
+			return true
+		}
+	}
+	return false
+}
+
+// Keywords the structured-output API does not accept. They are removed from the schema sent as output_config.format
+// and stay in the prompt instruction, so the model still sees them.
+var claudeUnsupportedSchemaKeywords = []string{
+	"minimum", "maximum", "exclusiveMinimum", "exclusiveMaximum", "multipleOf",
+	"minLength", "maxLength", "pattern", "minItems", "maxItems", "uniqueItems", "minProperties", "maxProperties",
+}
+
+// claudeStructuredOutputSchema returns the schema in the strict form the API requires: unsupported keywords removed
+// and additionalProperties false on every object. It reports false for schemas that cannot be made strict without
+// changing their meaning (free-form objects, open additionalProperties, recursion via $ref).
+func claudeStructuredOutputSchema(jsonSchema string) (json.RawMessage, bool) {
+	var schema interface{}
+	if err := json.Unmarshal([]byte(jsonSchema), &schema); err != nil {
+		return nil, false
+	}
+	if !strictClaudeSchemaNode(schema) {
+		return nil, false
+	}
+	payload, err := json.Marshal(schema)
+	if err != nil {
+		return nil, false
+	}
+	return payload, true
+}
+
+func strictClaudeSchemaNode(node interface{}) bool {
+	schema, ok := node.(map[string]interface{})
+	if !ok {
+		return false
+	}
+	if _, ok := schema["$ref"]; ok {
+		return false
+	}
+	for _, keyword := range claudeUnsupportedSchemaKeywords {
+		delete(schema, keyword)
+	}
+	if claudeSchemaHasType(schema, "object") {
+		properties, hasProperties := schema["properties"].(map[string]interface{})
+		if !hasProperties || len(properties) == 0 {
+			return false
+		}
+		if additional, ok := schema["additionalProperties"]; ok && additional != false {
+			return false
+		}
+		schema["additionalProperties"] = false
+		for _, property := range properties {
+			if !strictClaudeSchemaNode(property) {
+				return false
+			}
+		}
+	}
+	if items, ok := schema["items"]; ok && !strictClaudeSchemaNode(items) {
+		return false
+	}
+	if _, ok := schema["oneOf"]; ok {
+		return false // not supported by structured outputs; anyOf is
+	}
+	for _, keyword := range []string{"anyOf", "allOf"} {
+		if variants, ok := schema[keyword].([]interface{}); ok {
+			for _, variant := range variants {
+				if !strictClaudeSchemaNode(variant) {
+					return false
+				}
+			}
+		}
+	}
+	return true
+}
+
+func claudeSchemaHasType(schema map[string]interface{}, want string) bool {
+	switch value := schema["type"].(type) {
+	case string:
+		return value == want
+	case []interface{}:
+		for _, item := range value {
+			if item == want {
+				return true
+			}
+		}
+	}
+	return false
 }
 
 func claudeTools(tools []ToolCall) []ClaudeTool {

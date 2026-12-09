@@ -182,3 +182,95 @@ func TestClaudeReasoningSessionFailureProgress(t *testing.T) {
 		})
 	}
 }
+
+func TestClaudeStructuredOutputUsesNativeFormatForSupportedModels(t *testing.T) {
+	service := NewClaudeServiceWithOptions("test-token", nil, nil, "https://claude.test")
+	var request ClaudeMessageRequest
+	service.client = &http.Client{Transport: roundTripFunc(func(r *http.Request) (*http.Response, error) {
+		request = ClaudeMessageRequest{}
+		if err := json.NewDecoder(r.Body).Decode(&request); err != nil {
+			t.Fatalf("decode request: %v", err)
+		}
+		body, _ := json.Marshal(ClaudeMessageResponse{Content: []ClaudeContentBlock{{Type: "text", Text: `{"results":[]}`}}, Usage: &ClaudeUsage{InputTokens: 1, OutputTokens: 1}})
+		return &http.Response{StatusCode: http.StatusOK, Header: http.Header{"Content-Type": []string{"application/json"}}, Body: io.NopCloser(bytes.NewReader(body))}, nil
+	})}
+	schema := ReasoningSearchRapidClassificationResponseJSONSchema
+	var output struct {
+		Results []json.RawMessage `json:"results"`
+	}
+
+	if err := service.GetStructuredOutput(context.Background(), schema, "claude-haiku-5-5", nil, []LLMBotMessage{{Role: "system", Content: "Classify."}, {Role: "user", Content: "q"}}, nil, nil, &output); err != nil {
+		t.Fatal(err)
+	}
+	if request.OutputConfig == nil || request.OutputConfig.Format == nil || request.OutputConfig.Format.Type != "json_schema" || request.OutputConfig.Effort != "" {
+		t.Fatalf("expected native json_schema format without effort, got %#v", request.OutputConfig)
+	}
+	if !strings.Contains(request.System[0].Text, "JSON Schema") {
+		t.Fatal("prompt instruction should stay as a fallback description")
+	}
+
+	effort := "low"
+	if err := service.GetStructuredOutput(context.Background(), schema, "claude-haiku-5-5", nil, []LLMBotMessage{{Role: "system", Content: "Classify."}, {Role: "user", Content: "q"}}, nil, &effort, &output); err != nil {
+		t.Fatal(err)
+	}
+	if request.OutputConfig == nil || request.OutputConfig.Effort != "low" || request.OutputConfig.Format == nil {
+		t.Fatalf("expected effort and format together, got %#v", request.OutputConfig)
+	}
+
+	if err := service.GetStructuredOutput(context.Background(), schema, "claude-3-5-haiku-latest", nil, []LLMBotMessage{{Role: "system", Content: "Classify."}, {Role: "user", Content: "q"}}, nil, nil, &output); err != nil {
+		t.Fatal(err)
+	}
+	if request.OutputConfig != nil {
+		t.Fatalf("unsupported model must not get output_config.format: %#v", request.OutputConfig)
+	}
+}
+
+func TestClaudeStructuredOutputSchemaIsStrict(t *testing.T) {
+	planning, ok := claudeStructuredOutputSchema(GenerateReasoningSearchPlanningResponseJSONSchema(nil))
+	if !ok || strings.Contains(string(planning), "maxItems") {
+		t.Fatalf("planning schema should be strict without maxItems: ok=%v %s", ok, planning)
+	}
+	for name, schema := range map[string]string{
+		"gather":         ReasoningSearchRapidGatherResponseJSONSchema,
+		"classification": ReasoningSearchRapidClassificationResponseJSONSchema,
+		"finalizer":      ReasoningSearchRapidFinalizerResponseJSONSchema,
+		"verification":   GenerateReasoningSearchVerificationResponseJSONSchema(),
+	} {
+		if _, ok := claudeStructuredOutputSchema(schema); !ok {
+			t.Errorf("%s schema should convert to a strict schema", name)
+		}
+	}
+	if response, err := GenerateReasoningSearchResponseJSONSchemaForLanguage("English"); err != nil {
+		t.Fatal(err)
+	} else if strict, ok := claudeStructuredOutputSchema(response); ok && strings.Contains(string(strict), `"additionalProperties":true`) {
+		t.Fatalf("strict response schema must not keep open objects: %s", strict)
+	}
+
+	added, ok := claudeStructuredOutputSchema(`{"type":"object","properties":{"a":{"type":"string","maxLength":5}},"required":["a"]}`)
+	if !ok || !strings.Contains(string(added), `"additionalProperties":false`) || strings.Contains(string(added), "maxLength") {
+		t.Fatalf("expected additionalProperties false added and maxLength removed: %s", added)
+	}
+	for _, schema := range []string{
+		`{"type":"object"}`,
+		`{"type":"object","properties":{"a":{"type":"string"}},"additionalProperties":true}`,
+		`{"type":"object","properties":{"a":{"oneOf":[{"type":"string"},{"type":"integer"}]}}}`,
+		`{"type":"object","properties":{"a":{"$ref":"#/$defs/x"}}}`,
+	} {
+		if _, ok := claudeStructuredOutputSchema(schema); ok {
+			t.Errorf("schema should fall back to prompt instruction: %s", schema)
+		}
+	}
+}
+
+func TestInvalidStructuredOutputIsMarkedForRetry(t *testing.T) {
+	var output map[string]interface{}
+	for _, content := range []string{"```json\n{\"results\":[]}\n```", `{"reason":"שיעור מהרב"ש"}`} {
+		err := unmarshalLLMJSONContent(content, &output)
+		if !IsInvalidStructuredOutput(err) {
+			t.Fatalf("expected invalid structured output for %q, got %v", content, err)
+		}
+	}
+	if err := validateJSONRequiredTopLevelFields(`{}`, ReasoningSearchRapidClassificationResponseJSONSchema); !IsInvalidStructuredOutput(err) {
+		t.Fatalf("missing required field should be retryable, got %v", err)
+	}
+}
