@@ -186,9 +186,9 @@ use_es9 = false   # set to true to route search through ES9
 | 4 | Write `es9_query.go` — JSON query builders | #1, #3 | pending |
 | 5 | Write `es9_engine.go` — main ES9 search engine | #2, #4 | pending |
 | 6 | Port sub-engines to ES9 | #5 | pending |
-| 7 | Wire ES9 engine into API handlers with config toggle | #5, #6 | pending |
-| 8 | Implement incremental indexing for ES9 | — | pending |
-| 9 | Validate ES9 search parity with compare command | #7 | pending |
+| 7 | Wire ES9 engine into API handlers with config toggle | #5, #6 | done |
+| 8 | Implement incremental indexing for ES9 | — | done |
+| 9 | Validate ES9 search parity with compare command | #7 | done (~90% top-10 overlap, see es9/TESTING.md) |
 
 ### Dependency graph
 
