@@ -67,6 +67,17 @@ qdrant-api-key=""
 collection="" # e.g. "archive_chunks" (ideally a Qdrant alias)
 timeout="10s" # per HTTP call; the reasoning run context can cancel earlier
 
+[vector-index]
+# archive-backend vector-index: builds a Qdrant collection for semantic_search (see docs/vector-index.md).
+# Empty values fall back to [vector]. The indexer writes to Qdrant directly (the ai-trns proxy is read-only),
+# so it runs inside the network with a write key; it never writes to [vector].collection or what its alias points to.
+archive-stt-url="" # archive-stt public API, e.g. "http://<host>:8770"; empty: paragraph windows only
+embedding-url=""
+embedding-api-key=""
+embedding-model=""
+qdrant-url=""
+qdrant-api-key=""
+
 [llm]
 enabled=false # opt in to AI initialization and /search/reasoning routes; disabled by default, no AI credentials required
 reasoning-search-mode="both" # "both" (default when unset/empty), "rapid", or "non-rapid"; disabled request modes return HTTP 403
