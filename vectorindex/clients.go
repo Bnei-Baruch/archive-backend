@@ -192,36 +192,36 @@ func (q *Qdrant) call(ctx context.Context, method, path string, body, out interf
 
 // keyword and datetime payload indexes: the semantic_search filters and the segment metadata.
 var payloadIndexes = [][2]string{
-	{"unit_uid", "keyword"}, {"file_uid", "keyword"}, {"language", "keyword"}, {"content_type", "keyword"},
+	{"doc_id", "keyword"}, {"unit_uid", "keyword"}, {"file_uid", "keyword"}, {"language", "keyword"}, {"content_type", "keyword"},
 	{"collection_uids", "keyword"}, {"date", "datetime"}, {"chunking", "keyword"},
 	{"chapter_type", "keyword"}, {"speakers", "keyword"}, {"annotation_kinds", "keyword"},
 	{"clip_uids", "keyword"}, {"replay_of", "keyword"},
 }
 
-// EnsureCollection creates the collection (cosine, on-disk vectors with int8 quantization in RAM, as v1) and its
-// payload indexes, unless it exists.
+// EnsureCollection creates the collection unless it exists (cosine, on-disk vectors with int8 quantization in RAM,
+// as v1) and its payload indexes (an existing index is left as is).
 func (q *Qdrant) EnsureCollection(ctx context.Context, name string, dim int) (bool, error) {
+	created := false
 	err := q.call(ctx, http.MethodGet, "/collections/"+url.PathEscape(name), nil, nil)
-	if err == nil {
-		return false, nil
-	}
-	if he, ok := err.(*httpError); !ok || he.Status != 404 {
-		return false, err
-	}
-	if err := q.call(ctx, http.MethodPut, "/collections/"+url.PathEscape(name), map[string]interface{}{
-		"vectors":             map[string]interface{}{"size": dim, "distance": "Cosine", "on_disk": true},
-		"quantization_config": map[string]interface{}{"scalar": map[string]interface{}{"type": "int8", "quantile": 0.99, "always_ram": true}},
-		"on_disk_payload":     true,
-	}, nil); err != nil {
+	if he, ok := err.(*httpError); ok && he.Status == 404 {
+		if err := q.call(ctx, http.MethodPut, "/collections/"+url.PathEscape(name), map[string]interface{}{
+			"vectors":             map[string]interface{}{"size": dim, "distance": "Cosine", "on_disk": true},
+			"quantization_config": map[string]interface{}{"scalar": map[string]interface{}{"type": "int8", "quantile": 0.99, "always_ram": true}},
+			"on_disk_payload":     true,
+		}, nil); err != nil {
+			return false, err
+		}
+		created = true
+	} else if err != nil {
 		return false, err
 	}
 	for _, f := range payloadIndexes {
 		if err := q.call(ctx, http.MethodPut, "/collections/"+url.PathEscape(name)+"/index?wait=true",
 			map[string]interface{}{"field_name": f[0], "field_schema": f[1]}, nil); err != nil {
-			return true, err
+			return created, err
 		}
 	}
-	return true, nil
+	return created, nil
 }
 
 // Aliases is alias -> collection.

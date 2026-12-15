@@ -43,7 +43,7 @@ v1's fields, so `semantic_search` works unchanged: `unit_uid`, `file_uid`, `lang
 | `annotations` | | `{id, kind, origin, start, end, share}` |
 | `replay_of`, `replay_share` | keyword / | the earlier lessons played here |
 
-Indexed: `unit_uid`, `file_uid`, `doc_id`, `language`, `content_type`, `collection_uids`, `date`, `chunking`,
+Indexed: `doc_id`, `unit_uid`, `file_uid`, `language`, `content_type`, `collection_uids`, `date`, `chunking`,
 `chapter_type`, `speakers`, `annotation_kinds`, `clip_uids`, `replay_of`.
 
 ## Running
