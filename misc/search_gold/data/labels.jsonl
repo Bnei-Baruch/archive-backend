@@ -1317,3 +1317,82 @@
 {"query_id": "cru08", "result_type": "units", "uid": "rdGP4qIc", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "What if prayer doesn't work: results unseen"}
 {"query_id": "cru08", "result_type": "posts", "uid": "1-227024", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Does Creator answer prayers; why some not"}
 {"query_id": "che04", "result_type": "units", "uid": "meMD2Kdt", "grade": 1, "grader": "claude-review", "at": "2026-12-16", "note": "Passage generic; title match alone not enough for 2 (conservative rule)"}
+{"query_id": "che01", "result_type": "units", "uid": "L7KEyBfT", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "How-to-study clip; passage on persisting in study"}
+{"query_id": "che01", "result_type": "posts", "uid": "2-243125", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Matching title, no text"}
+{"query_id": "che01", "result_type": "units", "uid": "qRqbcAfK", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Title fits; passage explains method's logic, not study approach"}
+{"query_id": "che01", "result_type": "posts", "uid": "4-143743", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Highlights show the question only, no answer text"}
+{"query_id": "che01", "result_type": "units", "uid": "jL2zJ4I4", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Explains correct approach: group study, not academic study"}
+{"query_id": "che01", "result_type": "units", "uid": "9WMxBPrb", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Opening lesson; touches drawing light in study"}
+{"query_id": "che01", "result_type": "units", "uid": "eunHQnB6", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Practical study advice: repeat material, effort, surrounding light"}
+{"query_id": "che01", "result_type": "units", "uid": "2YrweTnv", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Discusses correct attitude and direction of study"}
+{"query_id": "che01", "result_type": "posts", "uid": "4-148544", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "About obligation/permission to study, not method"}
+{"query_id": "che01", "result_type": "posts", "uid": "4-33585", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Quotes on virtue of study, not how"}
+{"query_id": "che01", "result_type": "sources", "uid": "A078TvJh", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Summary on study stages and method generally"}
+{"query_id": "che01", "result_type": "sources", "uid": "6tr0R6F5", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Study to draw reforming light, not for knowledge"}
+{"query_id": "che01", "result_type": "units", "uid": "tntIo68Y", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Anyone may start; correct study fixes; partial"}
+{"query_id": "che01", "result_type": "units", "uid": "bkxgHaXM", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Studying Kabbalah with emotion rather than intellect"}
+{"query_id": "che02", "result_type": "units", "uid": "7EuWTIvK", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Importance of Creator discussed, little how-to"}
+{"query_id": "che02", "result_type": "units", "uid": "YjHxIw2W", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Build greatness by wanting to resemble His qualities"}
+{"query_id": "che02", "result_type": "units", "uid": "b8srpK2N", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Importance comes from society, giving importance to others"}
+{"query_id": "che02", "result_type": "units", "uid": "W8G1DaWf", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Public prayer and talking about Creator's importance"}
+{"query_id": "che02", "result_type": "units", "uid": "a7GjTqjS", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Society cultivates importance of the Creator"}
+{"query_id": "che02", "result_type": "sources", "uid": "9oYWkHzF", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Pray for strength to believe in Creator's greatness"}
+{"query_id": "che02", "result_type": "units", "uid": "7FvFoFUL", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Why greatness is hard to work on; little method"}
+{"query_id": "che02", "result_type": "units", "uid": "KWYXv5G1", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Raise importance for friends; society gives fuel"}
+{"query_id": "che02", "result_type": "units", "uid": "eFCqNeAn", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Increase greatness in your eyes while keeping concealment"}
+{"query_id": "che02", "result_type": "posts", "uid": "2-348864", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Title and text on increasing Creator's importance"}
+{"query_id": "che02", "result_type": "units", "uid": "XIlMX8fb", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Friends thinking how to increase Creator's importance"}
+{"query_id": "che02", "result_type": "units", "uid": "ryeMmQsl", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Rabash quote: gatherings increase Creator's importance"}
+{"query_id": "che02", "result_type": "units", "uid": "CP7TYbSP", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Same Rabash quote on increasing importance with friends"}
+{"query_id": "che02", "result_type": "units", "uid": "jSTiVuT4", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Drawing greatness from friends, Rabash quote"}
+{"query_id": "che02", "result_type": "units", "uid": "MEhIgU2U", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Drawing greatness from friends, Rabash quote"}
+{"query_id": "che02", "result_type": "units", "uid": "jr6QGWTM", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Greatness of Creator excerpts, not directly how"}
+{"query_id": "che03", "result_type": "units", "uid": "DtrF1qZ5", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Prepare before prayer, come with specific demand"}
+{"query_id": "che03", "result_type": "sources", "uid": "HVQSjf6U", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Zohar on prayer of many, not mechanical prayer"}
+{"query_id": "che03", "result_type": "units", "uid": "EMix5lh8", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Intention, clearing heart, settling before prayer"}
+{"query_id": "che03", "result_type": "posts", "uid": "4-107417", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Preparation for prayer, thin text"}
+{"query_id": "che03", "result_type": "posts", "uid": "4-115451", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Prayer from depth of heart, general"}
+{"query_id": "che03", "result_type": "posts", "uid": "4-74683", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Prayer as deficiency; general"}
+{"query_id": "che03", "result_type": "units", "uid": "s4jo3H6h", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Real prayer from feeling smallness; partial"}
+{"query_id": "che03", "result_type": "units", "uid": "xOCm1d53", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Be moved by kabbalists' prayers, not imitate words"}
+{"query_id": "che03", "result_type": "units", "uid": "Joa9TzuF", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Prayer as heart work and intention, general"}
+{"query_id": "che03", "result_type": "units", "uid": "Zzok9xF7", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Feeling the words of prayer versus mere recitation"}
+{"query_id": "che03", "result_type": "units", "uid": "dCSnTL6E", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Keeping intention with action; brief answers"}
+{"query_id": "che03", "result_type": "units", "uid": "vaOCaVfA", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "How to keep effort and feeling during prayer"}
+{"query_id": "che03", "result_type": "units", "uid": "U8pL6Luv", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "General program on prayer"}
+{"query_id": "che03", "result_type": "units", "uid": "th63TUdB", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Role of prayer generally"}
+{"query_id": "che03", "result_type": "units", "uid": "MVP3ZzcX", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Real and shared prayer, general"}
+{"query_id": "che03", "result_type": "units", "uid": "WbH0IvBL", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Focusing prayer, true prayer; general"}
+{"query_id": "che03", "result_type": "units", "uid": "sVjcbjob", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Conditions for prayer from depth of heart"}
+{"query_id": "che03", "result_type": "units", "uid": "zyBveZEl", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Avoid idle talk to keep intention in prayer"}
+{"query_id": "che03", "result_type": "units", "uid": "UrvSfJkW", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Prayer for Lishma, only related"}
+{"query_id": "che04", "result_type": "units", "uid": "iARn3B5a", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Article on dispute: change attitude, dispute drives development"}
+{"query_id": "che04", "result_type": "units", "uid": "MMoTK7X7", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Lesson Q&A on deciding despite disagreements in group"}
+{"query_id": "che04", "result_type": "units", "uid": "uDZ88Veo", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Lesson: don't fear contradictions, build connection above them"}
+{"query_id": "che04", "result_type": "sources", "uid": "uvx3U7uZ", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Rabash on peace after dispute; related, not practical"}
+{"query_id": "che05", "result_type": "sources", "uid": "TQckRTXo", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Zohar on reincarnations and punishment; not memory"}
+{"query_id": "che05", "result_type": "sources", "uid": "Cf8fJmUS", "grade": 0, "grader": "opus-subagent", "at": "2026-12-16", "note": "Reshumot on kli and aviut; off topic"}
+{"query_id": "che05", "result_type": "sources", "uid": "8HGXFFx3", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Rabash on reincarnation necessity; not recalling past"}
+{"query_id": "che05", "result_type": "sources", "uid": "e54hQd2m", "grade": 0, "grader": "opus-subagent", "at": "2026-12-16", "note": "Letter; incidental mention of incarnations"}
+{"query_id": "che05", "result_type": "units", "uid": "9GTYgyk9", "grade": 0, "grader": "opus-subagent", "at": "2026-12-16", "note": "Tisha b'Av lesson; incidental mention of past incarnations"}
+{"query_id": "che05", "result_type": "sources", "uid": "kZK4SbBf", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Zohar on reincarnated righteous; reincarnation, not memory"}
+{"query_id": "che05", "result_type": "sources", "uid": "zaSMdeSP", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Adam's incarnations in patriarchs; reincarnation only"}
+{"query_id": "che05", "result_type": "sources", "uid": "uZaC5Ws5", "grade": 0, "grader": "opus-subagent", "at": "2026-12-16", "note": "Tzimtzum talk; incidental mention"}
+{"query_id": "che05", "result_type": "units", "uid": "qpFkCipe", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Asks and answers whether past lives can be remembered"}
+{"query_id": "che05", "result_type": "posts", "uid": "4-2274", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Title on memory of past incarnations; no text"}
+{"query_id": "che05", "result_type": "units", "uid": "xFCDqblT", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Title about previous incarnation; no text"}
+{"query_id": "che05", "result_type": "units", "uid": "lNKA6xT0", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Soul incarnating in five kabbalists; not memory"}
+{"query_id": "che05", "result_type": "posts", "uid": "4-176926", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Answers claims of knowing past incarnation: not true"}
+{"query_id": "che05", "result_type": "units", "uid": "mVaOdua5", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Zohar on sins from previous incarnation; not recall"}
+{"query_id": "che05", "result_type": "sources", "uid": "puuMXb1j", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Zohar on sins from previous incarnation; not recall"}
+{"query_id": "ct01", "result_type": "units", "uid": "9KOlMjVW", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Lesson reading the Rabash article itself"}
+{"query_id": "ct01", "result_type": "units", "uid": "nrFGOcon", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Lesson title matches article; no supporting text"}
+{"query_id": "ct01", "result_type": "units", "uid": "fIKpTpOp", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Compilation quoting the article; not article or lesson"}
+{"query_id": "ct01", "result_type": "units", "uid": "Xmqv4zw2", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Lesson on covenant, different article"}
+{"query_id": "ct01", "result_type": "units", "uid": "c8Ufpra7", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Compilation on covenant in the ten"}
+{"query_id": "ct01", "result_type": "sources", "uid": "MgRU4h23", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Reshumot 'Brit Melach' on covenant; related"}
+{"query_id": "ct01", "result_type": "units", "uid": "BHxzK4NB", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Clip title on covenant; no text"}
+{"query_id": "ct01", "result_type": "units", "uid": "komsrDw9", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Clip title on covenant; no text"}
+{"query_id": "ct01", "result_type": "units", "uid": "Fu1dvJaG", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Clip title on covenant at start; no text"}
+{"query_id": "ct01", "result_type": "units", "uid": "DD8kIAmt", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Compilation quoting the article; not the article"}
+{"query_id": "ct01", "result_type": "units", "uid": "5AjQJhWd", "grade": 2, "grader": "opus-subagent", "at": "2026-12-16", "note": "Lesson passage is the article's text"}

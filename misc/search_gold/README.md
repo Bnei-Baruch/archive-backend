@@ -13,7 +13,7 @@ outside the runs, so a new run only needs grades for candidates that were not gr
 
 In git: scripts, `data/queries.json`, `data/labels.jsonl`, and per run `manifest.json`, `pool.json` and `rank/`
 (ranker scores, rapid classifier labels, metrics — the baseline to compare against). Kept local (gitignored): raw
-source dumps (`raw/`), `todo*.jsonl`, `pool.md` (re-render it) and the
+source dumps (`raw/`), end-to-end search outputs (`e2e/`), `todo*.jsonl`, `pool.md` (re-render it) and the
 subagents' working files (`data/parts/`). Source material (Chronicles exports, server logs) is never added; addresses
 and keys stay in config.toml / the environment.
 
@@ -24,6 +24,7 @@ and keys stay in config.toml / the environment.
 | `chronicles_questions.py` | step 0: question-like site searches from the Chronicles export (archive-analytics) |
 | `gold.py` | steps 1–4: collect, pool, render, todo; compare two runs |
 | `rank.py` | ranking eval on a graded pool: qdrant/rrf/dense/reranker/rapid/rapid_dense/oracle → nDCG@10, P@10 |
+| `e2e.py` | end to end: rapid reasoning search through the API of any backend, grade what is shown, score |
 | `rapid/main.go` | the rapid classifier (same prompt, schema, batches as the backend) over a pool; paid, ~$0.11 per run |
 | `data/queries.json` | the query set (id, kind idea/exact, language, query, source) |
 | `data/runs/<date>/manifest.json` | when, git commit, sources and their state (Qdrant points per collection), notes |
@@ -85,3 +86,39 @@ dense (bge-m3 over title + passage) 0.77 / 0.45; reranker bge-v2-m3 0.75 / 0.40;
 tie-breakers 0.74 / 0.42; **rapid label + dense inside a label 0.81 / 0.48**; oracle 1.00 / 0.67. The classifier puts
 143 of 328 grade-2 results into `relevant` together with 378 grade-1 ones; inside a label the backend orders by
 type/date/language, which is where it loses. Caveat: graders saw the same passages the dense/reranker scores use.
+
+## End to end (e2e.py)
+
+Runs the real rapid reasoning search (`/search/reasoning/start` → `/status` → `/result`) for gold queries against
+any backend and scores **what the user sees** (the visible `results`, top 10) with the same grades. Outputs go to
+`<run>/e2e/<name>/<query_id>.json` (local, not in git); new grades go to `data/labels.jsonl` as usual.
+
+```bash
+R=misc/search_gold/data/runs/2026-12-16
+IDS=che01,che02,che03,che04,che05,ct01
+
+# 1. one run per backend / variant (--name is the column in the table; --deb only on a local server: adds cost)
+python3 misc/search_gold/e2e.py run $R --name branch --base http://localhost:8080 --ids $IDS --deb
+python3 misc/search_gold/e2e.py run $R --name prod   --base https://kabbalahmedia.info/backend --ids $IDS
+#    already saved queries are skipped; --force re-runs them; for a repeat run use another name (branch-2)
+
+# 2. shown results without a grade → <run>/e2e/todo.jsonl, with the unit's best Qdrant passage for the query
+source ~/.archive-backend.env
+python3 misc/search_gold/e2e.py todo $R          # --depth 10 by default
+
+# 3. grade todo.jsonl (Opus subagents, same rules as above) and append the lines to data/labels.jsonl
+
+# 4. table: nDCG@10, share of grade 2 / grade ≥1 in the top 10, results shown, still ungraded, seconds
+python3 misc/search_gold/e2e.py score $R
+```
+
+Notes:
+- `score` compares only queries present in every `e2e/<name>/`; ungraded results count as 0, so grade first.
+  The nDCG ideal is all grades known for the query (gold pool + e2e grades).
+- Local branch vs master: build master in a worktree (`git worktree add <dir> origin/master`, copy `config.toml`,
+  `go build`), run each server on :8080 in turn with the same local ES/MDB — the difference is then the code only.
+  Prod differs in data too (local ES/MDB are a staging copy).
+- Results vary between runs: compare several runs per variant before concluding. Grader-marked duplicates
+  (the same quote in several LIKUTIM) each count as a good result (see docs/semantic-search-tool.md, duplicates).
+- First comparison (2026-12-16, 6 he queries, one run each, local data): branch nDCG@10 0.70, master 0.73 —
+  within noise; branch 25 s / $0.007 per search, master 30 s / $0.010.

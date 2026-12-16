@@ -22,4 +22,5 @@ misc/search_gold/data/parts/
 misc/search_gold/data/runs/*/raw/
 misc/search_gold/data/runs/*/todo*.jsonl
 misc/search_gold/data/runs/*/pool.md
+misc/search_gold/data/runs/*/e2e/
 __pycache__/
