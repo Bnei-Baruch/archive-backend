@@ -22,6 +22,8 @@ type AppScopedManagerDeps struct {
 	PostgreSQLToolCacheTTL       *time.Duration
 	// SemanticSearch is optional: nil ([vector] disabled) means the semantic_search tool is not registered.
 	SemanticSearch *llm.SemanticSearchConfig
+	// Embeddings is the app-scoped embeddings client for SemanticSearch; built from its config when nil.
+	Embeddings *integration.EmbeddingClient
 }
 
 func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, error) {
@@ -63,8 +65,12 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 		elasticsearchTool,
 	}
 	if cfg := deps.SemanticSearch; cfg != nil {
+		embeddings := deps.Embeddings
+		if embeddings == nil {
+			embeddings = integration.NewEmbeddingClient(cfg.EmbeddingURL, cfg.EmbeddingAPIKey, cfg.EmbeddingModel, cfg.Timeout)
+		}
 		tools = append(tools, NewSemanticSearchTool(
-			integration.NewEmbeddingClient(cfg.EmbeddingURL, cfg.EmbeddingAPIKey, cfg.EmbeddingModel, cfg.Timeout),
+			embeddings,
 			integration.NewQdrantClient(cfg.QdrantURL, cfg.QdrantAPIKey, cfg.Timeout),
 			deps.DB,
 			cfg.Collection,

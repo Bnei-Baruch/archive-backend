@@ -2029,6 +2029,7 @@ func ensureRapidClassifications(ctx context.Context, runtime *llm.Runtime, sessi
 			}
 			classifications = append(classifications, item)
 		}
+		scoreRapidClassificationsSemantically(ctx, runtime.RapidEmbedder, sessionID, query, batch, classifications)
 		if err := ctx.Err(); err != nil {
 			return err
 		}
@@ -2167,6 +2168,16 @@ func sortRapidVisibleResults(results []llm.ReasoningSearchResult, classification
 		rightRelevance := rapidRelevanceRank(classifications[results[j].MDBUID].Relevance)
 		if leftRelevance != rightRelevance {
 			return leftRelevance > rightRelevance
+		}
+
+		// Inside a label: query–candidate similarity when available (see reasoning_search_rapid_semantic.go).
+		// Scored results go first so the order stays consistent if one batch could not be scored.
+		left, right := classifications[results[i].MDBUID], classifications[results[j].MDBUID]
+		if left.HasSemanticScore != right.HasSemanticScore {
+			return left.HasSemanticScore
+		}
+		if left.HasSemanticScore && left.SemanticScore != right.SemanticScore {
+			return left.SemanticScore > right.SemanticScore
 		}
 
 		leftScore := rapidResultSortScore(results[i], uiLanguage)

@@ -66,6 +66,7 @@ qdrant-url="" # Qdrant ("http://<host>:6333") or the read-only ai-trns proxy ("h
 qdrant-api-key=""
 collection="" # e.g. "archive_chunks" (ideally a Qdrant alias)
 timeout="10s" # per HTTP call; the reasoning run context can cancel earlier
+rapid-semantic-sort=true # rapid search: order results inside a classifier label by query–candidate embedding similarity
 
 [vector-index]
 # archive-backend vector-index: builds a Qdrant collection for semantic_search (see docs/vector-index.md).

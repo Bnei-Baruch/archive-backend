@@ -24,6 +24,9 @@ type SemanticSearchConfig struct {
 	QdrantAPIKey    string
 	Collection      string
 	Timeout         time.Duration
+	// RapidSemanticSort: also use the embeddings endpoint to order rapid results inside a classifier label
+	// (vector.rapid-semantic-sort, default true).
+	RapidSemanticSort bool
 }
 
 // SemanticSearchConfigFromConfig returns nil when [vector] is not enabled, so no clients are built and no
@@ -33,13 +36,17 @@ func SemanticSearchConfigFromConfig() (*SemanticSearchConfig, error) {
 		return nil, nil
 	}
 	cfg := &SemanticSearchConfig{
-		EmbeddingURL:    strings.TrimSpace(viper.GetString("vector.embedding-url")),
-		EmbeddingAPIKey: strings.TrimSpace(viper.GetString("vector.embedding-api-key")),
-		EmbeddingModel:  strings.TrimSpace(viper.GetString("vector.embedding-model")),
-		QdrantURL:       strings.TrimSpace(viper.GetString("vector.qdrant-url")),
-		QdrantAPIKey:    strings.TrimSpace(viper.GetString("vector.qdrant-api-key")),
-		Collection:      strings.TrimSpace(viper.GetString("vector.collection")),
-		Timeout:         viper.GetDuration("vector.timeout"),
+		EmbeddingURL:      strings.TrimSpace(viper.GetString("vector.embedding-url")),
+		EmbeddingAPIKey:   strings.TrimSpace(viper.GetString("vector.embedding-api-key")),
+		EmbeddingModel:    strings.TrimSpace(viper.GetString("vector.embedding-model")),
+		QdrantURL:         strings.TrimSpace(viper.GetString("vector.qdrant-url")),
+		QdrantAPIKey:      strings.TrimSpace(viper.GetString("vector.qdrant-api-key")),
+		Collection:        strings.TrimSpace(viper.GetString("vector.collection")),
+		Timeout:           viper.GetDuration("vector.timeout"),
+		RapidSemanticSort: true,
+	}
+	if viper.IsSet("vector.rapid-semantic-sort") {
+		cfg.RapidSemanticSort = viper.GetBool("vector.rapid-semantic-sort")
 	}
 	if cfg.EmbeddingModel == "" {
 		cfg.EmbeddingModel = defaultSemanticSearchEmbeddingModel
