@@ -120,5 +120,10 @@ Notes:
   Prod differs in data too (local ES/MDB are a staging copy).
 - Results vary between runs: compare several runs per variant before concluding. Grader-marked duplicates
   (the same quote in several LIKUTIM) each count as a good result (see docs/semantic-search-tool.md, duplicates).
-- First comparison (2026-12-16, 6 he queries, one run each, local data): branch nDCG@10 0.70, master 0.73 —
-  within noise; branch 25 s / $0.007 per search, master 30 s / $0.010.
+- First comparison (2026-12-16, 15 he queries: che01–10 + ct01–05, two runs per variant, local ES/MDB):
+  branch (semantic_search + semantic sort) nDCG@10 0.77 / 0.73, master 0.69 / 0.64; mean per-query gain +0.09
+  (bootstrap 95% CI +0.02…+0.14), better on 13 of 15 queries, larger on exact titles (+0.13) than on questions
+  (+0.06); run-to-run noise ±0.09 per query. Branch ~$0.008 / 26 s per search, master ~$0.011 / 29 s.
+  One branch search failed (gather hit Claude max_tokens with effort high, scored 0).
+  Check the logs for `semantic_search: vector query failed`: a missing collection/alias turns the tool into a soft
+  no-op (the first branch run of that day was such a run).
