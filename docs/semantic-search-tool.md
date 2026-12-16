@@ -370,6 +370,13 @@ Tests: `go test ./integration ./search/LLM/...` (no network, no GPU).
 - **Read-only Qdrant key for the ai-trns proxy**: set `service.read_only_api_key` in the Qdrant config (needs a
   short Qdrant restart) and switch the proxy to it, so the proxy cannot write even if its own route allowlist
   is bypassed. Today the proxy blocks writes itself (upserts return 404) but holds the full-access key.
+- **Duplicates in rapid results** (deferred 2026-12-16, take them from the markup later): on the search gold set
+  (`misc/search_gold`) about 9% of top-10 slots repeat a result shown above: KITEI_MAKOR excerpt sheets repeated
+  on consecutive days, LIKUTIM quoting the same excerpts, rebroadcast Rabash lessons ("מוקלט מתאריך …"), a clip
+  and the program it was cut from. MDB does not link them (no derivations, no shared files). Embedding similarity
+  is unsafe (≥0.95 merges Shamati 7 and 8); 8-gram overlap of the shown passage ≥0.85 catches 78% of the pairs the
+  graders marked, but dropping or demoting them gave only +0.01–0.02 nDCG@10 (grader-marked duplicates scored
+  once). Better: duplicate / same-text links from the archive-stt markup, then collapse or group them.
 - **Merge title-only chunks**: short chunks that contain only a heading (for example "Baal HaSulam - What Is the
   Exaltedness of the Creator?") rank high and add noise; merge any chunk under ~60 tokens into its neighbour,
   not only the last one.
