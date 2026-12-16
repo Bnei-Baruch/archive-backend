@@ -1,0 +1,70 @@
+# Search gold set
+
+A fixed set of real queries with graded candidates, to measure search by stage:
+
+- **candidate search (recall):** which share of the known good results each source finds (Qdrant — the current
+  collection, one source: v1 and v2 differ only in data —, site ES search; later the reasoning pool);
+- **ranking:** how a ranker (rapid classifier, reranker) orders a fixed pool against the grades;
+- **end to end:** nDCG@10 / answers in the top 10 of the final result.
+
+The index is still growing (audio-only lessons are being added to Qdrant, segments come after archive-stt #11),
+so the set is built to be **re-collected**: every collection is a dated run with a manifest, and grades live
+outside the runs, so a new run only needs grades for candidates that were not graded before.
+
+In git: scripts, `data/queries.json`, `data/labels.jsonl`, and per run `manifest.json` + `pool.json`. Kept local
+(gitignored): raw source dumps (`raw/`), ranker caches (`rank/`), `todo*.jsonl`, `pool.md` (re-render it) and the
+subagents' working files (`data/parts/`). Source material (Chronicles exports, server logs) is never added; addresses
+and keys stay in config.toml / the environment.
+
+## Files
+
+| path | what |
+|---|---|
+| `chronicles_questions.py` | step 0: question-like site searches from the Chronicles export (archive-analytics) |
+| `gold.py` | steps 1–4: collect, pool, render, todo; compare two runs |
+| `data/queries.json` | the query set (id, kind idea/exact, language, query, source) |
+| `data/runs/<date>/manifest.json` | when, git commit, sources and their state (Qdrant points per collection), notes |
+| `data/runs/<date>/raw/<source>/<query_id>.json` | step 1: raw ranked hits per source (local) |
+| `data/runs/<date>/pool.json` | step 2: union per query, deduplicated by (result_type, uid), with every source/rank/score/passage |
+| `data/runs/<date>/pool.md` | step 3: readable view; grades or NEW |
+| `data/runs/<date>/todo.jsonl` | step 4: candidates without a grade |
+| `data/labels.jsonl` | grades, one line per (query_id, result_type, uid): `grade` 0/1/2, `grader`, `at`, optional `note`; last line wins |
+
+Grades: **2** answers the question directly, **1** on topic but partial, **0** off topic.
+
+## How the current set was built (2026-12-16)
+
+1. **Queries** (`data/queries.json`, 40): Chronicles site searches 2025-10-01 … 2026-10-01, first page, no bots
+   (`chronicles_questions.py` on `/Volumes/Data/archive-analytics-data/search-year`).
+   - question-like = ≥4 words or a question word; minus autocomplete picks (`… > …`), minus Rabash article titles
+     that read as questions, minus filters and fragments → 7.6k distinct free questions (~3% of searches);
+   - hand-picked from a random sample per query language: 10 he, 10 ru, 10 en, 5 es (incl. some with no results
+     in site search); plus 5 frequent Rabash titles as exact-search controls (`kind=exact`). Typos kept.
+2. **Collect** (`gold.py collect`): per query, top 15 from each source:
+   - `archive_chunks_v1`, `archive_chunks_v2`: bge-m3 embedding of the query, Qdrant `query/groups` by
+     `unit_uid`, best passage per unit, **no language filter**;
+   - `site_search`: `GET https://kabbalahmedia.info/backend/search?q=…&language=<query language>&page_no=1&page_size=15`
+     (production regular search; excludes LIKUTIM; groups like `tweets_many` are expanded, same rank).
+3. **Pool / render / todo** as above. Run `2026-12-16`: 1,318 candidates, 17–59 per query (median 35).
+   v1 ∩ v2 ≈ 7 of 15 units; site search ∩ vector ≈ 0.8 — the sources are largely complementary.
+4. **Grades**: all 1,318 candidates graded by Opus subagents (pilot of 5 queries, then depth 5, then the rest), meaning
+   only, candidate language ignored; one correction by review (`grader=claude-review`). 328 grade-2 results; every
+   query has at least one. Working files of the subagents are in `data/parts/`.
+5. **Sources from now on**: Qdrant is one source (`archive_chunks_v2`, the default of `collect`); v1 differs only in
+   data. Its candidates in run 2026-12-16 stay in the pool as extra known results (shown as `qdrant-v1`).
+
+## Update
+
+```bash
+source ~/.archive-backend.env               # Qdrant / embedding keys; addresses come from config.toml [vector]
+R=misc/search_gold/data/runs/$(date +%F)
+python3 misc/search_gold/gold.py collect misc/search_gold/data/queries.json $R --note "what changed"
+python3 misc/search_gold/gold.py pool   $R
+python3 misc/search_gold/gold.py todo   $R     # only new candidates need grades
+# grade todo.jsonl → append lines to data/labels.jsonl
+python3 misc/search_gold/gold.py render $R
+python3 misc/search_gold/gold.py compare misc/search_gold/data/runs/2026-12-16 $R
+```
+
+`--sources` picks sources (e.g. only `archive_chunks_v2`), `--only` picks query ids; re-running a source in a
+run overwrites its raw files and updates its manifest entry.
