@@ -150,7 +150,7 @@ func (t *SemanticSearchTool) Definition() llm.ReasoningToolDefinition {
 				},
 				"content_types": map[string]interface{}{
 					"type":        "array",
-					"description": "Optional content types, e.g. LESSON_PART, SOURCE, VIDEO_PROGRAM_CHAPTER, ARTICLE.",
+					"description": "Optional content types to restrict to, e.g. LESSON_PART, SOURCE, VIDEO_PROGRAM_CHAPTER, ARTICLE, LIKUTIM, KITEI_MAKOR. Omit to search all indexed types.",
 					"items":       map[string]interface{}{"type": "string"},
 				},
 				"collection_uid": map[string]interface{}{
@@ -190,13 +190,22 @@ When to use which search tool:
 - For ambiguous queries call both in the same iteration; their results are merged by content unit.
 Arguments: query (required); optional language (passage language; omit to search across languages), content_types,
 collection_uid, start_date / end_date (yyyy-MM-dd), size (default %d, max %d).
+What is indexed: passages of about 300 words (consecutive paragraphs) from the public text of content units:
+- LESSON_PART transcripts (most of the index), lesson-like types (VIRTUAL_LESSON, WOMEN_LESSON, LECTURE, MEAL,
+  FRIENDS_GATHERING, EVENT_PART, FULL_LESSON), VIDEO_PROGRAM_CHAPTER, CLIP;
+- SOURCE (texts of Baal HaSulam, Rabash and others), ARTICLE, RESEARCH_MATERIAL;
+- excerpt collections LIKUTIM, KITEI_MAKOR, KTAIM_NIVCHARIM: they quote the same source passages many times.
+Every language version of a unit is indexed separately: mostly he, ru, en, then de, es, ua, fr, it, tr, pt.
+Without language a query can return translations (including machine translations of old lessons) instead of
+the original; pass language when the user's language or the lesson's original language matters.
+Not indexed: songs, books, blog posts, units without a text file, and lessons published after the last index
+build (the index can lag behind the archive by days or weeks).
 Returned data: results[] — one entry per content unit, best first: mdb_uid, title, content_type, date, score
-(cosine similarity, higher is closer; compare only within one call) and passages[] — the best matching text, with
-paragraph range and, for marked-up lessons, start/end seconds, chapter type and speaker. Units that repeat a passage
-already shown (the same quote in several excerpt collections) are left out and counted in omitted_duplicates.
-Coverage: only indexed content (mainly lesson transcripts) is searchable here, and the index can lag behind the
-archive, so the newest lessons may be missing; an empty result does not mean the archive has nothing — check with
-elasticsearch_search.`, semanticSearchDefaultSize, semanticSearchMaxSize)
+(cosine similarity, higher is closer; compare only within one call) and passages[] — the best matching text with its
+paragraph range (and, for lessons with speaker markup, start/end seconds, chapter type and speaker). Units that
+repeat a passage already shown (the same quote in several excerpt collections, or a re-broadcast of an older
+lesson) are left out and counted in omitted_duplicates. The passage is an excerpt: the unit may say more.
+An empty or weak result does not mean the archive has nothing — check with elasticsearch_search.`, semanticSearchDefaultSize, semanticSearchMaxSize)
 }
 
 func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMessage) (string, error) {
