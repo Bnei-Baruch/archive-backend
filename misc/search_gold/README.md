@@ -11,8 +11,9 @@ The index is still growing (audio-only lessons are being added to Qdrant, segmen
 so the set is built to be **re-collected**: every collection is a dated run with a manifest, and grades live
 outside the runs, so a new run only needs grades for candidates that were not graded before.
 
-In git: scripts, `data/queries.json`, `data/labels.jsonl`, and per run `manifest.json` + `pool.json`. Kept local
-(gitignored): raw source dumps (`raw/`), ranker caches (`rank/`), `todo*.jsonl`, `pool.md` (re-render it) and the
+In git: scripts, `data/queries.json`, `data/labels.jsonl`, and per run `manifest.json`, `pool.json` and `rank/`
+(ranker scores, rapid classifier labels, metrics — the baseline to compare against). Kept local (gitignored): raw
+source dumps (`raw/`), `todo*.jsonl`, `pool.md` (re-render it) and the
 subagents' working files (`data/parts/`). Source material (Chronicles exports, server logs) is never added; addresses
 and keys stay in config.toml / the environment.
 
@@ -22,6 +23,8 @@ and keys stay in config.toml / the environment.
 |---|---|
 | `chronicles_questions.py` | step 0: question-like site searches from the Chronicles export (archive-analytics) |
 | `gold.py` | steps 1–4: collect, pool, render, todo; compare two runs |
+| `rank.py` | ranking eval on a graded pool: qdrant/rrf/dense/reranker/rapid/rapid_dense/oracle → nDCG@10, P@10 |
+| `rapid/main.go` | the rapid classifier (same prompt, schema, batches as the backend) over a pool; paid, ~$0.11 per run |
 | `data/queries.json` | the query set (id, kind idea/exact, language, query, source) |
 | `data/runs/<date>/manifest.json` | when, git commit, sources and their state (Qdrant points per collection), notes |
 | `data/runs/<date>/raw/<source>/<query_id>.json` | step 1: raw ranked hits per source (local) |
@@ -68,3 +71,17 @@ python3 misc/search_gold/gold.py compare misc/search_gold/data/runs/2026-12-16 $
 
 `--sources` picks sources (e.g. only `archive_chunks_v2`), `--only` picks query ids; re-running a source in a
 run overwrites its raw files and updates its manifest entry.
+
+## Ranking eval (run 2026-12-16)
+
+```bash
+source ~/.archive-backend.env
+go run ./misc/search_gold/rapid misc/search_gold/data/runs/2026-12-16          # only if labels are missing (paid)
+KMP_DUPLICATE_LIB_OK=TRUE python3 misc/search_gold/rank.py misc/search_gold/data/runs/2026-12-16
+```
+
+nDCG@10 / grade-2 share in the top 10, 40 queries: qdrant order 0.62 / 0.33; rrf(qdrant, es) 0.64 / 0.33;
+dense (bge-m3 over title + passage) 0.77 / 0.45; reranker bge-v2-m3 0.75 / 0.40; rapid classifier with the backend
+tie-breakers 0.74 / 0.42; **rapid label + dense inside a label 0.81 / 0.48**; oracle 1.00 / 0.67. The classifier puts
+143 of 328 grade-2 results into `relevant` together with 378 grade-1 ones; inside a label the backend orders by
+type/date/language, which is where it loses. Caveat: graders saw the same passages the dense/reranker scores use.
