@@ -184,6 +184,17 @@ func initLLMRuntime() {
 			utils.Must(err)
 		}
 	}
+	semanticSearchConfig, err := llm.SemanticSearchConfigFromConfig()
+	utils.Must(err)
+	var embeddings *integration.EmbeddingClient
+	var rapidEmbedder llm.TextEmbedder
+	if semanticSearchConfig != nil {
+		embeddings = integration.NewEmbeddingClient(semanticSearchConfig.EmbeddingURL, semanticSearchConfig.EmbeddingAPIKey,
+			semanticSearchConfig.EmbeddingModel, semanticSearchConfig.Timeout)
+		if semanticSearchConfig.RapidSemanticSort && mode != "non-rapid" {
+			rapidEmbedder = embeddings
+		}
+	}
 	var postgreSQLToolCacheTTL *time.Duration
 	if viper.IsSet("llm.postgresql-tool-cache-ttl") {
 		ttl := viper.GetDuration("llm.postgresql-tool-cache-ttl")
@@ -205,6 +216,8 @@ func initLLMRuntime() {
 		},
 		TimeoutForHighlight:    viper.GetDuration("elasticsearch.timeout-for-highlight"),
 		PostgreSQLToolCacheTTL: postgreSQLToolCacheTTL,
+		SemanticSearch:         semanticSearchConfig,
+		Embeddings:             embeddings,
 	})
 	utils.Must(err)
 
@@ -219,6 +232,7 @@ func initLLMRuntime() {
 		AIToolsConfig:  aiToolsConfig,
 		DraftConfig:    draftConfig,
 		RapidConfig:    rapidConfig,
+		RapidEmbedder:  rapidEmbedder,
 	}
 }
 

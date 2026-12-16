@@ -20,6 +20,10 @@ type AppScopedManagerDeps struct {
 	NewElasticsearchSearchEngine ElasticsearchSearchEngineFactory
 	TimeoutForHighlight          time.Duration
 	PostgreSQLToolCacheTTL       *time.Duration
+	// SemanticSearch is optional: nil ([vector] disabled) means the semantic_search tool is not registered.
+	SemanticSearch *llm.SemanticSearchConfig
+	// Embeddings is the app-scoped embeddings client for SemanticSearch; built from its config when nil.
+	Embeddings *integration.EmbeddingClient
 }
 
 func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, error) {
@@ -49,7 +53,7 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 	elasticsearchTool := NewElasticsearchSearchToolWithFactory(deps.NewElasticsearchSearchEngine, deps.TimeoutForHighlight)
 	elasticsearchTool.db = deps.DB
 
-	return llm.NewReasoningToolManager(
+	tools := []llm.ReasoningTool{
 		NewQuerySourceAITool(sourceLookup, deps.AIQueryService, deps.AIQueryConfig),
 		NewQueryTranscriptAITool(transcriptLookup, deps.AIQueryService, deps.AIQueryConfig),
 		NewGetAvailableBooksTool(deps.DB, postgreSQLToolCacheTTL),
@@ -59,5 +63,18 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 		NewGetContentUnitTool(deps.DB, postgreSQLToolCacheTTL),
 		NewGetContentUnitsByCollectionTool(deps.DB, postgreSQLToolCacheTTL),
 		elasticsearchTool,
-	)
+	}
+	if cfg := deps.SemanticSearch; cfg != nil {
+		embeddings := deps.Embeddings
+		if embeddings == nil {
+			embeddings = integration.NewEmbeddingClient(cfg.EmbeddingURL, cfg.EmbeddingAPIKey, cfg.EmbeddingModel, cfg.Timeout)
+		}
+		tools = append(tools, NewSemanticSearchTool(
+			embeddings,
+			integration.NewQdrantClient(cfg.QdrantURL, cfg.QdrantAPIKey, cfg.Timeout),
+			deps.DB,
+			cfg.Collection,
+		))
+	}
+	return llm.NewReasoningToolManager(tools...)
 }

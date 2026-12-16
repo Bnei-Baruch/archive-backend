@@ -1,0 +1,68 @@
+# Vector index (`archive-backend vector-index`)
+
+Builds the Qdrant collection that the `semantic_search` reasoning tool searches (see `semantic-search-tool.md`).
+Code: `vectorindex/` and `cmd/vector_index.go`.
+
+## Corpus
+
+- **Transcripts**: every public transcript file (doc/docx, as the Elasticsearch index takes them: not `tzitutim` /
+  `quotation`, not `zz`/`xx`) of a public unit (`secure = 0`, published, file not removed). One file per unit
+  and language. Unit types without text of their own are skipped (`LELO_MIKUD`, `PUBLICATION`, `SONG`, `BOOK`,
+  `BLOG_POST`, `UNKNOWN`). Sources, Kitei Makor, Likutim and articles are included, as in v1.
+- **Lessons heard only**: the units archive-stt marked up without a transcript (`GET /cus?lang=`), from their
+  heard words. `file_uid` / `doc_id` is the media file's.
+
+## Chunking
+
+- **By meaning**: a doc in `--stt-languages` (default `he`) whose unit has archive-stt markup *on this very
+  transcript* (`GET /cus/{uid}/segments`) is cut by its segments: chapters, one student's questions in a row,
+  commentary on one reading, longer ones cut into windows (rules in archive-stt `TASK-segments.md`).
+- **Paragraph windows**: everything else. The same rules: about `--target-words` (300); the whole document when
+  it fits in `--max-words` (450); one paragraph of overlap where it fits; a paragraph over max cut by words; a
+  short tail joined to the window before.
+- A chunk the embedding service rejects as over 1024 tokens is cut in two and sent again.
+- A lesson segment playing an earlier lesson (`replay`) for at least `--max-replay-share` (0.8) of its time is
+  skipped: its text is that lesson's.
+
+## Payload
+
+v1's fields, so `semantic_search` works unchanged: `unit_uid`, `file_uid`, `language`, `content_type`, `date`,
+`title`, `collection_uids`, `chunk_no`, `p_start`, `p_end`, `text`, `embedding_model`. Also:
+
+| Field | | |
+|---|---|---|
+| `doc_id` | keyword | the points of one document, replaced together |
+| `chunking` | keyword | `segments` / `paragraphs` |
+| `words` | | chunk size |
+| `chapter_type` | keyword | segments: `reading` / `commentary` / `qa` / `other` |
+| `speakers`, `speaker` | keyword / text | segments: roles (`rav`, `rabash`, `student`, …); `speaker` joined, for the tool |
+| `segment_title`, `titles`, `context` | | the question(s); the reading a commentary or qa follows |
+| `start`, `end`, `part`, `parts`, `rev`, `source`, `segment_no` | | seconds in the media; markup revision; `transcript` / `audio` |
+| `annotation_kinds` | keyword | `clip`, `drawing`, … overlapping the segment (accepted only) |
+| `clip_uids` | keyword | MDB clips cut from this part of the lesson |
+| `annotations` | | `{id, kind, origin, start, end, share}` |
+| `replay_of`, `replay_share` | keyword / | the earlier lessons played here |
+
+Indexed: `doc_id`, `unit_uid`, `file_uid`, `language`, `content_type`, `collection_uids`, `date`, `chunking`,
+`chapter_type`, `speakers`, `annotation_kinds`, `clip_uids`, `replay_of`.
+
+## Running
+
+```
+archive-backend vector-index --dry-run --limit 200 --dump chunks.jsonl     # sizes, no services but MDB/doc2text
+archive-backend vector-index --collection archive_chunks_v2                # everything; resumable
+archive-backend vector-index --collection archive_chunks_v2 --since 2026-12-01
+```
+
+Needs MDB, doc2text (`assets_service.url`), `[vector-index]` (or `[vector]`) embedding and Qdrant URLs and
+keys, and optionally `archive-stt-url`. The collection is created on first write (cosine, on-disk vectors, int8
+quantization in RAM, as v1). It refuses `[vector].collection` and what that alias points to: switch the alias
+after an A/B.
+
+`--progress` (default `vector-index-progress.tsv`) lists done documents with their version (`paragraphs` or
+`segments@<rev>`). A re-run skips them, unless the markup changed: a doc whose segments have a new revision, or
+that got markup since, is replaced (its old points deleted by `doc_id`). Run it again after archive-stt
+re-segments lessons. Ctrl+C stops after the documents in progress.
+
+Known gap: a lesson indexed from its heard words that later gets a transcript keeps both until its media-file
+`doc_id` points are deleted.

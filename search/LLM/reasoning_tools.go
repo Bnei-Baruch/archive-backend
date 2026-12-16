@@ -169,7 +169,7 @@ func wrapReasoningToolHandler(name string, handler ToolHandler) ToolHandler {
 				if recoverable.Guidance != "" {
 					payload["guidance"] = recoverable.Guidance
 				}
-				recoverableResult, marshalErr := json.Marshal(payload)
+				recoverableResult, marshalErr := MarshalModelJSON(payload)
 				if marshalErr != nil {
 					return result, err
 				}
@@ -312,20 +312,10 @@ func executeReasoningToolExecution(ctx context.Context, call ReasoningToolExecut
 }
 
 func sanitizeReasoningToolResult(name string, result string) string {
-	if CanonicalReasoningToolName(name) != "elasticsearch_search" {
-		return result
+	if CanonicalReasoningToolName(name) == "elasticsearch_search" {
+		result = compactElasticsearchToolResult(result)
 	}
-
-	var payload interface{}
-	if err := json.Unmarshal([]byte(result), &payload); err != nil {
-		return result
-	}
-	removeElasticsearchInternalKeys(payload)
-	sanitized, err := json.Marshal(payload)
-	if err != nil {
-		return result
-	}
-	return string(sanitized)
+	return limitReasoningToolResultSize(name, result, maxReasoningToolResultBytes)
 }
 
 func removeElasticsearchInternalKeys(value interface{}) {

@@ -98,6 +98,10 @@ type ReasoningSearchRapidClassification struct {
 	Relevance        string `json:"relevance"`
 	Reason           string `json:"reason"`
 	EvidenceRevision int    `json:"evidence_revision,omitempty"`
+	// SemanticScore is the embedding similarity of the query and the candidate (title + evidence/highlights),
+	// set by the backend when Runtime.RapidEmbedder is configured; it orders results inside one relevance label.
+	SemanticScore    float64 `json:"-"`
+	HasSemanticScore bool    `json:"-"`
 }
 
 const (

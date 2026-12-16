@@ -1,0 +1,38 @@
+{
+ "sources": {
+  "site_search": {
+   "url": "https://kabbalahmedia.info/backend",
+   "size": 15,
+   "params": "q, language=<query language>, page_no=1",
+   "collected_at": "2026-12-16T10:58:16Z"
+  },
+  "qdrant": {
+   "embedding_model": "bge-m3",
+   "collections": {
+    "archive_chunks_v1": {
+     "status": "green",
+     "points_count": 958306,
+     "indexed_vectors_count": 956864
+    },
+    "archive_chunks_v2": {
+     "status": "green",
+     "points_count": 1145907,
+     "indexed_vectors_count": 1145398
+    }
+   },
+   "size": 15,
+   "group_by": "unit_uid",
+   "collected_at": "2026-12-16T10:58:25Z"
+  }
+ },
+ "collected_at": "2026-12-16T10:58:24Z",
+ "git_commit": "9878ec20",
+ "queries_file": "misc/search_gold/data/queries.json",
+ "queries": 40,
+ "notes": [
+  {
+   "at": "2026-12-16T10:58:25Z",
+   "note": "v2 = first full run of 2026-12-15 (paragraph windows, no segments); heard-only (audio) lessons are still being added"
+  }
+ ]
+}
