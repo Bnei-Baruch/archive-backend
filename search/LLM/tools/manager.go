@@ -78,3 +78,27 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 	}
 	return llm.NewReasoningToolManager(tools...)
 }
+
+// PublicArchiveToolsDeps are the dependencies of the public archive tools served to external agents (MCP).
+type PublicArchiveToolsDeps struct {
+	DB                  *sql.DB
+	NewSearchEngine     ArchiveSearchEngineFactory
+	TimeoutForHighlight time.Duration
+	// SiteURL is the base of object page links; empty means DefaultSiteURL.
+	SiteURL string
+}
+
+// NewPublicArchiveTools builds the read-only tools for external agents. They need no LLM: no paid reader model.
+func NewPublicArchiveTools(deps PublicArchiveToolsDeps) ([]llm.ReasoningTool, error) {
+	if deps.DB == nil {
+		return nil, fmt.Errorf("public archive tools: db is nil")
+	}
+	if deps.NewSearchEngine == nil {
+		return nil, fmt.Errorf("public archive tools: search engine factory is nil")
+	}
+	links := SiteLinks{BaseURL: deps.SiteURL}
+	return []llm.ReasoningTool{
+		NewArchiveSearchTool(deps.DB, deps.NewSearchEngine, deps.TimeoutForHighlight, links),
+		NewArchiveUnitsTool(deps.DB, links),
+	}, nil
+}

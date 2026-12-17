@@ -1,0 +1,198 @@
+package mcp
+
+import (
+	"context"
+	"encoding/json"
+	"errors"
+	"strings"
+	"testing"
+	"time"
+
+	"github.com/stretchr/testify/require"
+
+	llm "github.com/Bnei-Baruch/archive-backend/search/LLM"
+)
+
+type fakeTool struct {
+	name    string
+	execute func(ctx context.Context, arguments json.RawMessage) (string, error)
+}
+
+func (t *fakeTool) Definition() llm.ReasoningToolDefinition {
+	return llm.ReasoningToolDefinition{
+		Name:        t.name,
+		Description: "fake " + t.name,
+		Parameters:  map[string]interface{}{"type": "object", "properties": map[string]interface{}{}, "additionalProperties": false},
+	}
+}
+
+func (t *fakeTool) UsageExplanation() string { return "" }
+
+func (t *fakeTool) Execute(ctx context.Context, arguments json.RawMessage) (string, error) {
+	return t.execute(ctx, arguments)
+}
+
+func newTestServer(t *testing.T, opts Options, tools ...llm.ReasoningTool) *Server {
+	t.Helper()
+	opts.Info = ServerInfo{Name: "test", Version: "1.0"}
+	opts.Tools = tools
+	server, err := NewServer(opts)
+	require.NoError(t, err)
+	return server
+}
+
+func call(t *testing.T, server *Server, message string) map[string]interface{} {
+	t.Helper()
+	body := server.Handle(context.Background(), []byte(message))
+	require.NotNil(t, body)
+	var response map[string]interface{}
+	require.NoError(t, json.Unmarshal(body, &response))
+	return response
+}
+
+func toolText(t *testing.T, response map[string]interface{}) (string, bool) {
+	t.Helper()
+	result := response["result"].(map[string]interface{})
+	content := result["content"].([]interface{})
+	require.Len(t, content, 1)
+	item := content[0].(map[string]interface{})
+	require.Equal(t, "text", item["type"])
+	return item["text"].(string), result["isError"].(bool)
+}
+
+func TestInitializeNegotiatesVersion(t *testing.T) {
+	server := newTestServer(t, Options{Instructions: "use the tools"})
+
+	response := call(t, server, `{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"c","version":"1"}}}`)
+	result := response["result"].(map[string]interface{})
+	require.Equal(t, "2025-03-26", result["protocolVersion"])
+	require.Equal(t, "use the tools", result["instructions"])
+	require.Equal(t, map[string]interface{}{"listChanged": false}, result["capabilities"].(map[string]interface{})["tools"])
+	require.Equal(t, "test", result["serverInfo"].(map[string]interface{})["name"])
+
+	response = call(t, server, `{"jsonrpc":"2.0","id":"a","method":"initialize","params":{"protocolVersion":"1999-01-01"}}`)
+	require.Equal(t, "a", response["id"])
+	require.Equal(t, LatestProtocolVersion, response["result"].(map[string]interface{})["protocolVersion"])
+}
+
+func TestNotificationsGetNoResponse(t *testing.T) {
+	server := newTestServer(t, Options{})
+	require.Nil(t, server.Handle(context.Background(), []byte(`{"jsonrpc":"2.0","method":"notifications/initialized"}`)))
+	require.Nil(t, server.Handle(context.Background(), []byte(`[{"jsonrpc":"2.0","method":"notifications/initialized"}]`)))
+}
+
+func TestPingAndProtocolErrors(t *testing.T) {
+	server := newTestServer(t, Options{})
+
+	response := call(t, server, `{"jsonrpc":"2.0","id":7,"method":"ping"}`)
+	require.Equal(t, float64(7), response["id"])
+	require.Equal(t, map[string]interface{}{}, response["result"])
+
+	cases := []struct {
+		message string
+		code    float64
+	}{
+		{`{oops`, CodeParseError},
+		{`"text"`, CodeInvalidRequest},
+		{`{"jsonrpc":"1.0","id":1,"method":"ping"}`, CodeInvalidRequest},
+		{`{"jsonrpc":"2.0","id":null,"method":"ping"}`, CodeInvalidRequest},
+		{`{"jsonrpc":"2.0","id":1,"method":"resources/list"}`, CodeMethodNotFound},
+		{`{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"missing"}}`, CodeInvalidParams},
+		{`{"jsonrpc":"2.0","id":1,"method":"tools/call"}`, CodeInvalidParams},
+		{`[]`, CodeInvalidRequest},
+	}
+	for _, tc := range cases {
+		response := call(t, server, tc.message)
+		require.Nil(t, response["result"], tc.message)
+		require.Equal(t, tc.code, response["error"].(map[string]interface{})["code"], tc.message)
+	}
+}
+
+func TestBatchAnswersRequestsOnly(t *testing.T) {
+	server := newTestServer(t, Options{})
+	body := server.Handle(context.Background(), []byte(`[{"jsonrpc":"2.0","id":1,"method":"ping"},{"jsonrpc":"2.0","method":"notifications/initialized"},{"jsonrpc":"2.0","id":2,"method":"nope"}]`))
+	var responses []map[string]interface{}
+	require.NoError(t, json.Unmarshal(body, &responses))
+	require.Len(t, responses, 2)
+	require.Equal(t, float64(1), responses[0]["id"])
+	require.Equal(t, float64(CodeMethodNotFound), responses[1]["error"].(map[string]interface{})["code"])
+}
+
+func TestToolsListIsReadOnly(t *testing.T) {
+	server := newTestServer(t, Options{}, &fakeTool{name: "b"}, &fakeTool{name: "a"})
+	response := call(t, server, `{"jsonrpc":"2.0","id":1,"method":"tools/list"}`)
+	tools := response["result"].(map[string]interface{})["tools"].([]interface{})
+	require.Len(t, tools, 2)
+	first := tools[0].(map[string]interface{})
+	require.Equal(t, "b", first["name"])
+	require.Equal(t, "fake b", first["description"])
+	require.Equal(t, "object", first["inputSchema"].(map[string]interface{})["type"])
+	require.Equal(t, true, first["annotations"].(map[string]interface{})["readOnlyHint"])
+	require.Equal(t, false, first["annotations"].(map[string]interface{})["destructiveHint"])
+}
+
+func TestDuplicateToolNamesAreRejected(t *testing.T) {
+	_, err := NewServer(Options{Info: ServerInfo{Name: "x", Version: "1"}, Tools: []llm.ReasoningTool{&fakeTool{name: "a"}, &fakeTool{name: "a"}}})
+	require.Error(t, err)
+}
+
+func TestToolCallOutcomes(t *testing.T) {
+	var gotArguments string
+	tools := []llm.ReasoningTool{
+		&fakeTool{name: "ok", execute: func(ctx context.Context, arguments json.RawMessage) (string, error) {
+			gotArguments = string(arguments)
+			return `{"results":[1,2,3]}`, nil
+		}},
+		&fakeTool{name: "usage", execute: func(ctx context.Context, arguments json.RawMessage) (string, error) {
+			return "", llm.NewRecoverableToolError("usage", "bad value", "fix it")
+		}},
+		&fakeTool{name: "broken", execute: func(ctx context.Context, arguments json.RawMessage) (string, error) {
+			return "", errors.New("pq: password authentication failed for user mdb")
+		}},
+		&fakeTool{name: "panics", execute: func(ctx context.Context, arguments json.RawMessage) (string, error) {
+			panic("boom")
+		}},
+		&fakeTool{name: "slow", execute: func(ctx context.Context, arguments json.RawMessage) (string, error) {
+			<-ctx.Done()
+			return "", ctx.Err()
+		}},
+	}
+	server := newTestServer(t, Options{CallTimeout: 20 * time.Millisecond}, tools...)
+
+	text, isError := toolText(t, call(t, server, `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"ok"}}`))
+	require.False(t, isError)
+	require.Equal(t, `{"results":[1,2,3]}`, text)
+	require.Equal(t, "{}", gotArguments)
+
+	text, isError = toolText(t, call(t, server, `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"usage","arguments":{"x":1}}}`))
+	require.True(t, isError)
+	require.Contains(t, text, `"wrong_tool_usage"`)
+	require.Contains(t, text, "fix it")
+
+	for _, name := range []string{"broken", "panics"} {
+		text, isError = toolText(t, call(t, server, `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"`+name+`"}}`))
+		require.True(t, isError)
+		require.Contains(t, text, "tool_failed")
+		require.NotContains(t, text, "password")
+		require.NotContains(t, text, "boom")
+	}
+
+	text, isError = toolText(t, call(t, server, `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"slow"}}`))
+	require.True(t, isError)
+	require.Contains(t, text, "timeout")
+}
+
+func TestToolOutputIsCapped(t *testing.T) {
+	items := make([]string, 200)
+	for i := range items {
+		items[i] = strings.Repeat("x", 100)
+	}
+	big, _ := json.Marshal(map[string]interface{}{"results": items})
+	server := newTestServer(t, Options{MaxResultBytes: 2000}, &fakeTool{name: "big", execute: func(ctx context.Context, arguments json.RawMessage) (string, error) {
+		return string(big), nil
+	}})
+	text, isError := toolText(t, call(t, server, `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"big"}}`))
+	require.False(t, isError)
+	require.LessOrEqual(t, len(text), 2000)
+	require.Contains(t, text, "truncation_note")
+}
