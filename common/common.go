@@ -38,6 +38,18 @@ func Init() time.Time {
 }
 
 func InitWithDefault(defaultDb *sql.DB, defaultCache *cache.CacheManager) time.Time {
+	clock := initDataStores(defaultDb, defaultCache)
+	initLLMRuntime()
+	return clock
+}
+
+// InitDataStores connects MDB, Elasticsearch, the caches, and the assets service, without the LLM runtime
+// (for the MCP server, which runs no model).
+func InitDataStores() time.Time {
+	return initDataStores(nil, nil)
+}
+
+func initDataStores(defaultDb *sql.DB, defaultCache *cache.CacheManager) time.Time {
 	var err error
 	clock := time.Now()
 
@@ -106,7 +118,6 @@ func InitWithDefault(defaultDb *sql.DB, defaultCache *cache.CacheManager) time.T
 	}
 
 	ASSETS = integration.NewAssetsService(viper.GetString("assets_service.url"))
-	initLLMRuntime()
 	return clock
 }
 

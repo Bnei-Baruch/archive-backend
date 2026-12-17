@@ -56,6 +56,8 @@ type elasticsearchSearchToolArgs struct {
 	From        int             `json:"from,omitempty"`
 	Size        int             `json:"size,omitempty"`
 	ExactPhrase bool            `json:"exact_phrase,omitempty"`
+	// languageHint makes Language a hint for language detection instead of the fixed language order.
+	languageHint bool
 }
 
 type elasticsearchSearchToolResult struct {
@@ -259,26 +261,36 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 	if err := json.Unmarshal(arguments, &args); err != nil {
 		return "", llm.NewRecoverableToolError("elasticsearch_search", fmt.Sprintf("arguments must be valid JSON: %v", err), `Call elasticsearch_search with a valid JSON object, for example {"query":"אהבה","language":"he","size":10}. Do not include prose or malformed characters inside the tool arguments.`)
 	}
+	result, err := t.run(ctx, engine, args)
+	if err != nil {
+		return "", err
+	}
+	return marshalToolResult(result)
+}
+
+// run executes one search. A runtime search failure is returned as a result with Error set; argument mistakes are
+// recoverable tool errors, and cancellation is the context error.
+func (t *ElasticsearchSearchTool) run(ctx context.Context, engine ElasticsearchSearchEngine, args elasticsearchSearchToolArgs) (elasticsearchSearchToolResult, error) {
 	llm.LogIfDeb(ctx, "elasticsearch_search: start query=%q language=%q sort_by=%q from=%d size=%d exact_phrase=%t", args.Query, args.Language, args.SortBy, args.From, args.Size, args.ExactPhrase)
 
 	filters, err := normalizeElasticsearchSearchFilters(args.Filters)
 	if err != nil {
-		return "", err
+		return elasticsearchSearchToolResult{}, err
 	}
 	llm.LogIfDeb(ctx, "elasticsearch_search: normalized filters=%v", filters)
 
 	queryText := strings.TrimSpace(args.Query)
 	if queryText == "" && len(filters) == 0 {
-		return "", llm.NewRecoverableToolError("elasticsearch_search", "either query or filters must be provided", "Call elasticsearch_search with a non-empty query, filters, or both.")
+		return elasticsearchSearchToolResult{}, llm.NewRecoverableToolError("elasticsearch_search", "either query or filters must be provided", "Call elasticsearch_search with a non-empty query, filters, or both.")
 	}
 	if args.ExactPhrase && queryText == "" {
-		return "", llm.NewRecoverableToolError("elasticsearch_search", "exact_phrase requires a non-empty query", "Either provide a non-empty query or set exact_phrase to false.")
+		return elasticsearchSearchToolResult{}, llm.NewRecoverableToolError("elasticsearch_search", "exact_phrase requires a non-empty query", "Either provide a non-empty query or set exact_phrase to false.")
 	}
 
 	query := buildElasticsearchSearchQuery(queryText, args.ExactPhrase)
 	query.IncludeLikutim = true
 	if args.ExactPhrase && len(query.ExactTerms) == 1 && query.ExactTerms[0] == "" {
-		return "", llm.NewRecoverableToolError("elasticsearch_search", "exact_phrase requires a non-empty query", "Either provide a non-empty query or set exact_phrase to false.")
+		return elasticsearchSearchToolResult{}, llm.NewRecoverableToolError("elasticsearch_search", "exact_phrase requires a non-empty query", "Either provide a non-empty query or set exact_phrase to false.")
 	}
 	query.Filters = mergeElasticsearchSearchFilters(query.Filters, filters)
 	query.Deb = false // Set false to avoid putting debug data into LLM context and reaching token usage limits.
@@ -289,21 +301,21 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 	if rawLanguage != "" {
 		if _, ok := consts.SEARCH_LANG_ORDER[rawLanguage]; ok {
 			language = rawLanguage
-			languageExplicit = true
+			languageExplicit = !args.languageHint
 		}
 	}
 	setElasticsearchSearchLanguageOrder(&query, language, languageExplicit)
 
 	sortBy, err := normalizeElasticsearchSearchSortBy(args.SortBy, query.Term != "" || len(query.ExactTerms) > 0)
 	if err != nil {
-		return "", err
+		return elasticsearchSearchToolResult{}, err
 	}
 
 	from := normalizeElasticsearchSearchFrom(args.From)
 	size := normalizeElasticsearchSearchSize(args.Size)
 	preference, err := buildElasticsearchSearchPreference(query, sortBy, from, size)
 	if err != nil {
-		return "", fmt.Errorf("elasticsearch_search: failed to build search preference: %w", err)
+		return elasticsearchSearchToolResult{}, fmt.Errorf("elasticsearch_search: failed to build search preference: %w", err)
 	}
 	llm.LogIfDeb(ctx, "elasticsearch_search: prepared query term=%q exact_terms=%v filters=%v language_order=%v sort_by=%q from=%d size=%d preference=%q", query.Term, query.ExactTerms, query.Filters, query.LanguageOrder, sortBy, from, size, preference)
 
@@ -321,11 +333,11 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 		t.timeoutForHighlight,
 	)
 	if ctx.Err() != nil {
-		return "", ctx.Err()
+		return elasticsearchSearchToolResult{}, ctx.Err()
 	}
 	if err != nil {
 		llm.LogIfDeb(ctx, "elasticsearch_search: runtime search failure query=%q err=%v", queryText, err)
-		return marshalToolResult(elasticsearchSearchToolResult{
+		return elasticsearchSearchToolResult{
 			Query:          query,
 			SortBy:         sortBy,
 			From:           from,
@@ -333,7 +345,7 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 			Error:          fmt.Sprintf("Elasticsearch search failed: %v", err),
 			RetrySuggested: true,
 			Guidance:       "Try another query variation or simpler filters. If the same runtime error repeats, stop retrying the same search and continue with other available tools.",
-		})
+		}, nil
 	}
 	hitCount := int64(0)
 	if result != nil && result.SearchResult != nil && result.SearchResult.Hits != nil {
@@ -358,7 +370,7 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 		lecturersByUID, err = loadContentUnitLecturers(ctx, t.db, unitUIDs, language)
 		if err != nil {
 			if ctx.Err() != nil {
-				return "", ctx.Err()
+				return elasticsearchSearchToolResult{}, ctx.Err()
 			}
 			llm.LogIfDeb(ctx, "elasticsearch_search: lecturer lookup failed, continuing without lecturers: %v", err)
 			lecturersByUID = nil
@@ -379,14 +391,14 @@ func (t *ElasticsearchSearchTool) Execute(ctx context.Context, arguments json.Ra
 	}
 	llm.LogIfDeb(ctx, "elasticsearch_search: completed language=%q hits=%d", resultLanguage, hitCount)
 
-	return marshalToolResult(elasticsearchSearchToolResult{
+	return elasticsearchSearchToolResult{
 		Query:          query,
 		SortBy:         sortBy,
 		From:           from,
 		Size:           size,
 		Result:         result,
 		LecturersByUID: lecturersByUID,
-	})
+	}, nil
 }
 
 func elasticsearchSearchHasAnyResults(result *search.QueryResult) bool {

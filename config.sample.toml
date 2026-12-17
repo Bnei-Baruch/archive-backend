@@ -55,6 +55,20 @@ url_template="https://kabbalahmedia.info/imaginary/thumbnail?url=http%%3A%%2F%%2
 [cache]
 refresh-search-stats="5m"
 
+[mcp]
+# archive-backend mcp: public read-only MCP server for external AI agents (see docs/mcp-server.md).
+# Running the command enables it; the site server does not serve MCP. Needs no LLM settings.
+bind-address=":8090"
+path="/mcp"
+site-url="https://kabbalahmedia.info" # base of the page links in tool results
+allowed-origins=[] # browser origins allowed to call (DNS-rebinding protection); "*" allows any; no Origin header is always allowed
+requests-per-minute=120 # per client IP, process-local; 0 disables
+#trusted-proxies=["127.0.0.0/8", "::1/128", "172.16.0.0/12"] # proxies whose X-Forwarded-For is trusted (default)
+max-body-bytes=1048576
+max-result-bytes=40000 # one tool output; larger outputs drop their last list items
+call-timeout="60s" # one tool call
+log-arguments=false # log tool arguments (search queries); TODO: decide analytics vs privacy
+
 [vector]
 # semantic_search reasoning tool (vector search over lesson passages); used only when llm.enabled=true.
 # Disabled: the tool is not registered and no URLs or keys are needed. See docs/semantic-search-tool.md.
