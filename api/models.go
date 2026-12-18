@@ -553,9 +553,9 @@ type File struct {
 	IsHLS          bool      `json:"is_hls"`
 	VideoQualities []string  `json:"video_qualities" binding:"omitempty"`
 	CreatedAt      time.Time `json:"-"`
-	// UpdatedAt is the date (YYYY-MM-DD, UTC) this version of the file was added
+	// AddedAt is the date (YYYY-MM-DD, UTC) this version of the file was added
 	// to MDB. Omitted when MDB has no date for the file.
-	UpdatedAt string `json:"updated_at,omitempty"`
+	AddedAt string `json:"added_at,omitempty"`
 }
 
 type Source struct {

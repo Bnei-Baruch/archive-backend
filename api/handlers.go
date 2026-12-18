@@ -4059,7 +4059,7 @@ func mdbToFile(file *mdbmodels.File) (*File, error) {
 	// Each upload of a new version creates a new files row, so created_at is
 	// the date this version was added.
 	if !file.CreatedAt.IsZero() {
-		f.UpdatedAt = file.CreatedAt.UTC().Format("2006-01-02")
+		f.AddedAt = file.CreatedAt.UTC().Format("2006-01-02")
 	}
 
 	if props.Languages != nil {

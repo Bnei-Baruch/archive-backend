@@ -10,7 +10,7 @@ import (
 	mdbmodels "github.com/Bnei-Baruch/archive-backend/mdb/models"
 )
 
-func TestMdbToFileUpdatedAt(t *testing.T) {
+func TestMdbToFileAddedAt(t *testing.T) {
 	loc := time.FixedZone("x", 2*3600)
 	created := time.Date(2026, 12, 8, 11, 39, 0, 0, loc)
 
@@ -33,9 +33,9 @@ func TestMdbToFileUpdatedAt(t *testing.T) {
 			var m map[string]interface{}
 			require.NoError(t, json.Unmarshal(b, &m))
 			if c.want == "" {
-				require.NotContains(t, m, "updated_at")
+				require.NotContains(t, m, "added_at")
 			} else {
-				require.Equal(t, c.want, m["updated_at"])
+				require.Equal(t, c.want, m["added_at"])
 			}
 			require.Contains(t, m, "id") // existing fields untouched
 		})
