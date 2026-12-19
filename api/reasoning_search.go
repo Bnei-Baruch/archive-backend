@@ -101,6 +101,8 @@ The summary must say that the user asked for fast results and the answer is base
 const reasoningSearchRapidGatherInstruction = `Rapid search gather mode: use archive tools to collect strong Elasticsearch candidates for the user query.
 Do not create final search results for the user. Return only the JSON object required by the schema.
 Use size=%d for Elasticsearch searches. Use from to request another page only when needed.
+Search in the UI/query language first. Wait for those search results before deciding whether another language is needed; do not issue cross-language searches in the initial tool batch.
+Search another language only when relevant evidence is still missing.
 Prefer Elasticsearch searches that collect varied candidate types. Use AI source/transcript tools only when they can add useful evidence to candidates already found.
 If you conclude that the archive has no relevant results for the query, return no_results=true.
 Set no_results=false in every other case, including uncertainty or incomplete investigation.`
