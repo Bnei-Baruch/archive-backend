@@ -457,7 +457,7 @@ func loadReasoningSearchSourceMetadata(db *sql.DB, r BaseRequest, uids []string)
 		baalSulamArticle := false
 		connectingSource := false
 		for current := leaf; current != nil; {
-			if current.UID == consts.SRC_ARTICLES_BAAL_SULAM {
+			if current.UID == consts.SRC_ARTICLES_BAAL_SULAM || current.UID == consts.SRC_SHAMATI {
 				baalSulamArticle = true
 			}
 			if current.UID == consts.SRC_CONNECTING_TO_THE_SOURCE {
