@@ -138,7 +138,8 @@ func (t *ArchiveSearchTool) Definition() llm.ReasoningToolDefinition {
 		return map[string]interface{}{"type": "array", "description": description, "items": items}
 	}
 	return llm.ReasoningToolDefinition{
-		Name: archiveSearchToolName,
+		Name:  archiveSearchToolName,
+		Title: "Search the archive",
 		Description: "Full-text search of the Kabbalah Media archive (lessons, programs, events, library texts, articles, " +
 			"blog posts, tweets, collections, topics). Lexical: best for exact quotes, names, titles, terms; run several " +
 			"wordings and languages (Hebrew is the original language of most content). Every result has a type, a uid " +

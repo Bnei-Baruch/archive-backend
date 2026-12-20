@@ -86,6 +86,10 @@ type PublicArchiveToolsDeps struct {
 	TimeoutForHighlight time.Duration
 	// SiteURL is the base of object page links; empty means DefaultSiteURL.
 	SiteURL string
+	// SemanticSearch is optional: nil ([vector] disabled) leaves semantic_search out.
+	SemanticSearch *llm.SemanticSearchConfig
+	// Embeddings is the embeddings client for SemanticSearch; built from its config when nil.
+	Embeddings *integration.EmbeddingClient
 }
 
 // NewPublicArchiveTools builds the read-only tools for external agents. They need no LLM: no paid reader model.
@@ -97,8 +101,11 @@ func NewPublicArchiveTools(deps PublicArchiveToolsDeps) ([]llm.ReasoningTool, er
 		return nil, fmt.Errorf("public archive tools: search engine factory is nil")
 	}
 	links := SiteLinks{BaseURL: deps.SiteURL}
-	return []llm.ReasoningTool{
+	tools := []llm.ReasoningTool{
 		NewArchiveSearchTool(deps.DB, deps.NewSearchEngine, deps.TimeoutForHighlight, links),
-		NewArchiveUnitsTool(deps.DB, links),
-	}, nil
+	}
+	if deps.SemanticSearch != nil {
+		tools = append(tools, newPublicSemanticSearch(deps.SemanticSearch, deps.Embeddings, deps.DB, links))
+	}
+	return append(tools, NewArchiveUnitsTool(deps.DB, links)), nil
 }

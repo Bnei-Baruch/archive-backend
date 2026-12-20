@@ -17,6 +17,9 @@ type ReasoningToolDefinition struct {
 	Name        string      `json:"name"`
 	Description string      `json:"description,omitempty"`
 	Parameters  interface{} `json:"parameters,omitempty"`
+	// Title is the human-readable name shown by MCP clients (required for the public tools there). It is not part of
+	// model provider requests.
+	Title string `json:"-"`
 }
 
 type ReasoningTool interface {

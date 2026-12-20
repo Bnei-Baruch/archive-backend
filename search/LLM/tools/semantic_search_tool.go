@@ -110,6 +110,11 @@ type semanticSearchToolPassage struct {
 	EndSeconds     *float64 `json:"end_seconds,omitempty"`
 	ChapterType    string   `json:"chapter_type,omitempty"`
 	Speaker        string   `json:"speaker,omitempty"`
+	// Segment fields of lessons cut by meaning (archive-stt), for the public tool only.
+	SegmentTitle    string   `json:"-"`
+	Context         string   `json:"-"`
+	AnnotationKinds []string `json:"-"`
+	ReplayOf        []string `json:"-"`
 }
 
 type semanticSearchToolUnit struct {
@@ -209,25 +214,41 @@ An empty or weak result does not mean the archive has nothing — check with ela
 }
 
 func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMessage) (string, error) {
-	if t.embedder == nil || t.searcher == nil || t.units == nil {
-		return "", fmt.Errorf("semantic_search: tool is not configured")
-	}
 	args := semanticSearchToolArgs{}
 	if len(arguments) > 0 {
 		if err := json.Unmarshal(arguments, &args); err != nil {
 			return "", llm.NewRecoverableToolError(semanticSearchToolName, fmt.Sprintf("arguments must be valid JSON: %v", err), `Call semantic_search with a JSON object, for example {"query":"how to overcome laziness in spiritual work","size":10}.`)
 		}
 	}
+	result, err := t.run(ctx, args)
+	if err != nil {
+		return "", err
+	}
+	if result.Error != "" {
+		result.Guidance = semanticSearchUnavailableGuidance
+	} else {
+		reportSemanticSearchResults(ctx, result.Query, result.Results)
+	}
+	return marshalToolResult(result)
+}
+
+// run embeds the query, queries the vector store, and keeps the public units in the searcher's order without
+// repeated passages. A failing embedding service or vector store is a result with Error set (details are logged),
+// not an error: callers add their own guidance.
+func (t *SemanticSearchTool) run(ctx context.Context, args semanticSearchToolArgs) (semanticSearchToolResult, error) {
+	if t.embedder == nil || t.searcher == nil || t.units == nil {
+		return semanticSearchToolResult{}, fmt.Errorf("semantic_search: tool is not configured")
+	}
 	queryText := strings.TrimSpace(args.Query)
 	if queryText == "" {
-		return "", llm.NewRecoverableToolError(semanticSearchToolName, "query is required", "Describe what to find in natural language in the query field.")
+		return semanticSearchToolResult{}, llm.NewRecoverableToolError(semanticSearchToolName, "query is required", "Describe what to find in natural language in the query field.")
 	}
 	if utf8.RuneCountInString(queryText) > semanticSearchMaxQueryRunes {
-		return "", llm.NewRecoverableToolError(semanticSearchToolName, fmt.Sprintf("query is longer than %d characters", semanticSearchMaxQueryRunes), "Shorten the query to the essential idea.")
+		return semanticSearchToolResult{}, llm.NewRecoverableToolError(semanticSearchToolName, fmt.Sprintf("query is longer than %d characters", semanticSearchMaxQueryRunes), "Shorten the query to the essential idea.")
 	}
 	filters, err := normalizeSemanticSearchFilters(args)
 	if err != nil {
-		return "", err
+		return semanticSearchToolResult{}, err
 	}
 	size := args.Size
 	if size <= 0 {
@@ -242,13 +263,13 @@ func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMess
 	started := time.Now()
 	vectors, model, err := t.embedder.Embed(ctx, []string{queryText})
 	if ctx.Err() != nil {
-		return "", ctx.Err()
+		return result, ctx.Err()
 	}
 	if err == nil && (len(vectors) != 1 || len(vectors[0]) == 0) {
 		err = fmt.Errorf("expected one query vector, got %d", len(vectors))
 	}
 	if err != nil {
-		return semanticSearchUnavailable(ctx, result, "embedding", err)
+		return semanticSearchUnavailable(ctx, result, "embedding", err), nil
 	}
 	embedLatency := time.Since(started)
 
@@ -267,37 +288,34 @@ func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMess
 		GroupSize: semanticSearchPassagesPerUnit,
 	})
 	if ctx.Err() != nil {
-		return "", ctx.Err()
+		return result, ctx.Err()
 	}
 	if err != nil {
-		return semanticSearchUnavailable(ctx, result, "vector query", err)
+		return semanticSearchUnavailable(ctx, result, "vector query", err), nil
 	}
 	queryLatency := time.Since(started)
 
 	units, removed, err := t.loadAccessibleUnits(ctx, groups, normalizePostgreSQLToolLanguage(args.Language))
 	if err != nil {
 		if ctx.Err() != nil {
-			return "", ctx.Err()
+			return result, ctx.Err()
 		}
-		return "", fmt.Errorf("semantic_search: access check: %w", err)
+		return result, fmt.Errorf("semantic_search: access check: %w", err)
 	}
 	units, duplicates := dropSemanticSearchDuplicates(units, size)
 	result.Results = units
 	result.OmittedDuplicates = duplicates
 	llm.LogIfDeb(ctx, "semantic_search: completed model=%q groups=%d returned=%d removed_unavailable=%d omitted_duplicates=%d embed_ms=%d query_ms=%d",
 		model, len(groups), len(units), removed, duplicates, embedLatency.Milliseconds(), queryLatency.Milliseconds())
-
-	reportSemanticSearchResults(ctx, queryText, units)
-	return marshalToolResult(result)
+	return result, nil
 }
 
-func semanticSearchUnavailable(ctx context.Context, result semanticSearchToolResult, stage string, err error) (string, error) {
+func semanticSearchUnavailable(ctx context.Context, result semanticSearchToolResult, stage string, err error) semanticSearchToolResult {
 	// Upstream details go to logs only; the model gets a short, actionable message.
 	log.Printf("semantic_search: %s failed: %v", stage, err)
 	llm.LogIfDeb(ctx, "semantic_search: %s failed: %v", stage, err)
 	result.Error = fmt.Sprintf("semantic search %s failed", stage)
-	result.Guidance = semanticSearchUnavailableGuidance
-	return marshalToolResult(result)
+	return result
 }
 
 func normalizeSemanticSearchFilters(args semanticSearchToolArgs) (semanticSearchToolFilters, error) {
@@ -402,15 +420,19 @@ func (t *SemanticSearchTool) loadAccessibleUnits(ctx context.Context, groups []i
 				}
 			}
 			out.Passages = append(out.Passages, semanticSearchToolPassage{
-				Text:           text,
-				Score:          hit.Score,
-				Language:       payloadString(hit.Payload, "language"),
-				ParagraphStart: payloadInt(hit.Payload, "p_start"),
-				ParagraphEnd:   payloadInt(hit.Payload, "p_end"),
-				StartSeconds:   payloadFloat(hit.Payload, "start"),
-				EndSeconds:     payloadFloat(hit.Payload, "end"),
-				ChapterType:    payloadString(hit.Payload, "chapter_type"),
-				Speaker:        payloadString(hit.Payload, "speaker"),
+				Text:            text,
+				Score:           hit.Score,
+				Language:        payloadString(hit.Payload, "language"),
+				ParagraphStart:  payloadInt(hit.Payload, "p_start"),
+				ParagraphEnd:    payloadInt(hit.Payload, "p_end"),
+				StartSeconds:    payloadFloat(hit.Payload, "start"),
+				EndSeconds:      payloadFloat(hit.Payload, "end"),
+				ChapterType:     payloadString(hit.Payload, "chapter_type"),
+				Speaker:         payloadString(hit.Payload, "speaker"),
+				SegmentTitle:    payloadString(hit.Payload, "segment_title"),
+				Context:         payloadString(hit.Payload, "context"),
+				AnnotationKinds: payloadStrings(hit.Payload, "annotation_kinds"),
+				ReplayOf:        payloadStrings(hit.Payload, "replay_of"),
 			})
 		}
 		if out == nil {
@@ -593,6 +615,17 @@ func payloadString(payload map[string]interface{}, key string) string {
 		return strings.TrimSpace(value)
 	}
 	return ""
+}
+
+func payloadStrings(payload map[string]interface{}, key string) []string {
+	values, _ := payload[key].([]interface{})
+	var ret []string
+	for _, value := range values {
+		if s, ok := value.(string); ok && strings.TrimSpace(s) != "" {
+			ret = append(ret, strings.TrimSpace(s))
+		}
+	}
+	return ret
 }
 
 func payloadFloat(payload map[string]interface{}, key string) *float64 {

@@ -68,9 +68,12 @@ max-body-bytes=1048576
 max-result-bytes=40000 # one tool output; larger outputs drop their last list items
 call-timeout="60s" # one tool call
 log-arguments=false # log tool arguments (search queries); TODO: decide analytics vs privacy
+# semantic_search (registered when [vector].enabled=true): every call embeds the query on the shared GPU host.
+semantic-search-per-minute=20 # calls per client IP per minute; 0 disables
+semantic-search-concurrent=4 # calls running at once in this process; 0 disables
 
 [vector]
-# semantic_search reasoning tool (vector search over lesson passages); used only when llm.enabled=true.
+# semantic_search tool (vector search over lesson passages): reasoning search (llm.enabled=true) and the MCP server.
 # Disabled: the tool is not registered and no URLs or keys are needed. See docs/semantic-search-tool.md.
 enabled=false
 embedding-url="" # OpenAI-compatible base ending with /v1, e.g. "https://<ai-trns host>/ai-trns/v1"

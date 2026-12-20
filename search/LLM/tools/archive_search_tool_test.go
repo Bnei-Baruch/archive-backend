@@ -2,6 +2,7 @@ package tools
 
 import (
 	"context"
+	"database/sql"
 	"encoding/json"
 	"errors"
 	"testing"
@@ -178,5 +179,18 @@ func TestPublicArchiveToolSchemasAreStrict(t *testing.T) {
 	for _, tool := range []llm.ReasoningTool{NewArchiveSearchTool(nil, nil, 0, SiteLinks{}), NewArchiveUnitsTool(nil, SiteLinks{})} {
 		parameters := tool.Definition().Parameters.(map[string]interface{})
 		require.Equal(t, false, parameters["additionalProperties"], tool.Definition().Name)
+	}
+}
+
+func TestPublicArchiveToolsHaveTitles(t *testing.T) {
+	tools, err := NewPublicArchiveTools(PublicArchiveToolsDeps{
+		DB:              &sql.DB{},
+		NewSearchEngine: func([]string) (ElasticsearchSearchEngine, error) { return nil, nil },
+	})
+	require.NoError(t, err)
+	for _, tool := range tools {
+		definition := tool.Definition()
+		require.NotEmpty(t, definition.Title, definition.Name)
+		require.LessOrEqual(t, len(definition.Name), 64, definition.Name)
 	}
 }

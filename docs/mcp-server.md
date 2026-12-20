@@ -110,7 +110,7 @@ Common rules:
 | # | Tool | Parameters | Based on |
 |---|---|---|---|
 | 1 | `search`: lexical search, exact quotes, names, filters | `query`, `exact_phrase`, `result_types[]`, `content_types[]`, `sources[]`, `persons[]`, `tags[]`, `collection`, `start_date`, `end_date`, `language`, `sort_by`, `cursor`, `size` | `elasticsearch_search` with a new typed schema. Returns everything the ES index holds (`consts.ES_ALL_RESULT_TYPES`): units, sources, collections, tags, blog posts, tweets; every hit carries its `type`. `result_types[]` narrows it; default is all. The index holds only public published data, so no type needs hiding. Units also carry their collections as metadata |
-| 2 | `semantic_search`: search by meaning, paraphrases, cross-language | `query`, `language`, `content_types[]`, `collection`, `start_date`, `end_date`, `size` | `semantic_search`; registered only when `[vector].enabled` |
+| 2 | `semantic_search`: search by meaning, paraphrases, cross-language | `query`, `language` (titles, links), `passage_language` (filter), `content_types[]` (indexed types only), `collection`, `start_date`, `end_date`, `size` | Done: the `semantic_search` core; registered only when `[vector].enabled`. One best passage per unit with its time (segments), chapter type, speakers, annotation kinds, and a link that highlights the passage (`srchstart`/`srchend`) and seeks the recording (`sstart`/`send`) |
 | 3 | `get_units`: unit details in a batch | `uids[]` (≤ 20), `language`, `include_files` | `get_content_unit` extended to batches: title, description, type, date, duration, collections, sources, tags, lecturers, languages with text and media; with `include_files`, public CDN links to media and documents (mp3/mp4/pdf/docx) |
 | 4 | `list_units`: deterministic listing by filters, no query text | `content_types[]`, `collection`, `source`, `tag`, `person`, `start_date`, `end_date`, `has_text_in_language`, `sort` (newest/oldest), `cursor`, `limit` (≤ 50) | new SQL; replaces `get_content_units_by_collection` |
 | 5 | `list_collections`: daily lessons, programs, conventions | `content_type`, `uid`, `start_date`, `end_date`, `name_contains`, `cursor`, `limit` | `get_collections` plus date and name filters |
@@ -192,16 +192,232 @@ read `blogs.name`.
 - Propagate request cancellation to SQL, ES, Qdrant, and doc2text.
 - Same model-facing output filtering as the reasoning tools: no internal ES IDs, routing, or timings, and no DB or
   upstream error details.
+- Per-tool limits on top of the per-request IP limit (`mcp.ToolLimits`): `semantic_search` 20 calls per IP per
+  minute and 4 at once per process (`mcp.semantic-search-per-minute`, `mcp.semantic-search-concurrent`), since every
+  call embeds the query on the shared GPU host. A refused call is a `rate_limited` tool error, not an HTTP error.
 - **TODO:** `read_text` is unlimited for now, which allows downloading the whole library. Decide on per-document /
   per-IP volume limits after watching real usage.
 - **TODO:** decide whether query text is logged (search analytics vs privacy).
+
+## Texts and lesson markup (design, 2026-12-20)
+
+Three tools replace rows 7–8 of the tools table: `get_lesson_outline`, `read_text`, `find_in_text`. The model's
+path: `search` / `semantic_search` → `get_lesson_outline` (what is in a lesson) → `read_text` of a chapter or
+`find_in_text` (where X is said) → an answer with links.
+
+### Common rules
+
+- Covers content units with a transcript or markup (lessons, programs), library sources, and articles; blog posts
+  (`post:` ids) come later.
+- Every call first checks in MDB that the unit or source is public and published and the file public, published, and
+  not removed. archive-stt data is used only after that check. Not public and not existing look the same.
+- Times are `10:41` / `1:02:05` in text and fields, `10m41s` in links.
+- Annotations: `readOnlyHint`, `idempotentHint` true; `destructiveHint`, `openWorldHint` false.
+
+### Data sources
+
+| What | From | When |
+|---|---|---|
+| Lesson text | `doc2html` of the transcript file (archive-unzip), tags stripped, one paragraph per `<p>` | A docx exists. With Hebrew markup, the file of the markup (`markup.transcript.file_uid`), so paragraph indexes match |
+| Lesson text without a transcript | archive-stt `/cus/{uid}/markup`: paragraphs with `text` (`run.source = "audio"`) | No docx, markup exists |
+| Chapters, speakers, paragraph times | archive-stt `/markup` | Hebrew only for now |
+| Word time, place of a phrase | archive-stt `/find`, `/timecode` | `find_in_text` |
+| Annotations (clips, drawings, ...) | archive-stt `/annotations`, `accepted` only; texts in the requested language with fallback | Outline; markers in the text |
+| Replays of earlier lessons | archive-stt `/segments` (`replay`) | Outline |
+| Source or article text | `doc2html` (`<h*>` become `##` headings); open: or `doc2text` | Always |
+| Title, date, collection, lecturers | MDB, as `get_units` | Always |
+
+- `doc2html`, not `doc2text`, for lessons: markup indexes count the `<p>` of `doc2html`, and kmedia shows that HTML, so
+  `srchstart` offsets are exact. `doc2text` joins docx paragraphs, empty ones included, and does not match.
+- Choice among several docx of one language: drop `tzitutim` / `quotation`; then `insert_type` tamlil → akladot →
+  other → none; then `created_at DESC`; then name (as commit f47e97c8 of `upgrade-elastic`). The current loaders
+  take an arbitrary one (`LIMIT 1` without order).
+- Caches: texts in the document cache (32 MiB, 1 h); markup, annotations and segments 10 min (archive-stt caches 5).
+- archive-stt failure (5 s timeout, 5xx): the text without markup and `markup_unavailable: true`, not an error.
+
+### `get_lesson_outline` — "Lesson outline"
+
+Description: "Structure of a lesson or talk: chapters (reading, commentary, question and answer) with times,
+speakers, the question or the reading announced, annotations such as drawings and clips, and the earlier lessons it
+replays. Each chapter has a link to its moment in the video. Use it before reading a long lesson."
+
+Input: `uid` (required), `language` (site language enum; links and annotation texts; chapters stay Hebrew for now).
+
+```json
+{
+  "uid": "5JBUHZoo", "title": "...", "content_type": "LESSON_PART", "date": "2026-11-23", "duration": "1:18:30",
+  "lecturers": ["Michael Laitman"], "url": "https://kabbalahmedia.info/ru/lessons/cu/5JBUHZoo",
+  "markup": true, "outline_language": "he", "text_source": "transcript", "text_languages": ["he", "ru", "en"],
+  "chapters": [
+    {"n": 2, "type": "reading", "title": "...", "start": "0:28", "end": "10:41", "paragraphs": [1, 1],
+     "speakers": ["reader"], "url": "...?sstart=28s&send=10m41s"},
+    {"n": 3, "type": "qa", "title": "...", "start": "10:41", "end": "16:31", "paragraphs": [2, 10],
+     "speakers": ["student", "rav"], "annotations": [1], "url": "..."}
+  ],
+  "annotations": [{"id": 1, "kind": "drawing", "start": "11:40", "end": "12:30", "chapter": 3,
+                   "title": "...", "description": "...", "url": "...?sstart=11m40s&send=12m30s"}],
+  "replays": [{"start": "0:28", "end": "41:00", "kind": "recorded",
+               "from": {"uid": "...", "title": "...", "date": "2004-05-13", "url": "..."}}],
+  "chapter_types": {"reading": "a source read aloud", "commentary": "the Rav after a reading",
+                    "qa": "a student's question and the answers", "other": "opening, announcements"}
+}
+```
+
+Without markup: `markup: false`, `chapters: []`, the metadata and `text_languages`; not an error. Long titles (a
+question, a reader's announcement) are cut to ~200 characters, as in the markup.
+
+### `read_text` — "Read text"
+
+Description: "Text of a lesson transcript, a library source or an article, in pages. Lessons with markup can be read
+by chapter or by time; their text has chapter headings, times and speakers. Says whether the text is an approved
+transcript or automatic speech recognition, which can contain errors."
+
+| Input | Type | |
+|---|---|---|
+| `uid` | string, required | unit or source; the kind is detected |
+| `language` | enum | default: the original language. Missing language: `language_unavailable` with `available_languages`, no silent substitution |
+| `chapter` | integer ≥ 1 | outline chapter (markup only) |
+| `start`, `end` | string (`10:41`, `10m41s`, seconds) | time range (markup only) |
+| `from_paragraph` | integer ≥ 0 | continue reading: `next.from_paragraph` |
+| `max_chars` | integer 2000–20000, default 12000 | page size; cut at a paragraph boundary, an oversized paragraph at a sentence |
+
+Only one of `chapter`, `start`/`end`, `from_paragraph`; none reads from the start.
+
+```json
+{
+  "uid": "5JBUHZoo", "kind": "lesson", "title": "...",
+  "url": "https://kabbalahmedia.info/he/lessons/cu/5JBUHZoo?activeTab=transcription&autoPlay=0",
+  "language": "he", "available_languages": ["he", "ru", "en"], "text_source": "transcript", "markup": true,
+  "range": {"paragraphs": [2, 10], "total_paragraphs": 104, "chapters": [3], "start": "10:41", "end": "16:31"},
+  "chapters": [{"n": 3, "type": "qa", "start": "10:41", "end": "16:31", "url": "...?sstart=10m41s&send=16m31s"}],
+  "text": "## 3 · qa · 10:41–16:31\n[¶2 · 10:41 · Student] ...\n[¶3 · 11:02 · Rav] ...\n[drawing 11:40–12:30: \"...\" — ...]\n...",
+  "next": {"from_paragraph": 11, "chapter": 4},
+  "total_chars": 84000
+}
+```
+
+Text form:
+- Lesson with markup: `## n · type · time` per chapter, then `[¶i · time · speaker] text`; annotation markers in
+  brackets at their time; a replay as a line under the chapter heading, `(recorded lesson 2004-05-13 plays)`.
+- Lesson without markup or not Hebrew: `[¶i] text`, `markup: false`.
+- Speech recognition: `text_source: "speech_recognition"` and one warning line at the top of the page.
+- Source or article: `##` section headings, `[¶i] text`, the source page link (`?source_language=`).
+- `¶i` lets the model continue and tie a passage to a link; shorter than one JSON object per paragraph.
+
+### `find_in_text` — "Find in text"
+
+Description: "Find where words or a phrase occur in one lesson, source or article, without reading it all. Returns
+matches with their paragraph, chapter, time in the recording when known, a short context and a link that opens the
+place on the site."
+
+Input: `uid` (required), `query` (1–200 characters, required), `language`, `max_matches` (1–20, default 5).
+
+```json
+{
+  "uid": "5JBUHZoo", "query": "...", "language": "he", "text_source": "transcript",
+  "matches": [{"paragraph": 7, "chapter": 3, "start": "13:05", "end": "13:12", "score": 1.0, "exact": true,
+               "context": "... ~300 characters around the match ...",
+               "url": "...?sstart=13m5s&send=13m12s",
+               "text_url": "...?activeTab=transcription&autoPlay=0&srchstart=<words>:$:<offset>&srchend=<words>:$:<offset>"}],
+  "total_matches": 3
+}
+```
+
+- Hebrew lesson with markup: archive-stt `/find` (the transcript, else fuzzy over the recognized words; time,
+  paragraph, chapter, score).
+- Otherwise: lexical over the cached text with normalization (niqqud, punctuation, case, `ё`); all query words
+  within a window, the exact phrase ranked first; no time, `text_url` only.
+- No match is `matches: []`, not an error.
+
+### Links (kmedia)
+
+- Media time: `sstart=` / `send=` in `1h2m3s` form (`toHumanReadableTime`, `src/helpers/time.js`).
+- Text place: `srchstart=<first words>:$:<offset>&srchend=<last words>:$:<offset>` (`OFFSET_TEXT_SEPARATOR`; offset
+  in the page text without HTML, used to choose among repeated matches), plus `activeTab=transcription&autoPlay=0`
+  on video units. Search links use 4 words, the page selection 5.
+
+### Errors
+
+| Case | Result |
+|---|---|
+| Unknown or not public uid | `not_found` |
+| No text in the language | `language_unavailable`, `available_languages` |
+| No text at all (no docx, no markup) | `no_text`, the page link |
+| Bad chapter or time, conflicting parameters | `wrong_tool_usage` with guidance |
+| doc2html or DB failure | generic message, details in the log |
+
+### Open
+
+- Per-IP reading volume limit (now unlimited): after watching real use.
+- Outline and times in other languages: when archive-stt markup has translations.
+- Blog posts in `read_text`.
+- Sources: `doc2html` everywhere (headings, page-matching offsets) or `doc2text`.
+
+## Connector registration
+
+Checked 2026-12-20 against official pages. Recheck before submitting; the rules change often.
+
+### Which clients can use it
+
+| Client | Users add it by URL | Public directory |
+|---|---|---|
+| Claude (web, desktop; mobile uses connectors added on the web) | Every plan; Free allows one custom connector; on Team/Enterprise only owners add it ([help](https://support.claude.com/en/articles/11175166)) | Connectors Directory, no-auth allowed for public data |
+| ChatGPT | Web only, Developer mode. Official page names Business/Enterprise/Edu; Plus/Pro unclear ([help](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt)) | Plugin directory, `auth: "none"` allowed |
+| Mistral Le Chat | All plans, Free included ([docs](https://docs.mistral.ai/le-chat/knowledge-integrations/connectors/mcp-connectors)) | Curated, no public submission found |
+| Gemini app | Personal accounts, US, 18+, English only ([help](https://support.google.com/gemini/answer/17209137)) | None found |
+| Perplexity | Personal accounts, web; plans unclear (Pro and up per third parties) | "Connector proposal" form, not read |
+| Grok | grok.com/connectors → Custom ([docs](https://docs.x.ai/grok/connectors)) | None found |
+| Microsoft Copilot (consumer) | No | — |
+| Claude Code, Cursor, VS Code, Gemini CLI | Yes (developers) | — |
+
+### Claude Connectors Directory
+
+Portal: https://claude.ai/directory/manage (a paid account). Docs:
+[submission](https://claude.com/docs/connectors/building/submission),
+[review criteria](https://claude.com/docs/connectors/building/review-criteria),
+[directory policy](https://support.claude.com/en/articles/13145358-anthropic-software-directory-policy).
+
+- Remote HTTPS on port 443, reachable from the internet (calls come from Anthropic's cloud; if filtering by IP,
+  allow [Anthropic's ranges](https://platform.claude.com/docs/en/api/ip-addresses)). The domain should match ours.
+- Every tool: a `title` and `readOnlyHint` (or `destructiveHint`); names ≤ 64 characters. Descriptions describe the
+  tool only: no instructions to Claude, no calls to other tools, no promotion.
+- Errors must be meaningful (no bare "Internal Server Error"); responses reasonably sized.
+- Collect no more conversation data than the tool needs (relates to `log-arguments`).
+- Listing: name (≤ 100), one-liner (≤ 200), description (≤ 2000), 1–5 categories, icon, permanent slug,
+  documentation URL (public by the publish date), privacy policy URL, support contact, company info.
+- Confirm every tool was tested in MCP Inspector or as a custom connector.
+- Automated scan approves as "Community", then we publish; Anthropic may raise it to a human "Verified" review.
+  No SLA. Contact: mcp-review@anthropic.com.
+
+### ChatGPT plugin directory
+
+Portal: https://platform.openai.com/plugins. Docs:
+[submission](https://developers.openai.com/apps-sdk/deploy/submission),
+[guidelines](https://developers.openai.com/apps-sdk/app-submission-guidelines).
+
+- Identity verification of the publisher (individual or organization).
+- ZIP with `plugin.json`, `auth: "none"`. No UI widgets required.
+- Website, support, privacy policy and terms of service URLs.
+- `readOnlyHint`, `destructiveHint`, `openWorldHint` each an explicit boolean (tools without `readOnlyHint` need
+  user confirmation on every call).
+- 5 positive and 3 negative test cases, a demo video, release notes; content suitable for 13+, no ads.
+- Review result by email, appeals possible, no timeline.
+
+### What we still need
+
+- Server: tool `title`s; a production URL on our domain; recheck error messages against the review rule.
+- Organization: privacy policy and terms of service covering the MCP endpoint (decide query logging first), public
+  documentation page, support contact, icon; for ChatGPT, publisher verification, test cases and a demo video.
 
 ## Steps
 
 1. Done: protocol layer and `archive-backend mcp` command with `[mcp]` config; `search` and `get_units`; Origin
    check, per-IP rate limit, body and output limits, call timeout, call logging; tests. Still to do for this step:
    connect from Claude Desktop / Claude Code and MCP Inspector.
-2. `list_units`, `list_collections`, `browse_library`, `list_posts`, `semantic_search`.
+2. `semantic_search`: done (2026-12-20), tested live against `archive_chunks_v2` on stt. For a public deployment:
+   an ai-trns service key for archive-backend (`AI_TRNS_API_KEYS` in `/home/ai-trns/ai-trns-api.env` on ai-tools,
+   `archive_chunks_v2` in `AI_TRNS_QDRANT_COLLECTIONS`), passed to the MCP container as `VECTOR_EMBEDDING_API_KEY`;
+   `[vector]` URLs of the ai-trns proxy. Then `list_units`, `list_collections`, `browse_library`, `list_posts`.
 3. `read_text`, `find_in_text`, shared with the reasoning agent.
 4. Metrics.
 5. Refine the `instructions` text (search strategy, languages, content types, persons) from
@@ -220,6 +436,8 @@ read `blogs.name`.
 | Tool set builder | `NewPublicArchiveTools` in `search/LLM/tools/manager.go` |
 | `search` | `search/LLM/tools/archive_search_tool.go`, on the core of `elasticsearch_search` (`ElasticsearchSearchTool.run`) |
 | `get_units` | `search/LLM/tools/archive_units_tool.go` |
+| `semantic_search` | `search/LLM/tools/archive_semantic_search_tool.go`, on the core of the reasoning tool (`SemanticSearchTool.run`) |
+| Per-tool limits | `ToolLimits` in `mcp/protocol.go`; client IP passed by `mcp/http.go` (`WithClientIP`) |
 | Batched MDB lookups with access checks | `search/LLM/tools/archive_metadata.go` |
 | Page links | `search/LLM/tools/site_links.go` |
 

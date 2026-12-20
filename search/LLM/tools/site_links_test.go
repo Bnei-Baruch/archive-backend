@@ -57,3 +57,23 @@ func TestUILanguage(t *testing.T) {
 	require.Equal(t, "en", UILanguage("uk"))
 	require.Equal(t, "en", UILanguage(""))
 }
+
+func TestTimeFormats(t *testing.T) {
+	require.Equal(t, "0s", HumanReadableTime(0))
+	require.Equal(t, "41s", HumanReadableTime(41.9))
+	require.Equal(t, "10m41s", HumanReadableTime(641))
+	require.Equal(t, "1h2m", HumanReadableTime(3720))
+	require.Equal(t, "0:05", ClockTime(5))
+	require.Equal(t, "10:41", ClockTime(641))
+	require.Equal(t, "1:02:05", ClockTime(3725))
+}
+
+func TestWithTextPlaceAndMediaTime(t *testing.T) {
+	page := "https://kabbalahmedia.info/he/lessons/cu/abc?c=daily"
+	require.Equal(t, page, WithTextPlace(page, "LESSON_PART", "  "))
+	link := WithTextPlace(page, "ARTICLE", "one two")
+	require.Equal(t, "https://kabbalahmedia.info/he/lessons/cu/abc?c=daily&highlightAll=true&srchend=one+two&srchstart=one+two", link)
+	start := 5.0
+	require.Equal(t, page, WithMediaTime(page, nil, nil))
+	require.Equal(t, "https://kabbalahmedia.info/he/lessons/cu/abc?c=daily&sstart=5s", WithMediaTime(page, &start, nil))
+}

@@ -122,7 +122,7 @@ func (h *HTTPHandler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, "Request body too large or unreadable", http.StatusRequestEntityTooLarge)
 		return
 	}
-	response := h.server.Handle(r.Context(), body)
+	response := h.server.Handle(WithClientIP(r.Context(), clientIP), body)
 	if response == nil {
 		w.WriteHeader(http.StatusAccepted)
 		return

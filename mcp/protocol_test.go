@@ -21,6 +21,7 @@ type fakeTool struct {
 func (t *fakeTool) Definition() llm.ReasoningToolDefinition {
 	return llm.ReasoningToolDefinition{
 		Name:        t.name,
+		Title:       "Fake " + t.name,
 		Description: "fake " + t.name,
 		Parameters:  map[string]interface{}{"type": "object", "properties": map[string]interface{}{}, "additionalProperties": false},
 	}
@@ -125,10 +126,27 @@ func TestToolsListIsReadOnly(t *testing.T) {
 	require.Len(t, tools, 2)
 	first := tools[0].(map[string]interface{})
 	require.Equal(t, "b", first["name"])
+	require.Equal(t, "Fake b", first["title"])
 	require.Equal(t, "fake b", first["description"])
 	require.Equal(t, "object", first["inputSchema"].(map[string]interface{})["type"])
 	require.Equal(t, true, first["annotations"].(map[string]interface{})["readOnlyHint"])
-	require.Equal(t, false, first["annotations"].(map[string]interface{})["destructiveHint"])
+	annotations := first["annotations"].(map[string]interface{})
+	require.Equal(t, false, annotations["destructiveHint"])
+	require.Equal(t, false, annotations["openWorldHint"])
+	require.Equal(t, "Fake b", annotations["title"])
+}
+
+func TestToolWithoutTitleIsRejected(t *testing.T) {
+	_, err := NewServer(Options{Info: ServerInfo{Name: "x", Version: "1"}, Tools: []llm.ReasoningTool{&untitledTool{fakeTool{name: "a"}}}})
+	require.Error(t, err)
+}
+
+type untitledTool struct{ fakeTool }
+
+func (t *untitledTool) Definition() llm.ReasoningToolDefinition {
+	definition := t.fakeTool.Definition()
+	definition.Title = ""
+	return definition
 }
 
 func TestDuplicateToolNamesAreRejected(t *testing.T) {
@@ -195,4 +213,58 @@ func TestToolOutputIsCapped(t *testing.T) {
 	require.False(t, isError)
 	require.LessOrEqual(t, len(text), 2000)
 	require.Contains(t, text, "truncation_note")
+}
+
+func callAs(t *testing.T, server *Server, ip, message string) map[string]interface{} {
+	t.Helper()
+	body := server.Handle(WithClientIP(context.Background(), ip), []byte(message))
+	var response map[string]interface{}
+	require.NoError(t, json.Unmarshal(body, &response))
+	return response
+}
+
+func TestToolLimitCountsCallsPerClientIP(t *testing.T) {
+	ok := func(ctx context.Context, arguments json.RawMessage) (string, error) { return "{}", nil }
+	server := newTestServer(t, Options{ToolLimits: map[string]ToolLimit{"slow": {CallsPerMinute: 2}}},
+		&fakeTool{name: "slow", execute: ok}, &fakeTool{name: "fast", execute: ok})
+	callSlow := `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"slow"}}`
+	for i := 0; i < 2; i++ {
+		_, isError := toolText(t, callAs(t, server, "1.1.1.1", callSlow))
+		require.False(t, isError)
+	}
+	text, isError := toolText(t, callAs(t, server, "1.1.1.1", callSlow))
+	require.True(t, isError)
+	require.Contains(t, text, "rate_limited")
+	// Another client and other tools are not affected.
+	_, isError = toolText(t, callAs(t, server, "2.2.2.2", callSlow))
+	require.False(t, isError)
+	_, isError = toolText(t, callAs(t, server, "1.1.1.1", `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"fast"}}`))
+	require.False(t, isError)
+}
+
+func TestToolLimitCapsConcurrentCalls(t *testing.T) {
+	previous := toolSlotWait
+	toolSlotWait = 50 * time.Millisecond
+	defer func() { toolSlotWait = previous }()
+	started, release := make(chan struct{}), make(chan struct{})
+	blocking := &fakeTool{name: "slow", execute: func(ctx context.Context, arguments json.RawMessage) (string, error) {
+		started <- struct{}{}
+		<-release
+		return "{}", nil
+	}}
+	server := newTestServer(t, Options{ToolLimits: map[string]ToolLimit{"slow": {Concurrent: 1}}}, blocking)
+	message := `{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"slow"}}`
+	done := make(chan map[string]interface{})
+	go func() { done <- callAs(t, server, "1.1.1.1", message) }()
+	<-started
+	text, isError := toolText(t, callAs(t, server, "2.2.2.2", message))
+	require.True(t, isError)
+	require.Contains(t, text, "busy")
+	close(release)
+	_, isError = toolText(t, <-done)
+	require.False(t, isError)
+	// The slot is free again.
+	blocking.execute = func(ctx context.Context, arguments json.RawMessage) (string, error) { return "{}", nil }
+	_, isError = toolText(t, callAs(t, server, "2.2.2.2", message))
+	require.False(t, isError)
 }

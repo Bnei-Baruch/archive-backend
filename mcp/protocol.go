@@ -13,6 +13,7 @@ import (
 	"errors"
 	"fmt"
 	"runtime/debug"
+	"strings"
 	"time"
 
 	log "github.com/Sirupsen/logrus"
@@ -82,13 +83,43 @@ type Options struct {
 	CallTimeout time.Duration
 	// LogArguments logs tool call arguments (search queries). Off by default.
 	LogArguments bool
+	// ToolLimits are extra limits of expensive tools, by tool name (the per-request IP limit of the transport
+	// applies to every call anyway).
+	ToolLimits map[string]ToolLimit
 }
+
+// ToolLimit limits one tool: calls per client IP per minute (the IP comes from WithClientIP; calls without one share
+// a single key) and calls running at once in this process. Zero disables a part. A call over a limit gets a
+// rate_limited tool error, so the model can wait or use another tool.
+type ToolLimit struct {
+	CallsPerMinute int
+	Concurrent     int
+}
+
+type clientIPKey struct{}
+
+// WithClientIP stores the caller's IP for per-tool limits.
+func WithClientIP(ctx context.Context, ip string) context.Context {
+	return context.WithValue(ctx, clientIPKey{}, ip)
+}
+
+func clientIPFrom(ctx context.Context) string {
+	if ip, ok := ctx.Value(clientIPKey{}).(string); ok && ip != "" {
+		return ip
+	}
+	return "unknown"
+}
+
+// toolSlotWait is how long a call waits for a free slot of a tool with a concurrency limit.
+var toolSlotWait = 5 * time.Second
 
 // Server dispatches MCP messages to tools. It keeps no per-client state.
 type Server struct {
-	opts  Options
-	tools map[string]llm.ReasoningTool
-	order []string
+	opts     Options
+	tools    map[string]llm.ReasoningTool
+	order    []string
+	limiters map[string]*ipRateLimiter
+	slots    map[string]chan struct{}
 }
 
 func NewServer(opts Options) (*Server, error) {
@@ -101,14 +132,27 @@ func NewServer(opts Options) (*Server, error) {
 	if opts.CallTimeout <= 0 {
 		opts.CallTimeout = defaultCallTimeout
 	}
-	s := &Server{opts: opts, tools: map[string]llm.ReasoningTool{}}
+	s := &Server{opts: opts, tools: map[string]llm.ReasoningTool{}, limiters: map[string]*ipRateLimiter{}, slots: map[string]chan struct{}{}}
+	for name, limit := range opts.ToolLimits {
+		if limit.CallsPerMinute > 0 {
+			s.limiters[name] = newIPRateLimiter(limit.CallsPerMinute, time.Minute)
+		}
+		if limit.Concurrent > 0 {
+			s.slots[name] = make(chan struct{}, limit.Concurrent)
+		}
+	}
 	for _, tool := range opts.Tools {
 		if tool == nil {
 			return nil, fmt.Errorf("mcp: nil tool")
 		}
-		name := tool.Definition().Name
+		definition := tool.Definition()
+		name := definition.Name
 		if name == "" {
 			return nil, fmt.Errorf("mcp: tool without a name")
+		}
+		// Connector directories require a title on every tool.
+		if strings.TrimSpace(definition.Title) == "" {
+			return nil, fmt.Errorf("mcp: tool %q without a title", name)
 		}
 		if _, exists := s.tools[name]; exists {
 			return nil, fmt.Errorf("mcp: duplicate tool %q", name)
@@ -256,14 +300,16 @@ func IsSupportedProtocolVersion(version string) bool {
 }
 
 type toolAnnotations struct {
-	ReadOnlyHint    bool `json:"readOnlyHint"`
-	DestructiveHint bool `json:"destructiveHint"`
-	IdempotentHint  bool `json:"idempotentHint"`
-	OpenWorldHint   bool `json:"openWorldHint"`
+	Title           string `json:"title,omitempty"`
+	ReadOnlyHint    bool   `json:"readOnlyHint"`
+	DestructiveHint bool   `json:"destructiveHint"`
+	IdempotentHint  bool   `json:"idempotentHint"`
+	OpenWorldHint   bool   `json:"openWorldHint"`
 }
 
 type toolDescription struct {
 	Name        string          `json:"name"`
+	Title       string          `json:"title,omitempty"`
 	Description string          `json:"description,omitempty"`
 	InputSchema interface{}     `json:"inputSchema"`
 	Annotations toolAnnotations `json:"annotations"`
@@ -279,10 +325,12 @@ func (s *Server) listTools() interface{} {
 		}
 		tools = append(tools, toolDescription{
 			Name:        definition.Name,
+			Title:       definition.Title,
 			Description: definition.Description,
 			InputSchema: schema,
-			// Every archive tool only reads public data of the archive.
-			Annotations: toolAnnotations{ReadOnlyHint: true, IdempotentHint: true},
+			// Every archive tool only reads public data of the archive. The title is repeated in the annotations for
+			// clients of protocol versions before Tool.title (2025-06-18).
+			Annotations: toolAnnotations{Title: definition.Title, ReadOnlyHint: true, IdempotentHint: true},
 		})
 	}
 	return map[string]interface{}{"tools": tools}
@@ -324,12 +372,21 @@ func (s *Server) callTool(ctx context.Context, params json.RawMessage) (interfac
 	callCtx, cancel := context.WithTimeout(ctx, s.opts.CallTimeout)
 	defer cancel()
 	started := time.Now()
-	output, err := s.execute(callCtx, tool, arguments)
+	limited, release := s.acquire(callCtx, p.Name)
+	var output string
+	var err error
+	if limited == "" {
+		output, err = s.execute(callCtx, tool, arguments)
+		release()
+	}
 	duration := time.Since(started)
 
 	outcome := "ok"
 	var result callToolResult
 	switch {
+	case limited != "":
+		outcome = "rate_limited"
+		result = toolResult(limited, true)
 	case err == nil:
 		result = toolResult(llm.LimitToolResultSize(p.Name, output, s.opts.MaxResultBytes), false)
 	case isRecoverable(err):
@@ -354,6 +411,31 @@ func (s *Server) callTool(ctx context.Context, params json.RawMessage) (interfac
 		log.Infof("mcp: tools/call name=%s outcome=%s duration=%s", p.Name, outcome, duration.Round(time.Millisecond))
 	}
 	return result, nil
+}
+
+// acquire applies the tool's limits. It returns the error text of a refused call, or a release function to call
+// when the tool is done.
+func (s *Server) acquire(ctx context.Context, name string) (string, func()) {
+	if limiter := s.limiters[name]; limiter != nil {
+		if ok, retryAfter := limiter.allow(clientIPFrom(ctx), time.Now()); !ok {
+			seconds := int(retryAfter.Seconds()) + 1
+			return errorText("rate_limited", fmt.Sprintf("Too many %s calls; try again in %d seconds, or use another tool meanwhile.", name, seconds)), nil
+		}
+	}
+	slots := s.slots[name]
+	if slots == nil {
+		return "", func() {}
+	}
+	timer := time.NewTimer(toolSlotWait)
+	defer timer.Stop()
+	select {
+	case slots <- struct{}{}:
+		return "", func() { <-slots }
+	case <-timer.C:
+		return errorText("rate_limited", fmt.Sprintf("%s is busy; try again shortly, or use another tool meanwhile.", name)), nil
+	case <-ctx.Done():
+		return errorText("canceled", "The request was canceled."), nil
+	}
 }
 
 // execute runs a tool and turns a panic into an error.

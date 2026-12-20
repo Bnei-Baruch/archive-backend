@@ -3,6 +3,7 @@ package tools
 import (
 	"fmt"
 	"net/url"
+	"regexp"
 	"strings"
 
 	"github.com/Bnei-Baruch/archive-backend/consts"
@@ -255,4 +256,98 @@ func FileURL(fileUID, fileName string) string {
 		ext = fileName[dot:]
 	}
 	return consts.CDN + fileUID + ext
+}
+
+// videoUnitTypes are the frontend's UNIT_VIDEOS_TYPE: their pages open on the player, so a text place needs the
+// transcription tab.
+var videoUnitTypes = map[string]bool{
+	consts.CT_LESSON_PART: true, consts.CT_WOMEN_LESSON: true, consts.CT_VIRTUAL_LESSON: true,
+	consts.CT_FULL_LESSON: true, consts.CT_LECTURE: true, consts.CT_VIDEO_PROGRAM_CHAPTER: true, consts.CT_CLIP: true,
+	consts.CT_EVENT_PART: true, consts.CT_MEAL: true, consts.CT_FRIENDS_GATHERING: true,
+}
+
+// highlightLinkWords is the frontend's HIGHLIGHT_LINK_WORDS_COUNT (src/components/Search/highlightLink.js).
+const highlightLinkWords = 4
+
+var highlightLinkSpaces = regexp.MustCompile(`\s+`)
+
+// WithTextPlace adds to a page link the place of a passage in the page text, as the site's search links do
+// (buildHighlightLinkTarget): the first and the last words of the passage, highlighted on the page.
+func WithTextPlace(pageURL, contentType, passage string) string {
+	words := strings.Fields(highlightLinkSpaces.ReplaceAllString(passage, " "))
+	if pageURL == "" || len(words) == 0 {
+		return pageURL
+	}
+	start, end := words, words
+	if len(words) > highlightLinkWords {
+		start, end = words[:highlightLinkWords], words[len(words)-highlightLinkWords:]
+	}
+	params := url.Values{}
+	if videoUnitTypes[contentType] {
+		params.Set("activeTab", "transcription")
+		params.Set("autoPlay", "0")
+	}
+	params.Set("srchstart", strings.Join(start, " "))
+	params.Set("srchend", strings.Join(end, " "))
+	params.Set("highlightAll", "true")
+	return withQuery(pageURL, params)
+}
+
+// WithMediaTime adds to a page link a span of the recording (sstart / send), as the site's share links do.
+func WithMediaTime(pageURL string, start, end *float64) string {
+	if pageURL == "" || start == nil {
+		return pageURL
+	}
+	params := url.Values{}
+	params.Set("sstart", HumanReadableTime(*start))
+	if end != nil && *end > *start {
+		params.Set("send", HumanReadableTime(*end))
+	}
+	return withQuery(pageURL, params)
+}
+
+// HumanReadableTime is the frontend's toHumanReadableTime: whole seconds as 1h2m3s, zero parts left out.
+func HumanReadableTime(seconds float64) string {
+	total := int(seconds)
+	if total <= 0 {
+		return "0s"
+	}
+	h, m, s := total/3600, total%3600/60, total%60
+	ret := ""
+	if h > 0 {
+		ret += fmt.Sprintf("%dh", h)
+	}
+	if m > 0 {
+		ret += fmt.Sprintf("%dm", m)
+	}
+	if s > 0 {
+		ret += fmt.Sprintf("%ds", s)
+	}
+	return ret
+}
+
+// ClockTime shows seconds as 10:41 or 1:02:05.
+func ClockTime(seconds float64) string {
+	total := int(seconds)
+	if total < 0 {
+		total = 0
+	}
+	h, m, s := total/3600, total%3600/60, total%60
+	if h > 0 {
+		return fmt.Sprintf("%d:%02d:%02d", h, m, s)
+	}
+	return fmt.Sprintf("%d:%02d", m, s)
+}
+
+func withQuery(pageURL string, params url.Values) string {
+	parsed, err := url.Parse(pageURL)
+	if err != nil {
+		return pageURL
+	}
+	query := parsed.Query()
+	for key, values := range params {
+		query[key] = values
+	}
+	parsed.RawQuery = query.Encode()
+	return parsed.String()
 }

@@ -15,6 +15,7 @@ import (
 	"github.com/Bnei-Baruch/archive-backend/common"
 	"github.com/Bnei-Baruch/archive-backend/mcp"
 	"github.com/Bnei-Baruch/archive-backend/search"
+	llm "github.com/Bnei-Baruch/archive-backend/search/LLM"
 	llmtools "github.com/Bnei-Baruch/archive-backend/search/LLM/tools"
 	"github.com/Bnei-Baruch/archive-backend/utils"
 	"github.com/Bnei-Baruch/archive-backend/version"
@@ -40,10 +41,15 @@ func mcpFn(cmd *cobra.Command, args []string) {
 	viper.SetDefault("mcp.path", "/mcp")
 	viper.SetDefault("mcp.requests-per-minute", 120)
 	viper.SetDefault("mcp.call-timeout", 60*time.Second)
+	viper.SetDefault("mcp.semantic-search-per-minute", 20)
+	viper.SetDefault("mcp.semantic-search-concurrent", 4)
 
 	log.Infof("Starting archive MCP server version %s", version.Version)
 	common.InitDataStores()
 	defer common.Shutdown()
+
+	semanticSearch, err := llm.SemanticSearchConfigFromConfig()
+	utils.Must(err)
 
 	tools, err := llmtools.NewPublicArchiveTools(llmtools.PublicArchiveToolsDeps{
 		DB: common.DB,
@@ -58,6 +64,7 @@ func mcpFn(cmd *cobra.Command, args []string) {
 		},
 		TimeoutForHighlight: viper.GetDuration("elasticsearch.timeout-for-highlight"),
 		SiteURL:             viper.GetString("mcp.site-url"),
+		SemanticSearch:      semanticSearch,
 	})
 	utils.Must(err)
 
@@ -72,6 +79,13 @@ func mcpFn(cmd *cobra.Command, args []string) {
 		MaxResultBytes: viper.GetInt("mcp.max-result-bytes"),
 		CallTimeout:    viper.GetDuration("mcp.call-timeout"),
 		LogArguments:   viper.GetBool("mcp.log-arguments"),
+		ToolLimits: map[string]mcp.ToolLimit{
+			// Every call embeds the query on the shared GPU host.
+			"semantic_search": {
+				CallsPerMinute: viper.GetInt("mcp.semantic-search-per-minute"),
+				Concurrent:     viper.GetInt("mcp.semantic-search-concurrent"),
+			},
+		},
 	})
 	utils.Must(err)
 

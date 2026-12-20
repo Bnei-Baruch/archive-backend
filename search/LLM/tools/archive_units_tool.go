@@ -69,7 +69,8 @@ type archiveUnitsOutput struct {
 
 func (t *ArchiveUnitsTool) Definition() llm.ReasoningToolDefinition {
 	return llm.ReasoningToolDefinition{
-		Name: archiveUnitsToolName,
+		Name:  archiveUnitsToolName,
+		Title: "Get content unit details",
 		Description: "Details of content units (lessons, programs, clips, articles, ...) by uid, in one batch: title, " +
 			"description, type, date, duration, collections, library sources, topics, lecturers, languages with text " +
 			"(transcript) and media, page url; optionally public media and document files with download links.",
