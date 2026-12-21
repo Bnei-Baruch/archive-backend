@@ -5,6 +5,7 @@ import (
 	"net/http"
 	"os"
 	"os/signal"
+	"strings"
 	"syscall"
 	"time"
 
@@ -13,6 +14,7 @@ import (
 	"github.com/spf13/viper"
 
 	"github.com/Bnei-Baruch/archive-backend/common"
+	"github.com/Bnei-Baruch/archive-backend/integration"
 	"github.com/Bnei-Baruch/archive-backend/mcp"
 	"github.com/Bnei-Baruch/archive-backend/search"
 	llm "github.com/Bnei-Baruch/archive-backend/search/LLM"
@@ -43,6 +45,8 @@ func mcpFn(cmd *cobra.Command, args []string) {
 	viper.SetDefault("mcp.call-timeout", 60*time.Second)
 	viper.SetDefault("mcp.semantic-search-per-minute", 20)
 	viper.SetDefault("mcp.semantic-search-concurrent", 4)
+	viper.SetDefault("mcp.archive-stt-url", "https://ai-tools.kab.info/archive-stt")
+	viper.SetDefault("mcp.archive-stt-timeout", 5*time.Second)
 
 	log.Infof("Starting archive MCP server version %s", version.Version)
 	common.InitDataStores()
@@ -65,6 +69,8 @@ func mcpFn(cmd *cobra.Command, args []string) {
 		TimeoutForHighlight: viper.GetDuration("elasticsearch.timeout-for-highlight"),
 		SiteURL:             viper.GetString("mcp.site-url"),
 		SemanticSearch:      semanticSearch,
+		Documents:           integration.NewDefaultAssetsService(viper.GetString("assets_service.url"), 60*time.Second),
+		LessonMarkup:        lessonMarkup(),
 	})
 	utils.Must(err)
 
@@ -128,6 +134,15 @@ func mcpFn(cmd *cobra.Command, args []string) {
 	if err := httpServer.ListenAndServe(); err != nil && err != http.ErrServerClosed {
 		log.Fatalf("MCP server: %v", err)
 	}
+}
+
+// lessonMarkup is the archive-stt client, nil when mcp.archive-stt-url is empty.
+func lessonMarkup() llmtools.ArchiveLessonMarkup {
+	base := strings.TrimSpace(viper.GetString("mcp.archive-stt-url"))
+	if base == "" {
+		return nil
+	}
+	return integration.NewArchiveSTT(base, viper.GetDuration("mcp.archive-stt-timeout"))
 }
 
 func nilIfEmpty(values []string) []string {

@@ -90,6 +90,10 @@ type PublicArchiveToolsDeps struct {
 	SemanticSearch *llm.SemanticSearchConfig
 	// Embeddings is the embeddings client for SemanticSearch; built from its config when nil.
 	Embeddings *integration.EmbeddingClient
+	// Documents serves texts (doc2html) for the reading tools; nil leaves them out.
+	Documents ArchiveDocuments
+	// LessonMarkup is archive-stt for chapters, speakers, times and annotations; nil reads texts without them.
+	LessonMarkup ArchiveLessonMarkup
 }
 
 // NewPublicArchiveTools builds the read-only tools for external agents. They need no LLM: no paid reader model.
@@ -107,5 +111,9 @@ func NewPublicArchiveTools(deps PublicArchiveToolsDeps) ([]llm.ReasoningTool, er
 	if deps.SemanticSearch != nil {
 		tools = append(tools, newPublicSemanticSearch(deps.SemanticSearch, deps.Embeddings, deps.DB, links))
 	}
-	return append(tools, NewArchiveUnitsTool(deps.DB, links)), nil
+	tools = append(tools, NewArchiveUnitsTool(deps.DB, links))
+	if deps.Documents != nil {
+		tools = append(tools, ArchiveReadingTools(deps.DB, deps.Documents, deps.LessonMarkup, links)...)
+	}
+	return tools, nil
 }

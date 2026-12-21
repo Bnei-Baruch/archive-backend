@@ -4,8 +4,10 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
+	"io"
 	"io/ioutil"
 	"net/http"
+	"net/url"
 	"strings"
 	"time"
 
@@ -23,13 +25,42 @@ type DefaultAssetsService struct {
 }
 
 func NewAssetsService(url string) AssetsService {
+	return NewDefaultAssetsService(url, 600*time.Second)
+}
+
+// NewDefaultAssetsService is the archive-unzip client with its Doc2HTML too; timeout bounds one request.
+func NewDefaultAssetsService(url string, timeout time.Duration) *DefaultAssetsService {
 	return &DefaultAssetsService{
 		baseUrl: url,
 		client: &http.Client{
-			Timeout: 600 * time.Second,
+			Timeout: timeout,
 		},
 	}
 }
+
+// Doc2HTML is a document file as the site shows it (archive-unzip doc2html, cached there per file uid).
+func (s *DefaultAssetsService) Doc2HTML(ctx context.Context, fileUID string) (string, error) {
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, strings.TrimRight(s.baseUrl, "/")+"/doc2html/"+url.PathEscape(fileUID), nil)
+	if err != nil {
+		return "", fmt.Errorf("http.NewRequestWithContext: %w", err)
+	}
+	resp, err := s.client.Do(req)
+	if err != nil {
+		return "", fmt.Errorf("client.Do: %w", err)
+	}
+	defer resp.Body.Close()
+	if resp.StatusCode != http.StatusOK {
+		return "", errors.Errorf("doc2html %d %s", resp.StatusCode, resp.Status)
+	}
+	body, err := ioutil.ReadAll(io.LimitReader(resp.Body, maxDoc2HTMLBytes))
+	if err != nil {
+		return "", fmt.Errorf("ioutil.ReadAll: %w", err)
+	}
+	return string(body), nil
+}
+
+// maxDoc2HTMLBytes caps one document (the largest books are a few MiB of HTML).
+const maxDoc2HTMLBytes = 32 << 20
 
 func (s *DefaultAssetsService) Doc2Text(ctx context.Context, uid string) (string, error) {
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, s.baseUrl+"/doc2text/"+uid, nil)

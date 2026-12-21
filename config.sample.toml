@@ -71,6 +71,10 @@ log-arguments=false # log tool arguments (search queries); TODO: decide analytic
 # semantic_search (registered when [vector].enabled=true): every call embeds the query on the shared GPU host.
 semantic-search-per-minute=20 # calls per client IP per minute; 0 disables
 semantic-search-concurrent=4 # calls running at once in this process; 0 disables
+# Reading tools (get_lesson_outline, read_text, find_in_text): texts from [assets_service] (doc2html); lesson
+# chapters, speakers, times and annotations from archive-stt's public API. Empty: texts without markup.
+archive-stt-url="https://ai-tools.kab.info/archive-stt"
+archive-stt-timeout="5s"
 
 [vector]
 # semantic_search tool (vector search over lesson passages): reasoning search (llm.enabled=true) and the MCP server.

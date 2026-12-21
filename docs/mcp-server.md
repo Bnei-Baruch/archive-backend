@@ -50,7 +50,8 @@ MCP clients ──HTTPS──> nginx/ingress ──> archive-backend mcp (N stat
 | Elasticsearch | `search` | Read only; the existing ETL (`events`) keeps the index fresh. |
 | Qdrant | `semantic_search` | Via the read-only ai-trns proxy. |
 | Embedding service (bge-m3, ai-trns) | query vectors for `semantic_search` | Every semantic call hits it; MCP limits protect it. |
-| Assets / doc2text | `read_text`, `find_in_text` | Existing document cache (32 MiB, 1 h TTL). |
+| Assets / doc2html | `read_text`, `find_in_text` | Own cache per file (32 MiB, 1 h TTL). |
+| archive-stt public API | lesson chapters, speakers, times, annotations, replays, `/find` | Optional; failures give `markup_unavailable: true`. |
 | In-process `CACHE`, `TOKENS_CACHE`, `VARIABLES` | required by `ESEngine` | Warmed at start like `server`. |
 
 Not needed: NATS, LLM providers and keys, CMS, feed service. Check that `common.Init()` can start without them, or
@@ -105,7 +106,6 @@ Common rules:
 - Pagination through `cursor` / `next_cursor`; `language` with fallback, and the language actually returned.
 - Annotations `readOnlyHint: true`, `openWorldHint: false`.
 - The response size cap is configurable in `[mcp]`.
-- New tools (`list_units`, `read_text`, `find_in_text`) are shared with the reasoning-search agent from the start.
 
 | # | Tool | Parameters | Based on |
 |---|---|---|---|
@@ -116,8 +116,8 @@ Common rules:
 | 5 | `list_collections`: daily lessons, programs, conventions | `content_type`, `uid`, `start_date`, `end_date`, `name_contains`, `cursor`, `limit` | `get_collections` plus date and name filters |
 | 6 | `browse_library`: the library tree | `node` (empty: authors and books; author code: its books; source uid: children with `has_children`), `language` | merges `get_available_books`, `get_sources_by_author`, `get_sources_by_source` |
 | 6a | `list_posts`: blog posts and tweets by date | `kind` (`blog_post` / `tweet`), `language`, `start_date`, `end_date`, `cursor`, `limit`; newest first | new, on the queries of `handleBlogPosts` / `handleTweets` (`api/handlers.go`) |
-| 7 | `read_text`: source, transcript, or blog post text, paged | `uid` (source, unit, or `post:` id, detected), `language`, `offset`, `max_chars` (≤ ~20k); returns `text`, `total_chars`, `next_offset`, `language`, `available_languages` | new, on the document loaders of `ai_tools.go` (access checks, doc2text, cache) |
-| 8 | `find_in_text`: locate passages in a long text without reading it all | `uid`, `language`, `query` (words or phrase), `max_matches`; returns fragments with `offset` for `read_text` | new, lexical match over the cached text |
+| 7 | `read_text` (done, see [Texts and lesson markup](#texts-and-lesson-markup-2026-12-20)): source, transcript, or blog post text, paged | `uid` (source, unit, or `post:` id, detected), `language`, `offset`, `max_chars` (≤ ~20k); returns `text`, `total_chars`, `next_offset`, `language`, `available_languages` | new, on the document loaders of `ai_tools.go` (access checks, doc2text, cache) |
+| 8 | `find_in_text` (done, with `get_lesson_outline`): locate passages in a long text without reading it all | `uid`, `language`, `query` (words or phrase), `max_matches`; returns fragments with `offset` for `read_text` | new, lexical match over the cached text |
 
 ### Blog posts and tweets
 
@@ -199,7 +199,16 @@ read `blogs.name`.
   per-IP volume limits after watching real usage.
 - **TODO:** decide whether query text is logged (search analytics vs privacy).
 
-## Texts and lesson markup (design, 2026-12-20)
+## Texts and lesson markup (2026-12-20)
+
+Implemented as designed below, with these decisions: the default text language is the markup's, then the original,
+then he/en/ru; a time range takes every paragraph that overlaps it; `find_in_text` asks archive-stt `/find` in
+Hebrew lessons with markup and falls back to the lexical search when it finds nothing; the lexical search matches
+the whole phrase first (`exact: true`), then paragraphs holding every word cut to a crude stem (word minus its last
+letters), so inflected forms match; if a markup paragraph index lies past the file's last `<p>` (the file changed),
+the text is read without markup. archive-stt answers are cached 10 minutes, doc2html one hour per file
+(32 MiB). Config: `mcp.archive-stt-url` (empty disables markup), `mcp.archive-stt-timeout` (5 s); texts come from
+`assets_service.url`.
 
 Three tools replace rows 7–8 of the tools table: `get_lesson_outline`, `read_text`, `find_in_text`. The model's
 path: `search` / `semantic_search` → `get_lesson_outline` (what is in a lesson) → `read_text` of a chapter or
@@ -418,7 +427,10 @@ Portal: https://platform.openai.com/plugins. Docs:
    an ai-trns service key for archive-backend (`AI_TRNS_API_KEYS` in `/home/ai-trns/ai-trns-api.env` on ai-tools,
    `archive_chunks_v2` in `AI_TRNS_QDRANT_COLLECTIONS`), passed to the MCP container as `VECTOR_EMBEDDING_API_KEY`;
    `[vector]` URLs of the ai-trns proxy. Then `list_units`, `list_collections`, `browse_library`, `list_posts`.
-3. `read_text`, `find_in_text`, shared with the reasoning agent.
+3. `get_lesson_outline`, `read_text`, `find_in_text`: done for MCP (2026-12-20), tested live on mObxsTqw,
+   psv75zqT, a speech-recognition-only program, and a Zohar source. Still to do: blog posts; per-IP reading
+   volume limit. Not shared with the reasoning agent: MCP runs on the user's model and tokens, the reasoning
+   search on ours; the two stay separate.
 4. Metrics.
 5. Refine the `instructions` text (search strategy, languages, content types, persons) from
    `search/LLM/prompts.go`; public setup page; `llms.txt` pointer (frontend task).
@@ -437,6 +449,8 @@ Portal: https://platform.openai.com/plugins. Docs:
 | `search` | `search/LLM/tools/archive_search_tool.go`, on the core of `elasticsearch_search` (`ElasticsearchSearchTool.run`) |
 | `get_units` | `search/LLM/tools/archive_units_tool.go` |
 | `semantic_search` | `search/LLM/tools/archive_semantic_search_tool.go`, on the core of the reasoning tool (`SemanticSearchTool.run`) |
+| `get_lesson_outline`, `read_text`, `find_in_text` | `search/LLM/tools/archive_reading_tools.go`; texts, markup, caches in `archive_text.go` |
+| archive-stt client, doc2html | `integration/archive_stt.go`, `DefaultAssetsService.Doc2HTML` in `integration/assets_service.go` |
 | Per-tool limits | `ToolLimits` in `mcp/protocol.go`; client IP passed by `mcp/http.go` (`WithClientIP`) |
 | Batched MDB lookups with access checks | `search/LLM/tools/archive_metadata.go` |
 | Page links | `search/LLM/tools/site_links.go` |

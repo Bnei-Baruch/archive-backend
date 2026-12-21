@@ -14,6 +14,13 @@ How to search:
 - A daily lesson is a collection of lesson parts (LESSON_PART); conventions and holidays are collections too.
 - Persons filter: abcdefgh is Dr. Michael Laitman, KxApZ4pI is Rabash (original recordings).
 - Pass language to get titles and links in the user's language; it also ranks content in that language first.
+- semantic_search (when offered) finds passages by meaning, across languages and paraphrases.
+
+How to read:
+- get_lesson_outline shows what a lesson holds: chapters (reading, commentary, questions), times, speakers, drawings.
+- read_text reads a lesson transcript, a source or an article in pages; read one chapter or time range of a long
+  lesson rather than all of it. find_in_text finds where words are said or written in one text.
+- text_source speech_recognition means automatic recognition: quote it with care.
 
 When answering, cite the url of each item you use, so the user can open it on the site. Lecturers are given only
 when known; do not infer them from titles or from the author of a studied text.`
