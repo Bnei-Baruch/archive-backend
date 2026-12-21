@@ -11,6 +11,7 @@ import (
 	"strconv"
 	"strings"
 	"sync"
+	"time"
 
 	"github.com/lib/pq"
 
@@ -171,6 +172,7 @@ func (t *ArchiveGatherTool) Execute(ctx context.Context, arguments json.RawMessa
 	errs := make([]error, len(queries)+1)
 	slots := make(chan struct{}, archiveGatherParallel)
 	var wg sync.WaitGroup
+	searchesStarted := time.Now()
 	for i, query := range queries {
 		wg.Add(1)
 		go func(i int, query string) {
@@ -192,6 +194,7 @@ func (t *ArchiveGatherTool) Execute(ctx context.Context, arguments json.RawMessa
 		}()
 	}
 	wg.Wait()
+	llm.StageSince(ctx, "gather.searches_wall", searchesStarted)
 	if ctx.Err() != nil {
 		return "", ctx.Err()
 	}
@@ -288,7 +291,10 @@ func (t *ArchiveGatherTool) Execute(ctx context.Context, arguments json.RawMessa
 		candidates = append(candidates, pool[key])
 	}
 
-	if err := t.scoreTieBreakers(ctx, candidates, args.Language); err != nil {
+	tieBreakersStarted := time.Now()
+	err := t.scoreTieBreakers(ctx, candidates, args.Language)
+	llm.StageSince(ctx, "gather.tiebreakers_sql", tieBreakersStarted)
+	if err != nil {
 		return "", err
 	}
 	// Lexical order: found by more wordings, higher in a list, then the tie-breakers.
@@ -512,7 +518,9 @@ func (t *ArchiveGatherTool) embedSimilarity(ctx context.Context, query string, c
 	if len(scored) == 0 {
 		return false
 	}
+	started := time.Now()
 	vectors, _, err := t.embedder.Embed(ctx, texts)
+	llm.StageSince(ctx, fmt.Sprintf("gather.embed_%d", len(texts)), started)
 	if err != nil || len(vectors) != len(texts) {
 		if ctx.Err() == nil {
 			llm.LogIfDeb(ctx, "gather: embeddings failed: %v", err)

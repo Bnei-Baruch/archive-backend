@@ -7,6 +7,7 @@ import (
 	"fmt"
 	"math"
 	"strings"
+	"time"
 
 	"github.com/Bnei-Baruch/archive-backend/consts"
 	"github.com/Bnei-Baruch/archive-backend/integration"
@@ -229,7 +230,9 @@ func (t *ArchiveSemanticSearchTool) resolve(ctx context.Context, units []semanti
 	for _, unit := range units {
 		uids = append(uids, unit.MDBUID)
 	}
+	started := time.Now()
 	meta, collections, lecturers, err := t.metadata(ctx, uids, normalizePostgreSQLToolLanguage(language))
+	llm.StageSince(ctx, "semantic.metadata_sql", started)
 	if err != nil {
 		return nil, err
 	}

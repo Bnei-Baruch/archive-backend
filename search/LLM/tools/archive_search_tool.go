@@ -266,7 +266,9 @@ func (t *ArchiveSearchTool) Execute(ctx context.Context, arguments json.RawMessa
 	if !strings.EqualFold(language, args.Language) {
 		lecturers = nil
 	}
+	resolveStarted := time.Now()
 	output.Results, err = t.resolve(ctx, items, lecturers, language)
+	llm.StageSince(ctx, "search.metadata_sql", resolveStarted)
 	if err != nil {
 		if ctx.Err() != nil {
 			return "", ctx.Err()

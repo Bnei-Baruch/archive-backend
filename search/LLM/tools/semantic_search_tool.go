@@ -272,6 +272,7 @@ func (t *SemanticSearchTool) run(ctx context.Context, args semanticSearchToolArg
 		return semanticSearchUnavailable(ctx, result, "embedding", err), nil
 	}
 	embedLatency := time.Since(started)
+	llm.RecordStage(ctx, "semantic.embed", embedLatency)
 
 	started = time.Now()
 	groups, err := t.searcher.QueryGroups(ctx, t.collection, integration.VectorQuery{
@@ -294,8 +295,11 @@ func (t *SemanticSearchTool) run(ctx context.Context, args semanticSearchToolArg
 		return semanticSearchUnavailable(ctx, result, "vector query", err), nil
 	}
 	queryLatency := time.Since(started)
+	llm.RecordStage(ctx, "semantic.qdrant", queryLatency)
 
+	started = time.Now()
 	units, removed, err := t.loadAccessibleUnits(ctx, groups, normalizePostgreSQLToolLanguage(args.Language))
+	llm.StageSince(ctx, "semantic.access_sql", started)
 	if err != nil {
 		if ctx.Err() != nil {
 			return result, ctx.Err()

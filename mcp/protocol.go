@@ -467,6 +467,7 @@ func (s *Server) callTool(ctx context.Context, params json.RawMessage) (interfac
 
 	callCtx, cancel := context.WithTimeout(ctx, s.opts.CallTimeout)
 	defer cancel()
+	callCtx, timings := llm.WithStageTimings(callCtx)
 	started := time.Now()
 	limited, release := s.acquire(callCtx, p.Name)
 	var output string
@@ -501,10 +502,14 @@ func (s *Server) callTool(ctx context.Context, params json.RawMessage) (interfac
 		log.Errorf("mcp: tool %s failed: %v", p.Name, err)
 		result = toolResult(errorText("tool_failed", "The tool failed on the server. Try again later."), true)
 	}
+	stages := ""
+	if s := timings.String(); s != "" {
+		stages = " stages=[" + s + "]"
+	}
 	if s.opts.LogArguments {
-		log.Infof("mcp: tools/call name=%s outcome=%s duration=%s arguments=%s", p.Name, outcome, duration.Round(time.Millisecond), string(arguments))
+		log.Infof("mcp: tools/call name=%s outcome=%s duration=%s%s arguments=%s", p.Name, outcome, duration.Round(time.Millisecond), stages, string(arguments))
 	} else {
-		log.Infof("mcp: tools/call name=%s outcome=%s duration=%s", p.Name, outcome, duration.Round(time.Millisecond))
+		log.Infof("mcp: tools/call name=%s outcome=%s duration=%s%s", p.Name, outcome, duration.Round(time.Millisecond), stages)
 	}
 	return result, nil
 }

@@ -319,6 +319,7 @@ func (t *ElasticsearchSearchTool) run(ctx context.Context, engine ElasticsearchS
 	}
 	llm.LogIfDeb(ctx, "elasticsearch_search: prepared query term=%q exact_terms=%v filters=%v language_order=%v sort_by=%q from=%d size=%d preference=%q", query.Term, query.ExactTerms, query.Filters, query.LanguageOrder, sortBy, from, size, preference)
 
+	esStarted := time.Now()
 	result, err := engine.DoSearch(
 		ctx,
 		query,
@@ -332,6 +333,7 @@ func (t *ElasticsearchSearchTool) run(ctx context.Context, engine ElasticsearchS
 		true,
 		t.timeoutForHighlight,
 	)
+	llm.StageSince(ctx, "search.es", esStarted)
 	if ctx.Err() != nil {
 		return elasticsearchSearchToolResult{}, ctx.Err()
 	}
@@ -367,7 +369,9 @@ func (t *ElasticsearchSearchTool) run(ctx context.Context, engine ElasticsearchS
 				unitUIDs = append(unitUIDs, strings.TrimSpace(source.MDB_UID))
 			}
 		}
+		lecturersStarted := time.Now()
 		lecturersByUID, err = loadContentUnitLecturers(ctx, t.db, unitUIDs, language)
+		llm.StageSince(ctx, "search.lecturers_sql", lecturersStarted)
 		if err != nil {
 			if ctx.Err() != nil {
 				return elasticsearchSearchToolResult{}, ctx.Err()
