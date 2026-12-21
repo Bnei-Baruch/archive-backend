@@ -15,6 +15,7 @@ import (
 	"runtime/debug"
 	"strings"
 	"time"
+	"unicode/utf8"
 
 	log "github.com/Sirupsen/logrus"
 
@@ -86,7 +87,28 @@ type Options struct {
 	// ToolLimits are extra limits of expensive tools, by tool name (the per-request IP limit of the transport
 	// applies to every call anyway).
 	ToolLimits map[string]ToolLimit
+	// Prompts are templates a user picks in the client (a menu or a slash command); the client's model runs them.
+	Prompts []Prompt
 }
+
+// Prompt is an MCP prompt: Render builds the user message from the arguments, the required ones present.
+type Prompt struct {
+	Name        string
+	Title       string
+	Description string
+	Arguments   []PromptArgument
+	Render      func(arguments map[string]string) string
+}
+
+type PromptArgument struct {
+	Name        string `json:"name"`
+	Title       string `json:"title,omitempty"`
+	Description string `json:"description,omitempty"`
+	Required    bool   `json:"required,omitempty"`
+}
+
+// maxPromptArgumentRunes caps one prompt argument.
+const maxPromptArgumentRunes = 2000
 
 // ToolLimit limits one tool: calls per client IP per minute (the IP comes from WithClientIP; calls without one share
 // a single key) and calls running at once in this process. Zero disables a part. A call over a limit gets a
@@ -116,6 +138,7 @@ var toolSlotWait = 5 * time.Second
 // Server dispatches MCP messages to tools. It keeps no per-client state.
 type Server struct {
 	opts     Options
+	prompts  map[string]Prompt
 	tools    map[string]llm.ReasoningTool
 	order    []string
 	limiters map[string]*ipRateLimiter
@@ -132,7 +155,17 @@ func NewServer(opts Options) (*Server, error) {
 	if opts.CallTimeout <= 0 {
 		opts.CallTimeout = defaultCallTimeout
 	}
-	s := &Server{opts: opts, tools: map[string]llm.ReasoningTool{}, limiters: map[string]*ipRateLimiter{}, slots: map[string]chan struct{}{}}
+	s := &Server{opts: opts, tools: map[string]llm.ReasoningTool{}, limiters: map[string]*ipRateLimiter{}, slots: map[string]chan struct{}{},
+		prompts: map[string]Prompt{}}
+	for _, prompt := range opts.Prompts {
+		if prompt.Name == "" || prompt.Render == nil {
+			return nil, fmt.Errorf("mcp: prompt %q without a name or a renderer", prompt.Name)
+		}
+		if _, exists := s.prompts[prompt.Name]; exists {
+			return nil, fmt.Errorf("mcp: duplicate prompt %q", prompt.Name)
+		}
+		s.prompts[prompt.Name] = prompt
+	}
 	for name, limit := range opts.ToolLimits {
 		if limit.CallsPerMinute > 0 {
 			s.limiters[name] = newIPRateLimiter(limit.CallsPerMinute, time.Minute)
@@ -232,6 +265,10 @@ func (s *Server) handleMessage(ctx context.Context, raw json.RawMessage) *Respon
 		result = s.listTools()
 	case "tools/call":
 		result, rpcErr = s.callTool(ctx, request.Params)
+	case "prompts/list":
+		result = s.listPrompts()
+	case "prompts/get":
+		result, rpcErr = s.getPrompt(request.Params)
 	default:
 		rpcErr = &Error{Code: CodeMethodNotFound, Message: "Method not found: " + request.Method}
 	}
@@ -283,9 +320,68 @@ func (s *Server) initialize(params json.RawMessage) (interface{}, *Error) {
 	log.Infof("mcp: initialize client=%q client_version=%q protocol=%q", p.ClientInfo.Name, p.ClientInfo.Version, version)
 	return initializeResult{
 		ProtocolVersion: version,
-		Capabilities:    map[string]interface{}{"tools": map[string]interface{}{"listChanged": false}},
+		Capabilities:    s.capabilities(),
 		ServerInfo:      s.opts.Info,
 		Instructions:    s.opts.Instructions,
+	}, nil
+}
+
+func (s *Server) capabilities() map[string]interface{} {
+	capabilities := map[string]interface{}{"tools": map[string]interface{}{"listChanged": false}}
+	if len(s.opts.Prompts) > 0 {
+		capabilities["prompts"] = map[string]interface{}{"listChanged": false}
+	}
+	return capabilities
+}
+
+type promptDescription struct {
+	Name        string           `json:"name"`
+	Title       string           `json:"title,omitempty"`
+	Description string           `json:"description,omitempty"`
+	Arguments   []PromptArgument `json:"arguments,omitempty"`
+}
+
+func (s *Server) listPrompts() interface{} {
+	prompts := make([]promptDescription, 0, len(s.opts.Prompts))
+	for _, p := range s.opts.Prompts {
+		prompts = append(prompts, promptDescription{Name: p.Name, Title: p.Title, Description: p.Description, Arguments: p.Arguments})
+	}
+	return map[string]interface{}{"prompts": prompts}
+}
+
+type getPromptParams struct {
+	Name      string            `json:"name"`
+	Arguments map[string]string `json:"arguments"`
+}
+
+type promptMessage struct {
+	Role    string      `json:"role"`
+	Content textContent `json:"content"`
+}
+
+func (s *Server) getPrompt(params json.RawMessage) (interface{}, *Error) {
+	var p getPromptParams
+	if err := json.Unmarshal(params, &p); err != nil {
+		return nil, &Error{Code: CodeInvalidParams, Message: "Invalid params"}
+	}
+	prompt, ok := s.prompts[p.Name]
+	if !ok {
+		return nil, &Error{Code: CodeInvalidParams, Message: "Unknown prompt: " + p.Name}
+	}
+	arguments := map[string]string{}
+	for _, argument := range prompt.Arguments {
+		value := strings.TrimSpace(p.Arguments[argument.Name])
+		if value == "" && argument.Required {
+			return nil, &Error{Code: CodeInvalidParams, Message: "Missing required argument: " + argument.Name}
+		}
+		if utf8.RuneCountInString(value) > maxPromptArgumentRunes {
+			return nil, &Error{Code: CodeInvalidParams, Message: fmt.Sprintf("Argument %s is longer than %d characters", argument.Name, maxPromptArgumentRunes)}
+		}
+		arguments[argument.Name] = value
+	}
+	return map[string]interface{}{
+		"description": prompt.Description,
+		"messages":    []promptMessage{{Role: "user", Content: textContent{Type: "text", Text: prompt.Render(arguments)}}},
 	}, nil
 }
 

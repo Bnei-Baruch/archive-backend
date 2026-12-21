@@ -81,6 +81,7 @@ func mcpFn(cmd *cobra.Command, args []string) {
 			Version: version.Version,
 		},
 		Instructions:   mcp.DefaultInstructions,
+		Prompts:        mcp.ArchivePrompts(),
 		Tools:          tools,
 		MaxResultBytes: viper.GetInt("mcp.max-result-bytes"),
 		CallTimeout:    viper.GetDuration("mcp.call-timeout"),

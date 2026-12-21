@@ -80,6 +80,7 @@ Replay-provider sessions use `chat_reasoning_sessions.go`.
 - `archive-backend mcp` (`cmd/mcp.go`): public read-only MCP server for external agents, own process; `[mcp]` config. Design and decisions: `docs/mcp-server.md`.
 - Runs no model and ignores `llm.enabled`: `common.InitDataStores()`, not `common.Init()`. Tools come from `NewPublicArchiveTools` (`search/LLM/tools/manager.go`); never expose tools that call a paid model.
 - `mcp/` holds the protocol and transport only and must not depend on `api/`. Tests: `go test ./mcp/ ./search/LLM/...`.
+- Archive knowledge and search strategy are shared with the reasoning prompts through `search/LLM/archive_knowledge.go`; editing them changes the site's AI search (hashes pinned by `TestReasoningSearchPromptsUnchanged`; recheck on the gold set).
 - Public tools check public/published access in MDB for every result, return `url` links (rules in `search/LLM/tools/site_links.go`, ported from the frontend's `canonicalLink`), and never return engine or database error details.
 
 ## Configuration

@@ -432,8 +432,13 @@ Portal: https://platform.openai.com/plugins. Docs:
    volume limit. Not shared with the reasoning agent: MCP runs on the user's model and tokens, the reasoning
    search on ours; the two stay separate.
 4. Metrics.
-5. Refine the `instructions` text (search strategy, languages, content types, persons) from
-   `search/LLM/prompts.go`; public setup page; `llms.txt` pointer (frontend task).
+5. Done (2026-12-21): the knowledge of the archive and the search strategy of the site's AI search moved to
+   `search/LLM/archive_knowledge.go`, shared by both. The reasoning prompts are composed of them byte for byte
+   (`TestReasoningSearchPromptsUnchanged` pins their hashes), so the site's search did not change. MCP sends the
+   archive knowledge in `instructions` and offers two prompts (`prompts/list`, `prompts/get`): `research`
+   (question, language) with the steps, strategy, query types and relevance labels; `study_lesson` (uid, focus,
+   language). Runs on the user's model and tokens. Still to do: public setup page; `llms.txt` pointer (frontend
+   task).
 6. Later: resources and prompts; stdio transport; official SDK after the Go upgrade.
 
 ## Implementation
@@ -444,7 +449,8 @@ Portal: https://platform.openai.com/plugins. Docs:
 | Init without the LLM runtime | `common.InitDataStores` (`common/common.go`) |
 | JSON-RPC and MCP methods | `mcp/protocol.go` |
 | Streamable HTTP transport: Origin, CORS, protocol version header, body limit, client IP, rate limit | `mcp/http.go` |
-| Server `instructions` | `mcp/instructions.go` |
+| Server `instructions`, prompts `research` and `study_lesson` | `mcp/instructions.go`; shared knowledge in `search/LLM/archive_knowledge.go` |
+| `prompts/list`, `prompts/get` | `mcp/protocol.go` |
 | Tool set builder | `NewPublicArchiveTools` in `search/LLM/tools/manager.go` |
 | `search` | `search/LLM/tools/archive_search_tool.go`, on the core of `elasticsearch_search` (`ElasticsearchSearchTool.run`) |
 | `get_units` | `search/LLM/tools/archive_units_tool.go` |

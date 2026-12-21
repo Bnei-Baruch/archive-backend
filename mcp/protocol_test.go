@@ -268,3 +268,49 @@ func TestToolLimitCapsConcurrentCalls(t *testing.T) {
 	_, isError = toolText(t, callAs(t, server, "2.2.2.2", message))
 	require.False(t, isError)
 }
+
+func TestPrompts(t *testing.T) {
+	server, err := NewServer(Options{Info: ServerInfo{Name: "t", Version: "1"}, Instructions: DefaultInstructions, Prompts: ArchivePrompts()})
+	if err != nil {
+		t.Fatal(err)
+	}
+	call := func(method, params string) map[string]interface{} {
+		t.Helper()
+		var response map[string]interface{}
+		body := server.Handle(context.Background(), []byte(`{"jsonrpc":"2.0","id":1,"method":"`+method+`","params":`+params+`}`))
+		if err := json.Unmarshal(body, &response); err != nil {
+			t.Fatalf("%s: %v", method, err)
+		}
+		return response
+	}
+	init := call("initialize", `{"protocolVersion":"2025-06-18"}`)["result"].(map[string]interface{})
+	if _, ok := init["capabilities"].(map[string]interface{})["prompts"]; !ok {
+		t.Fatalf("no prompts capability: %v", init)
+	}
+	if !strings.Contains(init["instructions"].(string), "Shamati (source_id=qMUUn22b)") {
+		t.Fatal("instructions lack the archive knowledge")
+	}
+	list := call("prompts/list", `{}`)["result"].(map[string]interface{})["prompts"].([]interface{})
+	if len(list) != 2 || list[0].(map[string]interface{})["name"] != "research" {
+		t.Fatalf("prompts = %v", list)
+	}
+	got := call("prompts/get", `{"name":"research","arguments":{"question":"what is the ten?","language":"ru"}}`)["result"].(map[string]interface{})
+	text := got["messages"].([]interface{})[0].(map[string]interface{})["content"].(map[string]interface{})["text"].(string)
+	for _, want := range []string{"what is the ten?", "Answer in this language: ru", "highly_relevant", "A phrase from a lesson transcript", "result_types [\"source\"]"} {
+		if !strings.Contains(text, want) {
+			t.Errorf("research prompt lacks %q", want)
+		}
+	}
+	for _, params := range []string{`{"name":"research","arguments":{}}`, `{"name":"nope"}`, `{"name":"research","arguments":{"question":"` + strings.Repeat("x", 2001) + `"}}`} {
+		if e := call("prompts/get", params)["error"]; e == nil || e.(map[string]interface{})["code"].(float64) != CodeInvalidParams {
+			t.Errorf("%s: error = %v", params, e)
+		}
+	}
+	focus := call("prompts/get", `{"name":"study_lesson","arguments":{"uid":"mObxsTqw","focus":"freedom"}}`)["result"].(map[string]interface{})
+	if text := focus["messages"].([]interface{})[0].(map[string]interface{})["content"].(map[string]interface{})["text"].(string); !strings.Contains(text, "says about: freedom") {
+		t.Errorf("study_lesson prompt:\n%s", text)
+	}
+	if _, err := NewServer(Options{Info: ServerInfo{Name: "t", Version: "1"}, Prompts: []Prompt{{Name: "a"}}}); err == nil {
+		t.Error("a prompt without a renderer is accepted")
+	}
+}
