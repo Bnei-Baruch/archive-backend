@@ -132,3 +132,4 @@ jobs:
             docker compose up -d --no-deps archive_backend
             docker compose exec nginx nginx -s reload
             docker compose -f docker-compose.yml -f docker-compose-events.yml up -d --no-deps events
+            if [ -f docker-compose-mcp.yml ]; then docker compose -f docker-compose.yml -f docker-compose-mcp.yml up -d --no-deps archive_mcp; fi
