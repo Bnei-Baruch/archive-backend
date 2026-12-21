@@ -44,6 +44,8 @@ func mcpFn(cmd *cobra.Command, args []string) {
 	viper.SetDefault("mcp.requests-per-minute", 120)
 	viper.SetDefault("mcp.call-timeout", 60*time.Second)
 	viper.SetDefault("mcp.semantic-search-per-minute", 20)
+	viper.SetDefault("mcp.gather-per-minute", 10)
+	viper.SetDefault("mcp.gather-concurrent", 4)
 	viper.SetDefault("mcp.semantic-search-concurrent", 4)
 	viper.SetDefault("mcp.archive-stt-url", "https://ai-tools.kab.info/archive-stt")
 	viper.SetDefault("mcp.archive-stt-timeout", 5*time.Second)
@@ -91,6 +93,11 @@ func mcpFn(cmd *cobra.Command, args []string) {
 			"semantic_search": {
 				CallsPerMinute: viper.GetInt("mcp.semantic-search-per-minute"),
 				Concurrent:     viper.GetInt("mcp.semantic-search-concurrent"),
+			},
+			// Up to seven Elasticsearch searches, a semantic search, and up to 60 candidate embeddings per call.
+			"gather": {
+				CallsPerMinute: viper.GetInt("mcp.gather-per-minute"),
+				Concurrent:     viper.GetInt("mcp.gather-concurrent"),
 			},
 		},
 	})

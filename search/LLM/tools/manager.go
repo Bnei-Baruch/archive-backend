@@ -108,9 +108,16 @@ func NewPublicArchiveTools(deps PublicArchiveToolsDeps) ([]llm.ReasoningTool, er
 	tools := []llm.ReasoningTool{
 		NewArchiveSearchTool(deps.DB, deps.NewSearchEngine, deps.TimeoutForHighlight, links),
 	}
+	search := tools[0]
+	var semantic llm.ReasoningTool
+	var embedder llm.TextEmbedder
 	if deps.SemanticSearch != nil {
-		tools = append(tools, newPublicSemanticSearch(deps.SemanticSearch, deps.Embeddings, deps.DB, links))
+		tool := newPublicSemanticSearch(deps.SemanticSearch, deps.Embeddings, deps.DB, links)
+		semantic, embedder = tool, tool.core.embedder
+		tools = append(tools, tool)
 	}
+	// gather merges search and semantic_search; listed first, as the start of research.
+	tools = append([]llm.ReasoningTool{NewArchiveGatherTool(deps.DB, search, semantic, embedder)}, tools...)
 	tools = append(tools, NewArchiveUnitsTool(deps.DB, links))
 	if deps.Documents != nil {
 		tools = append(tools, ArchiveReadingTools(deps.DB, deps.Documents, deps.LessonMarkup, links)...)
