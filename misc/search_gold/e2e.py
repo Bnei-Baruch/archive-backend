@@ -156,6 +156,8 @@ def add_passages(rows, collection="archive_chunks_v2"):
 def cmd_score(a):
     labels = gold.load_labels(gold.DEFAULT_LABELS)
     per_name = shown(a.run)
+    if a.names:
+        per_name = {k: v for k, v in per_name.items() if k in a.names.split(",")}
     qids = sorted(set.intersection(*[set(v) for v in per_name.values()])) if per_name else []
     print("queries in every run: %s" % ",".join(qids))
     print("%-12s %7s %6s %6s %6s %8s %8s" % ("run", "nDCG10", "P2@10", "P1@10", "shown", "ungraded", "seconds"))
@@ -194,6 +196,7 @@ def main():
     t.add_argument("--depth", type=int, default=10)
     s = sub.add_parser("score")
     s.add_argument("run")
+    s.add_argument("--names", default="", help="comma-separated e2e/<name> runs to compare (default: all)")
     a = p.parse_args()
     {"run": cmd_run, "todo": cmd_todo, "score": cmd_score}[a.cmd](a)
 

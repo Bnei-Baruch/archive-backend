@@ -19,8 +19,9 @@ and tweets. Content is in many languages; Hebrew is the original language of mos
 translations (some machine-made) into Russian, English, Spanish and others.
 
 How to search:
-- gather starts research: it runs search for the query and its alternative wordings and semantic_search at once,
-  and returns one list without duplicates, ordered by closeness to the query. Judge its candidates yourself.
+- gather starts research: it runs search and semantic_search for the query (and its alternative wordings, if
+  given) at once, and returns one list without duplicates, ordered by closeness to the query. Judge its
+  candidates yourself.
 - search is lexical. Try several wordings, synonyms, singular and plural, and the Hebrew term next to a translation.
   Use exact_phrase for quotes. Filter by content_types, dates, sources, collections, persons, or topics to narrow.
 - Results have a type (content_unit, source, collection, tag, blog_post, tweet) and a uid. Use uids of collections,
@@ -86,9 +87,11 @@ func renderResearchPrompt(args map[string]string) string {
 	b.WriteString(`Steps:
 1. Work out what is asked: the type of content (lesson, program, source, article, convention), author, program,
    dates; the plausible readings of idioms and Kabbalah terms in their context.
-2. Call gather with the user's request as query and up to six alternative_queries: synonyms, singular and plural,
-   the Hebrew term next to a translation, each plausible reading. Narrow with filters. Use search or
-   semantic_search afterwards for what gather missed (another filter, the next page, an exact phrase).
+2. Call gather with the user's request as query, first without alternative_queries; narrow with filters. Add
+   alternative_queries only for what the query itself cannot find: the Hebrew term of a translated concept, the
+   exact title of an article or a program, another reading of an ambiguous idiom. Single-word synonyms bring
+   keyword matches off the topic. Use search or semantic_search afterwards for what gather missed (another
+   filter, the next page, an exact phrase).
 3. Judge each candidate by its title, highlights and passages:
 ` + llm.ArchiveRelevanceLabels + `- not_relevant: off topic; leave it out.
 4. Read before answering: for a lesson, get_lesson_outline, then read_text of the chapter that answers, or

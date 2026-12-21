@@ -25,6 +25,8 @@ and keys stay in config.toml / the environment.
 | `gold.py` | steps 1–4: collect, pool, render, todo; compare two runs |
 | `rank.py` | ranking eval on a graded pool: qdrant/rrf/dense/reranker/rapid/rapid_dense/oracle → nDCG@10, P@10 |
 | `e2e.py` | end to end: rapid reasoning search through the API of any backend, grade what is shown, score |
+| `mcp_eval.py` | public MCP tools (`search`, `gather` variants) over the gold queries, saved in the e2e format |
+| `data/mcp_alternatives.json` | alternative wordings for `gather`, written as a client model would, without the grades |
 | `rapid/main.go` | the rapid classifier (same prompt, schema, batches as the backend) over a pool; paid, ~$0.11 per run |
 | `data/queries.json` | the query set (id, kind idea/exact, language, query, source) |
 | `data/runs/<date>/manifest.json` | when, git commit, sources and their state (Qdrant points per collection), notes |
@@ -127,3 +129,32 @@ Notes:
   One branch search failed (gather hit Claude max_tokens with effort high, scored 0).
   Check the logs for `semantic_search: vector query failed`: a missing collection/alias turns the tool into a soft
   no-op (the first branch run of that day was such a run).
+
+## Public MCP tools (mcp_eval.py, 2026-12-21)
+
+The tools external agents get (`archive-backend mcp`), scored like e2e: `mcp_eval.py` writes
+`<run>/e2e/mcp-*/<query_id>.json`, then `e2e.py todo` / grading / `e2e.py score --names mcp-search,...`.
+
+```bash
+# local MCP with high limits (copy config.toml, add [mcp] gather-per-minute=10000, requests-per-minute=10000)
+archive-backend mcp -c <config> --bind_address 127.0.0.1:8091
+python3 misc/search_gold/mcp_eval.py misc/search_gold/data/runs/2026-12-16 --base http://127.0.0.1:8091/mcp
+```
+
+40 queries, local ES (staging copy) and Qdrant `archive_chunks_v2`, 343 new grades (Opus subagents, same rules;
+compilations quoting a ct* article stay 1):
+
+| variant | nDCG@10 | P2@10 | P1@10 | seconds |
+|---|---|---|---|---|
+| `search`, the query alone | 0.41 | 0.18 | 0.45 | 2 |
+| `gather`, the query alone | **0.77** | **0.44** | 0.88 | 2 |
+| `gather` + 3 alternative wordings | 0.74 | 0.39 | 0.89 | 6 |
+| `gather` + alternatives, no semantic_search | 0.65 | 0.25 | 0.87 | 7 |
+
+On the 15 he queries of the e2e comparison: `gather` 0.77, the branch's rapid reasoning search 0.77 / 0.72, master
+0.69 / 0.64 — without a model on our side, in 2 s instead of 26. Alternatives helped on 10 queries and hurt on 19:
+single-word synonyms (e.g. "greed") bring keyword matches off the topic (economy posts) whose highlights score as
+close as semantic passages; they helped where a Hebrew term or an exact title is needed (che06, ces05, ct02). The
+research prompt and the `gather` description now ask for the query alone first and alternatives only for such
+cases. Not tried yet: ranking candidates found only by an alternative lower (wait for real MCP logs).
+

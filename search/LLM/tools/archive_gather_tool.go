@@ -99,7 +99,7 @@ func (t *ArchiveGatherTool) Definition() llm.ReasoningToolDefinition {
 		"query": map[string]interface{}{"type": "string", "description": "The user's request in its own words; results are ranked by their closeness to it."},
 		"alternative_queries": map[string]interface{}{
 			"type": "array", "maxItems": archiveGatherMaxAlternatives, "items": map[string]interface{}{"type": "string"},
-			"description": "Other wordings searched as well: synonyms, singular and plural, the Hebrew term next to a translation, each plausible reading of an idiom or term.",
+			"description": "Optional other wordings searched as well. Use them only for what the query cannot find: the Hebrew term of a translated concept, an exact title, another reading of an ambiguous idiom. Single-word synonyms bring keyword matches off the topic.",
 		},
 		"semantic": map[string]interface{}{"type": "boolean", "description": "Also search by meaning (default true when available; skipped with sources, persons, tags or several collections)."},
 		"size": map[string]interface{}{"type": "integer", "minimum": 1, "maximum": archiveGatherMaxSize,
@@ -113,10 +113,10 @@ func (t *ArchiveGatherTool) Definition() llm.ReasoningToolDefinition {
 	return llm.ReasoningToolDefinition{
 		Name:  archiveGatherToolName,
 		Title: "Gather and rank candidates",
-		Description: "Search the archive with several wordings at once, and by meaning, and get one merged list without " +
-			"duplicates, ordered by closeness to the query. Use it to start research on a question or topic instead of " +
-			"many separate searches; then judge the candidates and read the best ones. found_by tells which wordings " +
-			"(index in queries) or semantic found each result. Filters are those of search.",
+		Description: "Search the archive lexically and by meaning at once, and get one merged list without duplicates, " +
+			"ordered by closeness to the query. Use it to start research on a question or topic, with the user's request " +
+			"as query, instead of many separate searches; then judge the candidates and read the best ones. found_by " +
+			"tells which wordings (index in queries) or semantic found each result. Filters are those of search.",
 		Parameters: map[string]interface{}{
 			"type":                 "object",
 			"properties":           properties,

@@ -1569,3 +1569,348 @@
 {"query_id": "ct05", "result_type": "sources", "uid": "4jvCte3B", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "Zohar: Torah is ZA, middle line; related"}
 {"query_id": "ct05", "result_type": "units", "uid": "Oy9AIPNu", "grade": 1, "grader": "opus-subagent", "at": "2026-12-16", "note": "TV program on middle line, not Torah; related"}
 {"query_id": "ct01", "result_type": "units", "uid": "nrFGOcon", "grade": 2, "grader": "claude-review", "at": "2026-12-16", "note": "lesson titled with the exact article title = lesson on it (as ct02)"}
+{"query_id": "ces05", "result_type": "sources", "uid": "AerA1hNN", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "TES glossary on mirror/Arich Anpin, not Atzmuto light"}
+{"query_id": "ces05", "result_type": "sources", "uid": "f72ESoE9", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Zohar on azure light of Malchut, unrelated"}
+{"query_id": "ces05", "result_type": "sources", "uid": "JgspdZmS", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Zohar radiance of firmament, not about Atzmuto"}
+{"query_id": "ces05", "result_type": "sources", "uid": "ldrFtcev", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Malchut as non-shining mirror, unrelated"}
+{"query_id": "ces05", "result_type": "sources", "uid": "NslF3LJh", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Zohar two lights in firmament, unrelated"}
+{"query_id": "ces05", "result_type": "posts", "uid": "3-92479", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Light emanates from Atzmuto, but no name given"}
+{"query_id": "ces05", "result_type": "posts", "uid": "3-92690", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "States light of Ein Sof emanates from Atzmuto"}
+{"query_id": "ces05", "result_type": "posts", "uid": "3-111952", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Explains Atzmuto, not the name of its light"}
+{"query_id": "ces05", "result_type": "tweets", "uid": "988125320678166529", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Mentions Atzmuto as upper light, partial"}
+{"query_id": "ces05", "result_type": "posts", "uid": "3-93477", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Filling with upper light, not about Atzmuto"}
+{"query_id": "ces05", "result_type": "posts", "uid": "3-82440", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Mentions Atzmuto only in passing"}
+{"query_id": "ces05", "result_type": "sources", "uid": "IE2sFFPH", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Light leaving the Emanator, related only"}
+{"query_id": "ces05", "result_type": "sources", "uid": "aNhGvjiz", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Light without Kli is Atzmuto; called Ein Sof"}
+{"query_id": "ces05", "result_type": "units", "uid": "kzTFZCdu", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Defines Atzmuto, not its emanating light"}
+{"query_id": "ces05", "result_type": "posts", "uid": "3-89893", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Hochma/Hasadim lights, no link to Atzmuto"}
+{"query_id": "ct03", "result_type": "sources", "uid": "QiHjIAz0", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Other Rabash article on animal spirit; related"}
+{"query_id": "ct03", "result_type": "tags", "uid": "P8VuZwUo", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Tag on levels incl. animal and man; title only"}
+{"query_id": "ct03", "result_type": "sources", "uid": "uTJuZwwj", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Different article contrasting animal and human soul"}
+{"query_id": "ct03", "result_type": "units", "uid": "HgQuYtU3", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation quoting the article, not article itself"}
+{"query_id": "ct03", "result_type": "units", "uid": "N0OAF05k", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Excerpt from different article, not man/animal"}
+{"query_id": "ct03", "result_type": "sources", "uid": "6SCYH2fw", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Zohar on sacrifices, not spiritual-work meaning"}
+{"query_id": "ct03", "result_type": "posts", "uid": "1-317135", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Rising from animal to human level, partial"}
+{"query_id": "ct03", "result_type": "units", "uid": "ZNWtQJne", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation quoting the article excerpt"}
+{"query_id": "ct03", "result_type": "units", "uid": "o621j7E9", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Excerpt of different article on greatness"}
+{"query_id": "ct03", "result_type": "units", "uid": "MIJB8jSr", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Prayer compilation, unrelated article"}
+{"query_id": "ct03", "result_type": "units", "uid": "jr6QGWTM", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation quoting the article excerpt"}
+{"query_id": "che02", "result_type": "units", "uid": "o9MGAPC3", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title matches, no text"}
+{"query_id": "che02", "result_type": "units", "uid": "JpoxGAQK", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title matches, no text"}
+{"query_id": "che02", "result_type": "tags", "uid": "xBeWMCQo", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Tag on Creator's greatness, title only"}
+{"query_id": "che02", "result_type": "posts", "uid": "4-17849", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title matches, no text"}
+{"query_id": "che02", "result_type": "units", "uid": "X04v2Fl6", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Defines Creator's importance, not how to increase"}
+{"query_id": "che02", "result_type": "posts", "uid": "4-132150", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title matches, no text"}
+{"query_id": "che02", "result_type": "units", "uid": "41LEXtYb", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Explains lack of Creator's greatness, not how"}
+{"query_id": "che02", "result_type": "units", "uid": "0oOlPKE1", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title matches, no text"}
+{"query_id": "che02", "result_type": "units", "uid": "T6mjfxQv", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Turning to the Creator, loosely related"}
+{"query_id": "che02", "result_type": "units", "uid": "f7xtwear", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Advises seeking friends to raise Giver's importance"}
+{"query_id": "che09", "result_type": "posts", "uid": "4-179399", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title on past pains, no text"}
+{"query_id": "che09", "result_type": "posts", "uid": "4-180424", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title on history, no text"}
+{"query_id": "che09", "result_type": "posts", "uid": "4-171318", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Questions about changing past, no answer shown"}
+{"query_id": "che09", "result_type": "units", "uid": "Ykr3ZOZ5", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "About relation to Creator, not the past"}
+{"query_id": "che09", "result_type": "units", "uid": "XoIuthmU", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Remorse for past explained briefly"}
+{"query_id": "che09", "result_type": "units", "uid": "cbR6dYpF", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Passing mention of remorse, off topic"}
+{"query_id": "che09", "result_type": "units", "uid": "8Qu6pD2W", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Explains remorse for the past, partial"}
+{"query_id": "che09", "result_type": "posts", "uid": "4-93424", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Past was His doing; stop self-blame"}
+{"query_id": "che09", "result_type": "posts", "uid": "4-67538", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Instead of regret, see none else besides Him"}
+{"query_id": "che10", "result_type": "units", "uid": "voGZBIlU", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Children absorb social tensions, partial"}
+{"query_id": "che10", "result_type": "posts", "uid": "4-168745", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Child suicide and bullying, not wars"}
+{"query_id": "che10", "result_type": "units", "uid": "FUjcadZJ", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Social boycott among children, not wars"}
+{"query_id": "che10", "result_type": "units", "uid": "Q8YQ1VBh", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Mentions children dying in war only in passing"}
+{"query_id": "che10", "result_type": "posts", "uid": "4-139807", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Lists worries, nothing on children in wars"}
+{"query_id": "che10", "result_type": "units", "uid": "XOiuYnSS", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Parenting patience, unrelated"}
+{"query_id": "che10", "result_type": "units", "uid": "pWJDm3EY", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Question on children at front, no answer"}
+{"query_id": "che10", "result_type": "posts", "uid": "4-180465", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Children's future and parents, not wars"}
+{"query_id": "ces02", "result_type": "sources", "uid": "eKY6PhmO", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Baal HaSulam explains love thy neighbor"}
+{"query_id": "ces02", "result_type": "posts", "uid": "3-111252", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Post on love of neighbor, only question shown"}
+{"query_id": "ces02", "result_type": "tags", "uid": "bwTaBkz3", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Tag title only"}
+{"query_id": "ces02", "result_type": "tags", "uid": "8bLHKUKY", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Tag title only"}
+{"query_id": "ces02", "result_type": "posts", "uid": "3-96609", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Mentions love of neighbor briefly"}
+{"query_id": "ces02", "result_type": "posts", "uid": "3-88989", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Rising above egoism to connection, partial"}
+{"query_id": "che05", "result_type": "units", "uid": "xsrCULdu", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Astronomy article, unrelated"}
+{"query_id": "che05", "result_type": "posts", "uid": "4-4041", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Attain past via rising above ego, partial"}
+{"query_id": "che05", "result_type": "units", "uid": "lCElSww0", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Directly answers whether past incarnations can be known"}
+{"query_id": "che05", "result_type": "units", "uid": "wh6z9dh5", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Says one can discover past incarnations oneself"}
+{"query_id": "che05", "result_type": "posts", "uid": "4-2478", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Asks about previous incarnation, no answer shown"}
+{"query_id": "che05", "result_type": "posts", "uid": "4-146571", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Explains why previous incarnations are not remembered"}
+{"query_id": "cen07", "result_type": "units", "uid": "nM2q9Dmz", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Working with deficiency, not filling it"}
+{"query_id": "cen07", "result_type": "units", "uid": "qqSY8pLp", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Adding deficiency after fulfillment, related"}
+{"query_id": "cen07", "result_type": "posts", "uid": "2-308116", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Developing deficiency, not filling"}
+{"query_id": "cen07", "result_type": "posts", "uid": "2-308005", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Increasing spiritual deficiency, related"}
+{"query_id": "cen07", "result_type": "posts", "uid": "2-314199", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "True deficiency in ten, related"}
+{"query_id": "cen01", "result_type": "units", "uid": "TQnWpmi7", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Societal family relations, not about being a burden"}
+{"query_id": "cen01", "result_type": "units", "uid": "VlAGHoLj", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Advice for sufferer to think of others; loosely related"}
+{"query_id": "cen01", "result_type": "units", "uid": "RD9p1Gxb", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Caring in the ten; not about burdening loved ones"}
+{"query_id": "cen01", "result_type": "sources", "uid": "LpOSTRQu", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Do not rely on people; spiritual, partially related"}
+{"query_id": "cen01", "result_type": "posts", "uid": "2-58309", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Mentions parents not wanting to be burdened by children"}
+{"query_id": "cen01", "result_type": "units", "uid": "xTpTUVpx", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Taking on family burden, opposite direction"}
+{"query_id": "cen01", "result_type": "posts", "uid": "2-102940", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Man avoiding family burden; off topic"}
+{"query_id": "cen01", "result_type": "posts", "uid": "2-131199", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Expectations in love; not about being a burden"}
+{"query_id": "cen01", "result_type": "posts", "uid": "2-63724", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Spiritual relations, family burdens mentioned in passing"}
+{"query_id": "cen01", "result_type": "posts", "uid": "2-98151", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Demographics, singles avoiding family burden"}
+{"query_id": "cen01", "result_type": "posts", "uid": "2-13573", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Human helplessness at birth; off topic"}
+{"query_id": "cen01", "result_type": "units", "uid": "mOV9fIOs", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Education system; off topic"}
+{"query_id": "cen01", "result_type": "units", "uid": "IVrEm4WK", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Love of others to love of Creator; off topic"}
+{"query_id": "cen06", "result_type": "units", "uid": "VEGvYnfP", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Overcoming envy, lust, honor with Creator's help; related"}
+{"query_id": "cen06", "result_type": "units", "uid": "1v9Y3OS2", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "How to deal with envy; related to greed"}
+{"query_id": "cen06", "result_type": "units", "uid": "ovYZzORZ", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ego dampening envy; related, not greed directly"}
+{"query_id": "cen06", "result_type": "posts", "uid": "2-2413", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Economy ruined by greed; no text, not personal"}
+{"query_id": "cen06", "result_type": "posts", "uid": "2-247418", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Greed as insatiable spiritual desire; partial"}
+{"query_id": "cen06", "result_type": "tweets", "uid": "1267681645169180673", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Tweet fragment: goodwill rather than greed"}
+{"query_id": "cen06", "result_type": "posts", "uid": "2-48762", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Economic models; no supporting text"}
+{"query_id": "cen06", "result_type": "posts", "uid": "2-303083", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Dialogue between greed and generosity; related"}
+{"query_id": "cen06", "result_type": "posts", "uid": "2-3691", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Bankers' greed, social-economic; off question"}
+{"query_id": "cen06", "result_type": "sources", "uid": "rEmEnoBh", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Zohar mention of coveting; off topic"}
+{"query_id": "cen06", "result_type": "sources", "uid": "m5o0wPPV", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Zohar men who hate greed; not how-to"}
+{"query_id": "cen06", "result_type": "posts", "uid": "2-323226", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Society of future; greed mentioned in passing"}
+{"query_id": "cen05", "result_type": "sources", "uid": "9nU3N2k2", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Rabash article on importance of friends itself"}
+{"query_id": "cen05", "result_type": "sources", "uid": "WhVeEvxC", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Explains why one needs friends: love of Creator"}
+{"query_id": "cen05", "result_type": "units", "uid": "18BhrX3l", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Importance of friends tied to feeling the Creator"}
+{"query_id": "cen05", "result_type": "tags", "uid": "JtgTaB7B", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Tag title only, no text"}
+{"query_id": "cen05", "result_type": "units", "uid": "pgWcMJSZ", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title matches, no supporting text"}
+{"query_id": "cen05", "result_type": "units", "uid": "xc1oXoll", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Explains need for supportive environment to change ego"}
+{"query_id": "cen05", "result_type": "posts", "uid": "2-254044", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "How to increase importance, not why"}
+{"query_id": "cen05", "result_type": "posts", "uid": "2-190371", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Friends pull one out of egoism; explains why"}
+{"query_id": "cen05", "result_type": "posts", "uid": "2-289128", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "How to feel importance of friend; partial"}
+{"query_id": "cen05", "result_type": "units", "uid": "lN8ITHY3", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Lecture on topic; passage is only introduction"}
+{"query_id": "che08", "result_type": "units", "uid": "VicDC7EQ", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Praying for friend brings good; not how correctly"}
+{"query_id": "che08", "result_type": "units", "uid": "dCPhfhHH", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Directly answers how to make correct prayer for friends"}
+{"query_id": "che08", "result_type": "units", "uid": "XFVaVUOS", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Clip title only on praying for friends"}
+{"query_id": "che08", "result_type": "posts", "uid": "4-159094", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Post title only: praying for others"}
+{"query_id": "che08", "result_type": "units", "uid": "xBo3ivXo", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Workshop on prayer for friends; passage generic"}
+{"query_id": "che08", "result_type": "units", "uid": "Vh6hfyZC", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "States one must pray for friends; little how"}
+{"query_id": "che08", "result_type": "units", "uid": "a6IZx6lV", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Everyone praying for all; partial guidance"}
+{"query_id": "che08", "result_type": "units", "uid": "MrJ9PXxB", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Clip title only: prayer for friends"}
+{"query_id": "che08", "result_type": "units", "uid": "OGK28fBw", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Pray and connect to save friend; partial"}
+{"query_id": "ces03", "result_type": "units", "uid": "c8dfYOuY", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Imagination shapes life and reality; related, not Kabbalah"}
+{"query_id": "ces03", "result_type": "units", "uid": "ghwYQktF", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Changing thoughts changes reality; thought primary to matter"}
+{"query_id": "ces03", "result_type": "posts", "uid": "3-87219", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title on point; snippet only hints answer"}
+{"query_id": "ces03", "result_type": "posts", "uid": "3-69957", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title on point; little supporting text"}
+{"query_id": "ces03", "result_type": "tweets", "uid": "980970893471076352", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Creation thought created reality; partial"}
+{"query_id": "ces03", "result_type": "tweets", "uid": "1166787703003914242", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Reality is in thought; brief tweet"}
+{"query_id": "ces03", "result_type": "tweets", "uid": "1000637547763175424", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Creation thought acts in everything; partial"}
+{"query_id": "ces03", "result_type": "posts", "uid": "3-83090", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "We describe reality with our thought; partial"}
+{"query_id": "cen02", "result_type": "units", "uid": "jxLnQs0Q", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Describes how upper light couples with screen"}
+{"query_id": "cen02", "result_type": "posts", "uid": "2-303715", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Everything flows through upper light; vague"}
+{"query_id": "cen02", "result_type": "posts", "uid": "2-335248", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Defines upper light, not how it works"}
+{"query_id": "cen02", "result_type": "posts", "uid": "2-321939", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Exposing self to light's influence; partial mechanism"}
+{"query_id": "cen02", "result_type": "posts", "uid": "2-328289", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Attracting surrounding lights in our work; partial"}
+{"query_id": "cen02", "result_type": "posts", "uid": "2-324370", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Upper light restriction on ascent; partial"}
+{"query_id": "cen02", "result_type": "posts", "uid": "2-274949", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Working with light via study, friends; partial"}
+{"query_id": "cru08", "result_type": "units", "uid": "U33CudLx", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Prayer doesn't work unless we activate and check it"}
+{"query_id": "cru08", "result_type": "sources", "uid": "CCSV1mk0", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Prayer as lack in heart; related"}
+{"query_id": "cru08", "result_type": "posts", "uid": "1-317883", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title on working on prayer, no text"}
+{"query_id": "cru08", "result_type": "units", "uid": "vQPE5MjV", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Prayer prepares vessels; related"}
+{"query_id": "cru08", "result_type": "posts", "uid": "1-333121", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title only, poor man's prayer; nothing shows answer"}
+{"query_id": "cru08", "result_type": "units", "uid": "j0SilgPE", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Lip-service prayer, body disagrees; partial"}
+{"query_id": "ct01", "result_type": "units", "uid": "UhEe6FY1", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title 'covenant' only, no text"}
+{"query_id": "ct01", "result_type": "tags", "uid": "Jd6erEA5", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Covenant tag, no text"}
+{"query_id": "ct01", "result_type": "units", "uid": "9fK7yD4N", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Quotes Rabash article on cutting covenant directly"}
+{"query_id": "ct01", "result_type": "units", "uid": "aaZnD638", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Cites article 31 on covenant in the work"}
+{"query_id": "ct01", "result_type": "units", "uid": "IhmbfPbR", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Salt covenant convention lesson; quotes article partly"}
+{"query_id": "ces01", "result_type": "units", "uid": "ty3spRur", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Humanity regresses as desire grows; not personal effort"}
+{"query_id": "ces01", "result_type": "units", "uid": "OTQR3b7d", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Effort yet feels going backward instead of advancing; explained"}
+{"query_id": "ces01", "result_type": "units", "uid": "MHdzGrLp", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Step forward feels worse because measured in ego desires"}
+{"query_id": "ces01", "result_type": "tweets", "uid": "1096079530769436672", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ascents without descents when not working for self"}
+{"query_id": "ces01", "result_type": "posts", "uid": "3-24204", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Descents reveal deeper uncorrected desire; purpose explained"}
+{"query_id": "ces01", "result_type": "tweets", "uid": "1079820805188526085", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Exile taste, ascents and descents; general"}
+{"query_id": "ces01", "result_type": "posts", "uid": "3-106072", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Descent reveals extra egoistic desires needed for ascent"}
+{"query_id": "ces01", "result_type": "units", "uid": "nHIcYLhm", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ascents/descents lesson, mutual help; partial"}
+{"query_id": "ces01", "result_type": "units", "uid": "VH7YAVby", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Person dead inside during descent; partial"}
+{"query_id": "ces01", "result_type": "units", "uid": "v2xzjf6b", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Descents open uncorrected vessels, needed to advance"}
+{"query_id": "ces01", "result_type": "units", "uid": "5ZiUCY6k", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Descent appears from advancing toward connection"}
+{"query_id": "ces01", "result_type": "units", "uid": "T5gUt17e", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "What to do in descent; related only"}
+{"query_id": "ces01", "result_type": "posts", "uid": "3-114418", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "About following Moses; effort mention only"}
+{"query_id": "cru07", "result_type": "units", "uid": "z86m2Hw2", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Friend in descent: embrace, give greatness of Creator"}
+{"query_id": "cru07", "result_type": "units", "uid": "kvj1ouGw", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Direct Q&A how to help friends in descent"}
+{"query_id": "cru07", "result_type": "tweets", "uid": "1094849298053902339", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Help friend in descent: descend to her, lift"}
+{"query_id": "cru07", "result_type": "tweets", "uid": "971697681398751232", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Friends help each other turn descents to ascents"}
+{"query_id": "cru07", "result_type": "units", "uid": "OnDTWUV3", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Question about friend in descent; answer not shown"}
+{"query_id": "cru07", "result_type": "units", "uid": "beF0kXpN", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Group senses friend's descent, help each other ascend"}
+{"query_id": "cru07", "result_type": "posts", "uid": "1-311578", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title only about descent; no text"}
+{"query_id": "cru07", "result_type": "units", "uid": "7qQaqgFU", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Helping fearful friend; pray together; partial"}
+{"query_id": "cru07", "result_type": "units", "uid": "HoKbDony", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Lowering oneself to friend's descent to help"}
+{"query_id": "cru07", "result_type": "units", "uid": "Oo6X5V8M", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Own descent, ten helps; partial"}
+{"query_id": "cru07", "result_type": "units", "uid": "Bq87FL1U", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ascents/descents in ten, stay together; general"}
+{"query_id": "cru07", "result_type": "units", "uid": "0FplkGbf", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Helping friend in material hardship, not descent"}
+{"query_id": "cru02", "result_type": "units", "uid": "gWlzJXY9", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Broken relations, dislike neighbor; general"}
+{"query_id": "cru02", "result_type": "units", "uid": "rwoeQ9Ji", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Why am I angry at people; partial"}
+{"query_id": "cru02", "result_type": "posts", "uid": "1-75310", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title on irritation and hatred; no text"}
+{"query_id": "cru02", "result_type": "units", "uid": "ue2leG2o", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Peace in world, development; not irritation"}
+{"query_id": "cru02", "result_type": "units", "uid": "MchfNVgt", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Road rage irritation mentioned; tangential"}
+{"query_id": "cru02", "result_type": "posts", "uid": "1-46344", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Recognition of evil; not about people irritating"}
+{"query_id": "cru02", "result_type": "posts", "uid": "1-196044", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Global crises cause irritation; off topic"}
+{"query_id": "cru02", "result_type": "units", "uid": "dQf3Jq7j", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Irritation in another reflects same trait in me"}
+{"query_id": "cru02", "result_type": "posts", "uid": "1-206942", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Children raised as strangers; off topic"}
+{"query_id": "cru02", "result_type": "posts", "uid": "1-106999", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Irritation between partners from egoism; partial"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-3053", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Obstacles overcome with intention; answer given"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-302029", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Questions on obstacles; answer not shown"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-293530", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Question on energy to overcome; no answer"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-318327", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Can we always overcome obstacles; brief"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-299444", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Not fearing obstacles; Creator creates them; partial"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-330796", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title matches; text only related links"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-230939", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Scientific research obstacles; not spiritual work"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-318220", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Overcome obstacles by resolving within the ten"}
+{"query_id": "cen08", "result_type": "posts", "uid": "2-292189", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Overcome obstacles through greater connection"}
+{"query_id": "che01", "result_type": "units", "uid": "M2PcIQGR", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Correct study principles: true sources, teacher, no materialization"}
+{"query_id": "che01", "result_type": "units", "uid": "Fl4RGlbG", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Kabbalah teaches perception; not study method"}
+{"query_id": "che01", "result_type": "units", "uid": "DXRRTz6p", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Obligation to study Kabbalah; not how"}
+{"query_id": "che01", "result_type": "units", "uid": "CTVeyzAS", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Clip title on devotion to study; no text"}
+{"query_id": "che01", "result_type": "posts", "uid": "4-52253", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Fixed order of study mentioned; partial"}
+{"query_id": "che01", "result_type": "posts", "uid": "4-12446", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Who should study, obligation; not how"}
+{"query_id": "che01", "result_type": "units", "uid": "fPBw7zaR", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Study with desire to understand draws surrounding light"}
+{"query_id": "che01", "result_type": "posts", "uid": "4-181228", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "How study contributes to love; tangential"}
+{"query_id": "cru03", "result_type": "units", "uid": "aaYxJo6l", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "What maaser is; not intention"}
+{"query_id": "cru03", "result_type": "posts", "uid": "1-362250", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Maaser includes one in spiritual work; partial"}
+{"query_id": "cru03", "result_type": "units", "uid": "4RPtcZAh", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Maaser lesson title only; no text"}
+{"query_id": "cru03", "result_type": "units", "uid": "aNT6pD31", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Maaser lesson title only; no text"}
+{"query_id": "cru03", "result_type": "units", "uid": "JKU1QNi8", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Maaser lesson title only; no text"}
+{"query_id": "cru03", "result_type": "tags", "uid": "0R9aHscG", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Maaser tag; no text"}
+{"query_id": "cru03", "result_type": "posts", "uid": "1-332389", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Maaser practical questions; not intention"}
+{"query_id": "ct05", "result_type": "units", "uid": "NVysqd9N", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation quoting the article; not article itself"}
+{"query_id": "ct05", "result_type": "units", "uid": "ugF5u09F", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation quoting the article; not article itself"}
+{"query_id": "ct05", "result_type": "units", "uid": "Nn9rcS6a", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation citing the article; not article itself"}
+{"query_id": "ct05", "result_type": "units", "uid": "cXbNNh1i", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation quoting the article; not article itself"}
+{"query_id": "ct05", "result_type": "units", "uid": "68VkBNLm", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation citing the article; not article itself"}
+{"query_id": "ct05", "result_type": "units", "uid": "VvO6exXm", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Compilation quoting the article; not article itself"}
+{"query_id": "cen10", "result_type": "units", "uid": "gPwV0Yf1", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Bible language ~4000 years ago; partial dating"}
+{"query_id": "cen10", "result_type": "posts", "uid": "2-216646", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Bible original language; not when written"}
+{"query_id": "cen10", "result_type": "posts", "uid": "2-233057", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Honoring parents; off topic"}
+{"query_id": "cen10", "result_type": "posts", "uid": "2-168062", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Jacob struggle question; off topic"}
+{"query_id": "ces04", "result_type": "sources", "uid": "Ezv75YVt", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Defines humility as self-annulment before others"}
+{"query_id": "ces04", "result_type": "units", "uid": "siSyscva", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Explains humility as key quality to approach Creator"}
+{"query_id": "ces04", "result_type": "sources", "uid": "ZNNbdDP5", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Discusses humility of Moses, tangential to definition"}
+{"query_id": "ces04", "result_type": "posts", "uid": "3-100546", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Question on pride developing humility, snippet only"}
+{"query_id": "ces04", "result_type": "units", "uid": "NnUHyXqp", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "About friends gathering, not humility"}
+{"query_id": "ces04", "result_type": "posts", "uid": "3-105520", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Question on feeling humility, snippet only"}
+{"query_id": "ces04", "result_type": "posts", "uid": "3-99405", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Humility and pride questions, no answer text"}
+{"query_id": "ces04", "result_type": "sources", "uid": "ZWsRbALq", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Defines humility in act and thought"}
+{"query_id": "ces04", "result_type": "units", "uid": "zOPdTXK6", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Creator's humility, related not definition"}
+{"query_id": "ces04", "result_type": "sources", "uid": "bLiRLMFR", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Self-annulment explained as humility"}
+{"query_id": "ces04", "result_type": "sources", "uid": "7SlpRtOc", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Humility mentioned tangentially in letter"}
+{"query_id": "ces04", "result_type": "sources", "uid": "e7VJ9nJs", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Self-annulment explained as humility"}
+{"query_id": "ces04", "result_type": "posts", "uid": "3-77788", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Humility of leaders, partial"}
+{"query_id": "cru09", "result_type": "units", "uid": "LdsRClXo", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Lines and middle line, not how to transition"}
+{"query_id": "cru09", "result_type": "units", "uid": "SrxOhoAa", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Left and right lines generally"}
+{"query_id": "cru09", "result_type": "units", "uid": "raRY7hBR", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Three lines generally, not transition"}
+{"query_id": "cru09", "result_type": "sources", "uid": "1lskO2mH", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Mixing two lines, related"}
+{"query_id": "cru09", "result_type": "posts", "uid": "1-323839", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Directly asks and answers moving to right line"}
+{"query_id": "cru09", "result_type": "units", "uid": "x1Si9vBe", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Mentions transition left to right, brief answer"}
+{"query_id": "cru09", "result_type": "posts", "uid": "1-323226", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Lines generally, middle line advice"}
+{"query_id": "cru09", "result_type": "posts", "uid": "1-330998", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Mentions transition question, snippet only"}
+{"query_id": "cru09", "result_type": "posts", "uid": "1-222767", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Moving between lines, related"}
+{"query_id": "cru09", "result_type": "posts", "uid": "1-127775", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Middle line request, related"}
+{"query_id": "cru09", "result_type": "posts", "uid": "1-127778", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Transitions left to right, filling lines quickly"}
+{"query_id": "cru09", "result_type": "sources", "uid": "JAXLNnMg", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Zohar uniting lines, technical"}
+{"query_id": "cru05", "result_type": "units", "uid": "IVA2htPQ", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Boundaries of the ten, not measuring"}
+{"query_id": "cru05", "result_type": "sources", "uid": "1lskO2mH", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Directly answers whether ten's success can be measured"}
+{"query_id": "cru05", "result_type": "units", "uid": "fsumh1VN", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Title on ten and development, no text"}
+{"query_id": "cru05", "result_type": "units", "uid": "DdjnCKFb", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ten as environment, no measurement"}
+{"query_id": "cru05", "result_type": "units", "uid": "trzOa5bm", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ten as environment lesson, no measurement"}
+{"query_id": "cru05", "result_type": "units", "uid": "Lb8a8aKj", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ten lesson, not about measurement"}
+{"query_id": "cru05", "result_type": "units", "uid": "IzqiCA66", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ten lesson, not about measurement"}
+{"query_id": "cru05", "result_type": "units", "uid": "etYhS3cC", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Ten lesson title only"}
+{"query_id": "cru05", "result_type": "posts", "uid": "1-293595", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Generic development title, no text"}
+{"query_id": "cru05", "result_type": "posts", "uid": "1-324882", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Criterion of progress title only"}
+{"query_id": "che06", "result_type": "units", "uid": "7J9yCJhL", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "States kabbalist feels pain like everyone"}
+{"query_id": "che06", "result_type": "posts", "uid": "4-19741", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "What a kabbalist suffers from"}
+{"query_id": "che06", "result_type": "units", "uid": "reST9uhG", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Kabbalist feeling alone, related"}
+{"query_id": "che06", "result_type": "posts", "uid": "4-168363", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Pain of kabbalist teacher, snippet only"}
+{"query_id": "che06", "result_type": "posts", "uid": "4-162848", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Kabbalist freedom, not pain, no text"}
+{"query_id": "che06", "result_type": "posts", "uid": "4-174233", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Kabbalist fear, mentions pain sensation"}
+{"query_id": "che06", "result_type": "units", "uid": "iO5ateSm", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Pain as purposeful, partial"}
+{"query_id": "che06", "result_type": "posts", "uid": "4-146309", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "What kabbalist feels for humanity, snippet"}
+{"query_id": "che06", "result_type": "units", "uid": "ua3NQcMm", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "About shame, not kabbalist pain"}
+{"query_id": "che07", "result_type": "units", "uid": "4yTNEJy2", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Faith above reason, no barrier discussion"}
+{"query_id": "che07", "result_type": "tags", "uid": "sxxboapw", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Faith above reason tag, no text"}
+{"query_id": "che07", "result_type": "units", "uid": "DSJASfWy", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Faith above reason lesson, title only"}
+{"query_id": "che07", "result_type": "units", "uid": "kMWUJ4y3", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Faith above reason lesson, title only"}
+{"query_id": "che07", "result_type": "units", "uid": "T7y1Ifkh", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Faith above reason lesson, title only"}
+{"query_id": "che07", "result_type": "units", "uid": "tYBbGr55", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Faith above reason lesson, title only"}
+{"query_id": "che07", "result_type": "units", "uid": "RarRFeHF", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Faith above reason lesson, title only"}
+{"query_id": "che07", "result_type": "units", "uid": "pJebpUlO", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Faith above reason lesson, title only"}
+{"query_id": "ct02", "result_type": "units", "uid": "gZONqA19", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Lesson on related law-and-judgment article, not same"}
+{"query_id": "ct02", "result_type": "units", "uid": "mBycpRFJ", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Wages and labor law, off topic"}
+{"query_id": "ct02", "result_type": "units", "uid": "eunslSm7", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Social laws, off topic"}
+{"query_id": "ct02", "result_type": "units", "uid": "4AlvUqD5", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Related Rabash note on law and judgment"}
+{"query_id": "ct02", "result_type": "posts", "uid": "4-152846", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Profession breaking law, off topic"}
+{"query_id": "ct02", "result_type": "sources", "uid": "mMyHf5Cc", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Related Rabash note on law and judgment"}
+{"query_id": "ct02", "result_type": "sources", "uid": "OrScCbDr", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Zohar on law and judgment, related"}
+{"query_id": "cru01", "result_type": "units", "uid": "AZvZAgdS", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Advice: cling to the ten, ask Creator"}
+{"query_id": "cru01", "result_type": "units", "uid": "POoYPl9a", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Fear program title only"}
+{"query_id": "cru01", "result_type": "posts", "uid": "1-307719", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Answers: overcome fear through friendship"}
+{"query_id": "cru01", "result_type": "sources", "uid": "1yKOb8mX", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Sources on fear: none else besides Him"}
+{"query_id": "cru01", "result_type": "posts", "uid": "1-293604", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "Answers how fear is overcome"}
+{"query_id": "cru01", "result_type": "posts", "uid": "1-281037", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Coronavirus fear clip, title only"}
+{"query_id": "ct04", "result_type": "units", "uid": "gWZnDunZ", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Question on focus of friends gathering, not article"}
+{"query_id": "ct04", "result_type": "units", "uid": "5rbgztvw", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Friends gathering event, title only"}
+{"query_id": "ct04", "result_type": "units", "uid": "xBtNvHmt", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Friends gathering event, title only"}
+{"query_id": "ct04", "result_type": "units", "uid": "jIySpYOx", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Friends gathering event, title only"}
+{"query_id": "che03", "result_type": "units", "uid": "SXz84iKY", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "prayer only for group connection, not mechanics"}
+{"query_id": "che03", "result_type": "units", "uid": "GR5UbFyT", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "real prayer impossible; repeat effort; partial"}
+{"query_id": "che03", "result_type": "units", "uid": "skV2dYNz", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "praying for the ten; loosely related"}
+{"query_id": "che03", "result_type": "units", "uid": "1QCzYwC2", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "'Correct prayer' clip, no text"}
+{"query_id": "che03", "result_type": "units", "uid": "yFQXxzrU", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "correct prayer content, not mechanical aspect"}
+{"query_id": "che03", "result_type": "tweets", "uid": "1112074010047795200", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "main prayer content; related only"}
+{"query_id": "che03", "result_type": "posts", "uid": "4-81378", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "artificial desire turned into prayer; gap heart vs point"}
+{"query_id": "che03", "result_type": "posts", "uid": "4-13755", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "prayer is work of heart, not spoken words"}
+{"query_id": "che03", "result_type": "posts", "uid": "4-3759", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "prayer must come from the heart, not words"}
+{"query_id": "che03", "result_type": "units", "uid": "hci477hN", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "prayer is cry from heart, without siddur"}
+{"query_id": "che03", "result_type": "posts", "uid": "4-83653", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "prayer as MAN, lack for bestowal; general"}
+{"query_id": "che03", "result_type": "posts", "uid": "4-127598", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "prayer as constant intention; generic"}
+{"query_id": "che03", "result_type": "units", "uid": "OvG2Rhmr", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "correct prayer in a minyan; related"}
+{"query_id": "cru06", "result_type": "units", "uid": "Hc8D8vAq", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "clarifying truth via environment; partial"}
+{"query_id": "cru06", "result_type": "posts", "uid": "1-317359", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "quarrels in ten addressed, answer not shown"}
+{"query_id": "cru06", "result_type": "units", "uid": "ruMTMDAO", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "how to clarify in ten together; partial"}
+{"query_id": "cru06", "result_type": "units", "uid": "dXLpocTe", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "must clarify in ten, love/hatred; partial"}
+{"query_id": "cru06", "result_type": "posts", "uid": "1-322344", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "disagreement during clarifications in ten addressed"}
+{"query_id": "cru06", "result_type": "units", "uid": "TJqZZlzS", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "annulment before head, judge for conflicts"}
+{"query_id": "cru06", "result_type": "units", "uid": "4jQIfwXN", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "connections between tens, not disputes"}
+{"query_id": "cru06", "result_type": "units", "uid": "3jnlE2g7", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "agreement in the ten; related"}
+{"query_id": "cru06", "result_type": "units", "uid": "KkEMhiyM", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "clarify not who's right, rise above disagreements"}
+{"query_id": "cru06", "result_type": "units", "uid": "zs2lkW7V", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "avoiding harming atmosphere in ten; partial"}
+{"query_id": "cru06", "result_type": "units", "uid": "ohzJw419", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "clarification in ten about guarantee; weak"}
+{"query_id": "cen03", "result_type": "sources", "uid": "de0oATlW", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "explains what punishment really means for suffering"}
+{"query_id": "cen03", "result_type": "sources", "uid": "jnB9Pwgl", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "punishments as separation from faith; related"}
+{"query_id": "cen03", "result_type": "posts", "uid": "2-299687", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "suffering and escaping it; related"}
+{"query_id": "cen03", "result_type": "posts", "uid": "2-305059", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "suffering from separation from Creator; related"}
+{"query_id": "cen03", "result_type": "posts", "uid": "2-195120", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "whether punishment is predetermined; related"}
+{"query_id": "cen03", "result_type": "posts", "uid": "2-231172", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "suffering is remoteness from Creator, not punishment"}
+{"query_id": "cen03", "result_type": "sources", "uid": "QLY3vc1s", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "potential vs actual suffering, punishment; partial"}
+{"query_id": "cen03", "result_type": "posts", "uid": "2-148321", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "why we suffer: unfilled desire; partial"}
+{"query_id": "cen03", "result_type": "posts", "uid": "2-1198", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "why we feel suffering; related"}
+{"query_id": "cen03", "result_type": "posts", "uid": "2-153948", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "why must we suffer; related"}
+{"query_id": "cen04", "result_type": "units", "uid": "vyPjmKLG", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "defines habit becoming second nature from sources"}
+{"query_id": "cen04", "result_type": "tags", "uid": "4hJsuPyg", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "tag title only, no text"}
+{"query_id": "cen04", "result_type": "units", "uid": "YIDBMo6D", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "lesson on topic; passage about habituation"}
+{"query_id": "cen04", "result_type": "units", "uid": "k17X2A3O", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "acquire nature of giving instead of receiving"}
+{"query_id": "cen04", "result_type": "units", "uid": "fgNkz5De", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "lesson on topic; habituating to bestowal"}
+{"query_id": "cen04", "result_type": "units", "uid": "QyYqyrxO", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "question about second nature; partial"}
+{"query_id": "cen04", "result_type": "units", "uid": "ET1XZgaJ", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "reads Shamati 7 definition of second nature"}
+{"query_id": "cen04", "result_type": "posts", "uid": "2-287285", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "different sense: other nature of kabbalist"}
+{"query_id": "cen04", "result_type": "units", "uid": "GFSpvIJU", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "lesson on topic; passage mostly noise"}
+{"query_id": "cen09", "result_type": "units", "uid": "okrNCw28", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "each of us can bring humanity to balance"}
+{"query_id": "cen09", "result_type": "units", "uid": "fX0GQwKZ", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "giving others correction method; partial"}
+{"query_id": "cen09", "result_type": "tweets", "uid": "192919066300788736", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "tweet 'Healers of the world', no text"}
+{"query_id": "cen09", "result_type": "posts", "uid": "2-133816", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "'The Best Healer' title only"}
+{"query_id": "cen09", "result_type": "sources", "uid": "77iTMDmS", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "healing via Creator or messenger; related"}
+{"query_id": "cen09", "result_type": "units", "uid": "13oJG9oG", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "covid health and healing; loosely related"}
+{"query_id": "cen09", "result_type": "sources", "uid": "NW1p7QhD", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "angel Raphael healing the earth; off topic"}
+{"query_id": "cen09", "result_type": "sources", "uid": "8JbATSox", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Creator as healer, illness as correction"}
+{"query_id": "cru04", "result_type": "units", "uid": "bBPm5qF2", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "how to relate to external environment: don't"}
+{"query_id": "cru04", "result_type": "units", "uid": "qT0AErAo", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "correct attitude to the world explained"}
+{"query_id": "cru04", "result_type": "tweets", "uid": "351959918133248002", "grade": 2, "grader": "opus-subagent", "at": "2026-12-21", "note": "relations with outer world pass through connection"}
+{"query_id": "cru04", "result_type": "posts", "uid": "1-358444", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "relevant title only, no text"}
+{"query_id": "cru04", "result_type": "posts", "uid": "1-16071", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "title about the world, no text"}
+{"query_id": "cru04", "result_type": "posts", "uid": "1-116774", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "mobilize like commandos; no relevant text"}
+{"query_id": "cru04", "result_type": "posts", "uid": "1-86891", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "group and external world; title only"}
+{"query_id": "cru04", "result_type": "units", "uid": "H1Xp3Fcj", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Israel's obligation to humanity; related"}
+{"query_id": "cru10", "result_type": "posts", "uid": "1-1648", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "dissemination law from Moses, not his teacher"}
+{"query_id": "cru10", "result_type": "posts", "uid": "1-246378", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Moses taught method; teacher not stated"}
+{"query_id": "cru10", "result_type": "sources", "uid": "cpWDMRE9", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "meaning of name Moshe; off topic"}
+{"query_id": "cru10", "result_type": "posts", "uid": "1-932", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Moses' background speculated; no teacher"}
+{"query_id": "cru10", "result_type": "posts", "uid": "1-972", "grade": 1, "grader": "opus-subagent", "at": "2026-12-21", "note": "Moses as founder kabbalist; no teacher"}
+{"query_id": "cru10", "result_type": "posts", "uid": "1-187643", "grade": 0, "grader": "opus-subagent", "at": "2026-12-21", "note": "Moshe teaches people; quality of Bina"}
+{"query_id": "ct01", "result_type": "units", "uid": "9fK7yD4N", "grade": 1, "grader": "claude-review", "at": "2026-12-21", "note": "compilation quoting the article; gold rule: 1, not the article"}
+{"query_id": "ct01", "result_type": "units", "uid": "aaZnD638", "grade": 1, "grader": "claude-review", "at": "2026-12-21", "note": "compilation quoting the article; gold rule: 1, not the article"}
