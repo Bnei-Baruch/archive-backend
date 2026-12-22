@@ -1,0 +1,459 @@
+[
+  {
+    "stage": 1,
+    "vus": 1,
+    "seconds": 60.664998048,
+    "calls": 300,
+    "calls_per_second": 4.945190961065075,
+    "sessions_completed": 30,
+    "outcomes": {
+      "ok": 263,
+      "usage_error": 37
+    },
+    "degraded": 0,
+    "error_rate": 0,
+    "by_tool": {
+      "find_in_text": {
+        "calls": 60,
+        "outcomes": {
+          "ok": 45,
+          "usage_error": 15
+        },
+        "p50_ms": 5,
+        "p95_ms": 8,
+        "max_ms": 9,
+        "avg_bytes": 696
+      },
+      "gather": {
+        "calls": 30,
+        "outcomes": {
+          "ok": 30
+        },
+        "p50_ms": 1127,
+        "p95_ms": 1503,
+        "max_ms": 2240,
+        "avg_bytes": 33241
+      },
+      "get_lesson_outline": {
+        "calls": 60,
+        "outcomes": {
+          "ok": 60
+        },
+        "p50_ms": 2,
+        "p95_ms": 3,
+        "max_ms": 5,
+        "avg_bytes": 4599
+      },
+      "get_units": {
+        "calls": 30,
+        "outcomes": {
+          "ok": 30
+        },
+        "p50_ms": 2,
+        "p95_ms": 3,
+        "max_ms": 17,
+        "avg_bytes": 1747
+      },
+      "read_text": {
+        "calls": 60,
+        "outcomes": {
+          "ok": 38,
+          "usage_error": 22
+        },
+        "p50_ms": 3,
+        "p95_ms": 4,
+        "max_ms": 4,
+        "avg_bytes": 2176
+      },
+      "search": {
+        "calls": 30,
+        "outcomes": {
+          "ok": 30
+        },
+        "p50_ms": 516,
+        "p95_ms": 739,
+        "max_ms": 1104,
+        "avg_bytes": 7206
+      },
+      "semantic_search": {
+        "calls": 30,
+        "outcomes": {
+          "ok": 30
+        },
+        "p50_ms": 273,
+        "p95_ms": 334,
+        "max_ms": 346,
+        "avg_bytes": 22182
+      }
+    },
+    "p95_all_ms": 1178,
+    "started_at": "2026-12-21T13:26:32.003368724Z",
+    "finished_at": "2026-12-21T13:27:32.668366773Z"
+  },
+  {
+    "stage": 2,
+    "vus": 2,
+    "seconds": 62.085310915,
+    "calls": 620,
+    "calls_per_second": 9.986259082262341,
+    "sessions_completed": 62,
+    "outcomes": {
+      "ok": 533,
+      "usage_error": 87
+    },
+    "degraded": 0,
+    "error_rate": 0,
+    "by_tool": {
+      "find_in_text": {
+        "calls": 124,
+        "outcomes": {
+          "ok": 88,
+          "usage_error": 36
+        },
+        "p50_ms": 4,
+        "p95_ms": 17,
+        "max_ms": 55,
+        "avg_bytes": 770
+      },
+      "gather": {
+        "calls": 62,
+        "outcomes": {
+          "ok": 62
+        },
+        "p50_ms": 1122,
+        "p95_ms": 1858,
+        "max_ms": 2205,
+        "avg_bytes": 32163
+      },
+      "get_lesson_outline": {
+        "calls": 124,
+        "outcomes": {
+          "ok": 124
+        },
+        "p50_ms": 2,
+        "p95_ms": 18,
+        "max_ms": 44,
+        "avg_bytes": 5897
+      },
+      "get_units": {
+        "calls": 62,
+        "outcomes": {
+          "ok": 62
+        },
+        "p50_ms": 2,
+        "p95_ms": 4,
+        "max_ms": 12,
+        "avg_bytes": 1769
+      },
+      "read_text": {
+        "calls": 124,
+        "outcomes": {
+          "ok": 73,
+          "usage_error": 51
+        },
+        "p50_ms": 3,
+        "p95_ms": 14,
+        "max_ms": 447,
+        "avg_bytes": 2015
+      },
+      "search": {
+        "calls": 62,
+        "outcomes": {
+          "ok": 62
+        },
+        "p50_ms": 497,
+        "p95_ms": 823,
+        "max_ms": 1374,
+        "avg_bytes": 7134
+      },
+      "semantic_search": {
+        "calls": 62,
+        "outcomes": {
+          "ok": 62
+        },
+        "p50_ms": 275,
+        "p95_ms": 385,
+        "max_ms": 464,
+        "avg_bytes": 21995
+      }
+    },
+    "p95_all_ms": 1206,
+    "started_at": "2026-12-21T13:27:42.677859623Z",
+    "finished_at": "2026-12-21T13:28:44.763170538Z"
+  },
+  {
+    "stage": 3,
+    "vus": 4,
+    "seconds": 60.997460337,
+    "calls": 880,
+    "calls_per_second": 14.42683015224172,
+    "sessions_completed": 88,
+    "outcomes": {
+      "ok": 739,
+      "usage_error": 141
+    },
+    "degraded": 0,
+    "error_rate": 0,
+    "by_tool": {
+      "find_in_text": {
+        "calls": 176,
+        "outcomes": {
+          "ok": 119,
+          "usage_error": 57
+        },
+        "p50_ms": 6,
+        "p95_ms": 55,
+        "max_ms": 69,
+        "avg_bytes": 616
+      },
+      "gather": {
+        "calls": 88,
+        "outcomes": {
+          "ok": 88
+        },
+        "p50_ms": 1408,
+        "p95_ms": 2497,
+        "max_ms": 3106,
+        "avg_bytes": 30988
+      },
+      "get_lesson_outline": {
+        "calls": 176,
+        "outcomes": {
+          "ok": 176
+        },
+        "p50_ms": 3,
+        "p95_ms": 36,
+        "max_ms": 54,
+        "avg_bytes": 5542
+      },
+      "get_units": {
+        "calls": 88,
+        "outcomes": {
+          "ok": 88
+        },
+        "p50_ms": 3,
+        "p95_ms": 39,
+        "max_ms": 54,
+        "avg_bytes": 1729
+      },
+      "read_text": {
+        "calls": 176,
+        "outcomes": {
+          "ok": 92,
+          "usage_error": 84
+        },
+        "p50_ms": 4,
+        "p95_ms": 54,
+        "max_ms": 66,
+        "avg_bytes": 2072
+      },
+      "search": {
+        "calls": 88,
+        "outcomes": {
+          "ok": 88
+        },
+        "p50_ms": 705,
+        "p95_ms": 1456,
+        "max_ms": 2352,
+        "avg_bytes": 6597
+      },
+      "semantic_search": {
+        "calls": 88,
+        "outcomes": {
+          "ok": 88
+        },
+        "p50_ms": 301,
+        "p95_ms": 561,
+        "max_ms": 638,
+        "avg_bytes": 21744
+      }
+    },
+    "p95_all_ms": 1715,
+    "started_at": "2026-12-21T13:28:54.772761045Z",
+    "finished_at": "2026-12-21T13:29:55.770221393Z"
+  },
+  {
+    "stage": 4,
+    "vus": 8,
+    "seconds": 63.422017101,
+    "calls": 1170,
+    "calls_per_second": 18.44785223618427,
+    "sessions_completed": 117,
+    "outcomes": {
+      "ok": 1020,
+      "usage_error": 150
+    },
+    "degraded": 0,
+    "error_rate": 0,
+    "by_tool": {
+      "find_in_text": {
+        "calls": 234,
+        "outcomes": {
+          "ok": 179,
+          "usage_error": 55
+        },
+        "p50_ms": 31,
+        "p95_ms": 70,
+        "max_ms": 92,
+        "avg_bytes": 753
+      },
+      "gather": {
+        "calls": 117,
+        "outcomes": {
+          "ok": 117
+        },
+        "p50_ms": 2148,
+        "p95_ms": 3995,
+        "max_ms": 5658,
+        "avg_bytes": 32634
+      },
+      "get_lesson_outline": {
+        "calls": 234,
+        "outcomes": {
+          "ok": 234
+        },
+        "p50_ms": 20,
+        "p95_ms": 52,
+        "max_ms": 83,
+        "avg_bytes": 5933
+      },
+      "get_units": {
+        "calls": 117,
+        "outcomes": {
+          "ok": 117
+        },
+        "p50_ms": 20,
+        "p95_ms": 63,
+        "max_ms": 99,
+        "avg_bytes": 1776
+      },
+      "read_text": {
+        "calls": 234,
+        "outcomes": {
+          "ok": 139,
+          "usage_error": 95
+        },
+        "p50_ms": 24,
+        "p95_ms": 67,
+        "max_ms": 79,
+        "avg_bytes": 2407
+      },
+      "search": {
+        "calls": 117,
+        "outcomes": {
+          "ok": 117
+        },
+        "p50_ms": 1262,
+        "p95_ms": 2473,
+        "max_ms": 3372,
+        "avg_bytes": 6537
+      },
+      "semantic_search": {
+        "calls": 117,
+        "outcomes": {
+          "ok": 117
+        },
+        "p50_ms": 384,
+        "p95_ms": 592,
+        "max_ms": 966,
+        "avg_bytes": 22044
+      }
+    },
+    "p95_all_ms": 2441,
+    "started_at": "2026-12-21T13:30:05.770811093Z",
+    "finished_at": "2026-12-21T13:31:09.192828194Z"
+  },
+  {
+    "stage": 5,
+    "vus": 16,
+    "seconds": 67.826971739,
+    "calls": 1010,
+    "calls_per_second": 14.890831392067849,
+    "sessions_completed": 115,
+    "outcomes": {
+      "ok": 820,
+      "rate_limited": 20,
+      "usage_error": 170
+    },
+    "degraded": 0,
+    "error_rate": 0.019801980198019802,
+    "by_tool": {
+      "find_in_text": {
+        "calls": 190,
+        "outcomes": {
+          "ok": 113,
+          "usage_error": 77
+        },
+        "p50_ms": 40,
+        "p95_ms": 73,
+        "max_ms": 94,
+        "avg_bytes": 724
+      },
+      "gather": {
+        "calls": 115,
+        "outcomes": {
+          "ok": 95,
+          "rate_limited": 20
+        },
+        "p50_ms": 5708,
+        "p95_ms": 8497,
+        "max_ms": 10700,
+        "avg_bytes": 26062
+      },
+      "get_lesson_outline": {
+        "calls": 190,
+        "outcomes": {
+          "ok": 190
+        },
+        "p50_ms": 24,
+        "p95_ms": 67,
+        "max_ms": 130,
+        "avg_bytes": 5212
+      },
+      "get_units": {
+        "calls": 95,
+        "outcomes": {
+          "ok": 95
+        },
+        "p50_ms": 32,
+        "p95_ms": 71,
+        "max_ms": 122,
+        "avg_bytes": 1780
+      },
+      "read_text": {
+        "calls": 190,
+        "outcomes": {
+          "ok": 97,
+          "usage_error": 93
+        },
+        "p50_ms": 31,
+        "p95_ms": 80,
+        "max_ms": 119,
+        "avg_bytes": 2114
+      },
+      "search": {
+        "calls": 115,
+        "outcomes": {
+          "ok": 115
+        },
+        "p50_ms": 2188,
+        "p95_ms": 3925,
+        "max_ms": 4597,
+        "avg_bytes": 6783
+      },
+      "semantic_search": {
+        "calls": 115,
+        "outcomes": {
+          "ok": 115
+        },
+        "p50_ms": 423,
+        "p95_ms": 601,
+        "max_ms": 695,
+        "avg_bytes": 21914
+      }
+    },
+    "p95_all_ms": 5949,
+    "started_at": "2026-12-21T13:31:19.202916572Z",
+    "finished_at": "2026-12-21T13:32:27.029888292Z"
+  }
+]

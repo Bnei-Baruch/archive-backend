@@ -22,5 +22,10 @@ misc/search_gold/data/parts/
 misc/search_gold/data/runs/*/raw/
 misc/search_gold/data/runs/*/todo*.jsonl
 misc/search_gold/data/runs/*/pool.md
-misc/search_gold/data/runs/*/e2e/
+misc/search_gold/data/runs/*/e2e*/
 __pycache__/
+# MCP stress test: commit the tool, reports and summaries; keep raw calls, logs and monitor dumps local
+misc/mcp_stress/runs/**/*
+!misc/mcp_stress/runs/**/
+!misc/mcp_stress/runs/**/REPORT.md
+!misc/mcp_stress/runs/**/summary.json

@@ -196,9 +196,7 @@ read `blogs.name`.
 - Per-tool limits on top of the per-request IP limit (`mcp.ToolLimits`): `semantic_search` 20 calls per IP per
   minute and 4 at once per process (`mcp.semantic-search-per-minute`, `mcp.semantic-search-concurrent`), since every
   call embeds the query on the shared GPU host. A refused call is a `rate_limited` tool error, not an HTTP error.
-- **TODO:** `read_text` is unlimited for now, which allows downloading the whole library. Decide on per-document /
-  per-IP volume limits after watching real usage.
-- **TODO:** decide whether query text is logged (search analytics vs privacy).
+- Open questions (reading volume limits, query logging): see [next-steps.md](next-steps.md).
 
 ## Texts and lesson markup (2026-12-20)
 
@@ -358,10 +356,7 @@ Input: `uid` (required), `query` (1–200 characters, required), `language`, `ma
 
 ### Open
 
-- Per-IP reading volume limit (now unlimited): after watching real use.
-- Outline and times in other languages: when archive-stt markup has translations.
-- Blog posts in `read_text`.
-- Sources: `doc2html` everywhere (headings, page-matching offsets) or `doc2text`.
+See [next-steps.md](next-steps.md).
 
 ## Connector registration
 
