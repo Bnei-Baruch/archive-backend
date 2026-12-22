@@ -9,7 +9,7 @@
   than the user's.
 - **Clip links for media**: a tool that returns a link to a clip (a part of a lesson's video/audio).
 - **Embedded media in LLM clients**: find out whether web and app LLM clients can show embedded HTML, and how
-  to show audio, video and PDF there.
+  to show audio, video and PDF there. Research: `docs/mcp-media.md` (MCP Apps, kmedia `?embed=1` player).
 
 ## MCP server: limits and logging
 
