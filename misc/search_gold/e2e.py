@@ -64,10 +64,11 @@ def run_one(base, q, deb, max_wait):
 
 
 QUERIES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "queries.json")
+QUERIES_PATH = None  # --queries, e.g. data/queries_legacy.json
 
 
 def load_queries():
-    d = json.load(open(QUERIES, encoding="utf-8"))
+    d = json.load(open(QUERIES_PATH or QUERIES, encoding="utf-8"))
     return d["queries"] if isinstance(d, dict) else d
 
 
@@ -197,7 +198,11 @@ def main():
     s = sub.add_parser("score")
     s.add_argument("run")
     s.add_argument("--names", default="", help="comma-separated e2e/<name> runs to compare (default: all)")
+    for sp in (r, t, s):
+        sp.add_argument("--queries", help="query file (default data/queries.json)")
     a = p.parse_args()
+    global QUERIES_PATH
+    QUERIES_PATH = a.queries
     {"run": cmd_run, "todo": cmd_todo, "score": cmd_score}[a.cmd](a)
 
 

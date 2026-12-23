@@ -25,7 +25,8 @@ TYPES = {"content_unit": "units", "source": "sources", "tag": "tags", "collectio
 def call_tool(base, name, arguments, timeout=180):
     body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "tools/call",
                        "params": {"name": name, "arguments": arguments}}).encode()
-    req = urllib.request.Request(base, data=body, headers={"Content-Type": "application/json"})
+    req = urllib.request.Request(base, data=body, headers={"Content-Type": "application/json",
+                                                          "User-Agent": "search-gold-eval"})  # CDN blocks Python-urllib
     with urllib.request.urlopen(req, timeout=timeout) as r:
         result = json.load(r)["result"]
     text = result["content"][0]["text"]
@@ -67,8 +68,10 @@ def main():
     p.add_argument("--variants", default="mcp-search,mcp-gather,mcp-gather-alt,mcp-gather-alt-lex")
     p.add_argument("--ids", default="")
     p.add_argument("--force", action="store_true")
+    p.add_argument("--queries", default=os.path.join(HERE, "data", "queries.json"))
+    p.add_argument("--pause", type=float, default=0, help="seconds between calls (staging: gather-per-minute=10)")
     a = p.parse_args()
-    queries = json.load(open(os.path.join(HERE, "data", "queries.json")))
+    queries = json.load(open(a.queries))
     if a.ids:
         ids = set(a.ids.split(","))
         queries = [q for q in queries if q["id"] in ids]
@@ -88,7 +91,8 @@ def main():
                            "ranking": out.get("ranking"), "notes": out.get("notes"),
                            "total_candidates": out.get("total_candidates")})
             json.dump(record, open(path, "w"), ensure_ascii=False, indent=1)
-            print(variant, q["id"], len(record["result"]["results"]), record["seconds"], out.get("notes") or "")
+            print(variant, q["id"], len(record["result"]["results"]), record["seconds"], out.get("notes") or "", flush=True)
+            time.sleep(a.pause)
 
 
 if __name__ == "__main__":

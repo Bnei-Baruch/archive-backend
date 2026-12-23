@@ -1,0 +1,2224 @@
+[
+ {
+  "id": "lhe01",
+  "kind": "legacy",
+  "language": "he",
+  "query": "542",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מספר תכנית (חיים חדשים)",
+  "weight": 1443.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/AsNLozeK",
+    "result_type": "units",
+    "uid": "AsNLozeK",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe02",
+  "kind": "legacy",
+  "language": "he",
+  "query": "חיים חדשים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים",
+  "weight": 528.6666667,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/zf4lLwyI",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe03",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פתיחה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מאמר בקבלה",
+  "weight": 474.2,
+  "comment": "If date older then week, article goes first.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/XZoflItG",
+    "result_type": "collections",
+    "uid": "XZoflItG",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/Y4ybN1qM",
+    "result_type": "collections",
+    "uid": "Y4ybN1qM",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/yoLixtE4",
+    "result_type": "collections",
+    "uid": "yoLixtE4",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe04",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אין עוד מלבדו",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "נושא בקבלה",
+  "weight": 378.25,
+  "comment": "unclear what is good",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?topic=0db5BBS3_Gvm4nh0t_zuwiS72C",
+    "result_type": "tags",
+    "uid": "zuwiS72C",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_Gvm4nh0t_zuwiS72C",
+    "result_type": "tags",
+    "uid": "zuwiS72C",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe05",
+  "kind": "legacy",
+  "language": "he",
+  "query": "מקובלים כותבים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תכנית טלוויזיה",
+  "weight": 333.2,
+  "comment": "results unsorted inside program",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/fLWpcUjQ",
+    "result_type": "collections",
+    "uid": "fLWpcUjQ",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe06",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שבת",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מושג בקבלה",
+  "weight": 195.75,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/es/programs?topic=VUpFlBnu_rw4zkyI3_nU31MQX5",
+    "result_type": "tags",
+    "uid": "nU31MQX5",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/Il2LP4Z4",
+    "result_type": "units",
+    "uid": "Il2LP4Z4",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/ofPjKepN",
+    "result_type": "units",
+    "uid": "ofPjKepN",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/9SMgzyOn",
+    "result_type": "units",
+    "uid": "9SMgzyOn",
+    "missing": false
+   },
+   {
+    "raw": "shabat morning lesson?",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "lhe07",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פסח",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "חגים",
+  "weight": 177.75,
+  "comment": "מדור חגים groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/c/sf8vI7rz?language=he",
+    "result_type": "collections",
+    "uid": "sf8vI7rz",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/events/holidays?holidays=RWqjxgkj",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=g3ml0jum_1nyptSIo_RWqjxgkj",
+    "result_type": "tags",
+    "uid": "RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/sQLBSVm9",
+    "result_type": "units",
+    "uid": "sQLBSVm9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/zGraxAov",
+    "result_type": "units",
+    "uid": "zGraxAov",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe08",
+  "kind": "legacy",
+  "language": "he",
+  "query": "זוהר",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "זוהר",
+  "weight": 176.4285714,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_fF9Awl9y_m3u0BC6T",
+    "result_type": "tags",
+    "uid": "m3u0BC6T",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=rh_AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe09",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פרשת השבוע",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תנך",
+  "weight": 176.4,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/FMekSMpp",
+    "result_type": "collections",
+    "uid": "FMekSMpp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/yGQYLsbV",
+    "result_type": "collections",
+    "uid": "yGQYLsbV",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/4D87X3Oo",
+    "result_type": "collections",
+    "uid": "4D87X3Oo",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe10",
+  "kind": "legacy",
+  "language": "he",
+  "query": "תע\"ס",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תע\"ס",
+  "weight": 173.1428571,
+  "comment": "groups Should show by default the last lesson?",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe11",
+  "kind": "legacy",
+  "language": "he",
+  "query": "כנס",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "כנס",
+  "weight": 161.8,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe12",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שמעתי",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "ספר קבלה",
+  "weight": 158.25,
+  "comment": "groups - books",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe13",
+  "kind": "legacy",
+  "language": "he",
+  "query": "זוגיות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "נושא חינוך אינטגראלי",
+  "weight": 120.25,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=VUpFlBnu_pXpozaXB_BdfLfqsa",
+    "result_type": "tags",
+    "uid": "BdfLfqsa",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe14",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שירים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מוזיקה",
+  "weight": 100.5,
+  "comment": "נשמר כשיעור?",
+  "expected": [
+   {
+    "raw": "No music section",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "lhe15",
+  "kind": "legacy",
+  "language": "he",
+  "query": "1988",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "שנה",
+  "weight": 53.0,
+  "comment": "Should be lessons and articles for this year of RAbash",
+  "expected": [
+   {
+    "raw": "group rabash articles by year 1988",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "lhe16",
+  "kind": "legacy",
+  "language": "he",
+  "query": "סביבה טובה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "אתר",
+  "weight": 52.66666667,
+  "comment": "תוכנית + נושא",
+  "expected": [
+   {
+    "raw": "http://kabbalahgroup.info/internet/he/users/login",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "lhe17",
+  "kind": "legacy",
+  "language": "he",
+  "query": "רב\"ש",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מקובל",
+  "weight": 52.6,
+  "comment": "group - mekorot",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources",
+    "result_type": "landing_pages",
+    "uid": "library",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/5i0S9RMc?language=he",
+    "result_type": "units",
+    "uid": "5i0S9RMc",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_ssPpRE7p_NreYiGEg",
+    "result_type": "tags",
+    "uid": "NreYiGEg",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe18",
+  "kind": "legacy",
+  "language": "he",
+  "query": "ישיבת חברים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "ישיבת חברים",
+  "weight": 52.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe19",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שיחות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור קבלה כללי",
+  "weight": 52.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/YvPmFc3Z",
+    "result_type": "collections",
+    "uid": "YvPmFc3Z",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/lectures",
+    "result_type": "landing_pages",
+    "uid": "lectures",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe20",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שרטוטים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור בוקר",
+  "weight": 49.75,
+  "comment": "אין שרטוטים?",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons",
+    "result_type": "landing_pages",
+    "uid": "lessons",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe21",
+  "kind": "legacy",
+  "language": "he",
+  "query": "סעודה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "סעודות",
+  "weight": 49.2,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/meals",
+    "result_type": "landing_pages",
+    "uid": "meals",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe22",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הפצה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "הפצה",
+  "weight": 39.33333333,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "group the dissemination lessons/lectures",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "lhe23",
+  "kind": "legacy",
+  "language": "he",
+  "query": "חיים חדשים זוגיות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים + נושא",
+  "weight": 35.8,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "lhe24",
+  "kind": "legacy",
+  "language": "he",
+  "query": "סדנה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "סדנאות",
+  "weight": 31.5,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "lhe25",
+  "kind": "legacy",
+  "language": "he",
+  "query": "01/09/2015",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תאריך",
+  "weight": 31.5,
+  "comment": "Not showing the lessons of that day",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/c/yEmCC7kf?language=he",
+    "result_type": "collections",
+    "uid": "yEmCC7kf",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?dates=2015-09-01_2015-09-01",
+    "result_type": "landing_pages",
+    "uid": "programs",
+    "filters": "dates=2015-09-01_2015-09-01",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe26",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הכנה לישיבת החברים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "הכנות",
+  "weight": 31.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/cu/Fs4Pajlx",
+    "result_type": "units",
+    "uid": "Fs4Pajlx",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/WhVeEvxC",
+    "result_type": "sources",
+    "uid": "WhVeEvxC",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe27",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אסף אוחיון",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מרצה-חבר",
+  "weight": 29.75,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "Group all the programs where he is host",
+    "unresolved": "text"
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: programs he hosts: לומדים ביחד",
+    "result_type": "collections",
+    "uid": "p31Y8Eb6",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: programs he hosts: יסודות",
+    "result_type": "collections",
+    "uid": "aJC609vq",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe28",
+  "kind": "legacy",
+  "language": "he",
+  "query": "קבוצה צעירה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "קבוצה מהכלי",
+  "weight": 29.6,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/dhwDY32y?language=he",
+    "result_type": "units",
+    "uid": "dhwDY32y",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe29",
+  "kind": "legacy",
+  "language": "he",
+  "query": "נשים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "נשים",
+  "weight": 26.0,
+  "comment": "מדור נשים groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/women",
+    "result_type": "landing_pages",
+    "uid": "women_lessons",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/Mx6yjJ5F",
+    "result_type": "collections",
+    "uid": "Mx6yjJ5F",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe30",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הנקודה שבלב",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "ספר הפצה",
+  "weight": 16.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/JZkZxLgv",
+    "result_type": "collections",
+    "uid": "JZkZxLgv",
+    "missing": false
+   },
+   {
+    "raw": "http://66books.co.il/shop/%D7%94%D7%A0%D7%A7%D7%95%D7%93%D7%94-%D7%A9%D7%91%D7%9C%D7%91/",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "lhe31",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אגרת נ",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "אגרות",
+  "weight": 16.4,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/ib0w1sqv",
+    "result_type": "sources",
+    "uid": "ib0w1sqv",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/cT6IAU0f",
+    "result_type": "sources",
+    "uid": "cT6IAU0f",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe32",
+  "kind": "legacy",
+  "language": "he",
+  "query": "דרורי",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "אורח",
+  "weight": 14.0,
+  "comment": "no uid",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/cu/mgLQmqkl?language=he",
+    "result_type": "units",
+    "uid": "mgLQmqkl",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lhe33",
+  "kind": "legacy",
+  "language": "he",
+  "query": "תיאטרון",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תאטרון",
+  "weight": 13.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "Group theater sections",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "lhe34",
+  "kind": "legacy",
+  "language": "he",
+  "query": "בדרך לאמת",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "וידאו הפצה",
+  "weight": 11.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "Movie with rav_",
+    "unresolved": "text"
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: the film בדרך לאמת (סרטים)",
+    "result_type": "units",
+    "uid": "Lr4KE54F",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: the film בדרך לאמת, rebroadcast (אולפן פתוח)",
+    "result_type": "units",
+    "uid": "20RhF76H",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru01",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "введение в науку каббала",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah Article",
+  "weight": 593.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=bs_L2jMWyce_kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru02",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "шамати нет никого кроме него",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Shamati",
+  "weight": 536.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=bs_qMUUn22b_hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru03",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Тайны вечной книги Ноах",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "The secrets of the eternal book",
+  "weight": 514.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs?program=educational_rF9s8T2V&dates=2009-04-08_2009-06-24",
+    "result_type": "landing_pages",
+    "uid": "programs",
+    "filters": "program=educational_rF9s8T2V&dates=2009-04-08_2009-06-24",
+    "missing": false
+   },
+   {
+    "raw": "http://www.kabbalah.info/rus/content/view/frame/63327?/rus/content/view/full/63327&main",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "lru04",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "спроси каббалиста",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "TV Program",
+  "weight": 474.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/TXrFZRBE",
+    "result_type": "collections",
+    "uid": "TXrFZRBE",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru05",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "нет никого кроме него",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Topic in Kabbalah",
+  "weight": 426.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=bs_qMUUn22b_hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru06",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Новая жизнь 1",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "New Life",
+  "weight": 396.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/cu/JmPywLDH",
+    "result_type": "units",
+    "uid": "JmPywLDH",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru07",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Зоар ла АМ",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Zohar",
+  "weight": 311.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/yUcfylRm",
+    "result_type": "sources",
+    "uid": "yUcfylRm",
+    "missing": false
+   },
+   {
+    "raw": "http://zoar-sulam-rus.org/",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "lru08",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Конгресс в Москве",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Congress",
+  "weight": 256.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events?location=Russia%7CMoscow",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "filters": "location=Russia%7CMoscow",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru09",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "ТЭС",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Talmud Eser Sphirot",
+  "weight": 243.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/9xNFLSSp",
+    "result_type": "sources",
+    "uid": "9xNFLSSp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru10",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "вебинар",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Webinar",
+  "weight": 226.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual",
+    "result_type": "landing_pages",
+    "uid": "virtual_lessons",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru11",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "экран",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah concept",
+  "weight": 170.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/daily?topic=0db5BBS3_SWTHcWg3_9ACenxnl",
+    "result_type": "tags",
+    "uid": "9ACenxnl",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru12",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Труды Бааль Сулама",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah Book",
+  "weight": 168.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources",
+    "result_type": "landing_pages",
+    "uid": "library",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru13",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "берешит",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "old testament",
+  "weight": 151.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/NslF3LJh",
+    "result_type": "sources",
+    "uid": "NslF3LJh",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/mmnCkYgm",
+    "result_type": "sources",
+    "uid": "mmnCkYgm",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru14",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Радио-версия блога Михаэля Лайтмана",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Radio",
+  "weight": 142.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://www.laitman.ru/topics/radio-versiya-bloga",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "lru15",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "музыка Бааль Сулама",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Music",
+  "weight": 115.0,
+  "comment": "תאור קיים רק בעברית",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/cu/2s5cegBB",
+    "result_type": "units",
+    "uid": "2s5cegBB",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru16",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "супружество",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Integral education",
+  "weight": 102.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs?topic=VUpFlBnu_pXpozaXB_BdfLfqsa",
+    "result_type": "tags",
+    "uid": "BdfLfqsa",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru17",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Рабаш",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalist",
+  "weight": 94.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/persons/rabash",
+    "unresolved": "page without a search result type"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=rb_rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=rb_b8SHlrfH",
+    "result_type": "sources",
+    "uid": "b8SHlrfH",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_ssPpRE7p_NreYiGEg",
+    "result_type": "tags",
+    "uid": "NreYiGEg",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru18",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "песах",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Holidays",
+  "weight": 86.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events/holidays?holidays=RWqjxgkj",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs?topic=g3ml0jum_1nyptSIo_RWqjxgkj",
+    "result_type": "tags",
+    "uid": "RWqjxgkj",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru19",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "секрет зоар",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Course",
+  "weight": 71.8,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/cu/Lh4xt0W5?language=ru",
+    "result_type": "units",
+    "uid": "Lh4xt0W5",
+    "missing": false
+   },
+   {
+    "raw": "https://lp.kabacademy.com/way_to_yourself/?utm_source=IS_edu.kabacademy&utm_medium=Ret&utm_campaign=7_MO_RUS_INT_vesna_2018",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "lru20",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "женский урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Women",
+  "weight": 67.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/women",
+    "result_type": "landing_pages",
+    "uid": "women_lessons",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru21",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "виртуальный урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "General Kabbalah Lesson",
+  "weight": 57.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru22",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "свива това",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Navigational",
+  "weight": 50.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://kabbalahgroup.info/internet/ru/users/login",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "lru23",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "трапеза",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Meals",
+  "weight": 45.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events/meals",
+    "result_type": "landing_pages",
+    "uid": "meals",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?topic=0db5BBS3_Gvm4nh0t_CPFKhLDW",
+    "result_type": "tags",
+    "uid": "CPFKhLDW",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru24",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "новая жизнь здоровье",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "New Life + Topic",
+  "weight": 45.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/zf4lLwyI?topic=VUpFlBnu_jwqdSTx0_AdZ2fZcv",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru25",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "ешиват",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Yeshivat Haverim",
+  "weight": 42.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru26",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Статья дня",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Noon Article",
+  "weight": 41.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "sviva tova",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "lru27",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "семинары",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Workshops",
+  "weight": 40.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/cu/XAN8FLr3",
+    "result_type": "units",
+    "uid": "XAN8FLr3",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/ML6cughQ",
+    "result_type": "units",
+    "uid": "ML6cughQ",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru28",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "письмо",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Letters",
+  "weight": 38.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/9ZIJ9CkI",
+    "result_type": "sources",
+    "uid": "9ZIJ9CkI",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/VUcyhrcS",
+    "result_type": "sources",
+    "uid": "VUcyhrcS",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru29",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Новости",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Clip",
+  "weight": 38.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/Bkixo25J",
+    "result_type": "collections",
+    "uid": "Bkixo25J",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru30",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "псалмы",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Psalms",
+  "weight": 37.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/XmZdDMdS",
+    "result_type": "sources",
+    "uid": "XmZdDMdS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/uspRWF11",
+    "result_type": "sources",
+    "uid": "uspRWF11",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/4J0HCOhJ",
+    "result_type": "collections",
+    "uid": "4J0HCOhJ",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru31",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "утренний урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Morning Lesson",
+  "weight": 30.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "[Latest]https://kabbalahmedia.info/ru/lessons",
+    "unresolved": "text"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons",
+    "result_type": "landing_pages",
+    "uid": "lessons",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru32",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "винокур",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Lecturer - Friend",
+  "weight": 27.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/rF9s8T2V",
+    "result_type": "collections",
+    "uid": "rF9s8T2V",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/DE7rP7vf",
+    "result_type": "collections",
+    "uid": "DE7rP7vf",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "lru33",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "сочи",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Group from world KLI",
+  "weight": 23.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events?location=Russia%7CSochi",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "filters": "location=Russia%7CSochi",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len01",
+  "kind": "legacy",
+  "language": "en",
+  "query": "new life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים",
+  "weight": 1970.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/zf4lLwyI",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len02",
+  "kind": "legacy",
+  "language": "en",
+  "query": "zohar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "זוהר",
+  "weight": 1578.0,
+  "comment": "1st result: links to text of Zohar. 2nd result onward, chronological listing of Zohar lessons from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/engkab/the-zohar/study-the-zohar",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/yUcfylRm",
+    "result_type": "sources",
+    "uid": "yUcfylRm",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/programs?topic=0db5BBS3_fF9Awl9y_m3u0BC6T",
+    "result_type": "tags",
+    "uid": "m3u0BC6T",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons?source=rh_AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len03",
+  "kind": "legacy",
+  "language": "en",
+  "query": "congress",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "כנס",
+  "weight": 1491.5,
+  "comment": "1st result: current congress landing page link. 2nd result onward: chronological listing of complete congress lesson and song packages in chronological order from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/events",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len04",
+  "kind": "legacy",
+  "language": "en",
+  "query": "shamati",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שמעתי",
+  "weight": 967.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len05",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tes",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תע\"ס",
+  "weight": 676.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_L2jMWyce_OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9_e2jgBKLL",
+    "result_type": "sources",
+    "uid": "e2jgBKLL",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len06",
+  "kind": "legacy",
+  "language": "en",
+  "query": "pticha",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מאמר בקבלה",
+  "weight": 536.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons?source=bs_L2jMWyce_kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/XZoflItG",
+    "result_type": "collections",
+    "uid": "XZoflItG",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/Y4ybN1qM",
+    "result_type": "collections",
+    "uid": "Y4ybN1qM",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/yoLixtE4",
+    "result_type": "collections",
+    "uid": "yoLixtE4",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len07",
+  "kind": "legacy",
+  "language": "en",
+  "query": "music",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מוזיקה",
+  "weight": 398.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/engkab/kabbalah-music/melodies-of-baal-hasulam",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "http://www.kabbalah.info/engkab/mmedia.htm",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?topic=VUpFlBnu_jwqdSTx0_Xq4Ixfow",
+    "result_type": "tags",
+    "uid": "Xq4Ixfow",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?topic=VUpFlBnu_jwqdSTx0_Xq4Ixfow",
+    "result_type": "tags",
+    "uid": "Xq4Ixfow",
+    "missing": false
+   },
+   {
+    "raw": "http://www.kabbalah.info/engkab/kabbalah-music/music-inspired-by-kabbalah",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "len08",
+  "kind": "legacy",
+  "language": "en",
+  "query": "women",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נשים",
+  "weight": 343.0,
+  "comment": "After sources, should have all women's lessons and conversations organized from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons/women",
+    "result_type": "landing_pages",
+    "uid": "women_lessons",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/e2kN9ggm",
+    "result_type": "sources",
+    "uid": "e2kN9ggm",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len09",
+  "kind": "legacy",
+  "language": "en",
+  "query": "arvut",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נושא בקבלה",
+  "weight": 328.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/itcVAcFn",
+    "result_type": "sources",
+    "uid": "itcVAcFn",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_qMeV5M3Y_itcVAcFn",
+    "result_type": "sources",
+    "uid": "itcVAcFn",
+    "missing": false
+   },
+   {
+    "raw": "Excerpts on topic: Arvut",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "len10",
+  "kind": "legacy",
+  "language": "en",
+  "query": "sviva-tova",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "אתר",
+  "weight": 294.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://www.kabbalahgroup.info",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ {
+  "id": "len11",
+  "kind": "legacy",
+  "language": "en",
+  "query": "integral-education_opening-doors",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נושא חינוך אינטגראלי",
+  "weight": 275.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/programs/cu/nh24Cn1H?language=en",
+    "result_type": "units",
+    "uid": "nh24Cn1H",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len12",
+  "kind": "legacy",
+  "language": "en",
+  "query": "rabash",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מקובל",
+  "weight": 263.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/b8SHlrfH",
+    "result_type": "sources",
+    "uid": "b8SHlrfH",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len13",
+  "kind": "legacy",
+  "language": "en",
+  "query": "sefirot",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מושג בקבלה",
+  "weight": 242.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_L2jMWyce_OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len14",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tree of life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ספר קבלה",
+  "weight": 212.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/HujVytxA",
+    "result_type": "sources",
+    "uid": "HujVytxA",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=ar_HujVytxA",
+    "result_type": "sources",
+    "uid": "HujVytxA",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/2DgydMsJ",
+    "result_type": "sources",
+    "uid": "2DgydMsJ",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/qO7BHtX2",
+    "result_type": "sources",
+    "uid": "qO7BHtX2",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len15",
+  "kind": "legacy",
+  "language": "en",
+  "query": "webinar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור קבלה כללי",
+  "weight": 211.7,
+  "comment": "After first result of all webinars, it should be chronological ordering of all webinars from most recent to oldest. Also, webinars should include main topic/keyword/title",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons/virtual",
+    "result_type": "landing_pages",
+    "uid": "virtual_lessons",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len16",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tora",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תנך",
+  "weight": 185.0,
+  "comment": "Chronological order from most recent to oldest within each result",
+  "expected": [
+   {
+    "raw": "http://www.kabbalahblog.info/category/torah-portion/",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/FMekSMpp",
+    "result_type": "collections",
+    "uid": "FMekSMpp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?source=mr_bvA8ZB1w",
+    "result_type": "sources",
+    "uid": "bvA8ZB1w",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/X6NjpGB0",
+    "result_type": "collections",
+    "uid": "X6NjpGB0",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/mmnCkYgm",
+    "result_type": "sources",
+    "uid": "mmnCkYgm",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len17",
+  "kind": "legacy",
+  "language": "en",
+  "query": "purim",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "חגים",
+  "weight": 170.7,
+  "comment": "After reference page, then sources, lessons on Purim from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/bb/purim-meaning/",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/events/c/9rlfiGE6?language=en",
+    "result_type": "collections",
+    "uid": "9rlfiGE6",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?topic=g3ml0jum_1nyptSIo_ZjqGWdYE",
+    "result_type": "tags",
+    "uid": "ZjqGWdYE",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/events/holidays?holidays=ZjqGWdYE",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=ZjqGWdYE",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len18",
+  "kind": "legacy",
+  "language": "en",
+  "query": "aguda-ahat",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תכנית טלוויזיה",
+  "weight": 114.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/programs/c/QEFwTp2Q",
+    "result_type": "collections",
+    "uid": "QEFwTp2Q",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len19",
+  "kind": "legacy",
+  "language": "en",
+  "query": "yeshivat haverim",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ישיבת חברים",
+  "weight": 97.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len20",
+  "kind": "legacy",
+  "language": "en",
+  "query": "wondrous wisdom",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ספר הפצה",
+  "weight": 65.3,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "len21",
+  "kind": "legacy",
+  "language": "en",
+  "query": "seuda",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "סעודות",
+  "weight": 61.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/events/meals",
+    "result_type": "landing_pages",
+    "uid": "meals",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len22",
+  "kind": "legacy",
+  "language": "en",
+  "query": "lc",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "KabU",
+  "weight": 60.0,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "len23",
+  "kind": "legacy",
+  "language": "en",
+  "query": "new life pregnancy",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים + נושא",
+  "weight": 59.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/programs/c/zf4lLwyI?topic=VUpFlBnu_pXpozaXB_3cI4UcAW",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len24",
+  "kind": "legacy",
+  "language": "en",
+  "query": "jerusalem",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "וידאו הפצה",
+  "weight": 59.0,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "len25",
+  "kind": "legacy",
+  "language": "en",
+  "query": "italiano",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שפה אחר",
+  "weight": 47.7,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "len26",
+  "kind": "legacy",
+  "language": "en",
+  "query": "pdf",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "פורמט",
+  "weight": 45.7,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "len27",
+  "kind": "legacy",
+  "language": "en",
+  "query": "kabbalah revealed",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah Revealed",
+  "weight": 43.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "resolved from the 2021 text expectation: TV program Kabbalah Revealed",
+    "result_type": "collections",
+    "uid": "946KH4AF",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len28",
+  "kind": "legacy",
+  "language": "en",
+  "query": "workshop",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "סדנאות",
+  "weight": 41.3,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "len29",
+  "kind": "legacy",
+  "language": "en",
+  "query": "kosinec",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מרצה-חבר",
+  "weight": 24.3,
+  "comment": "(1) \"Kabbalah Revealed\" - https://kabbalahmedia.info/programs/c/946KH4AF - should be organized according to lesson numbers, not according to date. Also, there are some title changes needed in the series (fixing of spelling and grammar errors). (2) The 5 songs that are currently the first results here need to be re-categorized from \"Lesson Part\" to \"Music.\" Also, each of the songs don't work - needs fixing. Also, they should be grouped in a new section called \"Tony Kosinec - Songs.\"",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/946KH4AF",
+    "result_type": "collections",
+    "uid": "946KH4AF",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons/cu/voo2mKrE",
+    "result_type": "units",
+    "uid": "voo2mKrE",
+    "missing": false
+   },
+   {
+    "raw": "Tony Kosinec - Songs",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "len30",
+  "kind": "legacy",
+  "language": "en",
+  "query": "lesson",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור בוקר",
+  "weight": 23.0,
+  "comment": "Chronological order of daily lessons from most recent to oldest",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons",
+    "result_type": "landing_pages",
+    "uid": "lessons",
+    "missing": false
+   }
+  ]
+ },
+ {
+  "id": "len31",
+  "kind": "legacy",
+  "language": "en",
+  "query": "zenita komad",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "סופר לא מקובל",
+  "weight": 13.0,
+  "comment": "",
+  "expected": []
+ },
+ {
+  "id": "len32",
+  "kind": "legacy",
+  "language": "en",
+  "query": "marshmelo",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תכניות ילדים",
+  "weight": 12.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "-",
+    "unresolved": "text"
+   }
+  ]
+ },
+ {
+  "id": "len33",
+  "kind": "legacy",
+  "language": "en",
+  "query": "psalm",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תהילים",
+  "weight": 11.0,
+  "comment": "",
+  "expected": []
+ }
+]

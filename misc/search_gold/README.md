@@ -23,7 +23,10 @@ and keys stay in config.toml / the environment.
 |---|---|
 | `chronicles_questions.py` | step 0: question-like site searches from the Chronicles export (archive-analytics) |
 | `gold.py` | steps 1–4: collect, pool, render, todo; compare two runs |
-| `rank.py` | ranking eval on a graded pool: qdrant/rrf/dense/reranker/rapid/rapid_dense/oracle → nDCG@10, P@10 |
+| `rank.py` | ranking eval on a graded pool: qdrant/rrf/dense/reranker/rapid/rapid_dense/oracle → nDCG@10, P@10, MRR, success@3 |
+| `legacy.py` | the 2021 human recall set (`data/search/*.recall.csv`) as a second query set: sample, expectations → uids, labels |
+| `data/queries_legacy.json` | 100 legacy queries (he 34, ru 33, en 33) with their parsed human expectations (`expected`) |
+| `data/labels_legacy_human.jsonl` | the human expectations as grade-2 labels (`human-2021`; 3 queries `claude-from-2021-text`) |
 | `e2e.py` | end to end: rapid reasoning search through the API of any backend, grade what is shown, score |
 | `mcp_eval.py` | public MCP tools (`search`, `gather` variants) over the gold queries, saved in the e2e format |
 | `data/mcp_alternatives.json` | alternative wordings for `gather`, written as a client model would, without the grades |
@@ -158,3 +161,50 @@ close as semantic passages; they helped where a Hebrew term or an exact title is
 research prompt and the `gather` description now ask for the query alone first and alternatives only for such
 cases. Not tried yet: ranking candidates found only by an alternative lower (wait for real MCP logs).
 
+
+## Legacy human set (legacy.py, 2026-12-23)
+
+The question set covers ~3% of site searches. The 2021 recall set (`data/search/<lang>.recall.csv`, used by
+`archive-backend eval`) holds the rest: short, frequent, mostly navigational queries ("542", "שמעתי 30", "new life",
+"פסח"), weighted by frequency, grouped in buckets, with up to five results people expected. It only lists positives,
+so it is used here as anchors in a graded pool, not as the whole judgment.
+
+```bash
+source ~/.archive-backend.env
+R=misc/search_gold/data/runs/2026-12-23-legacy
+python3 misc/search_gold/legacy.py select           # round robin over buckets by weight, 34/33/33 per he/ru/en
+python3 misc/search_gold/legacy.py verify           # every expected uid against the public API
+python3 misc/search_gold/gold.py collect misc/search_gold/data/queries_legacy.json $R
+python3 misc/search_gold/legacy.py expected $R      # expectations as a pool source (human_2021)
+python3 misc/search_gold/gold.py pool $R && python3 misc/search_gold/gold.py todo $R
+# grade (Opus subagents, rules in data/parts/legacy_grading_rules.md: the query's bucket is shown, candidates blind)
+python3 misc/search_gold/legacy.py labels           # human expectations -> labels_legacy_human.jsonl
+KMP_DUPLICATE_LIB_OK=TRUE python3 misc/search_gold/rank.py $R --rankers es,qdrant,rrf,dense,oracle
+```
+
+- Expectations: 174 for 100 queries, 147 resolved from URLs (source, unit, collection, `?source=` → source,
+  `?topic=` → tag, site section → landing page), all still published; 26 were text or other sites, 5 of them resolved
+  by hand. 152 labels. 23 queries have no expectation (graded by the model only).
+- Pool: ES (prod site search) + Qdrant `archive_chunks_v2`, top 15 each, plus the expectations no source returned
+  (`human_2021`, 53): they count in the nDCG ideal, no ranker gets them. `gold.py collect` now keeps grammar
+  landing-page hits as `landing_pages:<name>`. 2,850 candidates, all graded (`opus-subagent-legacy`), 3 untitled
+  collections re-graded after looking them up.
+- The model against the people (blind): of 152 expectations the model gave 2 to 101, 1 to 40, 0 to 11. Almost all
+  differences are 1 vs 2 on broad targets (holidays/library/conventions landing pages, a whole series for
+  "series + topic", a volume of a book). Final labels: the human grade wins (51 lines `human-2021` after the model's).
+- 13 queries have no grade-2 result among what the sources found (mostly English: sviva tova, "pdf", "italiano",
+  "lc", "wondrous wisdom", a Russian blog radio version on laitman.ru): no right answer in the archive, MRR 0 for every
+  ranker, oracle 0.87.
+
+| ranker | nDCG@10 | P2@10 | P1@10 | MRR@10 | success@3 |
+|---|---|---|---|---|---|
+| es (site search) | **0.77** | 0.30 | 0.73 | **0.74** | **0.79** |
+| qdrant | 0.24 | 0.07 | 0.37 | 0.12 | 0.17 |
+| rrf(qdrant, es) | 0.60 | 0.23 | 0.58 | 0.61 | 0.76 |
+| dense (title + passage) | 0.60 | 0.22 | 0.67 | 0.46 | 0.53 |
+| oracle | 0.91 | 0.36 | 0.84 | 0.87 | 0.87 |
+
+The reverse of the question set (dense 0.77, ES 0.41 there): on short and navigational queries the vector search and
+dense re-ranking are weak (they return passages, not the named program, collection, source or section), and fusing
+them with ES costs 0.17 nDCG. A ranker for both kinds needs to know the query kind, or to keep ES's grammar/intent
+hits on top. English is the weakest language (ES 0.71, MRR 0.59).
