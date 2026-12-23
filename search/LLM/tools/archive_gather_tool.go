@@ -19,9 +19,9 @@ import (
 	llm "github.com/Bnei-Baruch/archive-backend/search/LLM"
 )
 
-// gather is the candidate pool of the rapid reasoning search without its paid classifier: it runs search for the
-// query and its alternative wordings and semantic_search, merges the results by uid, and orders them by the
-// embedding similarity of the query and each candidate, then by the rapid tie-breakers (search/LLM/rapid_ranking.go).
+// gather runs the regular search (the site's Elasticsearch engine) for the query and its alternative wordings, and
+// semantic_search, merges the results by uid, and orders them by the embedding similarity of the query and each
+// candidate, then by the backend tie-breakers (search/LLM/candidate_ranking.go). No model runs here.
 // The model of the client judges the candidates. Access checks and links are those of search and semantic_search,
 // whose outputs gather merges.
 
@@ -134,7 +134,7 @@ type archiveGatherCandidate struct {
 	item     archiveGatherItem
 	rank     int // best position in any result list
 	hits     int // result lists that hold it
-	score    int // rapid tie-breaker
+	score    int // backend tie-breaker (llm.CandidateSortScore)
 	semantic float64
 	scored   bool
 	evidence string // semantic passage text
@@ -483,13 +483,13 @@ func (t *ArchiveGatherTool) scoreTieBreakers(ctx context.Context, candidates []*
 		if c.evidence != "" {
 			result.LookupEvidence = []llm.ReasoningSearchResultEvidence{{ToolName: semanticSearchToolName, Content: c.evidence}}
 		}
-		c.score = llm.RapidResultSortScore(result, language)
+		c.score = llm.CandidateSortScore(result, language)
 	}
 	return nil
 }
 
 // embedSimilarity scores the first archiveGatherEmbedPool candidates by the embedding similarity of the query and
-// their text (llm.RapidSemanticText); false when not scored.
+// their text (llm.CandidateSemanticText); false when not scored.
 func (t *ArchiveGatherTool) embedSimilarity(ctx context.Context, query string, candidates []*archiveGatherCandidate) bool {
 	if t.embedder == nil || len(candidates) == 0 {
 		return false
@@ -510,7 +510,7 @@ func (t *ArchiveGatherTool) embedSimilarity(ctx context.Context, query string, c
 		if c.item.Text != "" && len(result.Highlights) == 0 {
 			result.Highlights = []llm.ReasoningSearchHighlight{{Text: c.item.Text}}
 		}
-		if text := llm.RapidSemanticText(result); text != "" {
+		if text := llm.CandidateSemanticText(result); text != "" {
 			texts = append(texts, text)
 			scored = append(scored, c)
 		}

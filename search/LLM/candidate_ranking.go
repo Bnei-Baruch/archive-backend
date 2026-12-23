@@ -8,19 +8,18 @@ import (
 	"github.com/Bnei-Baruch/archive-backend/consts"
 )
 
-// Ranking of search candidates without a model, shared by the rapid reasoning search (api/reasoning_search.go) and
-// the public MCP server's gather tool.
+// Ordering of search candidates without a model: the text of a candidate for embedding similarity with the query,
+// backend tie-breakers (content type, date, language, Baal HaSulam articles) and cosine similarity. Pure functions
+// with no state; used by the public MCP server's gather tool (search/LLM/tools/archive_gather_tool.go) and, inside
+// one classifier label, by the site's rapid reasoning search (api/reasoning_search.go).
 
-// Inside one classifier label, rapid results are ordered by the embedding similarity of the query and the
-// candidate (title + its first lookup-evidence passage, else its search highlights) when Runtime.RapidEmbedder
-// is configured. On the search gold set (misc/search_gold) this raised nDCG@10 of the rapid ranking from 0.74
-// (type/date/language tie-breakers) to 0.81: the classifier puts many direct answers into `relevant` together
-// with partial ones, and the tie-breakers do not know which is which.
-const RapidSemanticTextMaxRunes = 800
+// On the search gold set (misc/search_gold) ordering by the embedding similarity of the query and this text raised
+// nDCG@10 from 0.74 (tie-breakers alone) to 0.81.
+const CandidateSemanticTextMaxRunes = 800
 
-// RapidSemanticText is the text of a candidate compared with the query: title + its first lookup-evidence passage,
+// CandidateSemanticText is the text of a candidate compared with the query: title + its first lookup-evidence passage,
 // else its search highlights.
-func RapidSemanticText(candidate ReasoningSearchResult) string {
+func CandidateSemanticText(candidate ReasoningSearchResult) string {
 	body := ""
 	for _, evidence := range candidate.LookupEvidence {
 		if text := strings.TrimSpace(evidence.Content); text != "" {
@@ -32,17 +31,17 @@ func RapidSemanticText(candidate ReasoningSearchResult) string {
 		body = strings.Join(GetReasoningSearchHighlightSnippetTexts(candidate.Highlights), " … ")
 	}
 	text := strings.TrimSpace(strings.TrimSpace(candidate.Title) + "\n" + strings.TrimSpace(body))
-	if runes := []rune(text); len(runes) > RapidSemanticTextMaxRunes {
-		text = string(runes[:RapidSemanticTextMaxRunes])
+	if runes := []rune(text); len(runes) > CandidateSemanticTextMaxRunes {
+		text = string(runes[:CandidateSemanticTextMaxRunes])
 	}
 	return text
 }
 
-// RapidResultSortScore is the backend tie-breaker of a candidate, higher first.
-func RapidResultSortScore(result ReasoningSearchResult, uiLanguage string) int {
+// CandidateSortScore is the backend tie-breaker of a candidate, higher first. It only orders candidates of equal
+// relevance or similarity.
+func CandidateSortScore(result ReasoningSearchResult, uiLanguage string) int {
 	score := 0
 
-	// These are only tie-breakers inside the same classifier relevance bucket.
 	// We slightly prefer user-friendly video chapters, clips, likutim, recent
 	// material, results backed by AI lookup evidence, native-language content,
 	// Baal HaSulam articles, and "Connecting to Source" chapters. "The World"
@@ -65,7 +64,7 @@ func RapidResultSortScore(result ReasoningSearchResult, uiLanguage string) int {
 	if result.ConnectingSource {
 		score += 2
 	}
-	score += RapidResultDateBoost(result.Date)
+	score += CandidateDateBoost(result.Date)
 
 	uiLanguage = strings.ToLower(strings.TrimSpace(uiLanguage))
 	if uiLanguage != "" && strings.EqualFold(strings.TrimSpace(result.OriginalLanguage), uiLanguage) {
@@ -78,8 +77,8 @@ func RapidResultSortScore(result ReasoningSearchResult, uiLanguage string) int {
 	return score
 }
 
-// RapidResultDateBoost prefers recent material.
-func RapidResultDateBoost(value string) int {
+// CandidateDateBoost prefers recent material.
+func CandidateDateBoost(value string) int {
 	date, err := time.Parse("2006-01-02", strings.TrimSpace(value))
 	if err != nil {
 		return 0

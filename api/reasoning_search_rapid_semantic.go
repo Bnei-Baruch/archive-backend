@@ -10,9 +10,9 @@ import (
 )
 
 // Inside one classifier label, rapid results are ordered by the embedding similarity of the query and the
-// candidate (llm.RapidSemanticText) when Runtime.RapidEmbedder is configured; see search/LLM/rapid_ranking.go.
+// candidate (llm.CandidateSemanticText) when Runtime.RapidEmbedder is configured; see search/LLM/candidate_ranking.go.
 var (
-	rapidSemanticText = llm.RapidSemanticText
+	rapidSemanticText = llm.CandidateSemanticText
 	cosineSimilarity  = llm.CosineSimilarity
 )
 

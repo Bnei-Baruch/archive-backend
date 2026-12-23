@@ -49,7 +49,9 @@ const ArchiveQueryTypes = `- A phrase from a lesson transcript: In this case, th
 - A query where user asks for abstracts and citations about some topic. In this case, LIKUTIM is a good filter.
 `
 
-// ArchiveRelevanceLabels: the relevance labels of a candidate (not_relevant is defined by each use).
+// ArchiveRelevanceLabels: the scale for judging how well a candidate matches a query (not_relevant is defined by
+// each use). Prompt text only: the MCP research prompt gives it to the client's model; the rapid classifier prompt
+// (prompts.go) is composed of it too.
 const ArchiveRelevanceLabels = `- highly_relevant: direct strong match to the user's request, compatible with both the desired type of content (e.g., lesson, source, program, convention etc.) and the content itself. Set this value only on a high confidence that the candidate matches the user intention, otherwise set other value. If user asks for a specific source, ensure the result is related to that source (otherwise it should not be highly_relevant). If user looks for a kabbalist author by his name, and the candidate is reffered to just a single source items of his works, then it should not be highly_relevant.
 - relevant: useful match, but not the strongest. If the user query looks like a citation from a source but the matching result is not source but program, lesson or blog post then set as relevant but not highly_relevant. When the user looks for a kabbalist author by his name, and the candidate is a main book or root item in the library, then it is relevant (but not highly_relevant). But if the item is refered to some single article or excerpt of his works, this is not necessarily relevant.
 - can_be_relevant: possibly useful if the user intended this direction or will help with more comprehensive enrichment.

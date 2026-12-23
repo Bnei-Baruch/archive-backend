@@ -2192,10 +2192,10 @@ func sortRapidVisibleResults(results []llm.ReasoningSearchResult, classification
 	})
 }
 
-// The tie-breakers and the semantic text are shared with the public MCP server (search/LLM/rapid_ranking.go).
+// The tie-breakers and the semantic text are shared with the public MCP server (search/LLM/candidate_ranking.go).
 var (
-	rapidResultSortScore = llm.RapidResultSortScore
-	rapidResultDateBoost = llm.RapidResultDateBoost
+	rapidResultSortScore = llm.CandidateSortScore
+	rapidResultDateBoost = llm.CandidateDateBoost
 )
 
 func rapidRelevanceRank(value string) int {
