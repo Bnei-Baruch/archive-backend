@@ -1,0 +1,174 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "xtKmrbb9",
+    "title": "בעל הסולם > תלמוד עשר הספירות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "J8U7Woot",
+    "title": "תלמוד עשר הספירות",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-02-12",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "rwNRf2tI",
+    "title": "מיכאל לייטמן > כתבי בעל הסולם, קמפוס (רוסית) > תלמוד עשר הספירות, חלק א', הסתכלות פנימית",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "OqZMFGHu",
+    "title": "בעל הסולם > הקדמות > הקדמה לתלמוד עשר הספירות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "ס) אמנם את הסתר הפנים הא', שהיה לו לפני זה, לא תיקן כלל, בתשובתו זאת."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "sPVGAuFW",
+    "title": "מיכאל לייטמן > כתבי בעל הסולם, קמפוס (רוסית) > הקדמה לתע\"ס",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "XbIg5x0b",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. תע\"ס, חלק א', הסתכלות פנימית - קיצור",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "cJfmz0It",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ג'",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "vFzrs05u",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ד'",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "lwWdDYpb",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ה'",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "QryM4tO1",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ו'",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "mW6eON0z",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ו' > חלק ט\"ז",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "UGcGGSpP",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ד' > חלק י\"א",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "FaKUG7ru",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ו' > חלק ט\"ו",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "n03vXCJl",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ג' > חלק י'",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.4,
+ "tool": "search",
+ "arguments": {
+  "query": "תע\"ס",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

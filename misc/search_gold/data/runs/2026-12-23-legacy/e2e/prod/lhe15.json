@@ -1,0 +1,309 @@
+{
+ "session_id": "abff099a6b49b53549baec44c0d79a16",
+ "seconds": 304.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "abff099a6b49b53549baec44c0d79a16",
+  "cache_hit": false,
+  "query": "1988",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 36683,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "5LjHo4EJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. הצורך לאהבת חברים. 14 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-08",
+    "original_language": "he",
+    "reason": "שיעור יומי על מאמר הרב\"ש \"הצורך לאהבת חברים\" (מאמר 14), שנכתב בשנת 1988, והשנה מופיעה בכותרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. הצורך לאהבת חברים. 14 (<em>1988</em>)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CahzG0ki",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. הצורך לאהבת חברים. 14 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-11-14",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על מאמר הרב\"ש \"הצורך לאהבת חברים\" (מאמר 14), שנכתב בשנת 1988, והשנה מופיעה בכותרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. הצורך לאהבת חברים. 14 (<em>1988</em>)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GgRZqFem",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. עד כמה שיעור התשובה. 2 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-11-21",
+    "original_language": "he",
+    "reason": "שיעור על מאמר הרב\"ש \"עד כמה שיעור התשובה\" (חלק 2), שנכתב בשנת 1988, והשנה מופיעה בכותרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. עד כמה שיעור התשובה. 2 (<em>1988</em>)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KAES5bLj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו יום ולילה, בעבודה. 34 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-11-03",
+    "original_language": "he",
+    "reason": "שיעור על מאמר הרב\"ש \"מהו יום ולילה, בעבודה\" (חלק 34), שנכתב בשנת 1988, והשנה מופיעה בכותרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. מהו יום ולילה, בעבודה. 34 (<em>1988</em>)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vMcdZ1OR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > סדר ישיבת החברים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך מאמר הרב\"ש 30 \"מה לדרוש מאסיפת חברים\" משנת 1988, שמופיע בתוצאות החיפוש לפי השנה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n11."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n13."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n15."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Rv5x5cnH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > איש את רעהו יעזורו",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך מאמר הרב\"ש 30 \"מה לדרוש מאסיפת חברים\" משנת 1988, שמופיע בתוצאות החיפוש לפי השנה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n2. אסור לעורר בזמן אסיפת חברים את הקו שמאל."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n3. \"וישאלהו האיש לאמור, מה תבקש\"."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n6."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "weo1JV2k",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > חשיבות המטרה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך מאמרי הרב\"ש 30 ו-14 משנת 1988, שמופיע בתוצאות החיפוש לפי השנה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n3."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 14, \"הצורך לאהבת חברים\", <em>1988</em>)\n\n4."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "O1QnO4re",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > הכנה ללימוד",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך מאמר הרב\"ש 12 \"מהו תורה ומלאכה בדרך ה'\" משנת 1988, שמופיע בתוצאות החיפוש לפי השנה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", <em>1988</em>)\n\n3."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", <em>1988</em>)\n\n5."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ot3nZxVL",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > הסגולה בלימוד - המאור המחזיר למוטב",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך מאמר הרב\"ש 12 \"מהו תורה ומלאכה בדרך ה'\" משנת 1988, שמופיע בתוצאות החיפוש לפי השנה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", <em>1988</em>)\n\n21."
+     },
+     {
+      "field": "content",
+      "text": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", <em>1988</em>)\n\n24."
+     },
+     {
+      "field": "content",
+      "text": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", <em>1988</em>)\n\n26."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "W2tTcBtc",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > והווי דן את כל האדם לכף זכות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך מאמר הרב\"ש 30 \"מה לדרוש מאסיפת חברים\" משנת 1988, שמופיע בתוצאות החיפוש לפי השנה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n3."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n4."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wZpyPHm7",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > כוונה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך מאמר הרב\"ש 12 \"מהו תורה ומלאכה בדרך ה'\" משנת 1988, שמופיע בתוצאות החיפוש לפי השנה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", <em>1988</em>)\n\n15. כוונת המאציל היא שהתחתונים יקבלו תענוג."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", <em>1988</em>)\n\n11."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", <em>1988</em>)\n\n22."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "RK4EN1hf",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > מטרת החברה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך מאמרי הרב\"ש 14 ו-30 משנת 1988, שמופיע בתוצאות החיפוש לפי השנה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", <em>1988</em>)\n\n21."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 14, \"הצורך לאהבת חברים\", <em>1988</em>)\n\n5."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe15",
+  "kind": "legacy",
+  "language": "he",
+  "query": "1988",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "שנה",
+  "weight": 53.0,
+  "comment": "Should be lessons and articles for this year of RAbash",
+  "expected": [
+   {
+    "raw": "group rabash articles by year 1988",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:53:26"
+}

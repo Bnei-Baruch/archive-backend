@@ -1,0 +1,190 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "lEHHgqDn",
+    "title": "Женский урок",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-03-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ngMdQq6m",
+    "title": "Женский урок",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-03-27",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ycTdKt8n",
+    "title": "Женский урок \"Ибур (Зарождение)\"",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-08-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "TG0bQYDT",
+    "title": "Женский урок \"Важность распространения\"",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-05-08",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Женский урок, 8 мая 2021 года\nВажность распространения\n\nЧтец: Тема «Важность распространения».\nМ."
+     },
+     {
+      "text": "Чтец: Есть избранные отрывки, которые сделала особая команда, есть женские вопросы."
+     },
+     {
+      "text": "невероятной глубины и квинтэссенцией этих уроков стала тема Шхины."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "j92aMEXY",
+    "title": "Женский урок \"Важность распространения\"",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-05-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "Vh6qasYs",
+    "title": "Рашби > Зоар > Том 6 > Ахарей мот > Два женских духа",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "fLEYfzq0",
+    "title": "Международный женский день",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "OEuvFQhi",
+    "title": "Женский урок",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-11-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "cyqhnq9J",
+    "title": "Женский конгресс 2016 август",
+    "content_type": "CONGRESS",
+    "date": "2016-08-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "aXpTpUWD",
+    "title": "Женский конгресс 2016 июль",
+    "content_type": "CONGRESS",
+    "date": "2016-07-17",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Joa9TzuF",
+    "title": "Женский урок \"Молитва\"",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-02-20",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "wJaxz5y2",
+    "title": "Женский урок. Семинар",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2020-11-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Xroib57g",
+    "title": "Женский урок. Семинар",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-10-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "LGrzjXj1",
+    "title": "Женский урок \"Распространение\"",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-09-05",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Женский урок, 5 сентября 2020 года.\nОбязанность Бней Баруха по отношению к человечеству."
+     },
+     {
+      "text": "Наш урок на тему распространение."
+     },
+     {
+      "text": "Мы откроем урок с нашим дорогим Равом и после этого мы встретимся с представителями группы, кто пишет"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.69,
+ "tool": "search",
+ "arguments": {
+  "query": "женский урок",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

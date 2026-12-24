@@ -1,0 +1,146 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "N8sNVBuE",
+    "title": "Connection between women",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "Uf4wMks7",
+    "title": "Women and career",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "LGZCVGnC",
+    "title": "Women",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "e2kN9ggm",
+    "title": "Rabash > Assorted Notes > 216. Concerning Women",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Concerning Women\n“Women, how do they become worthy? … by watching over the men” (Berachot 17a)."
+     },
+     {
+      "text": "“Women” is the will to receive, which is regarded as Lo Lishma [not for Her sake]."
+     },
+     {
+      "text": "It follows that women, those who are Lo Lishma, because they watch over the men, and a man means bestowing"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "nm2qPMDk",
+    "title": "נשים צדקניות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "k771G29J",
+    "title": "לשון הרע",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "PGWxQW0w",
+    "title": "הפצה לנשים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "iWPWpSNy",
+    "title": "Conversation with women",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "doBIQQNE",
+    "title": "תפילה של אישה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "0sgf5Bx4",
+    "title": "Rashbi > Zohar for All > Vol. 7 > Shlach Lecha > Women Are Light-Minded",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Women Are Light-Minded\n241."
+     },
+     {
+      "text": "Women, what is the reason that they are light-minded?”"
+     },
+     {
+      "text": "Women are light-minded since in Daat [reason/mind] of the Nukva, there is no illumination of the lock"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.36,
+ "tool": "search",
+ "arguments": {
+  "query": "women",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

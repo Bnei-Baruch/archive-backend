@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lhe05",
+  "kind": "legacy",
+  "language": "he",
+  "query": "מקובלים כותבים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "fLWpcUjQ",
+   "score": 0,
+   "title": "מקובלים כותבים",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "בכתבי הקבלה טמון כוח מיוחד – השגותיהם הרוחניות של המקובלים, שאותן הם רוצים להעביר לקוראיהם. סדרת שיחות מרתקת על ספרים וסופרים מעולם אחר, בהנחיית בן ציון גירץ"
+  }
+ ]
+}

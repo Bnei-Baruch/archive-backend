@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "len19",
+  "kind": "legacy",
+  "language": "en",
+  "query": "yeshivat haverim",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ישיבת חברים",
+  "weight": 97.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.37,
+ "total": 1067,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "friends_gatherings",
+   "score": 3000,
+   "title": "landing page: friends_gatherings",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "HJOKDnLA",
+   "score": 132.845,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-09-22",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "Kr1yMVlL",
+   "score": 132.527,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-09-01",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "WORVvPRF",
+   "score": 132.496,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-08-30",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "vsLz7LdD",
+   "score": 132.421,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-08-25",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "awy0PrfE",
+   "score": 132.315,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-08-18",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "jf4kfI8x",
+   "score": 132.3,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-08-17",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "uxgnv7um",
+   "score": 132.0,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-07-28",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "UdS8RLIe",
+   "score": 131.895,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-07-21",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "DILPql7I",
+   "score": 131.686,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-07-07",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "l2LJoRc9",
+   "score": 131.657,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-07-05",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "QIQXAjBY",
+   "score": 131.582,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-06-30",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "R3hPQiJg",
+   "score": 131.553,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-06-28",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "COnh4zVP",
+   "score": 131.479,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-06-23",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "Z8LrrKBg",
+   "score": 131.375,
+   "title": "Global Yeshivat Haverim",
+   "date": "2019-06-16",
+   "group": null,
+   "passage": "Global Yeshivat Haverim"
+  }
+ ]
+}

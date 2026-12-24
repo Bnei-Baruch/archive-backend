@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lhe27",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אסף אוחיון",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "p31Y8Eb6",
+   "score": 0,
+   "title": "לומדים ביחד",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "aJC609vq",
+   "score": 0,
+   "title": "יסודות",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": null
+  }
+ ]
+}

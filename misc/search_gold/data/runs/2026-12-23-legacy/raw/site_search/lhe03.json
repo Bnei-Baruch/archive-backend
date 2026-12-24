@@ -1,0 +1,193 @@
+{
+ "query": {
+  "id": "lhe03",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פתיחה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מאמר בקבלה",
+  "weight": 474.2,
+  "comment": "If date older then week, article goes first.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/XZoflItG",
+    "result_type": "collections",
+    "uid": "XZoflItG",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/Y4ybN1qM",
+    "result_type": "collections",
+    "uid": "Y4ybN1qM",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/yoLixtE4",
+    "result_type": "collections",
+    "uid": "yoLixtE4",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.35,
+ "total": 2692,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "IE2sFFPH",
+   "score": 122.706,
+   "title": "בעל הסולם > הקדמות > פתיחה כוללת",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "F4OmLKdG",
+   "score": 111.709,
+   "title": "בעל הסולם > הקדמות > פתיחה לפירוש הסולם",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "IE2sFFPH",
+   "score": 109.88,
+   "title": "בעל הסולם > הקדמות > פתיחה כוללת",
+   "date": null,
+   "group": null,
+   "passage": "פתיחה כוללת להבקיאים בע\"ח, וגם שוה לכל נפש, ע\"ד מתחילה למגמר והדר למיסבר: (אות א') אמרו ז\"ל, אין לך … וכאן אבוא בקצרה, כי חפצי בפתיחה כוללת הזו, ליתן לפני המעיין מושג כללי ונאמן, בהקפת רוב החכמה הארוכה הזו … ע\"כ יצאתי בפתיחה הזו לקשר רוב הענינים ויסודות החכמה במושג קצר באופן שיהי' מזומן ביד המעיין לכל מאמר ומאמר"
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 109.131,
+   "title": "בעל הסולם > הקדמות > פתיחה לחכמת הקבלה",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "lHiJiMFM",
+   "score": 105.368,
+   "title": "פתיחה לחכמת הקבלה",
+   "date": "2023-11-07",
+   "group": null,
+   "passage": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על המאמר \"פתיחה לחכמת הקבלה\" של בעל הסולם. … פתיחה לחכמת הקבלה"
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "seyxYZCo",
+   "score": 104.961,
+   "title": "פתיחה כוללת 2023",
+   "date": "2023-09-24",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "F4OmLKdG",
+   "score": 99.946,
+   "title": "בעל הסולם > הקדמות > פתיחה לפירוש הסולם",
+   "date": null,
+   "group": null,
+   "passage": "פתיחה לפירוש הסולם עשר ספירות א) תחילה יש לדעת את שמות עשר הספירות. שהן, כח\"ב, חג\"ת, נהי\"מ. … שאנו מונים עשר ספירות, אין בהן יותר מה' בחינות, שהן נקראות כתר חכמה בינה ת\"ת מלכות, שתכנן מבואר היטב בפתיחה … ואז נעשה על המסך שבמלכות, זווג דהכאה עם האור (כמ\"ש בפתיחה לחכמת הקבלה אות י\"ד עש\"ה), ולפיכך כיון שהמלכות"
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "OcozOxmg",
+   "score": 99.946,
+   "title": "רשב\"י > זוהר לעם > כרך ב' > בראשית - ב > פתיחה לשבעת היכלות",
+   "date": null,
+   "group": null,
+   "passage": "פתיחה לשבעה היכלות 1. ויש להבין עניין היכלות, מה הם ולמה עומדים. … רשב\"י > זוהר לעם > כרך ב' > בראשית - ב > פתיחה לשבעת היכלות"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 99.946,
+   "title": "בעל הסולם > הקדמות > פתיחה לחכמת הקבלה",
+   "date": null,
+   "group": null,
+   "passage": "פתיחה לחכמת הקבלה א) רבי חנניא בן עקשיא אומר: רצה הקב\"ה לזכות את ישראל לפיכך הרבה להם תורה ומצות שנאמר … עולם התיקון ומ\"ה החדש שיצא מהמצח דא\"ק קיב) והנה נתבאר היטב, מתחילת הפתיחה [פתיחה לחכמת הקבלה] עד כאן, … בעל הסולם > הקדמות > פתיחה לחכמת הקבלה"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "A0sLwiXO",
+   "score": 98.908,
+   "title": "פתיחה לחכמת הקבלה",
+   "date": "2022-02-23",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "6wcouIr9",
+   "score": 91.337,
+   "title": "בעל הסולם. פתיחה לפירוש הסולם",
+   "date": "2024-09-03",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "sources",
+   "uid": "h3FdlLJY",
+   "score": 89.894,
+   "title": "בעל הסולם > הקדמות > הקדמה לפתיחה לחכמת הקבלה",
+   "date": null,
+   "group": null,
+   "passage": "הקדמה לפתיחה לחכמת הקבלה איתא בזוהר (ויקרא פרשת תזריע דף מ') תָּא חֲזֵי, דְּכָל מַה דִּי בְּעָלְמָא"
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "Q8331iRZ",
+   "score": 89.894,
+   "title": "רב\"ש > ביאור לפתיחה לחכמת הקבלה",
+   "date": null,
+   "group": null,
+   "passage": "ביאור למאמר \"פתיחה לחכמת הקבלה\" ד' בחינות דאור ישר תחילת הלימוד היא אודות הבחינה שנקראת: \"הקשר שיש בין"
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "TqjMGk7E",
+   "score": 89.755,
+   "title": "הקדמה לפתיחה לחכמת הקבלה 2023",
+   "date": "2023-08-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "zdEJ6ruA",
+   "score": 89.731,
+   "title": "ביאור לפתיחה לחכמת הקבלה 2023",
+   "date": "2023-08-28",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

@@ -12,9 +12,10 @@ so the set is built to be **re-collected**: every collection is a dated run with
 outside the runs, so a new run only needs grades for candidates that were not graded before.
 
 In git: scripts, `data/queries.json`, `data/labels.jsonl`, and per run `manifest.json`, `pool.json` and `rank/`
-(ranker scores, rapid classifier labels, metrics — the baseline to compare against). Kept local (gitignored): raw
-source dumps (`raw/`), end-to-end search outputs (`e2e/`), `todo*.jsonl`, `pool.md` (re-render it) and the
-subagents' working files (`data/parts/`). Source material (Chronicles exports, server logs) is never added; addresses
+(ranker scores, rapid classifier labels, metrics — the baseline to compare against), raw source dumps (`raw/`) and
+end-to-end search outputs (`e2e*/`, what each search showed: re-score without running it again). Grading rules:
+`grading_rules_legacy.md`. Kept local (gitignored): `todo*.jsonl`, `pool.md` (re-render it) and the subagents'
+working files (`data/parts/`; their grades are all in `data/labels.jsonl`). Source material (Chronicles exports, server logs) is never added; addresses
 and keys stay in config.toml / the environment.
 
 ## Files
@@ -26,6 +27,8 @@ and keys stay in config.toml / the environment.
 | `rank.py` | ranking eval on a graded pool: qdrant/rrf/dense/reranker/rapid/rapid_dense/oracle → nDCG@10, P@10, MRR, success@3 |
 | `legacy.py` | the 2021 human recall set (`data/search/*.recall.csv`) as a second query set: sample, expectations → uids, labels |
 | `data/queries_legacy.json` | 100 legacy queries (he 34, ru 33, en 33) with their parsed human expectations (`expected`) |
+| `grading_rules_legacy.md` | rules the grading subagents follow on the legacy set (shown bucket, MCP lookups for unsure cases) |
+| `legacy_e2e_compare.py` | pool rankers vs e2e runs on the legacy set under one ideal |
 | `data/labels_legacy_human.jsonl` | the human expectations as grade-2 labels (`human-2021`; 3 queries `claude-from-2021-text`) |
 | `e2e.py` | end to end: rapid reasoning search through the API of any backend, grade what is shown, score |
 | `mcp_eval.py` | public MCP tools (`search`, `gather` variants) over the gold queries, saved in the e2e format |
@@ -33,7 +36,7 @@ and keys stay in config.toml / the environment.
 | `rapid/main.go` | the rapid classifier (same prompt, schema, batches as the backend) over a pool; paid, ~$0.11 per run |
 | `data/queries.json` | the query set (id, kind idea/exact, language, query, source) |
 | `data/runs/<date>/manifest.json` | when, git commit, sources and their state (Qdrant points per collection), notes |
-| `data/runs/<date>/raw/<source>/<query_id>.json` | step 1: raw ranked hits per source (local) |
+| `data/runs/<date>/raw/<source>/<query_id>.json` | step 1: raw ranked hits per source |
 | `data/runs/<date>/pool.json` | step 2: union per query, deduplicated by (result_type, uid), with every source/rank/score/passage |
 | `data/runs/<date>/pool.md` | step 3: readable view; grades or NEW |
 | `data/runs/<date>/todo.jsonl` | step 4: candidates without a grade |
@@ -96,7 +99,7 @@ type/date/language, which is where it loses. Caveat: graders saw the same passag
 
 Runs the real rapid reasoning search (`/search/reasoning/start` → `/status` → `/result`) for gold queries against
 any backend and scores **what the user sees** (the visible `results`, top 10) with the same grades. Outputs go to
-`<run>/e2e/<name>/<query_id>.json` (local, not in git); new grades go to `data/labels.jsonl` as usual.
+`<run>/e2e/<name>/<query_id>.json` (in git); new grades go to `data/labels.jsonl` as usual.
 
 ```bash
 R=misc/search_gold/data/runs/2026-12-16
@@ -177,7 +180,7 @@ python3 misc/search_gold/legacy.py verify           # every expected uid against
 python3 misc/search_gold/gold.py collect misc/search_gold/data/queries_legacy.json $R
 python3 misc/search_gold/legacy.py expected $R      # expectations as a pool source (human_2021)
 python3 misc/search_gold/gold.py pool $R && python3 misc/search_gold/gold.py todo $R
-# grade (Opus subagents, rules in data/parts/legacy_grading_rules.md: the query's bucket is shown, candidates blind)
+# grade (Opus subagents, rules in grading_rules_legacy.md: the query's bucket is shown, candidates blind)
 python3 misc/search_gold/legacy.py labels           # human expectations -> labels_legacy_human.jsonl
 KMP_DUPLICATE_LIB_OK=TRUE python3 misc/search_gold/rank.py $R --rankers es,qdrant,rrf,dense,oracle
 ```

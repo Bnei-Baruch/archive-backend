@@ -1,0 +1,62 @@
+{
+ "query": {
+  "id": "lhe07",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פסח",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "sf8vI7rz",
+   "score": 0,
+   "title": "פסח 2021",
+   "content_type": "HOLIDAY",
+   "date": "2021-03-28",
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "holidays",
+   "score": 0,
+   "title": "landing page: holidays",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "RWqjxgkj",
+   "score": 0,
+   "title": "מסורת ישראל > חגים ומועדים של ישראל > פסח",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "sQLBSVm9",
+   "score": 0,
+   "title": " פסח והחברה הישראלית, חלק 1",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2015-03-19",
+   "passage": "מדוע עם ישראל נוסד תחת התנאי והחובה להתחבר, איך המעבר משנאה לאהבה בעם ישפר את מצב האנושות כולה וכיצד קשור מעבר זה לסיפור יציאת מצרים?"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "zGraxAov",
+   "score": 0,
+   "title": " פסח והחברה הישראלית, חלק 2",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2015-03-19",
+   "passage": "איזה שלב ביחסים שלנו מסמל חג הפסח, במה נוכל לחדש את יחסינו ואיך נוכל לפסוח מעל כל מה שמפריד ולהתחבר לעם אחד?"
+  }
+ ]
+}

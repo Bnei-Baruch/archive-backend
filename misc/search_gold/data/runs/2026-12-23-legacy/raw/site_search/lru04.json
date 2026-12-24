@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lru04",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "спроси каббалиста",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "TV Program",
+  "weight": 474.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/TXrFZRBE",
+    "result_type": "collections",
+    "uid": "TXrFZRBE",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.56,
+ "total": 5468,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "d66fNjIx",
+   "score": 292.009,
+   "title": "Спроси каббалиста",
+   "date": "2019-03-20",
+   "group": null,
+   "passage": "Спроси каббалиста"
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "TXrFZRBE",
+   "score": 269.283,
+   "title": "Спроси каббалиста (перевод )",
+   "date": "2018-09-26",
+   "group": null,
+   "passage": "Спроси каббалиста (перевод )"
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "luDiAaPb",
+   "score": 234.658,
+   "title": "Спроси каббалиста (на английском)",
+   "date": "2011-06-26",
+   "group": null,
+   "passage": "Спроси каббалиста (на английском)"
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "ED0hvFsU",
+   "score": 233.442,
+   "title": "Спроси каббалиста (радиопередача)",
+   "date": "2009-09-23",
+   "group": null,
+   "passage": "Спроси каббалиста (радиопередача)"
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "2IZsVHew",
+   "score": 233.4,
+   "title": "Спроси каббалиста (на китайском)",
+   "date": "2009-08-17",
+   "group": null,
+   "passage": "Спроси каббалиста (на китайском)"
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "noFcjzts",
+   "score": 233.314,
+   "title": "Спроси каббалиста (на арабском)",
+   "date": "2009-05-28",
+   "group": null,
+   "passage": "Спроси каббалиста (на арабском)"
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "EkP1nc4G",
+   "score": 179.589,
+   "title": "Клип из программы \"Спроси каббалиста\"",
+   "date": "2018-12-31",
+   "group": null,
+   "passage": "Клип из программы \"Спроси каббалиста\""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "jmPX5CYg",
+   "score": 154.109,
+   "title": "Клип из радиопередачи \"Спроси каббалиста\"",
+   "date": "2009-09-23",
+   "group": null,
+   "passage": "Клип из радиопередачи \"Спроси каббалиста\""
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "rariL7vy",
+   "score": 147.798,
+   "title": "Спроси каббалиста. \"Душа\"",
+   "date": "2018-09-06",
+   "group": null,
+   "passage": "Спроси каббалиста. \"Душа\""
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "gYT07xzF",
+   "score": 145.784,
+   "title": "Клип из программы \"Спроси каббалиста\" (на китайском)",
+   "date": "2009-08-17",
+   "group": null,
+   "passage": "Клип из программы \"Спроси каббалиста\" (на китайском)"
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "UnIxGOxg",
+   "score": 145.731,
+   "title": "Клип из программы \"Спроси каббалиста\" (на арабском)",
+   "date": "2009-05-28",
+   "group": null,
+   "passage": "Клип из программы \"Спроси каббалиста\" (на арабском)"
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "VABy00w2",
+   "score": 145.682,
+   "title": "Клип из программы \"Спроси каббалиста\" (на иврите) ",
+   "date": "2009-03-05",
+   "group": null,
+   "passage": "Клип из программы \"Спроси каббалиста\" (на иврите)"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "R6To4BKe",
+   "score": 142.136,
+   "title": "Спроси каббалиста. Вопросы с фейсбука",
+   "date": "2019-03-08",
+   "group": null,
+   "passage": "практически все воротилы мирового бизнеса и политики, так или иначе, имеют еврейское происхождение, почему каббалисты … И какое же отношение к ним каббалистов: как в Талмуде или нет? … Спроси каббалиста. Вопросы с фейсбука"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "5hlCJGXs",
+   "score": 129.062,
+   "title": "Спроси каббалиста (на английском)",
+   "date": "2011-06-26",
+   "group": null,
+   "passage": "Спроси каббалиста (на английском)"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "HTDVYLqq",
+   "score": 128.876,
+   "title": "Спроси каббалиста (на английском)",
+   "date": "2011-02-16",
+   "group": null,
+   "passage": "Спроси каббалиста (на английском)"
+  }
+ ]
+}

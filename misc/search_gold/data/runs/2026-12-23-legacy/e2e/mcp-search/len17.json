@@ -1,0 +1,151 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "ZjqGWdYE",
+    "title": "Purim",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "c40mBIrI",
+    "title": "Purim 2026",
+    "content_type": "HOLIDAY",
+    "date": "2026-03-03",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "Nl2v5Q18",
+    "title": "Purim 2025",
+    "content_type": "HOLIDAY",
+    "date": "2025-03-14",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "nzvEGISM",
+    "title": "Baal HaSulam > Shamati > 37. An Article for Purim",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "2ufLabof",
+    "title": "Rabash > Assorted Notes > 912. What Is Purim",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "What Is Purim\nAt a Purim meal, March 1, 1953\nConcerning Mordechai and Haman, Mordechai is regarded as"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "a5b47G7a",
+    "title": "Purim at the Kabbalah Academy",
+    "content_type": "CONGRESS",
+    "date": "2023-03-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "kNDy8Czz",
+    "title": "Purim at the \"Kabbalah La'Am\" College",
+    "content_type": "CONGRESS",
+    "date": "2023-03-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "VQ10xdX8",
+    "title": "Purim",
+    "content_type": "LESSON_PART",
+    "date": "2026-03-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "XquL7AAB",
+    "title": "Purim",
+    "content_type": "LESSON_PART",
+    "date": "2024-03-24",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "UkX0YpwP",
+    "title": "Hiding to Discover: Purim Event for Kabbalah La'am College Students",
+    "content_type": "UNITY_DAY",
+    "date": "2022-03-17",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "UlllkuXY",
+    "title": "Purim",
+    "content_type": "LIKUTIM",
+    "date": "2022-03-16",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Purim - Selected Excerpts from the Sources\n\nThe light of Purim\n\n1."
+     },
+     {
+      "text": "RABASH, Article No. 21 (1991), \"What Does It Mean that We Read the Portion, Zachor [Remember], Before Purim"
+     },
+     {
+      "text": "That light, which was in the days of Purim, can shine only at the end of correction and not before."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.45,
+ "tool": "search",
+ "arguments": {
+  "query": "purim",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

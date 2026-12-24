@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lru13",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "берешит",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "NslF3LJh",
+   "score": 0,
+   "title": "Рашби > Зоар > Том 2 > Берешит - 1",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "mmnCkYgm",
+   "score": 0,
+   "title": "Моисей > Тора > Берешит > Берешит",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

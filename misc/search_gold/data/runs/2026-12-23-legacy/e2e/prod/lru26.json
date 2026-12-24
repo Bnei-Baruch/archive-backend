@@ -1,0 +1,154 @@
+{
+ "session_id": "40c74ec39f5ba35919081af2143667a9",
+ "seconds": 304.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "40c74ec39f5ba35919081af2143667a9",
+  "cache_hit": false,
+  "query": "Статья дня",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 75982,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "L1zNoASy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Статья дня",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2018-07-10",
+    "original_language": "he",
+    "reason": "Выпуск рубрики «Статья дня» с Михаэлем Лайтманом (2018), прямое совпадение с запросом.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Статья</em> <em>дня</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CczbS78O",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Статья дня",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2017-07-04",
+    "original_language": "en",
+    "reason": "Выпуск рубрики «Статья дня» с Михаэлем Лайтманом (2017), прямое совпадение с запросом.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Статья</em> <em>дня</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wvBySHo4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Статья дня",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2015-12-16",
+    "original_language": "en",
+    "reason": "Точное совпадение по названию «Статья дня», автор Михаэль Лайтман, дата 16.12.2015.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Статья</em> <em>дня</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "10owpcHQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Статья дня",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2015-12-15",
+    "original_language": "en",
+    "reason": "Точное совпадение по названию «Статья дня», автор Михаэль Лайтман, дата 15.12.2015.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Статья</em> <em>дня</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ui923I7A",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Статья дня",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2015-12-13",
+    "original_language": "he",
+    "reason": "Точное совпадение по названию «Статья дня», автор Михаэль Лайтман, дата 13.12.2015.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Статья</em> <em>дня</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5f7dMwER",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Статья дня",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2015-12-16",
+    "reason": "Коллекция «Статья дня», которая объединяет выпуски под этим названием и соответствует запросу целиком.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Статья</em> <em>дня</em>"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lru26",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Статья дня",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Noon Article",
+  "weight": 41.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "sviva tova",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:44:13"
+}

@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lru05",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "нет никого кроме него",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "hFeGidcS",
+   "score": 0,
+   "title": "Бааль Сулам > Шамати > Нет никого, кроме Него",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "hFeGidcS",
+   "score": 0,
+   "title": "Бааль Сулам > Шамати > Нет никого, кроме Него",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

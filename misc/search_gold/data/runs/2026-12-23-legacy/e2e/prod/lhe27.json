@@ -1,0 +1,267 @@
+{
+ "session_id": "18e2dcdf5d7245087d74a42bf5904fd7",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "18e2dcdf5d7245087d74a42bf5904fd7",
+  "cache_hit": false,
+  "query": "אסף אוחיון",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 33918,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "8Y8TWu93",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מה הטבע רוצה מהאנושות במאה ה-21? עם אסף אוחיון, מרצה לחכמת הקבלה ומנהל תוכן אנגלית ב\"קבלה לעם\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2022-01-10",
+    "original_language": "he",
+    "reason": "ראיון ייעודי עם אסף אוחיון, מרצה לחכמת הקבלה ומנהל תוכן אנגלית ב\"קבלה לעם\", וכולל את שמו בכותרת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מה הטבע רוצה מהאנושות במאה ה-21? עם <em>אסף</em> <em>אוחיון</em>, מרצה לחכמת הקבלה ומנהל תוכן אנגלית ב\"קבלה לעם\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "r1ZTw9SA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מבנה העולמות - שלבי התפתחות הרצון",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "לומדים ביחד",
+    "date": "2009-03-20",
+    "original_language": "he",
+    "reason": "שיעור מסדרת \"מבנה העולמות\" בהנחיית אסף אוחיון, העוסק בשלבי התפתחות הרצון על פי המאמר \"פתיחה לחכמת הקבלה\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "מתוך המאמר \"פתיחה לחכמת הקבלה\" מאת בעל הסולם על ארבעת שלבי התפתחות הרצון בדרך ליצירת הנברא, בהנחיית <em>אסף</em>"
+     },
+     {
+      "field": "description",
+      "text": "<em>אוחיון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IiOvBBeE",
+    "origin": "original",
+    "result_type": "units",
+    "title": " מבנה העולמות - מבנה העולמות הרוחניים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "לומדים ביחד",
+    "date": "2009-03-13",
+    "original_language": "he",
+    "reason": "שיעור מסדרת \"מבנה העולמות\" בהנחיית אסף אוחיון, על מבנה העולמות הרוחניים והספירות שבהם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "הקבלה\" מאת בעל הסולם על המושג \"מבנה העולמות\", כיצד נוצרו ומהם הספירות המרכיבות כל עולם ועולם, בהנחיית <em>אסף</em>"
+     },
+     {
+      "field": "description",
+      "text": "<em>אוחיון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gbEvPD4o",
+    "origin": "original",
+    "result_type": "units",
+    "title": " ד' בחינות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "יסודות",
+    "date": "2010-08-13",
+    "original_language": "he",
+    "reason": "שיעור בהנחיית אסף אוחיון בנושא \"ד' בחינות\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "בהנחיית <em>אסף</em> <em>אוחיון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SERHIHsM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "תפיסת המציאות - חלק א'",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "יסודות",
+    "date": "2010-07-30",
+    "original_language": "he",
+    "reason": "שיעור בהנחיית אסף אוחיון ותלמידי מכללת \"קבלה לעם\" העוסק בשאלות תפיסת המציאות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "<em>אסף</em> <em>אוחיון</em> ותלמידי מכללת \"קבלה לעם\" מבררים את השאלות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IvkHtgLn",
+    "origin": "original",
+    "result_type": "units",
+    "title": " מבנה העולמות - התפתחות עולם החומר",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "לומדים ביחד",
+    "date": "2009-03-27",
+    "original_language": "he",
+    "reason": "שיעור מסדרת \"מבנה העולמות\" בהנחיית אסף אוחיון, על התפתחות עולם החומר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "בהנחיית <em>אסף</em> <em>אוחיון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "82yaP49J",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מבנה העולמות - השתוות הצורה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "לומדים ביחד",
+    "date": "2009-03-13",
+    "original_language": "he",
+    "reason": "שיעור מסדרת \"מבנה העולמות\" בהנחיית אסף אוחיון, על השתוות הצורה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "בהנחיית <em>אסף</em> <em>אוחיון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "agDTV0MC",
+    "origin": "original",
+    "result_type": "units",
+    "title": " מבנה העולמות - הטיפוס בסולם הרוחני",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "לומדים ביחד",
+    "date": "2009-03-27",
+    "original_language": "he",
+    "reason": "שיעור מסדרת \"מבנה העולמות\" בהנחיית אסף אוחיון, על הטיפוס בסולם הרוחני.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "הסולם, על התפתחות עולם החומר והתפתחות הנקודה שבלב דרך קו אמצעי, מדרגות ומחסום אל עולם אין סוף, בהנחיית <em>אסף</em>"
+     },
+     {
+      "field": "description",
+      "text": "<em>אוחיון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CcgnH63e",
+    "origin": "original",
+    "result_type": "units",
+    "title": "\"חוק נתן ולא יעבור\". בעל הסולם. השלום. ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "לומדים ביחד",
+    "date": "2008-08-29",
+    "original_language": "he",
+    "reason": "שיעור בהנחיית אסף אוחיון בנושא \"חוק נתן ולא יעבור\" בהקשר של בעל הסולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "בהנחיית <em>אסף</em> <em>אוחיון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "f5VOJkHy",
+    "origin": "original",
+    "result_type": "units",
+    "title": " מבנה העולמות - אור חסדים ואור חכמה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "לומדים ביחד",
+    "date": "2009-03-13",
+    "original_language": "he",
+    "reason": "שיעור מסדרת \"מבנה העולמות\" בהנחיית אסף אוחיון, על אור חסדים ואור חכמה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "בהנחיית <em>אסף</em> <em>אוחיון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe27",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אסף אוחיון",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מרצה-חבר",
+  "weight": 29.75,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "Group all the programs where he is host",
+    "unresolved": "text"
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: programs he hosts: לומדים ביחד",
+    "result_type": "collections",
+    "uid": "p31Y8Eb6",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: programs he hosts: יסודות",
+    "result_type": "collections",
+    "uid": "aJC609vq",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:08:39"
+}

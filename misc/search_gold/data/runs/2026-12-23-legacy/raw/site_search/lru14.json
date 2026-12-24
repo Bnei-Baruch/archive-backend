@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru14",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Радио-версия блога Михаэля Лайтмана",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Radio",
+  "weight": 142.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://www.laitman.ru/topics/radio-versiya-bloga",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.49,
+ "total": 0,
+ "hits": []
+}

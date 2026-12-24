@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru29",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Новости",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "Bkixo25J",
+   "score": 0,
+   "title": "Новости на иврите",
+   "content_type": "CLIPS",
+   "date": null,
+   "passage": null
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "session_id": "79fc5268577cb2fe7b3315a3e1b29b69",
+ "seconds": 304.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "79fc5268577cb2fe7b3315a3e1b29b69",
+  "cache_hit": false,
+  "query": "песах",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 40877,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "VTh4GHZb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 7 > Пинхас > Праздник Песах",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Праздник Песах» из «Зоара» (том 7, Пинхас) посвящен непосредственно празднику Песах, и совпадения в тексте прямо относятся к нему.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "„Поэтому тому, кто ест хамец в <em>Песах</em>, она”, эта некева, „приближает смерть его, и пусть знает, что он"
+     },
+     {
+      "field": "content.language",
+      "text": "(До сих пор Раайа меэмана)\n\n721) «Рабби Хия провозгласил: „В четырнадцатый день месяца – <em>Песах</em> Творцу"
+     },
+     {
+      "field": "content.language",
+      "text": "Праздник <em>Песах</em>\n\n703) «„А в первый месяц”. Спрашивает: „Что значит – первый?”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6gw77tds",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > По поводу праздника Песах",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья Бааль Сулама «По поводу праздника Песах» из «Шамати» – первоисточник с прямым раскрытием темы праздника Песах.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "По поводу праздника <em>Песах</em>\nУслышано\n\nПраздник <em>Песах</em> указывает на мохин де-хая."
+     },
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Шамати &gt; 141. По поводу праздника <em>Песах</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5NtbT2nA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Песах",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Мир",
+    "date": "2021-03-16",
+    "original_language": "he",
+    "reason": "Материал с названием «Песах» и указанным лектором Михаэлем Лайтманом (2021). По метаданным прямо посвящен теме праздника.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Песах</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GSCc6huD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Песах",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-03-10",
+    "original_language": "he",
+    "reason": "Материал с названием «Песах» и указанным лектором Михаэлем Лайтманом (2020). По метаданным прямо посвящен теме праздника.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Песах</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3Y2Hrv3U",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 11 > Песах",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Песах» в томе 11 «Зоара» Рашби – первоисточник, посвященный теме Песаха.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pyJnMXn6",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 7 > Беалотха > Второй Песах",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Второй Песах» из «Зоара» (том 7, Беалотха) – связанная с Песахом тема из первоисточника.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "А после нее – первый <em>Песах</em> и второй <em>Песах</em>, дабы съесть их как полагается."
+     },
+     {
+      "field": "content.language",
+      "text": "\"А второй <em>Песах</em> – слева\", так как второй месяц – это левая линия."
+     },
+     {
+      "field": "content.language",
+      "text": "Второй <em>Песах</em>\n\n65) «\"Пусть совершают сыны Исраэля <em>Песах</em> в срок\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vAlA47x2",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 7 > Беалотха > Песах в назначенное время и второй Песах",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Песах в назначенное время и второй Песах» из «Зоара» (том 7, Беалотха) – тематически связан с праздником Песах.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Песах</em> в назначенное время и второй <em>Песах</em>\n\n56) «\"И говорил Творец, обращаясь к Моше в пустыне Синай, во"
+     },
+     {
+      "field": "title",
+      "text": "Рашби &gt; Зоар &gt; Том 7 &gt; Беалотха &gt; <em>Песах</em> в назначенное время и второй <em>Песах</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "\"Именно поэтому\" предостерег \"в пустыне Синай, во второй год, установить им <em>Песах</em> во все поколения\"»."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ydMTRnMV",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 8 > Ки тецэ > Песах, квасное, опресноки",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Песах, квасное, опресноки» из «Зоара» (том 8, Ки тецэ) – текст о Песахе и связанных с ним заповедях.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Песах</em>, квасное, опресноки\n\n134) «„Верный пастырь, келим (посуда) праздника <em>Песах</em>, – когда господствует"
+     },
+     {
+      "field": "title",
+      "text": "Рашби &gt; Зоар &gt; Том 8 &gt; Ки тецэ &gt; <em>Песах</em>, квасное, опресноки"
+     },
+     {
+      "field": "content.language",
+      "text": "никто посторонний не должен есть святое”; „а посторонний, приблизившийся, умерщвлен будет”».\n\n135) «„<em>Песах</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru18",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "песах",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Holidays",
+  "weight": 86.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events/holidays?holidays=RWqjxgkj",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs?topic=g3ml0jum_1nyptSIo_RWqjxgkj",
+    "result_type": "tags",
+    "uid": "RWqjxgkj",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:34:05"
+}

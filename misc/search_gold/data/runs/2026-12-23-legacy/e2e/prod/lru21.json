@@ -1,0 +1,347 @@
+{
+ "session_id": "5f807ad8e56dce7a38b50416a18ff31d",
+ "seconds": 304.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "5f807ad8e56dce7a38b50416a18ff31d",
+  "cache_hit": false,
+  "query": "виртуальный урок",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 38373,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_collections"
+  ],
+  "results": [
+   {
+    "mdb_uid": "0Pu5jaZY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-10-11",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 11.10.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hNP0hZ5v",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-10-04",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 04.10.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "j8cIyG84",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-09-13",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 13.09.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SpfSch1b",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-08-30",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 30.08.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4rKJWoLb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-08-23",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 23.08.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IOgZ66Re",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-08-16",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 16.08.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eKKG5AQN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-08-09",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 09.08.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2dNy2vHr",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-08-02",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 02.08.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IsCkJU0u",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-07-26",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», дата 26.07.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rYDYbElY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2021-09-03",
+    "original_language": "he",
+    "reason": "Точное совпадение названия «Виртуальный урок», лектор Михаэль Лайтман, дата 03.09.2021.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Виртуальный</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZuUCKpWI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Уроки для виртуальной группы",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2012-09-19",
+    "reason": "Коллекция «Уроки для виртуальной группы» напрямую соответствует запросу: это подборка виртуальных уроков, относящихся к формату онлайн-занятий.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "z8tpX6gF",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Глобальный курс \"Основы науки каббала\" 2026/27",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2026-12-20",
+    "reason": "Глобальный курс Академии каббалы «Основы науки каббала» 2026/27 — набор виртуальных уроков для онлайн-обучения.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "rF8gIgIJ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "לימוד מעמיק של מאמרי הרב\"ש",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2026-12-15",
+    "reason": "Коллекция виртуальных уроков по углубленному изучению статей Рава (Рабаша), подходит для тех, кто ищет онлайн-урок с первоисточником.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "OIrFYchI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Глобальный курс Академии каббалы \"Бней Барух\" 2025/26",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2026-11-08",
+    "reason": "Глобальный курс Академии каббалы «Бней Барух» 2025/26 — подборка виртуальных уроков в формате онлайн-курса.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "sY7fRG20",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Глобальный курс Академии каббалы \"Бней Барух\" 2024/25",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2025-06-15",
+    "reason": "Глобальный курс Академии каббалы «Бней Барух» 2024/25 — подборка виртуальных уроков в формате онлайн-курса.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "5OlCbeOz",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Глобальный курс Академии каббалы \"Бней Барух\"",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2025-05-11",
+    "reason": "Глобальный курс Академии каббалы «Бней Барух» — подборка виртуальных уроков в формате онлайн-курса.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "jxL9d3l7",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Глобальный курс Академии каббалы \"Бней Барух\" 2023/24",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2024-07-03",
+    "reason": "Глобальный курс Академии каббалы «Бней Барух» 2023/24 — подборка виртуальных уроков в формате онлайн-курса.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "d7e664lM",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Kabbalah Explained Simply",
+    "description": "Weekly series of live lessons with KabU instructors for Kabbalah beginners.",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2023-04-16",
+    "reason": "Еженедельная серия живых онлайн-уроков с инструкторами KabU для начинающих, соответствует формату виртуального урока.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lru21",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "виртуальный урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "General Kabbalah Lesson",
+  "weight": 57.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:44:09"
+}

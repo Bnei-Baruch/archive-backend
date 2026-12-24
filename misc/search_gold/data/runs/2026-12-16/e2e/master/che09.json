@@ -1,0 +1,526 @@
+{
+ "session_id": "b43d3bdad1220ea478fdc76d7c8eaf78",
+ "seconds": 30.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "b43d3bdad1220ea478fdc76d7c8eaf78",
+  "cache_hit": false,
+  "query": "איך להתייחס אל העבר",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"איך להתייחס אל העבר\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"להתייחס אל העבר\",\"size\":12,\"language\":\"he\",\"filters\":{\"person\":[\"abcdefgh\"]}}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"העבר לימוד הקבלה זיכרון עבר\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"how to relate to the past\",\"size\":12,\"language\":\"en\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11999,
+     "input_tokens": 11396,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 603,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 7817
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"שלושה זמנים בעבודה עבר הווה עתיד\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"להצדיק את העבר\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 56680,
+     "input_tokens": 56273,
+     "cached_input_tokens": 11392,
+     "uncached_input_tokens": 2,
+     "output_tokens": 407,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 4469
+   },
+   {
+    "number": 3,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 68964,
+     "input_tokens": 68949,
+     "cached_input_tokens": 56271,
+     "uncached_input_tokens": 2,
+     "output_tokens": 15,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 615
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 181702,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "QlWVQNg3",
+    "origin": "original",
+    "result_type": "units",
+    "title": " ביקורת עצמית אמיתית",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2016-02-04",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן שעוסק ישירות בשאלה כיצד להתייחס נכון אל העבר, ומבחין בין העבר לבין ההווה והעתיד.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "כיצד עלינו <em>להתייחס</em> נכון <em>אל</em> <em>העבר</em>, מה קובע את שעתיד לקרות לנו, על מה עלינו לבקר את עצמנו וכיצד נפעל כך"
+     },
+     {
+      "field": "content.language",
+      "text": "רק את המעבר הזה בין איך עכשיו אני צריך <em>להתייחס</em> לחיים שלי, והרגע <em>שעבר</em>, איך אני צריך <em>להתייחס</em> אליו?"
+     },
+     {
+      "field": "content.language",
+      "text": "שום דבר על <em>העבר</em>, כי <em>עבר</em> זה כל רגע <em>שעבר</em>. \"עכשיו\", <em>עבר</em> רגע מאז שאמרתי עכשיו?\n\nאורן: כן.\nזהו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pUheUflN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סוכות 2003. שיעור 2 (מוקלט מתאריך 10.10.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-23",
+    "original_language": "ru",
+    "reason": "שיעור מוקלט של מיכאל לייטמן שעוסק ישירות באופן ההתייחסות לעבר: \"אף פעם אל תצטערו על העבר\", ולנסות במקום זאת לחפש משהו חדש בתנאים חדשים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אף פעם <em>אל</em> תצטערו על <em>העבר</em>, תמיד תנסו לא לחזור אליו, אלא מחדש, במצבים שלכם, תנסו לחפש משהו חדש."
+     },
+     {
+      "field": "content.language",
+      "text": "בדיוק כמו שניגשתם <em>אל</em> <em>העבר</em>, משם תלמדו <em>איך</em> לגשת, אבל <em>אל</em> תחזרו על <em>העבר</em> אלא בתנאים חדשים, בנסיבות חדשות."
+     },
+     {
+      "field": "content.language",
+      "text": "אז אנחנו מדברים האחד עם השני רק על הקבוצה, רק על <em>איך</em> <em>להתייחס</em> <em>אל</em> הקבוצה, <em>איך</em> <em>להתייחס</em> <em>אל</em> החבר, או על הלימוד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "41XO3keQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סוכות 2003, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2003-10-10",
+    "original_language": "ru",
+    "reason": "אותו שיעור \"סוכות 2003, שיעור 2\" בגרסה נוספת, עם אותו תוכן ישיר על היחס לעבר ועל הלמידה ממנו בלי לחזור עליו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אז אנחנו מדברים האחד עם השני רק על הקבוצה, רק על <em>איך</em> <em>להתייחס</em> <em>אל</em> הקבוצה, <em>איך</em> <em>להתייחס</em> <em>אל</em> החבר, או על הלימוד"
+     },
+     {
+      "field": "content.language",
+      "text": "בדיוק כמו שניגשתם <em>אל</em> <em>העבר</em>, משם תלמדו <em>איך</em> לגשת, אבל <em>אל</em> תחזרו על <em>העבר</em> אלא בתנאים חדשים, בנסיבות חדשות."
+     },
+     {
+      "field": "content",
+      "text": "לא בערבוביה, כיוון שאנחנו עדיין לא נמצאים בכזאת מדרגה שבה אנחנו יכולים <em>להתייחס</em> אחד לאחר בלי <em>להתייחס</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tEKwcFoU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רשומה 690. עולם הזה ולעתיד לבוא",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-07-11",
+    "original_language": "he",
+    "reason": "רשומה מתוך שיעור של הרב\"ש הדנה בשאלה כיצד להתייחס נכון לעבר ולהווה בעבודה הרוחנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כי אני רואה שזה בלתי אפשרי בשבילי לחזור אחורה בזמן <em>ולהתייחס</em> לדברים שעשיתי לא נכון <em>בעבר</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "אמרת שהאגו לא נעלם, אבל אני רואה שאני אפילו לא מצליחה <em>להתייחס</em> למה שהיה <em>בעבר</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "תלמידה: אז איך נכון <em>להתייחס</em> מכוונה נכונה?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-176977",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מבט פנימי: המגיפה חוזרת? מה יהיה האסון ההבא? עם הפנים קדימה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-06-09",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שעוסק באופן ההתייחסות לצרות שכבר עברו ולשאלה כיצד להתקדם מהעבר הקרוב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "באופן כללי, <em>איך</em> <em>להתייחס</em> נכון לצרות שכבר עברו?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>איך</em> יכול להיות שאפילו צרות כמו מלחמה ומגפה <em>מהעבר</em> הקרוב, הופכות להיות החדשות של אתמול, ונעלמות במהירות"
+     },
+     {
+      "field": "content.language",
+      "text": "כישראלים, יש לנו מין כפתור DELETE שגורם לנו להיות תמיד עם הפנים קדימה, לשים מאחור את מה שכבר <em>עבר</em>, ולהתקדם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LFWGzPid",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, מה. ב' בחינות בתורה ובעבודה, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-11-03",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על בעל הסולם שמתייחס ליחס בין האדם לחייו ולמה שעבר, בהקשר של חודש אלול וסליחות. זה קרוב לשאלה על היחס לעבר, אך השיעור אינו עוסק בו ישירות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חודש מיוחד שבו חוגגים את ראש השנה והחודש עצמו הוא חודש של סליחות, של יחס מיוחד בין האדם לחיים שלו, למה <em>שעבר</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "לכן היא נקראת \"חכמת <em>הקבלה\"</em> וזה לא פשוט, זה לא סתם לקבל, אלא איך לקבל, כדי להישאר מלא בצורה אינסופית בזמן"
+     },
+     {
+      "field": "content.language",
+      "text": "עבודה עם החיסרון נקראת חכמת <em>הקבלה</em>, איך לקבל נכון, איך לבנות את החיסרון נכון, והוא כבר יתמלא."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-89754",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מגדלות האגו, לגדלות האמונה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-05-02",
+    "original_language": "he",
+    "reason": "המאמר מתייחס ישירות לשאלת היחס אל העבר: הוא מדבר על תיקון השגגות והזדונות שבעבר והפיכתם לזכויות, וכן על הצורך \"להצדיק את העבר שלנו\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אנחנו יורדים ל\"אפס\", ואחר כך צריכים <em>להצדיק</em> <em>את</em> <em>העבר</em> שלנו, שזה נקרא \"להשפיע על מנת להשפיע\", ואחר כך <em>להצדיק</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "זה אומר, שתחילה אנחנו מתקנים <em>את</em> השגגות לזכויות, ואחר כך הופכים גם <em>את</em> הזדונות לזכויות."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>את</em> <em>העבר</em> עבור האחרים, שזה נקרא \"לקבל על מנת להשפיע\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-339454",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Past, Present, Future",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2026-02-21",
+    "original_language": "en",
+    "reason": "מאמר על שלושת זמני החיים – עבר, הווה ועתיד – ועל הדרך להתייחס נכון לעבר, על בסיס שיעור יומי ומאמר של הרב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "do not know <em>how</em> <em>to</em> correctly use <em>the</em> <em>past</em>, but we try <em>to</em> <em>relate</em> purposefully <em>to</em> these three states,"
+     },
+     {
+      "field": "content",
+      "text": ", Rabash, “Three Times in <em>the</em> Work”\n\nRelated Material:\nManaging <em>The</em> <em>Past</em>, Present, And Future\n<em>The</em> Influence"
+     },
+     {
+      "field": "content",
+      "text": "He takes confidence from <em>the</em> <em>past</em>, builds faith in <em>the</em> future upon it by rejoicing in <em>the</em> next state,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ckbyIPVH",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Where’s the Magic that Makes Life Good",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-01-17",
+    "original_language": "en",
+    "reason": "מאמר שמציג את הדרך הנכונה להתייחס לעבר ומסביר שהעבר התרחש כך משום שכך היה צריך לקרות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>The</em> correct way <em>to</em> <em>relate</em> <em>to</em> our <em>past</em> is <em>to</em> acknowledge that this is <em>how</em> it had <em>to</em> happen, and that there"
+     },
+     {
+      "field": "content",
+      "text": "<em>The</em> problem is that we don’t know <em>how</em> <em>to</em> <em>relate</em> <em>to</em> anything correctly, not <em>to</em> religion, not <em>to</em> magic,"
+     },
+     {
+      "field": "content",
+      "text": "media outlets from <em>the</em>  <em>to</em> <em>the</em>  and other news outlets in <em>the</em> US, <em>the</em> UK, and Europe, that Scotland is"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-62279",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Gratitude For The Past Prepares For The Future",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-08-29",
+    "original_language": "en",
+    "reason": "מאמר העוסק בהתייחסות לעבר ככלי להכנה לעתיד, ובהצדקת ההשגחה בעבר כדרך לעמדה נכונה בהווה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "by justifying <em>the</em> <em>past</em>, he comes <em>to</em> <em>the</em> right intention , <em>to</em> <em>the</em> correct state in <em>the</em> present."
+     },
+     {
+      "field": "content",
+      "text": ",” also speaks about <em>how</em> impossible it is <em>to</em> <em>relate</em> <em>to</em> <em>the</em> future correctly if you don’t justify your"
+     },
+     {
+      "field": "content",
+      "text": "So it is impossible <em>to</em> start from <em>the</em> current moment simply by erasing <em>the</em> <em>past</em>."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 137643,
+    "input_tokens": 136618,
+    "cached_input_tokens": 78971,
+    "cache_write_tokens": 57639,
+    "uncached_input_tokens": 8,
+    "output_tokens": 1025,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 8.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00078971,
+    "estimated_cache_write_cost_usd": 0.007204875,
+    "estimated_output_cost_usd": 0.0005125,
+    "estimated_cost_usd": 0.008507885
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 44059,
+    "input_tokens": 39415,
+    "cached_input_tokens": 11420,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 27995,
+    "output_tokens": 4644,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0027995,
+    "estimated_cached_input_cost_usd": 0.0001142,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0023220000000000003,
+    "estimated_cost_usd": 0.005235699999999999
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 9803,
+     "input_tokens": 8623,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5768,
+     "output_tokens": 1180,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005768,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.00059,
+     "estimated_cost_usd": 0.00119535
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 15380,
+     "input_tokens": 13945,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 11090,
+     "output_tokens": 1435,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.001109,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0007175,
+     "estimated_cost_usd": 0.00185505
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 9584,
+     "input_tokens": 8591,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5736,
+     "output_tokens": 993,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005736000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0004965,
+     "estimated_cost_usd": 0.00109865
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 9292,
+     "input_tokens": 8256,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5401,
+     "output_tokens": 1036,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005401000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000518,
+     "estimated_cost_usd": 0.0010866500000000002
+    }
+   ],
+   "rapid_gather_latency_ms": 12902,
+   "rapid_gathered_candidate_count": 53,
+   "rapid_classifier_result_count": 10,
+   "rapid_finalizer_result_count": 10,
+   "total_tokens": 181702,
+   "input_tokens": 176033,
+   "cached_input_tokens": 90391,
+   "cache_write_tokens": 57639,
+   "uncached_input_tokens": 28003,
+   "output_tokens": 5669,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0028003,
+   "estimated_cached_input_cost_usd": 0.00090391,
+   "estimated_cache_write_cost_usd": 0.007204875,
+   "estimated_output_cost_usd": 0.0028345,
+   "estimated_cost_usd": 0.013743585
+  }
+ },
+ "query": {
+  "id": "che09",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך להתייחס אל העבר",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:26:02"
+}

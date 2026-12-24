@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lhe25",
+  "kind": "legacy",
+  "language": "he",
+  "query": "01/09/2015",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "yEmCC7kf",
+   "score": 0,
+   "title": null,
+   "content_type": "DAILY_LESSON",
+   "date": "2015-09-01",
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "programs",
+   "score": 0,
+   "title": "landing page: programs",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

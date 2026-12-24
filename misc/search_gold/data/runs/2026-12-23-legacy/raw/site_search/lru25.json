@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lru25",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "ешиват",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Yeshivat Haverim",
+  "weight": 42.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.34,
+ "total": 862,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "friends_gatherings",
+   "score": 3000,
+   "title": "landing page: friends_gatherings",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "IP1XNUZQ",
+   "score": 77.109,
+   "title": "Ешиват хаверим 2",
+   "date": "2023-04-08",
+   "group": null,
+   "passage": "Ешиват хаверим 2"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "52zGvJcz",
+   "score": 70.84,
+   "title": "Песах 2023. Ешиват хаверим",
+   "date": "2023-04-12",
+   "group": null,
+   "passage": "Песах 2023. Ешиват хаверим"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "Z7T8ZEb0",
+   "score": 70.833,
+   "title": "Песах 2023. Ешиват хаверим",
+   "date": "2023-04-11",
+   "group": null,
+   "passage": "Песах 2023. Ешиват хаверим"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "Kr1yMVlL",
+   "score": 66.372,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-09-01",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "WORVvPRF",
+   "score": 66.356,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-08-30",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "vsLz7LdD",
+   "score": 66.319,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-08-25",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "awy0PrfE",
+   "score": 66.266,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-08-18",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "jf4kfI8x",
+   "score": 66.258,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-08-17",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "uxgnv7um",
+   "score": 66.108,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-07-28",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "UdS8RLIe",
+   "score": 66.055,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-07-21",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "DILPql7I",
+   "score": 65.951,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-07-07",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "l2LJoRc9",
+   "score": 65.936,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-07-05",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "QIQXAjBY",
+   "score": 65.899,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-06-30",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "R3hPQiJg",
+   "score": 65.884,
+   "title": "Мировая ешиват хаверим",
+   "date": "2019-06-28",
+   "group": null,
+   "passage": "Мировая ешиват хаверим"
+  }
+ ]
+}

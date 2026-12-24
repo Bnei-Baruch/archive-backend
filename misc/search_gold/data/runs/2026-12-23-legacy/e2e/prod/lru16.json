@@ -1,0 +1,191 @@
+{
+ "session_id": "fa680747784b794417eb194dc6a34fe6",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "fa680747784b794417eb194dc6a34fe6",
+  "cache_hit": false,
+  "query": "супружество",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 35772,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "sjbwnCSu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Супружество и любовь",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2019-07-02",
+    "original_language": "he",
+    "reason": "Урок «Супружество и любовь» прямо раскрывает тему супружества и её связь с любовью, что соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "В прежние времена <em>супружество</em> вообще не связывали с любовью, а сегодня она стала главным условием для"
+     },
+     {
+      "field": "description.language",
+      "text": "Действительно ли любовь является ли она ключом к счастливому <em>супружеству</em>?"
+     },
+     {
+      "field": "description",
+      "text": "<em>Супружество</em> существует с древних времен у всех народов, во всех культурах."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ooROMWKO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Супружество",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2017-06-20",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана с названием «Супружество» напрямую посвящён теме запроса.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Супружество</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "L26UTBUl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Супружество и дети на духовном пути",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2021-07-19",
+    "original_language": "ru",
+    "reason": "Урок «Супружество и дети на духовном пути» затрагивает тему супружества в контексте духовного пути.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Супружество</em> и дети на духовном пути\nВопрос: Человеку, который находится на духовном пути, обязательно"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qp9J1WCz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Коронавирус. Супружество. Карантин – проверка на прочность",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2020-03-31",
+    "original_language": "he",
+    "reason": "Урок «Коронавирус. Супружество. Карантин – проверка на прочность» посвящён супружеству в период карантина.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "вместе и учатся чему-то, как и что может улучшить их жизнь, помочь им овладеть новыми горизонтами в их <em>супружестве</em>"
+     },
+     {
+      "field": "title",
+      "text": "Коронавирус. <em>Супружество</em>. Карантин – проверка на прочность"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "f2BfA5ME",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Ступени возвышения. Супружество",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Ступени возвышения",
+    "date": "2009-10-02",
+    "original_language": "he",
+    "reason": "Выпуск программы «Ступени возвышения» с темой «Супружество» по названию соответствует запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Ступени возвышения. <em>Супружество</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-6423",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Беседа о супружестве",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-10",
+    "original_language": "ru",
+    "reason": "Запись о беседе «Супружество» в рамках программы «Ступени возвышения» — статья по теме запроса.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Провел беседу \"<em>Супружество</em>\" в рамках программы \"Ступени возвышения\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OYnHnk51",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар единства: Супружество",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2014-01-17",
+    "original_language": "he",
+    "reason": "Семинар единства с темой «Супружество» по названию соответствует запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Семинар единства: <em>Супружество</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru16",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "супружество",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Integral education",
+  "weight": 102.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs?topic=VUpFlBnu_pXpozaXB_BdfLfqsa",
+    "result_type": "tags",
+    "uid": "BdfLfqsa",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:34:04"
+}

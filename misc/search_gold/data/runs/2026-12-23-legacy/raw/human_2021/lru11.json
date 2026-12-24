@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru11",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "экран",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tags",
+   "uid": "9ACenxnl",
+   "score": 0,
+   "title": "Наука Каббала > Строение миров > Экран и отражённый свет",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

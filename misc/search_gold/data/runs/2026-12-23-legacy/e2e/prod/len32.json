@@ -1,0 +1,140 @@
+{
+ "session_id": "5d999255dc6bbe9faa9d123734f00a0e",
+ "seconds": 969.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "5d999255dc6bbe9faa9d123734f00a0e",
+  "cache_hit": false,
+  "query": "marshmelo",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 32756,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "wROY9qAA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "A TV Program \"Marshmelo.\" Laughing Together - 2",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2008-10-06",
+    "original_language": "he",
+    "reason": "Episode 2 of the TV program \"Marshmelo\" (Laughing Together), a direct title match for the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "A TV Program \"<em>Marshmelo</em>.\" Laughing Together - 2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "K9r5x5WS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "A TV Program \"Marshmelo.\" Laughing Together - 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2008-10-06",
+    "original_language": "he",
+    "reason": "Episode 1 of the TV program \"Marshmelo\" (Laughing Together), a direct title match for the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "A TV Program \"<em>Marshmelo</em>.\" Laughing Together - 1"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-56397",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Premiere Of Children&#8217;s Musical &#8220;In The Class With Marshmallow&#8221;",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-05-28",
+    "original_language": "en",
+    "reason": "Blog post about the premiere of the children's musical 'In The Class with Marshmallow' (2012) matches the query term in its title and text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": ", 2012, the club “Zappa” in Tel-Aviv held the premiere of the children’s musical “In The Class with <em>Marshmallow</em>"
+     },
+     {
+      "field": "title",
+      "text": "The Premiere Of Children’s Musical “In The Class With <em>Marshmallow</em>”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tykgIYQh",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Video Clip from TV Program \"Marshmallow.\" Kosem",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2009-05-21",
+    "original_language": "he",
+    "reason": "Video clip from the TV program 'Marshmallow' (2009) matches the query term in its title.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Video Clip from TV Program \"<em>Marshmallow</em>.\" Kosem"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tK09jmHn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Film\"Marshmallow\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2009-11-08",
+    "original_language": "he",
+    "reason": "Archive unit titled 'Film \"Marshmallow\"' (2009) directly matches the query term, which appears to be a misspelling of 'marshmallow'.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Film\"<em>Marshmallow</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len32",
+  "kind": "legacy",
+  "language": "en",
+  "query": "marshmelo",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תכניות ילדים",
+  "weight": 12.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "-",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:52:38"
+}

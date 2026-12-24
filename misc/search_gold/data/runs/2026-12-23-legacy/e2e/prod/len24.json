@@ -1,0 +1,305 @@
+{
+ "session_id": "848947f2ba50168e1a69ba870c3b064f",
+ "seconds": 964.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "848947f2ba50168e1a69ba870c3b064f",
+  "cache_hit": false,
+  "query": "jerusalem",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 48548,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "UfUfNW9x",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Assorted Notes > Jerusalem",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash source item titled \"Jerusalem\" that directly defines the term, linking Jerusalem with the concept of fear as a lack.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Jerusalem</em>\nJeru-Salem: “Fear” means a lack, which is the reason for fear."
+     },
+     {
+      "field": "title",
+      "text": "Rabash &gt; Assorted Notes &gt; 87. <em>Jerusalem</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xfv0UcI2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"Kabbalists Write\": Jerusalem Day",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Kabbalists Write",
+    "date": "2013-04-29",
+    "original_language": "en",
+    "reason": "TV program \"Kabbalists Write\" on Jerusalem Day with Michael Laitman (2013). It matches the query and is an accessible program format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "TV Program \"Kabbalists Write\": <em>Jerusalem</em> <em>Day</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "yHpoKaYA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Jerusalem Day\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-05-24",
+    "original_language": "he",
+    "reason": "Daily lesson by Michael Laitman titled \"Jerusalem Day\" (2017). It matches the query directly, though it is tied to the holiday rather than a general introduction to Jerusalem.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Lesson on the topic of \"<em>Jerusalem</em> <em>Day</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "B2HlM0Nm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 3 > VaYeshev > Zion and Jerusalem",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All passage \"Zion and Jerusalem\" that explains Jerusalem as the Nukva and its relation to Zion and mercy and judgment.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Zion and <em>Jerusalem</em>\n145) When the Creator created the world, when He emanated the Nukva, called “world"
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; Zohar for All &gt; Vol. 3 &gt; VaYeshev &gt; Zion and <em>Jerusalem</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Zion and <em>Jerusalem</em> are both Yesod of Nukva."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wxsfveyQ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 6 > Shmini > Zion and Jerusalem",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All passage \"Zion and Jerusalem\" (Shmini) that discusses Jerusalem, Malchut, as blessed through Zion.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Zion and <em>Jerusalem</em>\n11) “The Lord bless you out of Zion; and see the good of <em>Jerusalem</em>.”"
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; Zohar for All &gt; Vol. 6 &gt; Shmini &gt; Zion and <em>Jerusalem</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "It is said about that, “…and see the good of <em>Jerusalem</em> all the days of your life,” that in all your days"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OtOXu8kH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 3 > VaYeshev > Jerusalem that Is Built",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All passage \"Jerusalem that Is Built\" that presents Jerusalem below as the Nukva, parallel to Jerusalem above, Bina.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Jerusalem</em> that Is Built\n98) “I was glad when they said to me, ‘Let us go into the house of the Lord.’"
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; Zohar for All &gt; Vol. 3 &gt; VaYeshev &gt; <em>Jerusalem</em> that Is Built"
+     },
+     {
+      "field": "content.language",
+      "text": "“<em>Jerusalem</em> that is built,” that the Creator will bring down <em>Jerusalem</em> from above when it is properly"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jEGJees3",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Assorted Notes > Anyone Who Mourns Jerusalem",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash source note \"Anyone Who Mourns Jerusalem\" that uses Jerusalem as a central concept, though focused on the Tisha B'Av period.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Anyone Who Mourns <em>Jerusalem</em>\nShabbat Hazon [the Sabbath preceding the 9th of Av] is a preparation for"
+     },
+     {
+      "field": "title",
+      "text": "Rabash &gt; Assorted Notes &gt; 718. Anyone Who Mourns <em>Jerusalem</em>"
+     },
+     {
+      "field": "content",
+      "text": "Shabbat Nachamu [the 1st Sabbath after the 9th of Av], as it is written, “Anyone who mourns <em>Jerusalem</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "layahYWB",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 7 > Bamidbar > Be Joyful with Jerusalem",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All passage \"Be Joyful with Jerusalem\" that explains Jerusalem as Divinity, the Nukva, in relation to Zivug between ZA and Malchut.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Be Joyful with <em>Jerusalem</em>\n21) “Be joyful with <em>Jerusalem</em> and rejoice for her, all you who love her.”"
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; Zohar for All &gt; Vol. 7 &gt; Bamidbar &gt; Be Joyful with <em>Jerusalem</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "This causes Zivug between ZA and Malchut, who are called “above” and “below.”\n23) “Be joyful with <em>Jerusalem</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XRfskuFr",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 3 > VaYechi > I Have Adjured, You, O Daughters of Jerusalem",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All passage \"I Have Adjured, You, O Daughters of Jerusalem\" that describes the daughters of Jerusalem and Jerusalem as the Nukva.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "I Have Adjured, You, O Daughters of <em>Jerusalem</em>\n676) “I have adjured, you, o daughters of <em>Jerusalem</em>.”"
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; Zohar for All &gt; Vol. 3 &gt; VaYechi &gt; I Have Adjured, You, O Daughters of <em>Jerusalem</em>"
+     },
+     {
+      "field": "content",
+      "text": "They are called “Daughters of <em>Jerusalem</em>” because <em>Jerusalem</em>, the Nukva, stands atop them, and they testify"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0HDhYfMj",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Noah > On Your Walls, Jerusalem, I Have Appointed Guards",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All passage \"On Your Walls, Jerusalem, I Have Appointed Guards\" that discusses Jerusalem above and Jerusalem below.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; Zohar for All &gt; Vol. 9 &gt; New Zohar, Noah &gt; On Your Walls, <em>Jerusalem</em>, I Have Appointed Guards"
+     },
+     {
+      "field": "content",
+      "text": "On Your Walls, <em>Jerusalem</em>, I Have Appointed Guards\n32."
+     },
+     {
+      "field": "content",
+      "text": "The Creator made <em>Jerusalem</em> above opposite <em>Jerusalem</em> below, and swore that He would not come there until"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "AuJE99cn",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Midrash Ruth > Whose Fire Is in Zion, and Whose Furnace Is in Jerusalem",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All passage \"Whose Fire Is in Zion, and Whose Furnace Is in Jerusalem\" that explains the two fires of Zion and Jerusalem.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; Zohar for All &gt; Vol. 10 &gt; New Zohar, Midrash Ruth &gt; Whose Fire Is in Zion, and Whose Furnace Is in <em>Jerusalem</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Whose Fire Is in Zion, and Whose Furnace Is in <em>Jerusalem</em>\n185."
+     },
+     {
+      "field": "content.language",
+      "text": "“With fires,” two fires, Zion and <em>Jerusalem</em>, as it is written, “Says the Lord, whose fire is in Zion,"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len24",
+  "kind": "legacy",
+  "language": "en",
+  "query": "jerusalem",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "וידאו הפצה",
+  "weight": 59.0,
+  "comment": "",
+  "expected": []
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:20:26"
+}

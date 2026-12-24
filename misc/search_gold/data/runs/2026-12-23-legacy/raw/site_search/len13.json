@@ -1,0 +1,199 @@
+{
+ "query": {
+  "id": "len13",
+  "kind": "legacy",
+  "language": "en",
+  "query": "sefirot",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מושג בקבלה",
+  "weight": 242.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_L2jMWyce_OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.53,
+ "total": 6268,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "N3b0rcUv",
+   "score": 3000,
+   "title": "Baal HaSulam > A Sage’s Fruit - Talks (heb) > Sefirot",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "1kDKQxJb",
+   "score": 105.883,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 1 > Part 4",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "eNwJXy4s",
+   "score": 104.233,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 2 > Part 6",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "Pscnn3pP",
+   "score": 103.949,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 3 > Part 8",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "1kDKQxJb",
+   "score": 91.568,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 1 > Part 4",
+   "date": null,
+   "group": null,
+   "passage": "TALMUD ESER SEFIROT (The Study of the Ten Sefirot) PART FOUR The Eser Sefirot of Akudim, containing six … Sefirot de Guf. … Orot de Akudim have Eser inner Sefirot and Eser surrounding Sefirot."
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "Pscnn3pP",
+   "score": 90.617,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 3 > Part 8",
+   "date": null,
+   "group": null,
+   "passage": "TALMUD ESER SEFIROT (The Study of the Ten Sefirot) PART EIGHT The Eser Sefirot of Olam ha Atzilut … This is because all Eser Sefirot of the new MA are an upshot of the Eser Sefirot de Nekudim, since they … Thus, the three Sefirot Bina and ZON de Eser Sefirot de NHY de AK remained below the Sium of the Kav"
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "eNwJXy4s",
+   "score": 90.617,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 2 > Part 6",
+   "date": null,
+   "group": null,
+   "passage": "TALMUD ESER SEFIROT (The Study of the Ten Sefirot) PART SIX The Eser Sefirot of Olam ha Nekudim *AK contains … called Eser Sefirot de Se’arot. … It refers to its lower nine Sefirot because all lower nine Sefirot are called Nekudot here, for they"
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "ahipVtPu",
+   "score": 89.686,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 2 > Part 7",
+   "date": null,
+   "group": null,
+   "passage": "Part 7 The Eser Sefirot of the seven Melachim that died … Baal HaSulam > Study of the Ten Sefirot > Vol. 2 > Part 7"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "o5lXptLo",
+   "score": 87.88,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 2 > Part 5",
+   "date": null,
+   "group": null,
+   "passage": "TALMUD ESER SEFIROT (The Study of the Ten Sefirot) PART FIVE Eser Sefirot de Akudim in the second Hitpashtut … That is why her Eser Sefirot are called Shorashim to the Sefirot of the Guf. … These Eser Sefirot are called Guf or the seven lower Sefirot."
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "XCPW3ohU",
+   "score": 75.206,
+   "title": "Rashbi > Zohar for All > Vol. 2 > Beresheet - 1 > Explaining the Names Matzpatz, Matzpatz",
+   "date": null,
+   "group": null,
+   "passage": "occurs only in the direct light of the level, but the reflected light in it, which clothes the ten Sefirot … Thus, the two Sefirot KH of Partzuf Se’arot remained in Rosh of AA, and they are called Se’arot Rosh … of AA, and the three Sefirot Bina and TM that came from Rosh of AA became the 13 corrections of Dikna"
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "65CAlvx0",
+   "score": 75.14,
+   "title": "Rashbi > Zohar for All > Vol. 6 > Acharei Mot > Bet-Sheba",
+   "date": null,
+   "group": null,
+   "passage": "., implying her seven Sefirot. … Sefirot HGT NH, and the Sefira Yesod adds nothing, as it only includes the five Sefirot HGT NH. … And also, Malchut is the second one that includes the five Sefirot HGT NH."
+  },
+  {
+   "rank": 12,
+   "result_type": "sources",
+   "uid": "EgYCDrzH",
+   "score": 74.983,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 1 > Part 2 > Chapter 1",
+   "date": null,
+   "group": null,
+   "passage": "This is discerned both in the ten Sefirot of circles, and in the ten Sefirot of straightness. … These ten Sefirot of Keter of the circles surround only the first three Sefirot of the ten Sefirot of … the ten Sefirot of straightness."
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "1yRKGJfc",
+   "score": 74.909,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 1 > Part 3 > Inner Observation",
+   "date": null,
+   "group": null,
+   "passage": "Ten Sefirot emerged lengthwise and ten Sefirot thick-wise. 1. … When the ten Sefirot of reflected light join with the ten Sefirot of direct light, there are ten Sefirot … whose level is equal; the ten Sefirot of NRNHY; the ten Sefirot SNGLH; and the ten Sefirot one above"
+  },
+  {
+   "rank": 14,
+   "result_type": "sources",
+   "uid": "e09qTe0J",
+   "score": 74.808,
+   "title": "Rashbi > Zohar for All > Vol. 6 > Emor > Fifteen Days",
+   "date": null,
+   "group": null,
+   "passage": "Since the Sefirot had already been completed in the ten days, “every man shall take for himself a lamb … The ten days imply the ten Sefirot in Malchut, which clothes from the Chazeh of ZA and below. … The tenth of the month is the ten Sefirot of Malchut that reach up to the Chazeh."
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "nbXRIizB",
+   "score": 74.753,
+   "title": "Rashbi > Zohar for All > Vol. 1 > Introduction of The Book of Zohar > The Rose (Mirrors of the Sulam [Ladder)",
+   "date": null,
+   "group": null,
+   "passage": "It follows that there are five Sefirot KHB TM in Keter, five Sefirot KHB TM in Hochma, and five Sefirot … Sefirot. … This is so because ten Sefirot means including the six Sefirot detailed in Tifferet."
+  }
+ ]
+}

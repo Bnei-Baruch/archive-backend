@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lhe32",
+  "kind": "legacy",
+  "language": "he",
+  "query": "דרורי",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "mgLQmqkl",
+   "score": 0,
+   "title": "ישיבת חברים העולמית (עם רב דרורי)",
+   "content_type": "FRIENDS_GATHERING",
+   "date": "2005-09-04",
+   "passage": null
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "session_id": "f90cad556d637bfe7742223ad2644b34",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "f90cad556d637bfe7742223ad2644b34",
+  "cache_hit": false,
+  "query": "01/09/2015",
+  "no_results": true,
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 38295,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": []
+ },
+ "query": {
+  "id": "lhe25",
+  "kind": "legacy",
+  "language": "he",
+  "query": "01/09/2015",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תאריך",
+  "weight": 31.5,
+  "comment": "Not showing the lessons of that day",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/c/yEmCC7kf?language=he",
+    "result_type": "collections",
+    "uid": "yEmCC7kf",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?dates=2015-09-01_2015-09-01",
+    "result_type": "landing_pages",
+    "uid": "programs",
+    "filters": "dates=2015-09-01_2015-09-01",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:03:36"
+}

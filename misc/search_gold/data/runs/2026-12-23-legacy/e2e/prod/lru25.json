@@ -1,0 +1,252 @@
+{
+ "session_id": "47ff0cc02c6fb4029d815803ed9e997c",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "47ff0cc02c6fb4029d815803ed9e997c",
+  "cache_hit": false,
+  "query": "ешиват",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 34167,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "IP1XNUZQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Ешиват хаверим 2",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2023-04-08",
+    "original_language": "he",
+    "reason": "Видео «Ешиват хаверим 2» (2023-04-08) напрямую соответствует запросу: это запись социального мероприятия «ешиват хаверим» для встреч и объединения учеников.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Ешиват</em> хаверим 2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jf4kfI8x",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мировая ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-17",
+    "original_language": "ru",
+    "reason": "«Мировая ешиват хаверим» (2019-08-17) — запись мирового ешиват хаверим, соответствующая запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Мировая <em>ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "52zGvJcz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Песах 2023. Ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2023-04-12",
+    "original_language": "he",
+    "reason": "«Песах 2023. Ешиват хаверим» (2023-04-12) относится к ешиват хаверим, приуроченному к празднику Песах 2023.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Песах 2023. <em>Ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Z7T8ZEb0",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Песах 2023. Ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2023-04-11",
+    "original_language": "he",
+    "reason": "«Песах 2023. Ешиват хаверим» (2023-04-11) — ещё одна запись ешиват хаверим в рамках Песах 2023.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Песах 2023. <em>Ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Kr1yMVlL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мировая ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-09-01",
+    "original_language": "he",
+    "reason": "«Мировая ешиват хаверим» (2019-09-01) — запись мирового ешиват хаверим, соответствующая запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Мировая <em>ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WORVvPRF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мировая ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-30",
+    "original_language": "he",
+    "reason": "«Мировая ешиват хаверим» (2019-08-30) — запись мирового ешиват хаверим, соответствующая запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Мировая <em>ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vsLz7LdD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мировая ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-25",
+    "original_language": "he",
+    "reason": "«Мировая ешиват хаверим» (2019-08-25) — запись мирового ешиват хаверим, соответствующая запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Мировая <em>ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "awy0PrfE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мировая ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-18",
+    "original_language": "he",
+    "reason": "«Мировая ешиват хаверим» (2019-08-18) — запись мирового ешиват хаверим, соответствующая запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Мировая <em>ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uxgnv7um",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мировая ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-28",
+    "original_language": "he",
+    "reason": "«Мировая ешиват хаверим» (2019-07-28) — запись мирового ешиват хаверим, соответствующая запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Мировая <em>ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UdS8RLIe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мировая ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-21",
+    "original_language": "he",
+    "reason": "«Мировая ешиват хаверим» (2019-07-21) с лектором Михаэлем Лайтманом — запись мирового ешиват хаверим, соответствующая запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Мировая <em>ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DILPql7I",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мировая ешиват хаверим",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-07",
+    "original_language": "he",
+    "reason": "«Мировая ешиват хаверим» (2019-07-07) — запись мирового ешиват хаверим, соответствующая запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Мировая <em>ешиват</em> хаверим"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru25",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "ешиват",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Yeshivat Haverim",
+  "weight": 42.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:49:13"
+}

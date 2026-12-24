@@ -1,0 +1,339 @@
+{
+ "session_id": "a5fbe512ced501eb0051a6a5d1f7cc63",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "a5fbe512ced501eb0051a6a5d1f7cc63",
+  "cache_hit": false,
+  "query": "свива това",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 45420,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "6Mlx17rk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Команда Свива Това",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2021-06-06",
+    "original_language": "he",
+    "reason": "Материал называется «Команда Свива Това», прямо совпадает с запросом и посвящен самой платформе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Команда <em>Свива</em> <em>Това</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-110805",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Еще раз о работе в десятках - для женщин и не только…",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-06-26",
+    "original_language": "ru",
+    "reason": "Блог-пост объясняет, как участницы десяток используют сайт «Свива това» для общения, в том числе через чат и Skype.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "А когда у нее есть свободное время, то она может общаться с ними на сайте \"<em>Свива</em> <em>това</em>\", через чат, skype"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-25563",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Плывя в кругах света",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2010-11-01",
+    "original_language": "ru",
+    "reason": "Статья из блога раскрывает понятие «свива» (окружение) в контексте каббалистического движения в кругах света. Это не урок и не первоисточник, поэтому оценка «релевантно», а не «наиболее релевантно».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "сейчас мы перебрасываемся с места на место только силой кругов – и это называется \" *окружением* \" (<em>свива</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jLL3czpW",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Песня \"Свива\"",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2009-11-05",
+    "original_language": "he",
+    "reason": "Музыкальный трек с названием «Свива» совпадает только по одному слову запроса. Вероятно, он не связан с понятием «свива това» (хорошее окружение), но может быть полезен, если пользователь имел в виду это направление.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Песня \"<em>Свива</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3ZL0nBek",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Наука каббала и философия",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-12-10",
+    "original_language": "he",
+    "reason": "Урок, в анонсе которого указано, что трансляция пойдет в системе Арвут и на «Свива това».",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Это будет транслироваться в системе Арвут и в <em>Свива</em> <em>Това</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kKpXYa8J",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Работа в подъемах и падениях\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-03-03",
+    "original_language": "he",
+    "reason": "Урок, в котором учебные материалы доступны на «Свива това» и в системе Арвут.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Учебные материалы есть на «<em>Свива</em> <em>Това</em>» и «Арвут». Вопросы можно задавать на сайте.\nМ."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JMpe5psr",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Песах\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-03-25",
+    "original_language": "he",
+    "reason": "Урок «Песах», в котором участников просят подключаться через «Свива това».",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Кто еще не вошел в <em>Свива</em> <em>Това</em>, пожалуйста, через <em>Свива</em> <em>Това</em> подключитесь к нам, а пока будем проводить"
+     },
+     {
+      "field": "content.language",
+      "text": "Все, кто находятся на <em>Свива</em> <em>Това</em>, могут вернуться в систему Арвут."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qA347q3r",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Письма 61, 23",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-31",
+    "original_language": "he",
+    "reason": "Урок по письмам Бааль Сулама, в анонсе которого указано, что учебные материалы находятся на сайте «Свива това».",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Учебные материалы находятся на сайте <em>Свива</em> <em>това</em> и в системе Аврут.\n Письмо 61."
+     },
+     {
+      "field": "content.language",
+      "text": "Стратина и святого магида из Межерича, и его происхождение охватывает почти всех учеников Бааль Шем <em>Тов</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dS6cBQBM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Десятка как окружение для духовного развития каждого\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-07-21",
+    "original_language": "he",
+    "reason": "Урок о десятке как окружении для духовного развития; в выдержке упоминается «Свива това» как место виртуальной встречи мирового кли.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Сегодня в 18.30 мы собираемся, все мировое кли, у нас очередная виртуальная встреча в системе Арвут, на <em>Свива</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Това</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wYxBI2aD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Учение Десяти Сфирот. Том 1. Часть 3. Внутреннее созерцание. Глава 6, пункт 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-07-18",
+    "original_language": "he",
+    "reason": "Урок, в анонсе которого указано, что трансляция пойдет в системе Арвут и на «Свива това».",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Урок будет транслироваться в системе Арвут, в <em>Свива</em> <em>Това</em> и сразу же появится в архиве."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rtYok0vY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Записка 236. Вся земля полна славой Его",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-10-10",
+    "original_language": "he",
+    "reason": "Записка Рабаша, в выдержке которой упоминается, что десятка слушает урок на «Свива това».",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Так к той десятке, в которой я сейчас нахожусь или к той десятке, которая слушает урок на <em>Свива</em> <em>Това</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "Моя десятка сейчас слушает урок на <em>Свива</em> <em>Това</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Это будет спонтанно и будет в Сива <em>Това</em> и в Галакси."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SQ45ifez",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Берешит\", урок 9",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-10-30",
+    "original_language": "he",
+    "reason": "Урок «Берешит», в котором указано, что материалы доступны на «Свива това», и описан порядок вопросов.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Вопросы можно задавать также на сайте kab.tv, <em>Свива</em> <em>Това</em>, избранные вопросы будут заданы в процессе урока"
+     },
+     {
+      "field": "content.language",
+      "text": "Материал можно найти на сайте kab.tv, <em>Свива</em> <em>Това</em>, а также в системе Арвут в верхнем меню."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vXtRAgqQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Найти в товарище добро\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-07-20",
+    "original_language": "he",
+    "reason": "Урок, который транслируется на сайте «Свива това» и в системе Арвут.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Урок транслируется на сайте <em>Свива</em> <em>Това</em> и в системе Арвут."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kA9PwgCy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Восприятие реальности\", урок 11",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-08-14",
+    "original_language": "he",
+    "reason": "Урок 11 из цикла «Восприятие реальности», где в обсуждении задаются вопросы о том, что такое «Свива това» и как на нем работать.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Свива</em> <em>Това</em>, ну, понимаю, это что-то такое быстрое, это «окружение» вроде уроков, да?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Свива</em> <em>Това</em>, это только... «<em>Свива</em> <em>Това</em>» – так я понимаю? Сайт «Каббала для всех» есть такой? Есть."
+     },
+     {
+      "field": "content.language",
+      "text": "Это есть на <em>Свива</em> <em>Това</em>? <em>Свива</em> <em>Това</em>, я думаю, недостаточно."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru22",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "свива това",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Navigational",
+  "weight": 50.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://kabbalahgroup.info/internet/ru/users/login",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:39:09"
+}

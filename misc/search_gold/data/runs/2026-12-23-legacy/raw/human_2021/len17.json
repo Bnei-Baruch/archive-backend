@@ -1,0 +1,42 @@
+{
+ "query": {
+  "id": "len17",
+  "kind": "legacy",
+  "language": "en",
+  "query": "purim",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "9rlfiGE6",
+   "score": 0,
+   "title": "Purim 2020",
+   "content_type": "HOLIDAY",
+   "date": "2020-03-09",
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "ZjqGWdYE",
+   "score": 0,
+   "title": "Tradition of Israel > Jewish holidays > Purim",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "landing_pages",
+   "uid": "holidays",
+   "score": 0,
+   "title": "landing page: holidays",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

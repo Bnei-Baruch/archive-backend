@@ -1,0 +1,683 @@
+{
+ "session_id": "68cbd248ca36ee513bff5f36bba5bc35",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "68cbd248ca36ee513bff5f36bba5bc35",
+  "cache_hit": false,
+  "query": "Новая жизнь 1",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 94263,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "juOUs1iz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 686 - Самооценка, передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2016-02-04",
+    "original_language": "he",
+    "reason": "Выпуск телепрограммы «Новая жизнь» №686 с пометкой «передача 1» в названии. Прямо соответствует запросу «Новая жизнь 1».",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "И в таком случае, кроме заработка на необходимое существование, как главы семьи, вся моя <em>жизнь</em> направлена"
+     },
+     {
+      "field": "content",
+      "text": "Из телепрограммы \"Новая <em>жизнь</em>\" №686\n4 февраля 2016 г."
+     },
+     {
+      "field": "title",
+      "text": "Новая <em>жизнь</em> 686 - Самооценка, передача <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QOYUVomy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Взаимосвязи. Передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2020-01-16",
+    "original_language": "he",
+    "reason": "Выпуск телепрограммы «Новая жизнь» (передача 1199) с пометкой «Передача 1» в названии.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Телепрограмма «Новая <em>жизнь</em>»\nПередача 1199\n16 января .\n\nО. Леви: Сегодня мы поговорим о взаимосвязи."
+     },
+     {
+      "field": "title",
+      "text": "Взаимосвязи. Передача <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CGE9UYn4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Эволюция занятости. Передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2020-06-22",
+    "original_language": "he",
+    "reason": "Выпуск телепрограммы «Новая жизнь» (передача 1254) с пометкой «Передача 1» в названии.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "На пороге новой формации \"интегральное общество\"\n\nКоронавирус перевернул всю нашу <em>жизнь</em>, в один момент"
+     },
+     {
+      "field": "content",
+      "text": "Желаю я того или нет, я обязан от него отказаться и войти в новую <em>жизнь</em>, в новый формат."
+     },
+     {
+      "field": "content",
+      "text": "Телепрограмма «Новая <em>жизнь</em>»\nИз передачи 1254, 22 июня 2020 г."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nskEbsH5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Неудачи. Передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2018-08-23",
+    "original_language": "he",
+    "reason": "Передача «Неудачи. Передача 1» из серии с тем же форматом названия, что и «Новая жизнь». Принадлежность к программе прямо не подтверждена.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Неудачи. Передача <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uqNGW57D",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Осознание смерти. Передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2019-11-14",
+    "original_language": "he",
+    "reason": "Передача «Осознание смерти. Передача 1» из серии с тем же форматом названия, что и «Новая жизнь». Принадлежность к программе прямо не подтверждена.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Осознание смерти. Передача <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3scAB8zl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Искусство. Передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2018-03-27",
+    "original_language": "he",
+    "reason": "Передача «Искусство. Передача 1» из серии с тем же форматом названия, что и «Новая жизнь». Принадлежность к программе прямо не подтверждена.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Искусство. Передача <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kzJP0uZk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Жизнь в виртуальной сети. Передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2019-04-04",
+    "original_language": "he",
+    "reason": "Передача «Жизнь в виртуальной сети. Передача 1» из серии «Новая жизнь» (подтверждено в выдержках текста).",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Но не только молодежь, люди всех возрастов все более погружаются в виртуальную <em>жизнь</em>."
+     },
+     {
+      "field": "title",
+      "text": "<em>Жизнь</em> в виртуальной сети. Передача <em>1</em>"
+     },
+     {
+      "field": "description",
+      "text": "Она заполняет нашу <em>жизнь</em>, делает ее комфортной."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DTWD4HkB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Любовь и ненависть. Передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2018-12-25",
+    "original_language": "he",
+    "reason": "Передача «Любовь и ненависть. Передача 1» из серии с тем же форматом названия, что и «Новая жизнь». Принадлежность к программе прямо не подтверждена.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Любовь и ненависть. Передача <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DI1iIJZJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 269 - Себялюбие, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2013-12-15",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№269), но не первый выпуск; совпадает название программы.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новая</em> <em>жизнь</em> 269 - Себялюбие, часть <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XX3PMlNp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 197 - Влюбленность, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2013-06-20",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№197); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ТВ программа \"<em>Новая</em> <em>жизнь</em>\"\nПередача  №197\n\n20 июня 2013 г."
+     },
+     {
+      "field": "title",
+      "text": "<em>Новая</em> <em>жизнь</em> 197 - Влюбленность, часть <em>1</em>"
+     },
+     {
+      "field": "content",
+      "text": "Эта пустота, и только она, сопровождает меня всю <em>жизнь</em>, толкает на поиски и достижения."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CiUHkaD8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 90 - Депрессия, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-10-25",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№90); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "\"<em>Новая</em> <em>жизнь</em>\"\nБеседа №90\nОрен: В последнее время мы говорим о здоровье."
+     },
+     {
+      "field": "content",
+      "text": "Мы сами построили свою <em>жизнь</em> так, что она поддерживает депрессию и закрывает нас в клетке."
+     },
+     {
+      "field": "content",
+      "text": "Лайтман: Выйти из себя, - вот, что мне необходимо, и тогда у меня будет хорошая <em>жизнь</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jeDdcEuU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 112 - Торговля в новом мире, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-12-19",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№112); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Телепрограмма «<em>Новая</em> <em>жизнь</em>»\nБеседа 112\n19 декабря 2012 г.\n\nО. Леви: Здравствуйте."
+     },
+     {
+      "field": "content.language",
+      "text": "к жизни, которое развивается сейчас, раскрывает нам  <em>новые</em> горизонты,  <em>новые</em> перспективы развития организаций"
+     },
+     {
+      "field": "title",
+      "text": "<em>Новая</em> <em>жизнь</em> 112 - Торговля в новом мире, часть <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4NiMZNdX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 106 - Труд в новом мире, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-12-05",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№106); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Телепрограмма «<em>Новая</em> <em>жизнь</em>»\nБеседа 106\n5 декабря 2012 г.\n\nО. Леви: Здравствуйте."
+     },
+     {
+      "field": "content",
+      "text": "Спасибо, что вы вновь с нами на цикле бесед «<em>Новая</em> <em>жизнь</em>» с равом доктором Михаэлем Лайтманом. \nО."
+     },
+     {
+      "field": "content.language",
+      "text": "И всё готово, кроме <em>нового</em> разума, когда кто-то должен прийти и сказать что-то <em>новое</em> и возглавить этот"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TjrKgWyR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 67 - Раскрытие новых возможностей часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-09-05",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№67); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Раскрытие <em>новых</em> возможностей часть <em>1</em>\nТелепрограмма «<em>Новая</em> жизнь»\nПередача 67\n5 сентября 2012 г."
+     },
+     {
+      "field": "content.language",
+      "text": "Наш <em>новый</em> ресурс – это философия <em>новой</em> жизни, и это должно быть основой, на которой мы строим <em>новый</em> мир"
+     },
+     {
+      "field": "content",
+      "text": "Но, если мы углубимся и начнем изучать это, то увидим, как можно постепенно перенести всю нашу <em>жизнь</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "viv6QHZC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 34 - Построение счастливой семьи - новый взгляд, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-07-12",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№34); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новая</em> <em>жизнь</em> 34 - Построение счастливой семьи - новый взгляд, часть <em>1</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Чтобы лучше понять этот подход, приведу такой пример: я поступаю на <em>новое</em> место, где мне назначили недельный"
+     },
+     {
+      "field": "description.language",
+      "text": "которой оба смотрят со стороны на себя и на партнера и могут усовершенствоваться и строить себя на <em>новой</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6cHGEPP6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 517 - Каббалистический конгресс, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2015-02-08",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№517); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Из телепрограммы \"<em>Новая</em> <em>жизнь</em>\" №517\n\n8 февраля 2015 г.\n\nЧто такое каббалистический конгресс?"
+     },
+     {
+      "field": "title",
+      "text": "<em>Новая</em> <em>жизнь</em> 517 - Каббалистический конгресс, часть <em>1</em>"
+     },
+     {
+      "field": "content",
+      "text": "Это не <em>жизнь</em> после смерти. \nРечь идет о том, чтобы \"увидеть свой мир при этой жизни\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ERLjMB2E",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 490 - Народ Книги, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2015-01-04",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№490); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ТВ программа \"<em>Новая</em> <em>жизнь</em>\" №490\nНарод Книги\n\n04.01.2015\n\nСтановление народа Книги\nПервое знакомство"
+     },
+     {
+      "field": "title",
+      "text": "<em>Новая</em> <em>жизнь</em> 490 - Народ Книги, часть <em>1</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Теперь же, зная предысторию, подоплеку, вникнув чуть глубже, я создал в себе <em>новые</em> свойства и ощущения"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "04OowuXt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 465 - Еврейский потенциал, часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2014-12-04",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№465); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новая</em> <em>жизнь</em> 465 - Еврейский потенциал, часть <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lp6RmCTM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 463 - Отрицание антисемитизма часть 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2014-12-02",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№463); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новая</em> <em>жизнь</em> 463 - Отрицание антисемитизма часть <em>1</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EYXVRoXw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 28 - Измена, секс, чувства",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-07-01",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№28); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Супружеская <em>жизнь</em>… Начнем сначала?\nТелепрограмма «<em>Новая</em> <em>жизнь</em>»\nПередача 28\n<em>1</em> июля 2012 г.\n\nО."
+     },
+     {
+      "field": "content",
+      "text": "у него такой, когда он ищет какое-то новое развитие, и тогда ему кажется, что вот сейчас начинается <em>новая</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Нам надо установить связи с его <em>новым</em> домом, с детьми, с семьей. А как установить эти связи?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FJO71wTp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 27 - Изменить отношение общества к браку",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-07-01",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№27); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Счастье – в доброй связи между нами\nТелепрограмма «<em>Новая</em> <em>жизнь</em>»\nПередача 27\n<em>1</em> июля .\nО."
+     },
+     {
+      "field": "content",
+      "text": "Насколько я знаю мир и <em>жизнь</em>, я не видел, чтоб такая модель реализовывалась. \nМ."
+     },
+     {
+      "field": "content.language",
+      "text": "Без <em>новой</em> системы воспитания, когда мы воспитываем человека, а потом из этих правильно воспитанных людей"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HgCXS3RK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 42 - Единение - ключ к полноте счастья",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-07-26",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№42); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Это указывает на то, что нужна <em>новая</em> парадигма отношений: мы должны учиться правильно устраивать свою"
+     },
+     {
+      "field": "content.language",
+      "text": "Само соитие – это, по сути, сочетание, взаимовключение, смешение семени, порождающее <em>новую</em> жизнь."
+     },
+     {
+      "field": "description",
+      "text": "<em>жизнь</em>, учиться объединению не под давлениема материальных проблем, а ради дальнейшего развития."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KWfv3WmQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 45 - Секс. Любовь. Семья.",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-08-01",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№45); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Ведь <em>новая</em> обоюдная работа вызывает между ними <em>новые</em> неурядицы, однако теперь они управляют своими размолвками"
+     },
+     {
+      "field": "content",
+      "text": "осуществляется инстинктивно, а у людей возвышается над инстинктами и позволяет продолжать совместную <em>жизнь</em>"
+     },
+     {
+      "field": "content",
+      "text": "Ответ: Мы уже приводили этот рецепт – надо каждый раз обновлять наши взаимоотношения: вдыхать новую <em>жизнь</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VVwx1hSw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 46 - Совместные усилия",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-08-01",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№46); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "использования подарков, мы получаем возможность построить между собой новые отношения, начать \"новую <em>жизнь</em>"
+     },
+     {
+      "field": "content",
+      "text": "ТВ программа \"<em>Новая</em> <em>жизнь</em>\"\nПередача  №46\n<em>1</em> августа 2012 г."
+     },
+     {
+      "field": "content.language",
+      "text": "Тут раскрывается нечто <em>новое</em>, общее для нас, что называется \"человек\", соединяющий в себе Адама и Еву"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UxwA2OhD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 63 - Кризис в развитии человека и \"новые деньги\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-08-30",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» (№63); совпадает название программы, номер не совпадает с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Кризис в развитии человека и “<em>новые</em> деньги” \nТелепрограмма \"<em>Новая</em> жизнь\"\n Передача 63\n30 августа 2012"
+     },
+     {
+      "field": "content.language",
+      "text": "Но если мы будем двигаться, вооруженные знанием, с <em>новым</em> воспитанием и <em>новыми</em> ценностями – более возвышенными"
+     },
+     {
+      "field": "content",
+      "text": "Именно об этих чувствах человека и об отношении к ним мы хотели бы поговорить, поскольку их влияние на <em>жизнь</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru06",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Новая жизнь 1",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "New Life",
+  "weight": 396.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/cu/JmPywLDH",
+    "result_type": "units",
+    "uid": "JmPywLDH",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:18:52"
+}

@@ -1,0 +1,38 @@
+{
+ "query": {
+  "id": "len25",
+  "kind": "legacy",
+  "language": "en",
+  "query": "italiano",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שפה אחר",
+  "weight": 47.7,
+  "comment": "",
+  "expected": []
+ },
+ "source": "site_search",
+ "seconds": 0.32,
+ "total": 2,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tweets",
+   "uid": "556088242122928129",
+   "score": 65.524,
+   "title": "My #interview about #antisemitism in today's @CdT_Online https://t.co/KO3F3JiZPN #media #italiano #ebraico",
+   "date": "2015-01-16",
+   "group": "tweets_many",
+   "passage": "My #interview about #antisemitism in today's @CdT_Online https://t.co/KO3F3JiZPN #media #italiano #ebraico"
+  },
+  {
+   "rank": 2,
+   "result_type": "posts",
+   "uid": "2-6571",
+   "score": 56.917,
+   "title": "Recent Congress In Rome Publicized In Italian Magazine",
+   "date": "2009-10-19",
+   "group": null,
+   "passage": "Ricerche Ashlag – Bnei Baruch Italia ha organizzato una serie di incontri per il secondo congresso italiano"
+  }
+ ]
+}

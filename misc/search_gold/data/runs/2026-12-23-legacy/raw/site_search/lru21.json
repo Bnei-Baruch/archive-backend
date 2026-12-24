@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lru21",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "виртуальный урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "General Kabbalah Lesson",
+  "weight": 57.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.42,
+ "total": 2795,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "virtual_lessons",
+   "score": 3000,
+   "title": "landing page: virtual_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "0Pu5jaZY",
+   "score": 105.655,
+   "title": "Виртуальный урок",
+   "date": "2021-10-11",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "hNP0hZ5v",
+   "score": 105.569,
+   "title": "Виртуальный урок",
+   "date": "2021-10-04",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "j8cIyG84",
+   "score": 105.311,
+   "title": "Виртуальный урок",
+   "date": "2021-09-13",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "rYDYbElY",
+   "score": 105.188,
+   "title": "Виртуальный урок",
+   "date": "2021-09-03",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "SpfSch1b",
+   "score": 105.138,
+   "title": "Виртуальный урок",
+   "date": "2021-08-30",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "s3uPMmM9",
+   "score": 105.089,
+   "title": "Виртуальный конгресс 2018",
+   "date": "2018-10-21",
+   "group": null,
+   "passage": "Виртуальный конгресс 2018"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "4rKJWoLb",
+   "score": 105.052,
+   "title": "Виртуальный урок",
+   "date": "2021-08-23",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "IOgZ66Re",
+   "score": 104.966,
+   "title": "Виртуальный урок",
+   "date": "2021-08-16",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "eKKG5AQN",
+   "score": 104.88,
+   "title": "Виртуальный урок",
+   "date": "2021-08-09",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "2dNy2vHr",
+   "score": 104.794,
+   "title": "Виртуальный урок",
+   "date": "2021-08-02",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "IsCkJU0u",
+   "score": 104.708,
+   "title": "Виртуальный урок",
+   "date": "2021-07-26",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "PKsOdPSY",
+   "score": 104.621,
+   "title": "Виртуальный урок",
+   "date": "2021-07-19",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "L3n1zH6l",
+   "score": 104.535,
+   "title": "Виртуальный урок",
+   "date": "2021-07-12",
+   "group": null,
+   "passage": "Виртуальный урок"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "ddnfwPy5",
+   "score": 104.363,
+   "title": "Виртуальный урок",
+   "date": "2021-06-28",
+   "group": null,
+   "passage": "Виртуальный урок"
+  }
+ ]
+}

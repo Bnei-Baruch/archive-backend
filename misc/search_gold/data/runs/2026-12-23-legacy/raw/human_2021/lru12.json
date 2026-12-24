@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru12",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Труды Бааль Сулама",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "library",
+   "score": 0,
+   "title": "landing page: library",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

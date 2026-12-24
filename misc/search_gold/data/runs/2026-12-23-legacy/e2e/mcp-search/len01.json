@@ -1,0 +1,198 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "collections",
+    "mdb_uid": "G30TMsPn",
+    "title": "New Life. Excerpts",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2020-03-12",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "KSrUn3bZ",
+    "title": "New Life",
+    "content_type": "CLIPS",
+    "date": "2021-08-29",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "zf4lLwyI",
+    "title": "New Life with Kabbalist Dr. Michael Laitman",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2021-12-19",
+    "description": "",
+    "highlights": [
+     {
+      "text": "New Life is a series of talks with Kabbalist Dr."
+     },
+     {
+      "text": "society and nation can advance in better understanding our reality and how to achieve a harmonious life"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "G5gpJZgJ",
+    "title": "New life team",
+    "content_type": "EVENT_PART",
+    "date": "2021-06-05",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "2-279659",
+    "title": "The Concept of a New Life",
+    "content_type": null,
+    "date": "2023-04-09",
+    "description": "",
+    "highlights": [
+     {
+      "text": "700/laitman_600_01.jpg ) Question:* There is a parable in which a husband and wife move to live in a new"
+     },
+     {
+      "text": "This seems to be our whole life."
+     },
+     {
+      "text": "This little parable is our whole life.\n\n*My Response:* Yes."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Ih55z0GX",
+    "title": "Article based on \"New Life\" 20",
+    "content_type": "ARTICLE",
+    "date": "2023-11-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "taG3MQ9h",
+    "title": "Article based on \"New Life\" 718",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "iBiU6oro",
+    "title": "Article based on \"New Life\" 598",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "KJXUcgf1",
+    "title": "Article based on \"New Life\" 733",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "UZmp0X4r",
+    "title": "Article based on \"New Life\" 1098",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "aiDOii0L",
+    "title": "Article based on \"New Life\" 589",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "udRmU0uN",
+    "title": "Article based on \"New Life\" 35",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "HDbxi03t",
+    "title": "Article based on \"New Life\" 656",
+    "content_type": "ARTICLE",
+    "date": "2023-10-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "KIe21Y8U",
+    "title": "Article based on \"New Life\" 654",
+    "content_type": "ARTICLE",
+    "date": "2023-10-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "XFTHM7Yq",
+    "title": "Article based on \"New Life\" 653",
+    "content_type": "ARTICLE",
+    "date": "2023-10-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.51,
+ "tool": "search",
+ "arguments": {
+  "query": "new life",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

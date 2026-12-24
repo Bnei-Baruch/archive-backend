@@ -1,0 +1,763 @@
+{
+ "session_id": "ea210bde0ef0d008e99c8f39557ed209",
+ "seconds": 40.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "ea210bde0ef0d008e99c8f39557ed209",
+  "cache_hit": false,
+  "query": "איך הכי נכון ללמוד את חכמת הקבלה",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"איך ללמוד חכמת הקבלה\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"how to study Kabbalah\",\"size\":12,\"filters\":{\"content_type\":[\"LECTURE\",\"LESSONS_SERIES\",\"ARTICLE\",\"VIDEO_PROGRAM_CHAPTER\"]}}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ללמוד קבלה\",\"size\":12,\"filters\":{\"content_type\":[\"LECTURE\",\"LESSONS_SERIES\",\"ARTICLE\",\"SOURCE\"]}}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"method of studying wisdom of Kabbalah Baal HaSulam Rabash\",\"size\":12,\"sort_by\":\"relevance\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 12041,
+     "input_tokens": 11407,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 634,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 7532
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 56336,
+     "input_tokens": 56239,
+     "cached_input_tokens": 11403,
+     "uncached_input_tokens": 2,
+     "output_tokens": 97,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1318
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 118507,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "QRCZbaWJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שמחת תורה, הגרסה המלאה",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-10-16",
+    "original_language": "he",
+    "reason": "השיעור מסביר במפורש את הדרך הנכונה ללמוד חכמת הקבלה: ללמוד מתוך ספרי הקבלה עצמם, וללמוד ממורה נכון שקיבל את השיטה ממורה מוסמך בשרשרת המקובלים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שנית, צריך <em>ללמוד</em> מהמורה <em>הנכון</em>, שקיבל <em>את</em> השיטה ממורה מוסמך בשרשרת המקובלים."
+     },
+     {
+      "field": "content.language",
+      "text": "בדורנו זה צריך להיות מורה שיודע <em>איך</em> ללמד <em>את</em> שיטת בעל הסולם ובנו הרב\"ש, שהתאימו לשימושנו <em>את</em> <em>חכמת</em> <em>הקבלה</em>"
+     },
+     {
+      "field": "content",
+      "text": "מאז חורבן הבית שיטת <em>הקבלה</em> הוסתרה מאיתנו על ידי החכמים, ולכן לא ידענו <em>איך</em> להשתמש בתורה כתבלין לתיקון היצר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0LQg6csL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לספר פי חכם",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-09-02",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על המבוא ל'מפי חכם' מדגיש את הצורך להתעמק בחומרים של בעל הסולם והרב״ש ומציג את שיטת לימוד חכמת הקבלה מהם, וזה מתאים ישירות לשאלה על הדרך הנכונה ללמוד.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>of</em> <em>Kabbalah</em>, the <em>method</em> <em>of</em> the <em>wisdom</em> <em>of</em> <em>Kabbalah</em> from <em>Baal</em> <em>HaSulam</em> and <em>Rabash</em>."
+     },
+     {
+      "field": "content",
+      "text": "R (41:05) <em>Baal</em> <em>HaSulam</em> came to Jerusalem from Poland and he wanted to find out who was engaging in <em>Kabbalah</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Those Kabbalists, <em>Rabash</em>, <em>Baal</em> <em>HaSulam</em> and I'm including you, are looking for the third path."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-143743",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "איך ללמוד את חכמת הקבלה?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2015-12-18",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שכותרתו \"איך ללמוד את חכמת הקבלה?\" ונוגע ישירות לשאלת אופן הלימוד.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>איך</em> <em>ללמוד</em> את <em>חכמת</em> <em>הקבלה</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "כמו כן, בעיר שלי אין קבוצות שלומדות <em>קבלה</em>, לכן רואה הכול דרך ווידאו. האם כך אפשר <em>ללמוד</em> את <em>חכמת</em> <em>הקבלה</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>איך</em> אני יכול לדעת שבכלל התחלתי להתפתח רוחנית? <em>איך</em> עליי לרכוש מסך?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sPyDjS0a",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > בענין לימוד חכמת הקבלה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר של הרב\"ש בנושא \"בענין לימוד חכמת הקבלה\", ולכן מתאים במיוחד לשאלה כיצד נכון ללמוד אותה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בענין לימוד חכמת <em>הקבלה</em>\nבהקדמה לספר אמרי יוסף מאדמו\"ר מספינקא, מביא שם בשם הרה\"ק מהר\"ח מצאנז זצ\"ל פירוש"
+     },
+     {
+      "field": "content.language",
+      "text": "ופירש, דאם האדם רוצה <em>ללמוד</em> חכמת <em>הקבלה</em>, לדעת כמה עולמות וכמה ספירות יש, היינו כבוד אלקים, לדעת גודל כבודו"
+     },
+     {
+      "field": "content.language",
+      "text": "אבל אם רוצה <em>ללמוד</em> החכמה, לדעת איך להמליך את הקדוש ברוך הוא, ואיך לעובדו בכוונה ולקדש רמ\"ח אבריו, ולעשותם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6tr0R6F5",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. מבוא לפתיחה לחכמת הקבלה - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור של בעל הסולם (קיצור מבוא לפתיחה לחכמת הקבלה) שמתייחס ישירות לדרך הנכונה ללימוד חכמת הקבלה, ולכן מתאים מאוד לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בספרי <em>הקבלה</em> המאור הוא הגדול מכולם, ולכן ממליצים המקובלים <em>ללמוד</em> לימוד זה דוקא:\nאין דרך אחרת להמון העם"
+     },
+     {
+      "field": "content.language",
+      "text": "לרוצה <em>ללמוד</em> <em>קבלה</em> בדרך הנכונה, מומלץ לעזוב את כל הספרים בנושא הזה, חוץ מספר הזהר, כתבי אר\"י, כתבי בעל"
+     },
+     {
+      "field": "content.language",
+      "text": "י) לאדם שיודע וזוכר את מה שנאמר כאן, מותר <em>ללמוד</em> את חכמת <em>הקבלה</em>, בלי שום פחד מלהגשים אותה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jL2zJ4I4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "לימוד בקבוצת קבלה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2017-07-20",
+    "original_language": "he",
+    "reason": "שיעור העוסק בלימוד חכמת הקבלה בקבוצה ובעבודה הפנימית הנעשית בזמן הלימוד, והוא מתאים לשאלה על אופן הלימוד הנכון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "What is the internal work that a person performs during the <em>study</em> of the wisdom of <em>Kabbalah</em>, and what"
+     },
+     {
+      "field": "description.language",
+      "text": "<em>How</em> do <em>Kabbalah books</em> describe the network of connections between us?"
+     },
+     {
+      "field": "title",
+      "text": "New Life 884 – Studying In A <em>Kabbalah</em> Group"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KD8lx3Lg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הדור האחרון",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-01-09",
+    "original_language": "he",
+    "reason": "שיעור יומי של הרב לייטמן על כתבי בעל הסולם שעוסק בלימוד חכמת הקבלה ובדרך להתייחס אליו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כלומר אפילו אם זה יתגלה בכל העולם, ואפילו אם כולם ירצו <em>ללמוד</em> ולהשיג משהו מחכמת <em>הקבלה</em>, הם בכל זאת יצטרכו"
+     },
+     {
+      "field": "content.language",
+      "text": "קריאה לבני סגולה <em>ללמוד</em> <em>קבלה</em>\n\"ואנכי הכותב מכיר מעט את עצמי ומקומי שאינני מהמצויינים ביותר שבמין האדם,"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>קבלה\"</em>, \"כתבי בעל הסולם\", עמ' 814."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eunHQnB6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. פתיחה לחכמת הקבלה  (מוקלט מתאריך 15.03.2001)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-15",
+    "original_language": "he",
+    "reason": "שיעור מבוא של הרב לייטמן על כתבי בעל הסולם, מתאים לקהל רחב שמתחיל ללמוד ומסביר את היסודות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אז הוא אומר לא, \"על כן למה חייבו מקובלים <em>ללמוד</em> לכל איש <em>חכמת</em> <em>הקבלה\"</em>, בלי הגבלה, \"אומנם יש בזה דבר גדול"
+     },
+     {
+      "field": "content.language",
+      "text": "שוב אני חוזר, הוא אומר \"ולפיכך יש לשאול, על כן למה זה חייבו המקובלים, לכל איש, <em>ללמוד</em> <em>חכמת</em> <em>הקבלה</em>?\""
+     },
+     {
+      "field": "content.language",
+      "text": "זה לא הולך ונכנס לתוך הנשמה לפי השכל, אלא \"יש סגולה נפלאה לאין ערוך לעוסקים <em>בחכמת</em> <em>הקבלה</em>, אף על פי שאינם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vq1jOOJC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. מהותה של חכמת הקבלה, שיעור 4",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-01-10",
+    "original_language": "he",
+    "reason": "שיעור על כתבי בעל הסולם בנושא \"מהותה של חכמת הקבלה\". מציג הגדרה מקורית של החכמה ומתאים כהבנה בסיסית לפני תחילת הלימוד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הקבלה\"</em>\n\nקריין: אנחנו לומדים מתוך \"כתבי בעל הסולם\", עמוד 17, \"מהותה של <em>חכמת</em> <em>הקבלה\"</em> בכותרת \"הערכים הגשמיים"
+     },
+     {
+      "field": "title",
+      "text": "בעל הסולם. מהותה של <em>חכמת</em> <em>הקבלה</em>, שיעור 4"
+     },
+     {
+      "field": "content.language",
+      "text": "כשאתה לומד, מסבירים לך, שכדי למלא <em>את</em> הכלים האלה שאתה בהם רוצה ליהנות, באמת <em>באת</em> למקום <em>הנכון</em>, <em>כי</em> <em>חכמת</em> <em>הקבלה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pIWXuHUE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שאל את המקובל (באנגלית)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שאל את המקובל (באנגלית)",
+    "date": "2011-01-20",
+    "original_language": "en",
+    "reason": "שיעור מבוא בתכנים של \"איפה להתחיל ללמוד את המדע הזה\" ו\"כמה עולה ללמוד קבלה\", ומתאים לשאלה על הדרך הנכונה להתחיל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Real <em>Kabbalah</em> and popular (for celebrities). About the concealment of <em>Kabbalah</em>. <em>How</em> is it related <em>to</em> the Jews? Where <em>to</em> start studying this science? <em>How</em> much does it cost <em>to</em> <em>study</em> <em>Kabbalah</em>? Is it possible <em>to</em> combine religion and <em>Kabbalah</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pMRh2uva",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. מאמר החירות, שיעור 11",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-11-29",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן מבעל הסולם (חופש, שיעור 11) עוסק בלימוד חכמת הקבלה לפי השיטה של בעל הסולם והרב״ש ובכך קרוב לשאלה על אופן הלימוד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "“<em>studying</em> the <em>wisdom</em> <em>of</em> <em>Kabbalah</em>”, “spirituality”, we need to learn according to our <em>method</em> from <em>Baal</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "the <em>wisdom</em> of <em>Kabbalah</em>”, “spirituality”, we need to learn according to our <em>method</em> from <em>Baal</em> <em>HaSulam</em>"
+     },
+     {
+      "field": "content",
+      "text": "We accept all the people who want to learn the <em>wisdom</em> <em>of</em> <em>Kabbalah</em>, the <em>method</em> <em>of</em> revelation <em>of</em> the Creator"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VRDYWmNn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. חלק א', לוח השאלות לפירוש המלות",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-02-01",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על תלמוד עשר הספירות של בעל הסולם, הכולל שאלות ותשובות על אופן הלימוד, מבנה הסמסטרים ותחילת הדרך בחכמת הקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אנשים שמתחילים <em>ללמוד</em> <em>את</em> <em>חכמת</em> <em>הקבלה</em> הם לפעמים מתבלבלים, החכמה הזאת פתאום פותחת לאדם כאלה אופקים, כאלה"
+     },
+     {
+      "field": "content.language",
+      "text": "ואז עוברים לסמסטר ב' ובו אנחנו מלמדים חומרים שדומים באופי שלהם <em>ללמוד</em> שלנו פה עכשיו \"פתיחה <em>לחכמת</em> <em>הקבלה\"</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: סמסטר א' החומר מאוד קרוב לאדם, מדברים איתם על מהי <em>חכמת</em> <em>הקבלה</em>, <em>איך</em> זה יכול לעזור לי בחיים, מה אני"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FcsZPIU8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שאל את המקובל (באנגלית)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שאל את המקובל (באנגלית)",
+    "date": "2009-04-05",
+    "original_language": "en",
+    "reason": "שיעור העוסק בשאלה איך לדעת איזו קבלה אמיתית כדאי ללמוד, וכן בשיטות הקבלה, ולכן הוא רלוונטי לשאלה על הדרך הנכונה ללמוד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "<em>How</em> can a person use the method of the science of <em>Kabbalah</em> <em>to</em> begin <em>to</em> feel others and nature as one?"
+     },
+     {
+      "field": "title",
+      "text": "Communication on a spiritual level. Money is the root of evil. Methods of <em>Kabbalah</em>. The American Dream and the Crisis. Be in balance with nature"
+     },
+     {
+      "field": "description",
+      "text": "There is so much <em>Kabbalah</em> around today. <em>How</em> do I know which one is the real one I should <em>study</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-33585",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים על הגישה ללימוד חכמת הקבלה – חלק א'",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-06-28",
+    "original_language": "he",
+    "reason": "סדרת מאמרים בנושא \"הגישה ללימוד חכמת הקבלה\", המתאימה לשאלה על אופן הלימוד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מקובלים על הגישה ללימוד <em>חכמת</em> <em>הקבלה</em> – חלק א'"
+     },
+     {
+      "field": "content.language",
+      "text": "*הסגולה שבעסק <em>חכמת</em> <em>הקבלה</em>*\n-------------------------\n\n\"…למה זה חייבו המקובלים לכל איש <em>ללמוד</em> *<em>חכמת</em> <em>הקבלה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "* , אמנם יש בזה דבר גדול, וראוי לפרסמו, כי יש סגולה נפלאה לאין ערוך, לעוסקים <em>בחכמת</em> <em>הקבלה</em>, ואע\"פ שאינם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-297024",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Become Human",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-12-25",
+    "original_language": "en",
+    "reason": "מאמר שעוסק בשיטת הלימוד של חכמת הקבלה ובמטרה שהיא מציבה לאדם, ומתייחס ללימוד ולהטמעת השיטה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "://laitman.com/tag/<em>rabash</em>/ ) “Purpose <em>of</em> Society – 1”).*\n\nThe <em>wisdom</em> <em>of</em> <em>Kabbalah</em> teaches a person to"
+     },
+     {
+      "field": "content",
+      "text": "<em>of</em> <em>Baal</em> <em>HaSulam</em>, the way by which to climb the degrees <em>of</em> man and not remain as a beast ( <em>Rabash</em> ( http"
+     },
+     {
+      "field": "content.language",
+      "text": "But we are <em>studying</em> and trying to implement this <em>method</em> to reach the goal that <em>Kabbalah</em> sets for a person"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ww9syE82",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > מאמרים > עת לעשות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של בעל הסולם על ספרי קבלה הנלמדים ללא לימוד מסודר ומרב מוסמך, ולכן מתייחס להבחנה בין לימוד נכון ללא נכון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ומעת ההוא התחילו להתרבות הספרים גם מסוג האמור לעיל, אשר בלי שום לימוד, <em>וקבלה</em> פה אל פה מרב מוסמך לכך,"
+     },
+     {
+      "field": "content.language",
+      "text": "כליותי ירדפוני יום יום, לצאת מגדרי, ולחבר איזה חיבור יסודי, בדבר נשמת היהדות והדת ובידיעת מקוריות בחכמת <em>הקבלה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "ולאחרונה העלו צחנם מעלה מעלה, כי גם תקעו את צפרניהם בחכמת <em>הקבלה</em>, מבלי משים, אשר חכמה זאת נמצאת סגורה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-170097",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Studying According To Baal HaSulam",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-09-09",
+    "original_language": "en",
+    "reason": "מאמר על לימוד לפי שיטתו של בעל הסולם והרב\"ש, שעוסק בשיטת הלימוד הנכונה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*Answer:* The uniqueness <em>of</em> the <em>method</em> <em>of</em> <em>Baal</em> <em>HaSulam</em> and <em>Rabash</em> is that it is scientific, precise,"
+     },
+     {
+      "field": "content",
+      "text": "*Question:* What do you think is special about the <em>method</em> <em>of</em> <em>Baal</em> <em>HaSulam</em> and <em>Rabash</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "The deeper you penetrate the <em>wisdom</em> of <em>Kabbalah</em> in your <em>study</em>, the more you will be able to see what"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-106776",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "How To Open The Wall",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-05-29",
+    "original_language": "en",
+    "reason": "מאמר שמציין עבודה לפי שיטת בעל הסולם והרב\"ש ולימוד התע\"ס ופתיחה לחכמת הקבלה, וזה רלוונטי לדרך הלימוד הנכונה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "We have to work according to <em>Baal</em> <em>HaSulam</em> and <em>Rabash’s</em> <em>method</em> and <em>study</em> the Sulam Commentary to The Book"
+     },
+     {
+      "field": "content",
+      "text": "<em>of</em> Zohar , the Preface to the <em>Wisdom</em> <em>of</em> <em>Kabbalah</em> and TES , but this must be accompanied by dissemination"
+     },
+     {
+      "field": "content",
+      "text": "It is only thanks to the revelation and the dissemination <em>of</em> the <em>wisdom</em> <em>of</em> <em>Kabbalah</em> that we can come"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-157472",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "What Does The Teacher&#8217;s Greatness Depend On?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-01-24",
+    "original_language": "en",
+    "reason": "מאמר עם דגש על לימוד חכמת הקבלה לפי המקורות המקוריים של בעל הסולם והרב״ש ועל שיטת ההתקרבות לבורא, ומתאים לשאלה על הדרך הנכונה ללמוד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "You will only see an old man who very much wants people to begin <em>studying</em> the <em>wisdom</em> <em>of</em> <em>Kabbalah</em>, not"
+     },
+     {
+      "field": "content",
+      "text": "from his books but according to the original sources <em>of</em> <em>Baal</em> <em>HaSulam</em> and <em>Rabash</em>."
+     },
+     {
+      "field": "content",
+      "text": "I am simply an expert, up to a certain level, <em>of</em> the <em>method</em> <em>of</em> getting closer to the Creator!"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VUcyhrcS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > אגרות > אגרת א",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "אגרת של הרב\"ש העוסקת בלימוד חכמת הקבלה ובתנאים הנכונים לו, כולל הצורך ללמוד בסדר ולשם הטהרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ומי שאינו במדרגה כזו אזי כשלומד <em>קבלה</em> אין הוא יכול <em>ללמוד</em> על צד הטהרה."
+     },
+     {
+      "field": "content.language",
+      "text": "אני רואה שאין לי פרטים לכתוב, רק בכלל, שאין אני יכול <em>ללמוד</em> אף מלה אחת על צד הטהרה."
+     },
+     {
+      "field": "content.language",
+      "text": "לסדר ואתה תדבר אל כל חכמי לב אשר מלאתיו רוח חכמה וכו'\n\n\n\nכבוד אאמו\"ר שליט\"א\nבענין שדברנו אודות לימוד <em>הקבלה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 68377,
+    "input_tokens": 67646,
+    "cached_input_tokens": 22711,
+    "cache_write_tokens": 44929,
+    "uncached_input_tokens": 6,
+    "output_tokens": 731,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00022710999999999999,
+    "estimated_cache_write_cost_usd": 0.005616125,
+    "estimated_output_cost_usd": 0.0003655,
+    "estimated_cost_usd": 0.006209335
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 50130,
+    "input_tokens": 43029,
+    "cached_input_tokens": 11420,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 31609,
+    "output_tokens": 7101,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0031609,
+    "estimated_cached_input_cost_usd": 0.0001142,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0035505,
+    "estimated_cost_usd": 0.0068256
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 12000,
+     "input_tokens": 10536,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 7681,
+     "output_tokens": 1464,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007681000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000732,
+     "estimated_cost_usd": 0.00152865
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 12678,
+     "input_tokens": 10441,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 7586,
+     "output_tokens": 2237,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007586,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0011185,
+     "estimated_cost_usd": 0.00190565
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 16321,
+     "input_tokens": 14394,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 11539,
+     "output_tokens": 1927,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0011539,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0009635,
+     "estimated_cost_usd": 0.0021459499999999998
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 9131,
+     "input_tokens": 7658,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 4803,
+     "output_tokens": 1473,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0004803,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0007365,
+     "estimated_cost_usd": 0.00124535
+    }
+   ],
+   "rapid_gather_latency_ms": 8851,
+   "rapid_gathered_candidate_count": 60,
+   "rapid_classifier_result_count": 20,
+   "rapid_finalizer_result_count": 20,
+   "total_tokens": 118507,
+   "input_tokens": 110675,
+   "cached_input_tokens": 34131,
+   "cache_write_tokens": 44929,
+   "uncached_input_tokens": 31615,
+   "output_tokens": 7832,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0031615,
+   "estimated_cached_input_cost_usd": 0.00034131,
+   "estimated_cache_write_cost_usd": 0.005616125,
+   "estimated_output_cost_usd": 0.003916,
+   "estimated_cost_usd": 0.013034935000000001
+  }
+ },
+ "query": {
+  "id": "che01",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך הכי נכון ללמוד את חכמת הקבלה",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:28:58"
+}

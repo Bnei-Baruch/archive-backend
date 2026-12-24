@@ -1,0 +1,170 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "collections",
+    "mdb_uid": "s3uPMmM9",
+    "title": "Виртуальный конгресс 2018",
+    "content_type": "CONGRESS",
+    "date": "2018-10-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "WBjulhJd",
+    "title": "Конгресс в Москве 2016",
+    "content_type": "CONGRESS",
+    "date": "2016-05-02",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "FTlBLUwO",
+    "title": "Конгресс в Москве 2015",
+    "content_type": "CONGRESS",
+    "date": "2015-11-20",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "AGInKfP4",
+    "title": "Конгресс в Москве 2013",
+    "content_type": "CONGRESS",
+    "date": "2013-12-13",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "jRHpub0g",
+    "title": "Конгресс в Москве 2006",
+    "content_type": "CONGRESS",
+    "date": "2006-08-20",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "IxbBk6OT",
+    "title": "Конгресс в Москве 2011 июнь",
+    "content_type": "CONGRESS",
+    "date": "2011-06-10",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "ktfZXIRN",
+    "title": "Конгресс в Москве 2011 январь",
+    "content_type": "CONGRESS",
+    "date": "2011-01-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "dCoyIrJW",
+    "title": "Беседа о конгрессе в Москве",
+    "content_type": "LESSON_PART",
+    "date": "2011-05-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "aKoKvvDw",
+    "title": "Беседа о конгрессе в Москве",
+    "content_type": "LESSON_PART",
+    "date": "2011-04-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-46665",
+    "title": "Мгновения конгресса. Москва, 10-12.06.11",
+    "content_type": null,
+    "date": "2011-06-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "1A0Wlknz",
+    "title": "Урок на тему \"Подготовка к конгрессу в Москве\"",
+    "content_type": "LESSON_PART",
+    "date": "2015-11-06",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "f8Ca2kl5",
+    "title": "Урок на тему \"Подготовка к конгрессу в Москве\"",
+    "content_type": "LESSON_PART",
+    "date": "2015-10-30",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "f7WY7n3B",
+    "title": "Урок на тему \"Вопросы о подготовке к конгрессу в Москве\"",
+    "content_type": "LESSON_PART",
+    "date": "2015-11-13",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "L83IMddg",
+    "title": "Урок на тему \"Вопросы о подготовке к конгрессу в Москве\"",
+    "content_type": "LESSON_PART",
+    "date": "2015-10-30",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.73,
+ "tool": "search",
+ "arguments": {
+  "query": "Конгресс в Москве",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

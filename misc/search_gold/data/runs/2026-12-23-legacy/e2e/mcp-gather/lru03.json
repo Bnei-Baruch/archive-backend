@@ -1,0 +1,283 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tweets",
+    "mdb_uid": "6726410484",
+    "title": null,
+    "content_type": null,
+    "date": "2009-12-16",
+    "description": "\"Тайны вечной книги\". Ноах, ч.4  http://bit.ly/5Uj5bc",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.688
+   },
+   {
+    "result_type": "tweets",
+    "mdb_uid": "7121964762",
+    "title": null,
+    "content_type": null,
+    "date": "2009-12-28",
+    "description": "ТВ программа \"Тайны вечной книги\". Ноах, ч.7  http://bit.ly/4D0v0u",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.652
+   },
+   {
+    "result_type": "tweets",
+    "mdb_uid": "6890684215",
+    "title": null,
+    "content_type": null,
+    "date": "2009-12-21",
+    "description": "ТВ программа \"Тайны вечной книги\". Ноах, ч.5  http://bit.ly/8ECbUZ",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.646
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-6486",
+    "title": "\"Тайны вечной книги\". Ноах, ч.2",
+    "content_type": null,
+    "date": "2009-12-11",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*ТВ программа \"Тайны вечной книги\"."
+     },
+     {
+      "text": "Ноах, ч.2*\n\n*\n*\n\n** *Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать\n\n*Предыдущие"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.628
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-5911",
+    "title": "\"Тайны вечной книги\". Ноах, ч.1",
+    "content_type": null,
+    "date": "2009-12-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*ТВ программа \"Тайны вечной книги\"."
+     },
+     {
+      "text": "Ноах, ч.1*\n\n**\n\n*Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать\n\n*Предыдущие выпуски"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.627
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-7187",
+    "title": "\"Тайны вечной книги\". Ноах, ч.6",
+    "content_type": null,
+    "date": "2009-12-22",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*ТВ программа \"Тайны вечной книги\"."
+     },
+     {
+      "text": "Ноах, ч.6*\n\n**\n\n*Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать\n\n*Предыдущие выпуски"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.62
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-7416",
+    "title": "\"Тайны вечной книги\". Ноах, ч.7",
+    "content_type": null,
+    "date": "2009-12-28",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*ТВ программа \"Тайны вечной книги\"."
+     },
+     {
+      "text": "Ноах, ч.7*\n\n**\n\n*Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать\n\nПредыдущие выпуски"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.62
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-7320",
+    "title": "\"Тайны вечной книги\". Ноах, ч.7",
+    "content_type": null,
+    "date": "2009-12-25",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*ТВ программа \"Тайны вечной книги\"."
+     },
+     {
+      "text": "Ноах, ч.7*\n\n*\n*\n\n*Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать\n\n*Предыдущие выпуски"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.618
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-6642",
+    "title": "\"Тайны вечной книги\". Ноах, ч.3",
+    "content_type": null,
+    "date": "2009-12-14",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*ТВ программа \"Тайны вечной книги\"."
+     },
+     {
+      "text": "Ноах, ч.3*\n\n*\n*\n\n** *Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать\n\n*Предыдущие"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.617
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-7076",
+    "title": "\"Тайны вечной книги\". Ноах, ч.5",
+    "content_type": null,
+    "date": "2009-12-21",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*ТВ программа \"Тайны вечной книги\"."
+     },
+     {
+      "text": "Ноах, ч.5*\n\n**\n\n*Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать\n\n*Предыдущие выпуски"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.612
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-6720",
+    "title": "\"Тайны вечной книги\". Ноах, ч.4",
+    "content_type": null,
+    "date": "2009-12-15",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*ТВ программа \"Тайны вечной книги\"."
+     },
+     {
+      "text": "Ноах, ч.4*\n\n*\n*\n\n** *Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать\n\n*Предыдущие"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.601
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "uVkrO4z0",
+    "title": "Глава Ноах, часть 2",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-04-08",
+    "description": "",
+    "highlights": [
+     {
+      "text": "«Тайны Вечной Книги»\nГлава «Ноах»\nПередача 2\n08 апреля 2009 г.\nУчастники передачи:\nОбсуждаемые темы:\nЦель чтения недельных глав\n\"Я\" – это баланс между двумя силами\nОтменить себя чтобы подняться\nВ любом явлении найти более внутренний слой\n\"Каждой твари по паре\" – две силы во мне\nДуховный выкидыш\nКонец командует началом\nЦель чтения недельных глав\nВедущий: Здравствуйте, уважаемые друзья. Мы продолжаем наши беседы на тему «Тайны Вечной Книги». Мы говорим о «Пятикнижии», о том, как его правильно читать.\nНаши беседы стали для меня чем-то совершенно особенным. Когда ты вдруг понимаешь, что написано о тебе, возникает совсем другое восприятие этой книги.\nКнига начинается со слова «Вначале» (на иврите…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.586
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "05eLzz0m",
+    "title": "Глава Ноах, часть 1",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-04-08",
+    "description": "",
+    "highlights": [
+     {
+      "text": "«Тайны Вечной Книги»\nГлава «Ноах»\nПередача 1\n8 апреля 2009 г.\nУчастники передачи:\nМихаэль Лайтман – всемирно известный ученый-исследователь в области классической каббалы, доктор философии, профессор онтологии и теории познания, член Всемирного Совета Мудрости (World Wisdom Council), основатель Международной академии каббалы, автор более 30 книг по каббале.\nВедущий – сценарист, режиссер и продюсер более восьмидесяти документальных и художественных фильмов, лауреат премий и наград международных кинофестивалей Семен Винокур.\nОбсуждаемые темы:\nЧто значит: понравиться Богу?\nВозможен ли диалог с Творцом?\nВ духовном мире депрессии не бывает\nИ ВОТ, Я НАВЕДУ ПОТОП, ВОДУ НА ЗЕМЛЮ.\n«Ковчег» - замкнута…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.58
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "FsaWfGVU",
+    "title": "Глава Ноах, часть 3",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-06-11",
+    "description": "",
+    "highlights": [
+     {
+      "text": "«Тайны Вечной Книги»\nГлава «Ноах»\nПередача 3\n11 июня 2009 г.\nОбсуждаемые темы:\nВойти в ковчег, чтобы родиться заново\nБина – отдача, малхут – получение\nКак идти вперед на \"двух ногах\"\nНет возврата в пещеры, а жаль\nВ преддверии духовных родов\nЧто означат голубь с оливковой веточкой\nЧто такое жертвенник\nВедущий: Здравствуйте, дорогие друзья, мы продолжаем цикл передач «Тайны Вечной книги». Мы говорим о том, как правильно понимать Пятикнижие. Как всегда, вместе с нами в передаче принимает участие и ведет ее доктор Лайтман.\nМ. Лайтман: Но ведущий, конечно, ты.\nВедущий: Относительный, поверьте мне. Я пытаюсь попасть с Вами в струю и мне хорошо от этого. Надеюсь, и нашим зрителям – тоже.\nМы разбира…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.577
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "LJ6UizzG",
+    "title": "Глава Ноах, часть 5",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-06-17",
+    "description": "",
+    "highlights": [
+     {
+      "text": "'Secrets of the Eternal Book'\nTV program with\nDr. Michael Laitman and\ndirector and screenwriter Semion  Vinokur\nPart 5, Chapter 'Noah'\nSemion Vinokur: Hello, dear friends. We continue our series the 'Secrets of the Eternal Book.' We are talking about the Pentateuch, or the Torah, and finding out how to read it correctly.\nHere with us in the studio is Dr. Michael Laitman. Hello, Dr. Laitman.\nMichael Laitman: Hello.\nS.V.: We continue the chapter of 'Noah.' I would like to read a short extract and then, as always, we will talk about it.\n'Whomever sheds the blood of man, by man shall his blood be shed; for God made man in his own image.'\nSo, here is the first law that, somehow, suddenly appears…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.572
+   }
+  ]
+ },
+ "seconds": 1.47,
+ "tool": "gather",
+ "arguments": {
+  "query": "Тайны вечной книги Ноах",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 35
+}

@@ -1,0 +1,179 @@
+{
+ "query": {
+  "id": "lru31",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "утренний урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Morning Lesson",
+  "weight": 30.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "[Latest]https://kabbalahmedia.info/ru/lessons",
+    "unresolved": "text"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons",
+    "result_type": "landing_pages",
+    "uid": "lessons",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.4,
+ "total": 14883,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "lessons",
+   "score": 3000,
+   "title": "landing page: lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "WcsBFVly",
+   "score": 114.301,
+   "title": "Не пропускать утренний урок",
+   "date": "2025-11-16",
+   "group": null,
+   "passage": "Не пропускать утренний урок"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "pPozLI0M",
+   "score": 88.01,
+   "title": "Новости распространения •Утренний урок •Как пользоваться Архивом ",
+   "date": "2023-12-17",
+   "group": null,
+   "passage": "Новости распространения •Утренний урок •Как пользоваться Архивом"
+  },
+  {
+   "rank": 4,
+   "result_type": "posts",
+   "uid": "1-259129",
+   "score": 85.204,
+   "title": "Средство объединения: утренний урок",
+   "date": "2020-01-25",
+   "group": null,
+   "passage": "*Вопрос:* Одним из средств объединения в группе является утренний урок. … *Вопрос:* Значит, когда на утренний урок собираются несколько тысяч человек по всему миру, происходит … Средство объединения: утренний урок"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "xOCm1d53",
+   "score": 82.58,
+   "title": "Впечатляться молитвами каббалистов",
+   "date": "2025-06-14",
+   "group": null,
+   "passage": "Что значит по-настоящему включиться в утренний урок?"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "Ef1YPBeL",
+   "score": 74.925,
+   "title": "Трапеза: Утренний урок по пятницам",
+   "date": "2015-08-28",
+   "group": null,
+   "passage": "Трапеза: Утренний урок по пятницам"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "2wqKQaG9",
+   "score": 71.752,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-02-09",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "LNHLWT0u",
+   "score": 71.75,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-02-08",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "ukB94Pnu",
+   "score": 71.749,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-02-07",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "DTYYZ0lA",
+   "score": 71.748,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-02-06",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "wsCaLFZr",
+   "score": 71.747,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-02-05",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "NNFkcQhc",
+   "score": 71.744,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-02-02",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "aqdVzdUD",
+   "score": 71.743,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-02-01",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "kRQpQzpx",
+   "score": 71.741,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-01-31",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "0VhdI4BT",
+   "score": 71.74,
+   "title": "Утренний урок в сокращённом варианте",
+   "date": "2012-01-30",
+   "group": null,
+   "passage": "Утренний урок в сокращённом варианте"
+  }
+ ]
+}

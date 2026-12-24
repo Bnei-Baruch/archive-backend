@@ -1,0 +1,283 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "P7kNErCy",
+    "title": "Новая жизнь 231 - Счастье и здоровье",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-09-29",
+    "description": "",
+    "highlights": [
+     {
+      "text": "И даже хорошее здоровье не гарантирует приемлемый уровень счастья."
+     },
+     {
+      "text": "В этом вся моя жизнь."
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.619
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "uwPTy2NV",
+    "title": null,
+    "content_type": "KITEI_MAKOR",
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "OREN: Ciao e grazie per esservi uniti a noi per la serie di conversazioni “VITA NUOVA” con Rav Laitman, buongiorno Rav Laitman, buongiorno Nitzah, impareremo dal Rav Laitman come arrivare ad una nuova vita, più sana, dedicando questa conversazione a come avere una vita sana. Sappiamo che per gestire un problema è auspicabile prevenirlo, con la medicina preventiva, se possibile, e di questo vogliamo parlare oggi, Nitzah, per favore, puoi iniziare la conversazione?\nNITZAH: Prima di tutto è un dato di fatto che il nostro mondo si è sviluppato enormemente, anche la medicina moderna ha fatto passi da gigante, paradossalmente il numero delle malattie non è diminuito e per alcune malattie non abbia…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.615
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "CiUHkaD8",
+    "title": "Новая жизнь 90 - Депрессия, часть 1",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2012-10-25",
+    "description": "",
+    "highlights": [
+     {
+      "text": "\"Новая жизнь\"\nБеседа №90\nОрен: В последнее время мы говорим о здоровье. Здоровье – это то, что нужно каждому человеку, где бы он не жил, в какой бы стране не находился и к какой бы культуре не относился. И не важно, сколько ему лет, каково его семейное положение, - все мы нуждаемся в здоровье. Ведь лишь после того, как мы становимся здоровыми, мы можем жить, и жить хорошо.\nИ здесь мы говорим о здоровье, и, в сущности, говорим о жизни. Посредством аспекта здоровья мы изучаем различные проблемы: душевные, психологические, физиологические – на всех уровнях, сопровождающих нашу жизнь, и учимся у д-ра Лайтмана, как смотреть на жизнь с новой точки зрения и прийти к хорошей, действительно к новой ж…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.614
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "a5r9uBeN",
+    "title": "Новая жизнь 95 - Здоровый образ жизни и профилактическая медицина",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2012-10-30",
+    "description": "",
+    "highlights": [
+     {
+      "text": "\"Новая жизнь\"\nБеседа N95\nОрэн: Сегодня мы посвятим нашу беседу здоровому образу жизни и профилактической"
+     },
+     {
+      "text": "Поэтому для того, чтобы позволить нам вести здоровую, комфортную, приятную жизнь, широкое развитие получила"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.614
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "G2LaNa6f",
+    "title": "Новая жизнь 203 - Семья в прежние времена и сегодня",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-06-27",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Oren: Hello, welcome to New Life educational series with Dr. Michael Laitman. Hello, .\n: Hello, everyone.\nOren. Hello, Nitzah Massos. Along with you, we want to learn from  how to build our life as the new life. What is a new life? Simply a better life, a happier life, when we wake up in the morning with a great light in our eyes and we are happy that we are living instead of just turning the alarm clock off ten times and being sorry that it rang and the new day is starting. New life, like we have learned from you so far in these discussions, is where the connections between us, the relations between us are renewed, where the good life is between us, hidden between us. And we cannot find thi…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.597
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "1K1Mb0yy",
+    "title": "Новая жизнь 217 - Связь между братьями, часть 2",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-07-28",
+    "description": "",
+    "highlights": [
+     {
+      "text": "eng_t_rav_2013-07-28_program_haim-hadashim_n217\nA Talk with Rav\nA New life\nTalks on the New World of Work\nTalk 217\nOren: Thank you for being with us in “New Life” educational series with Dr. Michael Laitman. Hello Dr. Laitman, hello everyone, hello Nutza Mazoz. Hello. We want, along with you, learn from Dr. Laitman the secret to new life. New life means a better life. A life where we have a better connection between us in all realms of relationships in our lives: at home, at work, in society in general. We are improving our relations; we are improving our life. That is the single formula, the secret of life. You are welcome to join us to verify things about the family unit. Be with us. There…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.581
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "JNJxhEno",
+    "title": "Новая жизнь 86 - Заботы и тревоги, часть 1",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2012-10-21",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Nuova Vita\nConversazione numero: 86\nPaura ed ansietà 1\nConversazione con il Dot. Michael Laitman del: 21/10/2012\nOren: Ciao a tutti, grazie per esservi uniti a noi in questa serie di conversazioni “Una nuova vita”. Recentemente abbiamo parlato della salute e vorremmo imparare da Rav Laitman un nuovo approccio alla nostra salute, a ciò che quotidianamente ci preoccupa quando ci focalizziamo su qualcosa che riguarda la salute.\nOggi abbiamo deciso di focalizzarci sulle ansie, le preoccupazioni che, a volte più, a volte meno, attraversiamo tutti a causa di malattie, di diagnosi, a volte anche di infarti, quindi qui abbiamo deciso di simulare una situazione con 10 persone sedute qui in studio e N…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.579
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "f2ZfqlNN",
+    "title": "Новая жизнь 204 - Модель новой семьи",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-06-27",
+    "description": "",
+    "highlights": [
+     {
+      "text": "A Talk with Dr. Michael Laitman\nA New life\nTalk on Parenting\nTalk 204\nJune 27, 2013\nOren:  Hello thank you for being with us in, \"A New Life\" educational series with Dr. Michael Laitman. Hello Rav Laitman, hello everyone, hello Nitzah Mazoz, hello. We want to learn from Rav Laitman along with you, how to build new connections between us, better quality connections that will bring us to a new life where we'll get up in the morning with joy of life. A life where we feel that we are happy that we're alive instead of sorry we're alive, and we take our life to the best place, the most exciting place, the strongest and highest place that it can possibly be. The focus of our talk today is how to bu…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.577
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "3D0ehCis",
+    "title": "95",
+    "content_type": "RESEARCH_MATERIAL",
+    "date": "2012-10-30",
+    "description": "",
+    "highlights": [
+     {
+      "text": "חומר רקע לשיחות \"חיים חדשים\" מס' 95\nאורח חיים בריא ורפואה מונעת\nפתיחה:\nהיום אנחנו רוצים לדבר על אורח חיים בריא, מה אנחנו יכולים וצריכים לעשות כדי לתחזק ולשמור עליו ועל תקינותו.\nהעולם התפתח, טכנולוגיה, רפואה מתקדמת, ובכל זאת אנשים חולים במחלות שאין להן מרפא. ככל שהאנושות מתפתחת ומתקדמת כך היא מחריבה ומזהמת ופוגעת בעצמה. ככל שהיא מתקדמת טכנולוגית ומגיעה לשיאים, כך היא הולכת ומתרחקת מהטבע.\nכנראה מתוך כל התהליך הזה שעובר על האנושות אנשים מחפשים במה להיאחז, משהו שיתן להם בטחון ופתרון לטווח ארוך, ולא עוד מענה מיידי שלמחרת כבר לא יהיה יעיל.\nהמחשבה היא שאולי, אם הם ישמרו על כללים מסויימים, הם לפחות יוכלו להיטיב עם עצמם, עם הבריאות שלהם. יש אנשים שמתעוררת בהם הרגשה שזו מחוייבות שלהם לשמור על עצמם ועל…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.576
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "MScwg2eh",
+    "title": "Новая жизнь 219 - Подростковый возраст: связь родителей и подростков",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-08-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "A Talk with Dr. Michael Laitman\nA New life\nTalks on the adolescence\nTalk 219\nOren:  Hello thank you for being with us in the \"New Life\" educational series with Dr. Michael Laitman. Hello everyone, hello Nitzah Mazos.  Together, we want to learn  from Dr. Laitman how to live a new life, a life with better relations between us in which we will feel each other, understand one another and be able to create happiness between us. We will get up in the morning, be happy to be alive. People love us, we will love them and instead of our world being difficult and depressing, it will be thriving, filled with happiness and we will all grow towards the sun. To take these concepts into realty each time, w…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.572
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "04yHZAbc",
+    "title": "Новая жизнь 892 - Здоровый эгоизм",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2017-08-03",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.571
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "f5kE3N9t",
+    "title": "Забота о здоровье работников",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-09-19",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Стенограмма набрана и отредактирована с русского синхронного перевода, поэтому в ней возможны смысловые неточности.\nТелепрограмма «Новая жизнь»\nПередача 1319\n19 сентября 2021 г.\nО. Леви: Сегодня мы поговорим о здоровье сотрудников организаций.\nН. Мазоз: Да. Сегодня мы хотим поговорить о том, как сделать так, чтобы работники чувствовали себя на рабочих местах более здоровыми. Исследования показывают, что здоровые сотрудники выгодны организации, потому что это очень экономит бюджет, нежели их отсутствие на работе. Здоровые сотрудники более творческие, готовы больше работать, и все получают от этого выгоду.\nВ последние два года и даже в последний год организации поставили это во главу всех свои…"
+     },
+     {
+      "text": "Телепрограмма «Новая жизнь»\nПередача 1319\n19 сентября 2021 г.\n\nО."
+     },
+     {
+      "text": "Также нужно рассмотреть хорошие результаты этого процесса между людьми, насколько это организует вообще жизнь"
+     }
+    ],
+    "found_by": [
+     "0",
+     "semantic"
+    ],
+    "similarity": 0.57
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "6UFViZlw",
+    "title": "Новая жизнь 218 - Подростковый возраст: формирование самоидентификации",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-08-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Dr. Michael Laitman\nA New life\nTalk # 218 — Adolescence\nAugust 1, 2013\nOren: Hello, thank you for being with us here, “the New Life” series, educational series with Dr. Michael Laitman. Hello Dr. Laitman, hello everyone. Hello Nitzah Mazoz. We want to learn from Dr. Laitman how to build our lives as a new life, a better life, a life where all the relationships between us go up a stage to the highest, highest place where possible, because we understand that the relations between us define our entire mood, our health, our success in life, our disappointments, everything. We want to take this factor and learn how to work with it properly. I understand that we have a tool in our hands, that if w…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.569
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "hUlJXwMJ",
+    "title": "Новая жизнь 93 - Душевное здоровье",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2012-10-28",
+    "description": "",
+    "highlights": [
+     {
+      "text": "\"Новая жизнь\"\nБеседа N93\nОрэн: Сегодня мы поговорим о душевном здоровье."
+     },
+     {
+      "text": "И первый вопрос: что такое душа вообще и что такое душевное здоровье?\nМ."
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.569
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "N2aBrpZW",
+    "title": "Новая жизнь 89 - Сила мысли, часть 2",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2012-10-24",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Nuova Vita\nConversazione numero: 89\nLa forza del pensiero 2\nConversazione con il Dot. Michael Laitman del: 24/10/2012\nOREN: Buonasera, grazie per esservi uniti a noi e a Rav Laitman. Salve Rav Laitman, ciao Nitzah. Dunque, recentemente abbiamo parlato della salute, adesso cerchiamo di capire cosa può essere più salutare per la mente e il cuore. Rav Laitman ce lo sta mostrando da diverse angolazioni che ci aiuteranno a vedere più profondamente dentro questa materia, e a sviluppare una nuova vita, più salutare."
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.562
+   }
+  ]
+ },
+ "seconds": 1.36,
+ "tool": "gather",
+ "arguments": {
+  "query": "новая жизнь здоровье",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 33
+}

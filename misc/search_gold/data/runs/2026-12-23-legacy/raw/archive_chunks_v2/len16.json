@@ -1,0 +1,241 @@
+{
+ "query": {
+  "id": "len16",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tora",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תנך",
+  "weight": 185.0,
+  "comment": "Chronological order from most recent to oldest within each result",
+  "expected": [
+   {
+    "raw": "http://www.kabbalahblog.info/category/torah-portion/",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/FMekSMpp",
+    "result_type": "collections",
+    "uid": "FMekSMpp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?source=mr_bvA8ZB1w",
+    "result_type": "sources",
+    "uid": "bvA8ZB1w",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/X6NjpGB0",
+    "result_type": "collections",
+    "uid": "X6NjpGB0",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/mmnCkYgm",
+    "result_type": "sources",
+    "uid": "mmnCkYgm",
+    "missing": false
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.02,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "WokAhzM8",
+   "score": 0.567,
+   "title": "",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "MvKNk3BD",
+   "score": 0.5667,
+   "title": "כנס \"קבלה לעם\" העולמי 2021 ״מגלים חיים בעשירייה\". קטעי מקור",
+   "content_type": "KITEI_MAKOR",
+   "language": "pt",
+   "date": "2021-02-28",
+   "chunking": "paragraphs",
+   "words": 221,
+   "passage": "8. RABASH, Artigo No. 37 (1991), O que é a “Torá” e o que é “O Estatuto da Torá,” no Trabalho? Quando ele quer fazer tudo para o bem do Criador e não para o seu próprio bem. Aqui, o corpo resiste com todas as suas forças, uma vez que argumenta: “Por que você quer matar a mim e ao meu domínio? Você vem a mim tendo que trabalhar apenas para o benefício do Criador e não para o próprio benefício, o que é realmente a anulação do desejo de receber de tudo. Você me diz que nossos sábios disseram: 'A Torá existe apenas naquele que se suicida por ela', significando colocar à morte todo o domínio do aut"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "9DjJQXGA",
+   "score": 0.5662,
+   "title": "",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "P7Nb2zxF",
+   "score": 0.5662,
+   "title": "",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "xY5XRXSW",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-05-03_kitei-makor_emuna-lemala-mehadaat_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-05-03",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "VXsm9feG",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-06-20_kitei-makor_emuna-lemala-mehadaat_n2_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-06-20",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "2zMQhxhP",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-05-07_kitei-makor_emuna-lemala-mehadaat_n1_p2",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-05-07",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "5mLb4Y40",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-09-12_kitei-makor_emuna-lemala-mehadaat_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-09-12",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "dUlNuwBB",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-06-01_kitei-makor_emuna-lemala-mehadaat_n1_p2",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-06-01",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "14LG0GHq",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-05-10_kitei-makor_emuna-lemala-mehadaat_n1_p2",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-05-10",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "qlz5P5ih",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-06-08_kitei-makor_emuna-lemala-mehadaat_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-06-08",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "b6xzze3b",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-06-20_kitei-makor_emuna-lemala-mehadaat_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-06-20",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "BPdA8rVo",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-05-01_kitei-makor_emuna-lemala-mehadaat_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-05-01",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "YiAnRD3H",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-05-15_kitei-makor_emuna-lemala-mehadaat_n1_p2",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-05-15",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "lZ7SpgKR",
+   "score": 0.5661,
+   "title": "mlt_o_rav_2020-05-14_kitei-makor_emuna-lemala-mehadaat_n1_p2",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2020-05-14",
+   "chunking": "paragraphs",
+   "words": 236,
+   "passage": "34. Rabash, Artículo N° 37, (1991) ¿Qué es la “Torá” y qué es “El Estatuto de la Torá” en el trabajo? cuando quiere hacer todo por el bien del Creador y no por su propio bien. Aquí el cuerpo resiste con todas sus fuerzas, ya que argumenta: “¿Por qué quieres matarme a mí y a mi dominio? Vienes a mí con el fin de tener que trabajar sólo por el bien del Creador y no por tu propio bien, lo cual es una verdadera anulación de la voluntad de recibir en todo. Tú me dices que nuestros sabios dijeron: 'La Torá existe sólo en alguien que se mata por ella', lo que significa llevar a la muerte todo el domi"
+  }
+ ]
+}

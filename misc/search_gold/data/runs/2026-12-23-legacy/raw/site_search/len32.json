@@ -1,0 +1,43 @@
+{
+ "query": {
+  "id": "len32",
+  "kind": "legacy",
+  "language": "en",
+  "query": "marshmelo",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תכניות ילדים",
+  "weight": 12.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "-",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.3,
+ "total": 2,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "wROY9qAA",
+   "score": 90.483,
+   "title": "A TV Program \"Marshmelo.\" Laughing Together - 2",
+   "date": "2008-10-06",
+   "group": null,
+   "passage": "A TV Program \"Marshmelo.\" Laughing Together - 2"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "K9r5x5WS",
+   "score": 90.483,
+   "title": "A TV Program \"Marshmelo.\" Laughing Together - 1",
+   "date": "2008-10-06",
+   "group": null,
+   "passage": "A TV Program \"Marshmelo.\" Laughing Together - 1"
+  }
+ ]
+}

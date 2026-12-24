@@ -1,0 +1,24 @@
+{
+ "query": {
+  "id": "ces01",
+  "kind": "idea",
+  "language": "es",
+  "query": "¿por qué parece que tras el esfuerzo, en lugar de progresar, retrocedemos?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "source": "site_search",
+ "seconds": 0.21,
+ "total": 1,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "posts",
+   "uid": "3-109842",
+   "score": 519.548,
+   "title": "¿Por qué parece que tras el esfuerzo, en lugar de progresar, retrocedemos?",
+   "date": "2025-05-18",
+   "group": null,
+   "passage": "Si invertimos esfuerzo y sentimos que retrocedemos, indica que estamos experimentando la revelación de … Y, en efecto, retrocedemos, nos alejamos de la espiritualidad. … En primer lugar, la persona misma pasa por la Majsom y transforma su deseo de recibir en «por el bien"
+  }
+ ]
+}

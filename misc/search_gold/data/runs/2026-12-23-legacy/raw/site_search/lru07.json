@@ -1,0 +1,179 @@
+{
+ "query": {
+  "id": "lru07",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Зоар ла АМ",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Zohar",
+  "weight": 311.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/yUcfylRm",
+    "result_type": "sources",
+    "uid": "yUcfylRm",
+    "missing": false
+   },
+   {
+    "raw": "http://zoar-sulam-rus.org/",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.37,
+ "total": 15590,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "yUcfylRm",
+   "score": 3000,
+   "title": "Рашби > Зоар > Том 1 > Предисловие книги Зоар > Роза",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "qVv8LOGe",
+   "score": 2881.2,
+   "title": "Роза ",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "yUcfylRm",
+   "score": 1986.976,
+   "title": "Рашби > Зоар > Том 1 > Предисловие книги Зоар > Роза",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "m3u0BC6T",
+   "score": 595.402,
+   "title": "Наука Каббала - Что такое каббала? - Зоар",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "m3u0BC6T",
+   "score": 595.402,
+   "title": "Наука Каббала - Что такое каббала? - Зоар",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "AwGBQX2L",
+   "score": 592.594,
+   "title": "Рашби > Зоар",
+   "date": null,
+   "group": null,
+   "passage": "Рашби > Зоар"
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "43BXTx3C",
+   "score": 585.615,
+   "title": "Рашби > Зоар > Том 1 > Предисловие книги Зоар",
+   "date": null,
+   "group": null,
+   "passage": "Рашби > Зоар > Том 1 > Предисловие книги Зоар"
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "kVVhuoxu",
+   "score": 585.615,
+   "title": "Рашби > Зоар > Том 13 > Тикуней Зоар",
+   "date": null,
+   "group": null,
+   "passage": "Рашби > Зоар > Том 13 > Тикуней Зоар"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "kQjCACFy",
+   "score": 578.879,
+   "title": "Рашби > Зоар > Том 10 > Новый Зоар, Беар",
+   "date": null,
+   "group": null,
+   "passage": "Рашби > Зоар > Том 10 > Новый Зоар, Беар"
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "1ZauIeHo",
+   "score": 578.879,
+   "title": "Рашби > Зоар > Том 10 > Новый Зоар, Ахарей",
+   "date": null,
+   "group": null,
+   "passage": "Рашби > Зоар > Том 10 > Новый Зоар, Ахарей"
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "ih6yIZN1",
+   "score": 440.487,
+   "title": "Зоар. Предисловие книги Зоар",
+   "date": "2025-10-25",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "N2UjoSa1",
+   "score": 433.902,
+   "title": "Зоар",
+   "date": "2026-01-03",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "TvjI12EN",
+   "score": 409.12,
+   "title": "Предисловие книги Зоар ",
+   "date": "2024-01-21",
+   "group": null,
+   "passage": "Предисловие книги Зоар"
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "ygb75UZH",
+   "score": 398.56,
+   "title": "Предисловие к книге Зоар 2023",
+   "date": "2023-10-13",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "MjwMkWrb",
+   "score": 387.035,
+   "title": "Предисловие книги Зоар (избранные отрывки)",
+   "date": "2023-06-04",
+   "group": null,
+   "passage": "Предисловие книги Зоар (избранные отрывки)"
+  }
+ ]
+}

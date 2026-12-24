@@ -1,0 +1,176 @@
+{
+ "query": {
+  "id": "lru08",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Конгресс в Москве",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Congress",
+  "weight": 256.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events?location=Russia%7CMoscow",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "filters": "location=Russia%7CMoscow",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.47,
+ "total": 616,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 3000,
+   "title": "landing page: conventions",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "s3uPMmM9",
+   "score": 2489.743,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "WBjulhJd",
+   "score": 2435.618,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "FTlBLUwO",
+   "score": 384.378,
+   "title": "Конгресс в Москве 2015",
+   "date": "2015-11-25",
+   "group": null,
+   "passage": "Конгресс в Москве 2015"
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "AGInKfP4",
+   "score": 372.056,
+   "title": "Конгресс в Москве 2013",
+   "date": "2013-12-13",
+   "group": null,
+   "passage": "Конгресс в Москве 2013"
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "jRHpub0g",
+   "score": 362.169,
+   "title": "Конгресс в Москве 2006",
+   "date": "2006-08-20",
+   "group": null,
+   "passage": "Конгресс в Москве 2006"
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "IxbBk6OT",
+   "score": 339.342,
+   "title": "Конгресс в Москве 2011 июнь",
+   "date": "2011-06-12",
+   "group": null,
+   "passage": "Конгресс в Москве 2011 июнь"
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "ktfZXIRN",
+   "score": 338.813,
+   "title": "Конгресс в Москве 2011 январь",
+   "date": "2011-01-18",
+   "group": null,
+   "passage": "Конгресс в Москве 2011 январь"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "dCoyIrJW",
+   "score": 200.704,
+   "title": "Беседа о конгрессе в Москве",
+   "date": "2011-05-28",
+   "group": null,
+   "passage": "Беседа о конгрессе в Москве"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "aKoKvvDw",
+   "score": 200.609,
+   "title": "Беседа о конгрессе в Москве",
+   "date": "2011-04-16",
+   "group": null,
+   "passage": "Беседа о конгрессе в Москве"
+  },
+  {
+   "rank": 11,
+   "result_type": "posts",
+   "uid": "1-46665",
+   "score": 184.52,
+   "title": "Мгновения конгресса. Москва, 10-12.06.11",
+   "date": "2011-06-28",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "1A0Wlknz",
+   "score": 183.486,
+   "title": "Урок на тему \"Подготовка к конгрессу в Москве\"",
+   "date": "2015-11-06",
+   "group": null,
+   "passage": "Урок на тему \"Подготовка к конгрессу в Москве\""
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "f8Ca2kl5",
+   "score": 183.41,
+   "title": "Урок на тему \"Подготовка к конгрессу в Москве\"",
+   "date": "2015-10-30",
+   "group": null,
+   "passage": "Урок на тему \"Подготовка к конгрессу в Москве\""
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "f7WY7n3B",
+   "score": 172.315,
+   "title": "Урок на тему \"Вопросы о подготовке к конгрессу в Москве\"",
+   "date": "2015-11-13",
+   "group": null,
+   "passage": "Урок на тему \"Вопросы о подготовке к конгрессу в Москве\""
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "L83IMddg",
+   "score": 172.172,
+   "title": "Урок на тему \"Вопросы о подготовке к конгрессу в Москве\"",
+   "date": "2015-10-30",
+   "group": null,
+   "passage": "Урок на тему \"Вопросы о подготовке к конгрессу в Москве\""
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "session_id": "7579e52e3ed132ac37c791b00e186eb9",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "7579e52e3ed132ac37c791b00e186eb9",
+  "cache_hit": false,
+  "query": "вебинар",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43054,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "YtNlfVys",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Вебинар с д-ром Михаэлем Лайтманом",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2020-06-07",
+    "original_language": "ru",
+    "reason": "Отдельный вебинар с д-ром Михаэлем Лайтманом, точно соответствующий запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Вебинар</em> с д-ром Михаэлем Лайтманом"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "E2Miz4TA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Клип \"Международной Академии Каббалы\": Вебинар как группа",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2016-02-07",
+    "original_language": "en",
+    "reason": "Клип Международной Академии Каббалы с прямым упоминанием вебинара в названии; материал посвящён вебинару как форме групповой работы.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Клип \"Международной Академии Каббалы\": <em>Вебинар</em> как группа"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VwCQ0OBq",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Вебинар с каббалистом, д-ром  Михаэлем Лайтманом",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2020-05-24",
+    "reason": "Подборка вебинаров с каббалистом д-ром Михаэлем Лайтманом. Прямо соответствует запросу и объединяет серию таких программ.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "<em>Вебинары</em> с каббалистом, д-ром Михаэлем Лайтманом – это простой и действенный путь к духовному развитию"
+     },
+     {
+      "field": "title",
+      "text": "<em>Вебинар</em> с каббалистом, д-ром  Михаэлем Лайтманом"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "YBnAU0nd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Задуматься о смысле жизни",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-10-27",
+    "original_language": "ru",
+    "reason": "Запись из вебинара 27 октября 2019 г. (курс «Методика духовного развития») с вопросами участников.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Курс \"Методика духовного развития\"\nИз <em>вебинара</em> 27 октября 2019 г."
+     },
+     {
+      "field": "content.language",
+      "text": "Я регулярно смотрю уроки, <em>вебинары</em>. Есть ли у меня шанс продвигаться?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "whaEpCc5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Иллюзия",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-09-15",
+    "original_language": "ru",
+    "reason": "Запись из вебинара 15 сентября 2019 г. с вопросом об иллюзорности событий и реакций.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Иллюзия\nИз <em>вебинара</em> 15 сентября 2019 г.\nВопрос: Что иллюзорно: события или мои реакции на события?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aDvC8ID9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Ученик каббалиста",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-10-27",
+    "original_language": "ru",
+    "reason": "Запись из вебинара 27 октября 2019 г. (курс «Методика духовного развития»).",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Курс \"Методика духовного развития\"\nИз <em>вебинара</em> 27 октября 2019 г."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0LWBHN3T",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Мир бесконечности",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-10-06",
+    "original_language": "ru",
+    "reason": "Запись из вебинара 6 октября 2019 г.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Мир бесконечности\nИз <em>вебинара</em> 6 октября 2019 г."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "c7o7iXrF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Кто меняется я или Творец?",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-09-15",
+    "original_language": "ru",
+    "reason": "Запись из вебинара 15 сентября 2019 г. с вопросом о восприятии на каждой ступени.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Из <em>вебинара</em> 15 сентября 2019 г.\nВопрос: На каждой ступени мое ощущение разное."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vNKGF9mC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Индивидуальность",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-09-15",
+    "original_language": "ru",
+    "reason": "Запись из вебинара 15 сентября 2019 г.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Индивидуальность\nИз <em>вебинара</em> 15 сентября 2019 г."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ws84RwvO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Как передать любовь?",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-09-15",
+    "original_language": "ru",
+    "reason": "Запись вебинара 15 сентября 2019 г. на тему «Как передать любовь?».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Вебинар</em> 15 сентября 2019 г.\nКак передать любовь?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "S7HIPh19",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Неприязнь к людям ",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-10-06",
+    "original_language": "ru",
+    "reason": "Запись из вебинара 6 октября 2019 г.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Неприязнь к людям\nИз <em>вебинара</em> 6 октября 2019 г."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DZNKl2g4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Как исправить мысли?",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-08-18",
+    "original_language": "ru",
+    "reason": "Запись из вебинара 18 августа 2019 г. с вопросом об исправлении мыслей.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Из <em>вебинара</em> 18 августа 2019 г.\nВопрос: Вы говорите, что надо исправить все на уровне мысли."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-179123",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Приглашаю на вебинар!",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-03-13",
+    "original_language": "ru",
+    "reason": "Приглашение на вебинар в прямом эфире с темой о еврейском народе, подходящее по типу контента.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Сегодня*\n\n*в 17:00* (по израильскому времени)\n\nпровожу *<em>вебинар</em> в прямом эфире*\n\n*на тему \"Почему евреи"
+     },
+     {
+      "field": "title",
+      "text": "Приглашаю на <em>вебинар</em>!"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-199607",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Вебинар \"Итоги года\"",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-12-26",
+    "original_language": "ru",
+    "reason": "Запись вебинара «Итоги года» с видео и аудио на русском языке.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*<em>Вебинар</em> на тему \"Итоги года\"*\n\n*Видео (рус.)* : Открыть | Скачать\n*Аудио (рус.)* : Открыть | Скачать"
+     },
+     {
+      "field": "title",
+      "text": "<em>Вебинар</em> \"Итоги года\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-168242",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Приглашаю на вебинар!",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2015-10-22",
+    "original_language": "ru",
+    "reason": "Приглашение на вебинар «Смысл жизни» и на регулярные воскресные вебинары.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*25 октября в 16:00 по московскому времени* я провожу <em>вебинар</em> на тему “Смысл жизни: как найти свое предназначение"
+     },
+     {
+      "field": "content.language",
+      "text": "Приглашаю всех присоединиться к этим еженедельным воскресным <em>вебинарам</em>, на которых вы получите стройную"
+     },
+     {
+      "field": "content.language",
+      "text": "Зарегистрироваться на <em>вебинары</em> &gt;&gt;"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-204788",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Вебинар на русском языке, 02.04.17",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-04-02",
+    "original_language": "ru",
+    "reason": "Запись вебинара на русском языке от 02.04.17 на тему антисемитизма в Америке, с видео и аудио.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*<em>Вебинар</em> на тему \"Как обезвредить бомбу антисемитизма в Америке\"*\n\n*Видео (рус.)* : Открыть | Скачать"
+     },
+     {
+      "field": "title",
+      "text": "<em>Вебинар</em> на русском языке, 02.04.17"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-178838",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Вебинар на zahav.ru, 10.02.16",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-02-10",
+    "original_language": "ru",
+    "reason": "Вебинар на zahav.ru от 10.02.16, относящийся к запросу по типу контента.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Вебинар</em> на zahav.ru, 10.02.16"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-182941",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Вебинар \"Безопасность еврейского народа. Что будет дальше?\"",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-05-08",
+    "original_language": "ru",
+    "reason": "Анонс и материал вебинара «Безопасность еврейского народа. Что будет дальше?».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Вебинар</em> \"Безопасность еврейского народа. Что будет дальше?\""
+     },
+     {
+      "field": "content.language",
+      "text": "Сегодня в 19:30 по израильскому времени я буду проводить <em>вебинар</em> на тему \"\"Безопасность еврейского народа"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru10",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "вебинар",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Webinar",
+  "weight": 226.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual",
+    "result_type": "landing_pages",
+    "uid": "virtual_lessons",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:23:56"
+}

@@ -1,0 +1,119 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "NreYiGEg",
+    "title": "הרב\"ש (הרב ברוך שלום הלוי אשלג)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "z8wvL3MA",
+    "title": "יום השנה להסתלקותו של  הרב\"ש",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "rF8gIgIJ",
+    "title": "לימוד מעמיק של מאמרי הרב\"ש",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2026-12-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "h4yZttSo",
+    "title": "הרב\"ש - מאמרי החברה",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "sfIs6mxE",
+    "title": "קבלה מעשית",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-04-11",
+    "description": "",
+    "highlights": [
+     {
+      "text": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על מאמרי החברה של הרב\"ש (הרב ברוך שלום הלוי אשלג)."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "hKeLshzT",
+    "title": "שלבי הסולם",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2015-06-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "6T0Qt773",
+    "title": "שיטת הרב\"ש",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2025-08-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ZxL8yHRV",
+    "title": "רב\"ש. רשומה 913. ובתורתו יהגה",
+    "content_type": "LESSON_PART",
+    "date": "2026-10-12",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "g4TT3MiJ",
+    "title": "רב\"ש. רשומה 536. עשר תעשר",
+    "content_type": "LESSON_PART",
+    "date": "2026-08-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.57,
+ "tool": "search",
+ "arguments": {
+  "query": "רב\"ש",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

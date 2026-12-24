@@ -1,0 +1,402 @@
+{
+ "session_id": "53404ddc7bb10b8e4a40d9d664d8cd66",
+ "seconds": 22.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "53404ddc7bb10b8e4a40d9d664d8cd66",
+  "cache_hit": false,
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים מלחמות סכסוכים\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"למה ילדים לא נשארים מחוץ למלחמה\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"children wars conflicts\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים חינוך אחריות כולם מערכת אחת\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11978,
+     "input_tokens": 11415,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 563,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 6143
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"למה ילדים לא נשארים מחוץ למלחמות וסכסוכים\",\"size\":12,\"language\":\"he\",\"filters\":{\"content_type\":[\"ARTICLE\",\"CLIP\",\"LECTURE\"]}}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"Why Are Children Not Left Out of Wars and Conflicts\",\"size\":12,\"language\":\"en\",\"exact_phrase\":true}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 30727,
+     "input_tokens": 30229,
+     "cached_input_tokens": 11411,
+     "uncached_input_tokens": 2,
+     "output_tokens": 498,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 3083
+   },
+   {
+    "number": 3,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 34845,
+     "input_tokens": 34524,
+     "cached_input_tokens": 30227,
+     "uncached_input_tokens": 2,
+     "output_tokens": 321,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 2228
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 96304,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "9YVHr1BC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אוהל החלומות של ילדת הפליטים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2022-01-03",
+    "original_language": "he",
+    "reason": "שיעור וידאו בשם זהה לשאלה, שבו מיכאל לייטמן עונה מדוע לא משאירים ילדים מחוץ למלחמות וסכסוכים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Also, the <em>children</em> hold no influence over the grownups, who continue their <em>conflict</em> regardless."
+     },
+     {
+      "field": "description",
+      "text": "and “Why can we not just leave <em>children</em> out of our <em>wars</em> and <em>conflicts</em>?”"
+     },
+     {
+      "field": "description",
+      "text": "egoistic nature, which makes us each want to enjoy at the expense of others and nature, leads us into <em>conflicts</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-133190",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "העם שהפנה עורף לייעוד שלו",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2015-01-28",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שעונה ישירות על שאלת הסבל: מדוע יש מלחמות ומיליוני ילדים מתים, ומסביר זאת במסגרת מערכת הטבע.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*תשובתי:* מפני שיש <em>מלחמות</em> עם הרוגים ופצועים, מיליוני <em>ילדים</em> מתים באפריקה, מפני שאנשים סובלים מחום או מקור"
+     },
+     {
+      "field": "content.language",
+      "text": ", מכל הבעיות, <em>הסכסוכים</em> והמאבקים, מתופעות הטבע השונות בדרגות הדומם, צומח וחי."
+     },
+     {
+      "field": "content",
+      "text": "<em>מלחמות</em>, וירוסים, הוריקנים, רעידות אדמה, התפרצויות הרי געש."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wm9MSuLt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שנת האחדות: במה תלויה ההצלחה?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2018-09-06",
+    "original_language": "he",
+    "reason": "שיעור של אורן לוי על חינוך הילדים לאחדות ועל כך שכולנו קשורים למערכת אחת, כך שהשלום והכשלון משותפים לכולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אנחנו רוצים שיהיה טוב <em>לכולם</em>, כי אם כולנו <em>במערכת</em> <em>אחת</em> מקושרת, לא יכול להיות שיהיה לי טוב אם לך עדיין רע"
+     },
+     {
+      "field": "content.language",
+      "text": "אמנם השנה משרד <em>החינוך</em> לקח <em>אחריות</em> על נושא האחדות, אבל אין זה עניין של <em>חינוך</em> <em>ילדים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>חינוך</em> <em>ילדים</em> לאחדות\nועתה למוסדות <em>החינוך</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "86gGNdrt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בית ספר לוויתור",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2020-08-07",
+    "original_language": "he",
+    "reason": "מאמר של מיכאל לייטמן על מצבם של ילדים ועל המלחמות, הסכסוכים והמהומות בעולם, וכיצד החינוך הרגיל אינו מספיק.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לא רק <em>הילדים</em> חסרי חינוך, אלא גם הוריהם. עובדה שמראה שהחינוך הרגיל והמוכר טעון שיפור."
+     },
+     {
+      "field": "content",
+      "text": "לאמצע יולי בתי הספר היו סגורים ב-160 מדינות, כך שמיליארד תלמידים היו ללא מסגרות, ובסביבות 40 מיליון <em>ילדים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "גם להנחיל מקצוע <em>לילדים</em>, כמו מחשבים או אופנה, לא נכלל בתחום החינוך."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-118376",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שאלות ותשובות, 07.05.2014",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-05-19",
+    "original_language": "he",
+    "reason": "שאלות ותשובות שעוסקות במלחמות ובהשפעתן על האנושות, וכן בחינוך הילדים ובהימנעות מסכסוכים במשפחה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>מלחמות</em> מביאות ייסורים שעוזרים להתגבר על האגואיזם, ולכן האוכלוסייה מצטמצמת לא בגלל <em>המלחמות</em>, אלא בגלל שאין"
+     },
+     {
+      "field": "content.language",
+      "text": "אסור לו לישון עם אימו, אבל אסור גם לכפות את דעתך, כי זה רק יגרום <em>לסכסוכים</em> במשפחה, וזה הכי גרוע."
+     },
+     {
+      "field": "content.language",
+      "text": "תנסה לתת לבנך את אחד הספרים שלנו בנוגע לחינוך <em>הילדים</em>, למשל, \"התפתחות האדם מגיל 0 עד גיל 20\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-255915",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "“Why Are Children Not Left Out Of Wars And Conflicts?” (Quora)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-02-15",
+    "original_language": "en",
+    "reason": "מאמר בלוג בנושא זהה, המבוסס על אותו וידאו של מיכאל לייטמן ומציג את התשובה בכתב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "( https://www.quora.com/Why-are-<em>children</em>-not-left-out-of-<em>wars</em>-and-<em>conflicts</em>/answer/Michael-Laitman-4"
+     },
+     {
+      "field": "content.language",
+      "text": "Based on the video “Why Are <em>Children</em> Not Left Out of <em>Wars</em> and <em>Conflicts</em>?” with Kabbalist Dr."
+     },
+     {
+      "field": "content.language",
+      "text": "*Michael Laitman, On Quora: “ Why are <em>children</em> not left out of <em>wars</em> and <em>conflicts</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xqzfWQ1P",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Scarred Children of the War",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-17",
+    "original_language": "en",
+    "reason": "שיעור וידאו של מיכאל לייטמן על הפגיעה בילדים במלחמה, הקשור להיבט הילדים בסכסוכים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The Scarred <em>Children</em> of the <em>War</em>\nAny <em>war</em> is horrific, but a <em>war</em> that involves civilian casualties is many"
+     },
+     {
+      "field": "content.language",
+      "text": "Today, <em>war</em> is simply redundant, and I believe that today’s <em>children</em> sense this very deeply through their"
+     },
+     {
+      "field": "content.language",
+      "text": "Therefore, I hope the lessons that the <em>children</em> of the <em>war</em> are learning through pain will sink into the"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 77550,
+    "input_tokens": 76168,
+    "cached_input_tokens": 52946,
+    "cache_write_tokens": 23214,
+    "uncached_input_tokens": 8,
+    "output_tokens": 1382,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 8.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00052946,
+    "estimated_cache_write_cost_usd": 0.00290175,
+    "estimated_output_cost_usd": 0.000691,
+    "estimated_cost_usd": 0.00412301
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 18754,
+    "input_tokens": 15691,
+    "cached_input_tokens": 5710,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 9981,
+    "output_tokens": 3063,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0009981,
+    "estimated_cached_input_cost_usd": 5.71e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0015314999999999999,
+    "estimated_cost_usd": 0.0025867
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 7886,
+     "input_tokens": 6959,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 4104,
+     "output_tokens": 927,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00041040000000000006,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0004635,
+     "estimated_cost_usd": 0.0009024500000000001
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10868,
+     "input_tokens": 8732,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5877,
+     "output_tokens": 2136,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005877,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.001068,
+     "estimated_cost_usd": 0.00168425
+    }
+   ],
+   "rapid_gather_latency_ms": 11456,
+   "rapid_gathered_candidate_count": 26,
+   "rapid_classifier_result_count": 7,
+   "rapid_finalizer_result_count": 7,
+   "total_tokens": 96304,
+   "input_tokens": 91859,
+   "cached_input_tokens": 58656,
+   "cache_write_tokens": 23214,
+   "uncached_input_tokens": 9989,
+   "output_tokens": 4445,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0009989,
+   "estimated_cached_input_cost_usd": 0.0005865600000000001,
+   "estimated_cache_write_cost_usd": 0.00290175,
+   "estimated_output_cost_usd": 0.0022224999999999996,
+   "estimated_cost_usd": 0.00670971
+  }
+ },
+ "query": {
+  "id": "che10",
+  "kind": "idea",
+  "language": "he",
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:33:51"
+}

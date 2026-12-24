@@ -1,0 +1,794 @@
+{
+ "session_id": "affc6dfe7163863463f82f01a336584e",
+ "seconds": 304.8,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "affc6dfe7163863463f82f01a336584e",
+  "cache_hit": false,
+  "query": "tes",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 64693,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "PEvltUSj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 1. Inner Observation. Chapter 1, item 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-08-21",
+    "original_language": "he",
+    "reason": "Daily lesson on the opening of Study of the Ten Sefirot (TES), Vol. 1, Part 1, Inner Observation. Its highlights discuss why TES matters and how to study it, which suits a broad query on the abbreviation.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Part 1. Inner Observation."
+     },
+     {
+      "field": "content.language",
+      "text": "Why specifically is the <em>TES</em> so important for us to focus on?\nM."
+     },
+     {
+      "field": "content.language",
+      "text": "Is <em>TES</em> not reading in the language of the branches? \nM."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xtKmrbb9",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Study of the Ten Sefirot",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "This is the root source item for The Study of the Ten Sefirot (TES), the main text the query abbreviates.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "53WMbmJ5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Conversations With Kabbalist Dr. Michael Laitman - To pray and learn TES",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Conversations on the way",
+    "date": "2025-04-01",
+    "original_language": "he",
+    "reason": "Conversation with Dr. Michael Laitman dedicated to praying and learning TES, a lesson-style item that explains the study of TES.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Conversations With Kabbalist Dr. Michael Laitman - To pray and learn <em>TES</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-334243",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Studying TES",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-09-28",
+    "original_language": "en",
+    "reason": "Blog post dedicated to the practice of studying TES, directly on topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "wp-content/gallery/headshots_100-300/laitman_256.jpg ) Question:* When we study “The Preface” ( Pticha ) or <em>TES</em>"
+     },
+     {
+      "field": "title",
+      "text": "Studying <em>TES</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-333175",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "To Whom TES Is Revealed",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-09-04",
+    "original_language": "en",
+    "reason": "Blog post titled 'To Whom TES Is Revealed', directly about the TES study.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*Question:* To whom is <em>TES</em> revealed? To one who thinks about this or to one who is patient?"
+     },
+     {
+      "field": "content",
+      "text": "laitman.com/wp-content/gallery/headshots_100-300/laitman_250_0.jpg ) Question:* How can one strive to study <em>TES</em>"
+     },
+     {
+      "field": "title",
+      "text": "To Whom <em>TES</em> Is Revealed"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-348457",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Difference Between Studying Rabash’s Articles and TES",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2026-09-01",
+    "original_language": "en",
+    "reason": "Blog post comparing the study of Rabash's articles with the study of TES, directly on topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Question:* What is the difference between studying Rabash’s articles and The Study of the Ten Sefirot ( <em>TES</em>"
+     },
+     {
+      "field": "content",
+      "text": "Then we move on to <em>TES</em> after having been awakened by the article and realizing what we want from life"
+     },
+     {
+      "field": "title",
+      "text": "The Difference Between Studying Rabash’s Articles and <em>TES</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-335911",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Correct Intention During the Study of TES",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-11-05",
+    "original_language": "en",
+    "reason": "Blog post on the correct intention when studying TES, directly on topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Question:* What is the correct intention when we study <em>TES</em> ?"
+     },
+     {
+      "field": "content.language",
+      "text": "Kli at the same level and for it to be able to model the various possibilities that we read about in <em>TES</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "laitman.com/wp-content/gallery/headshots_100-300/Laitman_137.gif ) Question:* When my friends and I discuss <em>TES</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-319422",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "<i>TES</i>—The Personal Diary of a Kabbalist",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-12-13",
+    "original_language": "en",
+    "reason": "Blog post titled 'TES—The Personal Diary of a Kabbalist', introducing TES to a general audience.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "revelation of light inside the black point of creation.\n[40468]\nFrom the Daily Kabbalah Lesson 4/12/11, <em>TES</em>"
+     },
+     {
+      "field": "content",
+      "text": "the main thing is to attract the light, why do we analyze the structure of the worlds described in <em>TES</em>"
+     },
+     {
+      "field": "content",
+      "text": "But when studying <em>TES</em> , like all else, we first have to think about the soul, where all the elements"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-267036",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Why Is It So Difficult to Study TES?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-08-22",
+    "original_language": "en",
+    "reason": "Blog post on why TES is difficult to study, directly on topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "-700/laitman_548_02-jpg.jpg ) Comment:* When you teach certain levels of the Study of Ten Sefirot ( <em>TES</em>"
+     },
+     {
+      "field": "title",
+      "text": "Why Is It So Difficult to Study <em>TES</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-89435",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Why Don’t I Understand TES?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-09-13",
+    "original_language": "en",
+    "reason": "Blog post addressing difficulty understanding TES, directly on topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "wp-content/gallery/headshots_100-300/laitman_209.jpg ) Question:* I feel a complete detachment from <em>TES</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "There are people who study <em>TES</em> and are very happy about it because they don’t have an internal demand"
+     },
+     {
+      "field": "content.language",
+      "text": "As a result, I hit a wall and felt a tremendous repulsion to <em>TES</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-20212",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "TES: A Kabbalist&#8217;s Personal Diary",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-04-14",
+    "original_language": "en",
+    "reason": "Blog post 'TES: A Kabbalist's Personal Diary', introducing TES to a general audience.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "the Light upon ourselves, why do we so thoroughly discuss the structure of the worlds described in <em>TES</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "But when we study <em>TES</em> , as any other source, we first of all must think of the soul since it is there"
+     },
+     {
+      "field": "content.language",
+      "text": "And <em>TES</em> describes in what form this authentic reality is being revealed to us within our desires."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "C0ykNk9O",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 2. Part 7, item 23",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-02-07",
+    "original_language": "he",
+    "reason": "Daily lesson reading Baal HaSulam's Study of the Ten Sefirot, Vol. 2, Part 7, item 23.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "#23 (*Know that there are four phases in the world of Atzilut,)\n\n\n\nReading Study of the Ten Sefirot\" (<em>TES</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 2."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "M2OKiIG5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 2. Part 6, item 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-11-18",
+    "original_language": "he",
+    "reason": "Lesson on Study of the Ten Sefirot, Vol. 2, Part 6, item 2, which includes discussion of how to study TES.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "S. (51:55) I wanted to ask about studying <em>TES</em> as a form of study: what is unique about learning <em>TES</em> compared"
+     },
+     {
+      "field": "content.language",
+      "text": "The main part was, nevertheless, only articles and <em>TES</em>, yes.\n\nS."
+     },
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 2."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3wj6Sx9q",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 4. Chapter 1, item 8",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-26",
+    "original_language": "he",
+    "reason": "Daily lesson reading Study of the Ten Sefirot, Vol. 1, Part 4, chapter 1, item 8, with discussion of attitude toward TES.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Should we have a constant attitude toward <em>TES</em>?"
+     },
+     {
+      "field": "content",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Part 4. Chapter One."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PgcRAePw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 2. Сhapter 1, item 6 (18.11.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-14",
+    "original_language": "he",
+    "reason": "Special TES lesson reading Study of the Ten Sefirot, Vol. 1, Part 2, chapter 1, item 6.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "We are starting a <em>TES</em> lesson, a special lesson to draw the light."
+     },
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Part Two. Chapter One."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sVFlZ1p4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 4. Chapter 1, item 5",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-25",
+    "original_language": "he",
+    "reason": "Daily lesson reading Study of the Ten Sefirot, Vol. 1, Part 4, chapter 1, item 5, which addresses how Bnei Baruch should study TES.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "And today, many are just listening to <em>TES</em> and Zohar. So how should Bnei Baruch study <em>TES</em> today?"
+     },
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Part 4. Chapter One. #5.\n5."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IJybsO8P",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 2. Part 6. Inner Observation. Seder siba ve mesubav, item 31",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-01-22",
+    "original_language": "he",
+    "reason": "Lesson reading Study of the Ten Sefirot, Vol. 2, Part 6, Inner Observation, item 31, with discussion of studying TES.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "During studying <em>TES</em> do we actually learn about equivalence of form again in order to be Adam?\nR."
+     },
+     {
+      "field": "content",
+      "text": "How contradicting qualities connect us, renew us, we see this in <em>TES</em> the letters change."
+     },
+     {
+      "field": "content",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 2. Part 6. Inner Observation."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gxgnUrgN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 2. Chapter 2, item  5 (25.11.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-10-07",
+    "original_language": "he",
+    "reason": "Daily lesson reading Study of the Ten Sefirot, Vol. 1, Part 2, chapter 2, item 5.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "And go together with Rav into the <em>TES</em> lesson."
+     },
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Part Two."
+     },
+     {
+      "field": "content.language",
+      "text": "Reading:  <em>TES</em>. Vol. 1. Part Two. Chapter One."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qTejwmQz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 2. Сhapter 1, item 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-09-21",
+    "original_language": "he",
+    "reason": "Daily lesson reading Study of the Ten Sefirot, Vol. 1, Part 2, chapter 1, item 2.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Part 2. Chapter One. #2 \n\nReader: Hello."
+     },
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Part 2. Chapter One. Inner Light #6\n\n6."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VqYvx8Um",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 1. Chapter 2, item 3 (20.08.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-08-25",
+    "original_language": "he",
+    "reason": "Daily lesson reading Study of the Ten Sefirot, Vol. 1, chapter 2, item 3, which opens as a TES lesson.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Chapter Two. #20\n20."
+     },
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Chapter Two. #30\n30."
+     },
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Chapter Two. #3."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "s2RqFs0H",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 2. Сhapter 1, item 5 (15.11.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-10",
+    "original_language": "he",
+    "reason": "Daily lesson reading Study of the Ten Sefirot, Vol. 1, Part 2, chapter 1, item 5.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"Study of the Ten Sefirot\" (<em>TES</em>). Vol. 1. Part Two."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-253",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Talmud Eser Sefirot &#8211; A Study Only for Attaining Revelation",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-04-17",
+    "original_language": "en",
+    "reason": "Accessible blog article titled 'Talmud Eser Sefirot – A Study Only for Attaining Revelation' that introduces the TES study approach.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The more you study TES (ed. abbreviation for <em>Talmud</em> <em>Eser</em> <em>Sefirot</em> ), the more you understand what it is"
+     },
+     {
+      "field": "title",
+      "text": "<em>Talmud</em> <em>Eser</em> <em>Sefirot</em> – A Study Only for Attaining Revelation"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-1225",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Collected Works of Rabash and the Talmud Eser Sefirot",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-09-04",
+    "original_language": "en",
+    "reason": "Blog article on The Collected Works of Rabash and the Talmud Eser Sefirot, which explains TES's role in preparing for the Zohar and its effect on the student.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "When studied correctly, the <em>Talmud</em> <em>Eser</em> <em>Sefirot</em> evokes the Light of Correction on the student."
+     },
+     {
+      "field": "content",
+      "text": "one’s preparation for studying, understanding, and realizing The Book of Zohar (ten volumes) and the <em>Talmud</em>"
+     },
+     {
+      "field": "title",
+      "text": "The Collected Works of Rabash and the <em>Talmud</em> <em>Eser</em> <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-8714",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "We Have To Live Everything We Read In Talmud Eser Sefirot",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2010-01-05",
+    "original_language": "en",
+    "reason": "Blog article on living what is read in Talmud Eser Sefirot, which addresses how the study affects the student.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Nevertheless, if while reading <em>Talmud</em> <em>Eser</em> <em>Sefirot</em> , a person is able to begin imagining internal actions"
+     },
+     {
+      "field": "content.language",
+      "text": "book *A question I received:* During lessons on <em>Talmud</em> <em>Eser</em> <em>Sefirot</em> or Ptiha (the article, “Introduction"
+     },
+     {
+      "field": "content.language",
+      "text": "On the other hand, <em>Talmud</em> <em>Eser</em> <em>Sefirot</em> works in a different way."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-6598",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Learn To Perceive The Upper World Through The Study Of Talmud Eser Sefirot",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-10-21",
+    "original_language": "en",
+    "reason": "Blog article on perceiving the Upper World through the study of Talmud Eser Sefirot, an accessible guide to its purpose.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Eser</em> <em>Sefirot</em> and the article “Preface to the Science of Kabbalah.”* The result of your study should"
+     },
+     {
+      "field": "content.language",
+      "text": "That is how you should feel during Part 2 of the Daily Lesson, while studying <em>Talmud</em> <em>Eser</em> <em>Sefirot</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "thing to learn in the science of Kabbalah is the structure of the Upper Worlds, according to the book <em>Talmud</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MclYeEwn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. TES. Vol. 1. Part 4, chapter 3, item 11",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-05-27",
+    "original_language": "he",
+    "reason": "Daily lesson reading Baal HaSulam's Talmud Eser Sefirot, Vol. 1, Part 4, chapter 3, item 11.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. <em>TES</em>. Vol. 1. Part 4, chapter 3, item 11"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "na2M8iFP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Inner Reflection: The Source Of All Renewals",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2018-07-01",
+    "original_language": "ru",
+    "reason": "A Laitman lesson on Baal HaSulam's \"Inner Reflection\" whose metadata links it to Talmud Eser Sefirot (TES), the likely meaning of the query \"tes\". It is a lesson, not the TES source itself.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Baal HaSulam \"Histaklut Pnimit\"/\"Inner Reflection\", <em>Talmud</em> <em>Eser</em> <em>Sefirot</em> (The Study of the Ten <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XbIg5x0b",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. TES, Part 1, Histaklut Pnimit (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's TES Part 1 (Histaklut Pnimit) summary, a direct source-level text on TES, though it is a summary of one part.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. <em>TES</em>, Part 1, Histaklut Pnimit (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "253RozSJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Talmud Eser Sefirot Part 1, Inner Reflection – Part 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2005-02-04",
+    "original_language": "he",
+    "reason": "Lesson on Talmud Eser Sefirot, Part 1, Inner Reflection, Part 2, using the book's original title.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Talmud</em> <em>Eser</em> <em>Sefirot</em> Part 1, Inner Reflection – Part 2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ul01LH9O",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Talmud Eser Sefirot Part 1, Inner Reflection – Part 4",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2004-11-12",
+    "original_language": "he",
+    "reason": "Lesson on Talmud Eser Sefirot, Part 1, Inner Reflection, Part 4, using the book's original title.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Talmud</em> <em>Eser</em> <em>Sefirot</em> Part 1, Inner Reflection – Part 4"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UFQOkt3W",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Introduction to Talmud Eser Sefirot, item 31, Lesson 10",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-04-16",
+    "original_language": "he",
+    "reason": "Lesson on Baal HaSulam's Introduction to Talmud Eser Sefirot (item 31, Lesson 10), a related introductory text for TES.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Introduction to <em>Talmud</em> <em>Eser</em> <em>Sefirot</em>, item 31, Lesson 10"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len05",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tes",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תע\"ס",
+  "weight": 676.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_L2jMWyce_OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9_e2jgBKLL",
+    "result_type": "sources",
+    "uid": "e2jgBKLL",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:59:28"
+}

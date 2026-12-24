@@ -1,0 +1,575 @@
+{
+ "session_id": "0d9bb4663406af29742588fb59532fbd",
+ "seconds": 28.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "0d9bb4663406af29742588fb59532fbd",
+  "cache_hit": false,
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים מלחמה סכסוכים\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים לא נשארים מחוץ למלחמה\",\"size\":12}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"why children cannot stay out of wars and conflicts\",\"size\":12}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13614,
+     "input_tokens": 12857,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 757,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5299
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"הילדים סופגים את האגו והשנאה של החברה, ולכן גם הם נגררים לסכסוכים ולמלחמות\",\"language\":\"he\",\"size\":10}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים מלחמה אגו חינוך\",\"filters\":{\"content_type\":[\"LESSON_PART\",\"VIDEO_PROGRAM_CHAPTER\",\"LECTURE\",\"LESSONS_SERIES\"]},\"size\":12}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 26918,
+     "input_tokens": 26418,
+     "cached_input_tokens": 12853,
+     "uncached_input_tokens": 2,
+     "output_tokens": 500,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 3800
+   },
+   {
+    "number": 3,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 37304,
+     "input_tokens": 37221,
+     "cached_input_tokens": 26416,
+     "uncached_input_tokens": 2,
+     "output_tokens": 83,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 960
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 115616,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "semantic_search",
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "TEd44fGJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Syrian Father Who Went Viral Teaching His Daughter to Laugh at Falling Rockets",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2020-02-21",
+    "original_language": "en",
+    "reason": "המאמר עוסק ישירות בשאלה מדוע ילדים נגררים למלחמות ולסכסוכים, ומסביר שהחברה לא קיבלה חינוך לקשרים חיוביים, ושיש ללמד את הילדים להתחבר נכון.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Col passare del tempo, i bambini devono capire che le guerre e la distruzione avvengono perché la società non ha ricevuto alcuna educazione per sviluppare relazioni positive, e la società non si preoccupa affatto di imparare a connettersi positivamente al di sopra delle spinte alla divisione innate in ognuno.\nDevono sapere che per fermare una volta per tutte le guerre, dobbiamo cercare di connetterci correttamente l’un l’altro ed in accordo alle"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zDBUDgUk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אימא, למה יש מלחמה?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-09",
+    "original_language": "he",
+    "reason": "המאמר עוסק בשאלת הילדים על המלחמה ובהסבר שהאגו הפועל בכל אדם מגיל צעיר גורם לילדים להיגרר לקטטות ולמלחמה, ומה לענות להם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "למלחמה באוקראינה וסגורים עם הוריהם במטרו המשמש מקלט, כשברקע צופרי אזעקה וקולות נפץ חזקים, שואלים בפחד: אימא, למה זורקים פצצות? אבא, למה בכלל נלחמים?\nלילדים צריך לענות באופן פשוט וישיר. הם יכולים להבין את הסיבה למלחמה, בגלל שגם הם נלחמים ומתקוטטים ביניהם. האגו, התכונה שדוחפת אותנו להתייצב אחד נגד השני, פועל בכל אחד ממש מגיל צעיר, כמו שכתוב \"יצר לב האדם רע מנעוריו\". לכן אין מסר שצריך להסתיר מהצעירים.\nצריך להסביר להם דרך העולם שלהם: אם לכם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "P3V9r49v",
+    "origin": "original",
+    "result_type": "units",
+    "title": "קשר בין אחים, קשר בין אנשים",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-10-20",
+    "original_language": "he",
+    "reason": "המאמר בוחן את הקשר בין מריבות בין ילדים לסכסוכים בחברה, וזו בדיוק השאלה על הקשר בין ילדים למלחמות וסכסוכים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Is There a Connection Between Children’s Fights and Conflicts in Society?\nFights between children, endless teasing, and other family issues, is there a connection between these and what is happening in society today between people in general?\nEvery process of development has its laws. Just as parents aspire to see their children connected, the force of nature advances a complementary connection among all its parts: the still, vegetative, animate"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Jg2keMDp",
+    "origin": "original",
+    "result_type": "units",
+    "title": " אלימות בחברה, חלק 2",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2014-03-25",
+    "original_language": "he",
+    "reason": "שיעור וידאו על שורשי האלימות בחברה, שמסביר כיצד האגו והאגרסיביות מתפתחים מדור לדור והילדים סופגים אותם, התואם לשאלה מדוע ילדים נגררים לסכסוכים ולמלחמות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "בושה להיות אלים וכוחני, היום זו נורמה, אין בושה על כלום\nאדם לא מסוגל לשמוע ביקורת, חוסר הסכמה איתו, מייד מתפרץ באלימות\nאני לא יודע איך לבנות מערכת יחסים נכונה עם הסביבה, כך שנהנה זה מזה בהדדיות\nהאלימות היא תוצאה מחוסר חינוך חברתי. צריך להתחיל בו מגיל אפס לכל אורך החיים\nכיום החינוך לא מבצע טיפול שורש באגו של האדם, אלא רק מנסה להגביל התפרצויות\nהמבוגרים דורשים מהילדים להתנהג יפה, ובעצמם נוהגים באלימות\nיש לעשות חשבון נפש. החברה שלנו חולה, נשלטת בידי…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xqzfWQ1P",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Scarred Children of the War",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-17",
+    "original_language": "en",
+    "reason": "המאמר עוסק בהשפעת המלחמה על הילדים ובהשלכותיה, ובכך נוגע בנושא הילדים והמלחמה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "The Scarred Children of the War\nAny war is horrific, but a war that involves civilian casualties is many times more so. Of these civilians, children are the most vulnerable. The war in Ukraine will scar its children and change them forever. Still, I believe that it will plant in them the conviction that war brings nothing good, and there is no way to justify the harm and pain that it inflicts.\nIn the past, wars meant occupation, plundering of pos"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OQ9pDptn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לספר פנים מאירות ומסבירות, שיעור 7",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-09-10",
+    "original_language": "he",
+    "reason": "שיעור של בעל הסולם שעוסק בשאלה מדוע גם ילדים סובלים והשירות הצבאי של צעירים, וקשור לשורש הסבל והמלחמה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: בגלל החוק הזה, איך יכול להיות שאנחנו רואים שאפילו ילדים סובלים עכשיו?\nמפני שאנחנו כבר לא נמצאים בחוק הנקי של הטבע. אנחנו נמצאים בשגיאה, בעבירה, באי האיזון המצטבר שלנו כנגד הטבע.\nנניח שהיינו הדור הראשון של בני האדם על פני האדמה, ולא חשוב מה מספרנו. אם היינו מולידים ילדים ומתייחסים אליהם יפה, והחיים שלנו כלפי הילדים היו יפים, והיינו מגדלים אותם ממש בצורה נפלאה עד שהם גדלים. ולאחר שגדלו, מתחילים לשחרר אותם מהטיפול שלנו, לדחוף אותם, שיתחילו את"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nczOjiRl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "איך לדבר עם הילדים על מלחמה? ● איך להפציר בבורא לעזור לנו? ● על כל פשעים פשעים תכסה אהבה ● איך לעקור מהשורש את הרע בעולם ● מהי התפילה שהבורא עונה עליה?",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חדשות",
+    "date": "2022-03-03",
+    "original_language": "ru",
+    "reason": "תוכנית עוסקת בשאלה כיצד לחנך ילדים על נושא המלחמה והסבל, ובכך נוגעת ישירות בנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Ведущий: То есть не развивать: враг, ненависть, против нас…\nМ. Лайтман: Нет, они это не поймут, для них это беспочвенно, нет основы. А вот когда дал, взял, хочешь забрать, а он тебе не дает – какие-то детские игры – на этом на всем можно говорить.\nА на самом деле это разве не так? Эти игры в нефть, в газ, всякие международные штуки – это не та же самая детская игра?\nВедущий: Только превратилась в такую опасную игру.\nМ. Лайтман: Да, потому что вов"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "p8EXU78G",
+    "origin": "original",
+    "result_type": "units",
+    "title": "עיתון \"קבלה היום\" ברוסית, גיליון 24",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-10-23",
+    "original_language": "ru",
+    "reason": "המאמר עוסק באלימות בקרב ילדים והשפעת המדיה והסביבה עליהם, ובכך נוגע בשאלה מדוע ילדים נגררים לאלימות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Окружение — единственный фактор воздействия на ребенка, а в наше время основным компонентом окружения стали массмедиа и каналы коммуникативной связи. Будем логичными: именно медиа всех сортов вызывают насилие в детской среде. Не зная, как вести себя в конкретной ситуации, ребенок неосознанно извлекает из памяти готовый шаблон, увиденный на одном из экранов, и действует соответственно.\nМолодой человек, с которого мы начали эту статью, после драки"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uEbr8ONk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "למה גם אם ייקחו להם את הנשק, האמריקאים ימשיכו להרוג זה את זה?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-05-26",
+    "original_language": "he",
+    "reason": "מאמר שמתאר כיצד ילדים ובני נוער סופגים את המתיחות והזעם החברתי, ומגיעים להתפרצות אלימה במלחמות ובסכסוכים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "– זעם שקיים עוד מהיווסדה של ארה\"ב. גם הלטינים שהיגרו לאמריקה לא תרמו רוגע, שכן המזג שלהם תוסס מטבעו. כך קורה שבסלט האמריקאי הזה, הזעם הסמוי מגיע להתפרצות גלויה ואכזרית לעיתים קרובות.\nבאקלים חברתי כזה קל לנער שלא מסכים עם רעיון כלשהו או מתנגד לעמדה כלשהי, לקחת לידו תת-מקלע ולצאת לסגור חשבונות עם המון חף מפשע. זו דרכו להראות לעיני כול עד כמה נמאס לו, עד כמה הוא שונא את החברה שהוא חי בה ולא מסכים עם החיים האלה. בעיטה לפנים של החברה שחינכה ועיצב"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-76602",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "&quot;כדור&quot; נגד פעולות טרור ומלחמות",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-11-21",
+    "original_language": "he",
+    "reason": "פוסט בבלוג שעוסק בחינוך הילדים לטוב ובגינוי האיבה והסכסוכים, ומתייחס למלחמה ולטרור.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אנחנו מלמדים את <em>הילדים</em> לטוב, לחום, לנכונות לעזור, לאהדה לזולת, אנחנו מגנים את האיבה <em>והסכסוכים</em> שלהם."
+     },
+     {
+      "field": "content.language",
+      "text": "במקום <em>מלחמה</em> צריך להשתמש בדעת הקהל, בעבודה משותפת, ואז החמס בעצמו ייסוג."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4LTEcBYy",
+    "origin": "original",
+    "result_type": "units",
+    "title": " קשר בין אחים, חלק 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2013-07-28",
+    "original_language": "he",
+    "reason": "שיעור בתוכנית New Life עוסק ביחסים בין ילדים והחשיבות של דוגמה מההורים, וכולל התייחסות למלחמות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "We need to truly understand that there is no chance to succeed in relations between kids if the adults do not give them an example, a powerful example that would obligate them to see a highlighted example that this is how things are between us. That the child goes with his father, with the entire family or goes to events where we are all connecting.\nThis means that we are actually returning to the state that once was in clans. Once upon a time we"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nLgsGdQX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Mommy, Why Is There War?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-10",
+    "original_language": "en",
+    "reason": "המאמר עוסק בשאלה של ילד על מדוע יש מלחמה ובקשיים שילדים שואלים בתקופת המלחמה, אך פחות מתמקד בהסבר הסיבה הפנימית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Mommy, Why Is There War?\nThe deplorable  of a children's hospital in Mariupol, southern Ukraine, brings to mind the story of the mother who told reporters that her son asked her, “Mommy, why is there a war?” She said that a few weeks prior, she had eased her son’s concerns by saying that people no longer fight wars like they used to, that we are past that. Now, she and her son were hiding in the metro station, a makeshift bomb shelter, while"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZlmkUnjO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רע בעולם, רע לישראל",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2015-11-17",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן שמדבר על מלחמות וסכסוכים ועל הדור הבא וילדיו, כולל התייחסות לילדים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואחר כך אולי עוד <em>מלחמה</em>, ואם לא <em>מלחמה</em>, אז עוד <em>סכסוכים</em> ואיזה דברים. אנחנו לא מעוניינים בזה."
+     },
+     {
+      "field": "content.language",
+      "text": "אנחנו לא רוצים להיות כמו ההורים שלנו, לעבוד מהבוקר עד הלילה כדי להגיע בערב הביתה ועוד לטפל <em>בילדים</em> שלנו"
+     },
+     {
+      "field": "content.language",
+      "text": "כי העולם היה עסוק בהתאוששות מכל הצרות האלה של <em>מלחמה</em>, היה צריך לבנות את הכול, וחשבו שכבר לא יהיו יותר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "iA4ccTu7",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הבחנה בין טוב ורע בחינוך",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2021-01-17",
+    "original_language": "he",
+    "reason": "מאמר על הבחנה בין טוב ורע בחינוך, שמסביר כי הרע מושרש בטבע האדם והאגו, ומתייחס להשפעות על ילדים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "כדאי גם להסביר, לפי גילו כמובן, שאם אותם ילדים שעשו משהו רע לזולת היו גדולים יותר, החוק כבר היה מתייחס למעשיהם בצורה תקיפה, אולי היו לוקחים אותם למשטרה או לבית סוהר. חשוב שהילד יכיר בהדרגה את המערכות השונות שיש בחברה, שמטרתן לשמור שאנשים לא יזיקו זה לזה. הוא צריך לדעת מה תהיה התגובה, מה עלול לקרות בכל מצב ומצב, וזה יעזור לו להימנע.\nלמה הרע קיים בכלל? כי הוא מושרש בטבע האדם. מלכתחילה, האדם רוצה לראות את עצמו הכי גבוה, ואת מי שמולו הכי נמוך. כל חזק"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GLCMbZNj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Human Relations in the Age of Lockdowns",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2021-07-05",
+    "original_language": "en",
+    "reason": "המאמר עוסק בסכסוכים ובאלימות בחברה האנושית ובחיבור השגוי בין בני האדם, ומתייחס לשורש הסכסוכים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Currently, there is no question that we are connecting incorrectly. A quick scan of human relations around the world reveals a frightening picture of enmity, abuse, rampant killing and murders between countries and within countries, financial exploitation, a military arms race, ambitions to obtain nuclear weapons, race related social tensions, depression, oppression, aggression, and every imaginable form of malice. Human society is rife with inhu"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3uvHZzTT",
+    "origin": "original",
+    "result_type": "units",
+    "title": " חינוך חדש",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2012-01-09",
+    "original_language": "he",
+    "reason": "תוכנית New Life עוסקת בחינוך חדש לילדים וביחסים עם הסביבה, ומתייחסת לאגו ולסכסוכים הנובעים מהמדיה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Мы знаем, что если дети будут налаживать хорошие отношения с окружением, в ответ оно тоже, хотя бы до некоторой степени, будет благосклонно к ним. И потому всё наше обучение в этих вопросах сводится к простой истине: \"Поддерживайте хорошие взаимоотношения со всеми. Это не дает полной гарантии, но надежнее защищает от ответных козней в ваш адрес. Не вызывайте на себя враждебность\". Нам это понятно, и тому же мы учим подрастающее поколение"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wzA9SPOd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בין אלימות לאהבה",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-06-20",
+    "original_language": "he",
+    "reason": "מאמר על שורש האלימות בטבע האדם והאגו, שמסביר מדוע האלימות בחברה עולה והאם ניתן לעקור אותה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "בין אלימות לאהבה\nמשנה לשנה האלימות בחברה עולה. למה? מה מגביר אותה? מה יוכל לעקור אותה משורשה?\nהגורם היסודי לאלימות טמון בטבע האדם. הטבע של כולנו זה אגו, רצון לקבל הנאה ותענוג, רצון ליהנות. כמה שיותר. גם לדומם, לצומח ולחי יש רצון לקבל כל מיני דברים, אבל ברמות נמוכות. הדומם רוצה רק להחזיק את עצמו, הצומח כבר לוקח חומרים מהסביבה, החי נע ונד כדי למצוא לעצמו מקורות מזון, מקום לחיות, להוליד צאצאים ועוד. אצלנו הרצון לקבל מגיע לעוצמה כזו גדולה שמביאה לאלי"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 77836,
+    "input_tokens": 76496,
+    "cached_input_tokens": 52019,
+    "cache_write_tokens": 24469,
+    "uncached_input_tokens": 8,
+    "output_tokens": 1340,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 8.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00052019,
+    "estimated_cache_write_cost_usd": 0.003058625,
+    "estimated_output_cost_usd": 0.0006699999999999999,
+    "estimated_cost_usd": 0.004249615
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 37780,
+    "input_tokens": 33557,
+    "cached_input_tokens": 10098,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 23459,
+    "output_tokens": 4223,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0023459,
+    "estimated_cached_input_cost_usd": 0.00010098000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0021115,
+    "estimated_cost_usd": 0.00455838
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 5776,
+     "input_tokens": 4817,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1451,
+     "output_tokens": 959,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0001451,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0004795,
+     "estimated_cost_usd": 0.00065826
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 17139,
+     "input_tokens": 15208,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 11842,
+     "output_tokens": 1931,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0011842,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0009655,
+     "estimated_cost_usd": 0.00218336
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 14865,
+     "input_tokens": 13532,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10166,
+     "output_tokens": 1333,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0010166,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0006665,
+     "estimated_cost_usd": 0.0017167600000000001
+    }
+   ],
+   "rapid_gather_latency_ms": 10061,
+   "rapid_gathered_candidate_count": 36,
+   "rapid_classifier_result_count": 17,
+   "rapid_finalizer_result_count": 17,
+   "total_tokens": 115616,
+   "input_tokens": 110053,
+   "cached_input_tokens": 62117,
+   "cache_write_tokens": 24469,
+   "uncached_input_tokens": 23467,
+   "output_tokens": 5563,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0023467,
+   "estimated_cached_input_cost_usd": 0.0006211700000000001,
+   "estimated_cache_write_cost_usd": 0.003058625,
+   "estimated_output_cost_usd": 0.0027815,
+   "estimated_cost_usd": 0.008807994999999999
+  }
+ },
+ "query": {
+  "id": "che10",
+  "kind": "idea",
+  "language": "he",
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:15:55"
+}

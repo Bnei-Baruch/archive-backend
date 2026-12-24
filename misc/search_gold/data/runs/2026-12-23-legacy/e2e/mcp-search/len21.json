@@ -1,0 +1,91 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "posts",
+    "mdb_uid": "2-10175",
+    "title": "The Words Of The Zohar Can Purify The Soul",
+    "content_type": null,
+    "date": "2010-02-27",
+    "description": "",
+    "highlights": [
+     {
+      "text": ".\n– Ohr Tzadikim veDerech Seuda, Volume 1, Chapter 15\n\nStudy in a book of Kabbalah, and even if you do"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "vBaDQlUY",
+    "title": "Rabash. Why Is the Torah Called “Middle Line” in the Work? - 1. 12 (1990) (05.03.2002)",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-06",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Sometimes I have uplifted spirits, I'm in a good mood, I'm really willing to throw a big… to eat a big Seuda"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "JfIMOhbu",
+    "title": "Baal HaSulam. Shamati 83. Concerning the Right Vav, the Left Vav",
+    "content_type": "LESSON_PART",
+    "date": "2006-10-17",
+    "description": "",
+    "highlights": [
+     {
+      "text": "It’s called Seuda Leviatan (meal of the whale) with all the wisdom received in the will to receive."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "KTGy5q2c",
+    "title": "Rabash. Letter 36 (30.09.2020)",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-08",
+    "description": "",
+    "highlights": [
+     {
+      "text": "All those lights, the fulfillment you receive, and so, the Seuda, the meal, especially as a Ten that"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "18BhrX3l",
+    "title": "Lesson on the topic of \"Connecting into One Ten\"",
+    "content_type": "LESSON_PART",
+    "date": "2021-04-12",
+    "description": "",
+    "highlights": [
+     {
+      "text": "It was a serious international team that worked on this meal, Seuda, and we felt that we were all together"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.33,
+ "tool": "search",
+ "arguments": {
+  "query": "seuda",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

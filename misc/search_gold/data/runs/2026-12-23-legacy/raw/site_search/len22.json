@@ -1,0 +1,38 @@
+{
+ "query": {
+  "id": "len22",
+  "kind": "legacy",
+  "language": "en",
+  "query": "lc",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "KabU",
+  "weight": 60.0,
+  "comment": "",
+  "expected": []
+ },
+ "source": "site_search",
+ "seconds": 0.26,
+ "total": 2,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "0AkqBlz8",
+   "score": 93.075,
+   "title": "Clip - LC",
+   "date": "2010-11-24",
+   "group": null,
+   "passage": "Clip - LC"
+  },
+  {
+   "rank": 2,
+   "result_type": "posts",
+   "uid": "2-19279",
+   "score": 62.504,
+   "title": "Urgent Call To Inner Work",
+   "date": "2011-03-10",
+   "group": null,
+   "passage": "utm_source=lc-special&utm_medium=email&utm_campaign=Kabtv ).* I will guide a special *Question & Answer"
+  }
+ ]
+}

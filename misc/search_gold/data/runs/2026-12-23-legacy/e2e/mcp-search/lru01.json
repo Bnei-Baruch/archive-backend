@@ -1,0 +1,159 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "collections",
+    "mdb_uid": "lHiJiMFM",
+    "title": "Введение в науку каббала",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "kB3eD83I",
+    "title": "Бааль Сулам > Предисловия > Введение в науку Каббала (Птиха)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "1IjgNSW1",
+    "title": "Урок 7. Введение в науку каббала, пп. 101-111",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-10-10",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "niUbuLMh",
+    "title": "Урок 6. Введение в науку каббала, пп. 56-64",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-09-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "UqCBNg5n",
+    "title": "Урок 3. Введение в науку каббала, пп. 14-16",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-07-30",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "h3FdlLJY",
+    "title": "Бааль Сулам > Предисловия > Предисловие к Введению в науку каббала (к Птихе)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "6tr0R6F5",
+    "title": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Бааль Сулам. Введение в \"Введение в науку Каббала\" - конспект",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-320442",
+    "title": "Введение в науку каббала. Передача 8",
+    "content_type": null,
+    "date": "2023-11-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-318947",
+    "title": "Введение в науку каббала. Передача 7",
+    "content_type": null,
+    "date": "2023-10-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-318360",
+    "title": "Введение в науку каббала. Передача 6",
+    "content_type": null,
+    "date": "2023-09-27",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-317187",
+    "title": "Введение в науку каббала. Передача 5",
+    "content_type": null,
+    "date": "2023-08-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-316607",
+    "title": "Введение в науку каббала. Передача 4",
+    "content_type": null,
+    "date": "2023-08-14",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-316036",
+    "title": "Введение в науку каббала. Передача 3",
+    "content_type": null,
+    "date": "2023-07-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 1.11,
+ "tool": "search",
+ "arguments": {
+  "query": "введение в науку каббала",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

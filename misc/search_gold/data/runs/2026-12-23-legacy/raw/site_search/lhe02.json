@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lhe02",
+  "kind": "legacy",
+  "language": "he",
+  "query": "חיים חדשים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים",
+  "weight": 528.6666667,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/zf4lLwyI",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.54,
+ "total": 10153,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "zf4lLwyI",
+   "score": 490.583,
+   "title": "חיים חדשים",
+   "date": "2021-12-19",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "suS7S4KN",
+   "score": 453.161,
+   "title": "מאמרים על בסיס \"חיים חדשים\"",
+   "date": "2026-10-08",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "G30TMsPn",
+   "score": 224.554,
+   "title": "חיים חדשים (קטעים נבחרים)",
+   "date": "2020-03-12",
+   "group": null,
+   "passage": "לקט קטעים נבחרים מתוך הסדרה \"חיים חדשים\". … (\"חיים חדשים\" היא סדרת שיחות עם הרב ד\"ר מיכאל לייטמן שמטרתן ליצור תשתית לקדם כל אדם, ארגון, חברה או מדינה … , להבין טוב יותר את מציאות חיינו ולהגיע לחיים טובים)"
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "KSrUn3bZ",
+   "score": 182.63,
+   "title": "חיים חדשים (קליפ) ",
+   "date": "2021-08-29",
+   "group": null,
+   "passage": "אוסף קטעי וידאו קצרים מתוך הסדרה \"חיים חדשים\". … (\"חיים חדשים\" היא סדרת שיחות עם הרב ד\"ר מיכאל לייטמן שמטרתן ליצור תשתית לקדם כל אדם, ארגון, חברה או מדינה … , להבין טוב יותר את מציאות חיינו ולהגיע לחיים טובים)"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "G5gpJZgJ",
+   "score": 142.067,
+   "title": "צוות חיים חדשים",
+   "date": "2021-06-05",
+   "group": null,
+   "passage": "צוות חיים חדשים"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "Y7aNASmR",
+   "score": 129.337,
+   "title": "מאמר מבוסס על \"חיים חדשים\" 224",
+   "date": "2026-10-08",
+   "group": null,
+   "passage": "מאמר מבוסס על \"חיים חדשים\" 224"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "Un6lfJVf",
+   "score": 129.322,
+   "title": "מאמר מבוסס על \"חיים חדשים\" 217",
+   "date": "2026-09-22",
+   "group": null,
+   "passage": "מאמר מבוסס על \"חיים חדשים\" 217"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "yNFpBOqs",
+   "score": 129.319,
+   "title": "מאמר המבוסס על \"חיים חדשים\" 201",
+   "date": "2026-09-19",
+   "group": null,
+   "passage": "מאמר המבוסס על \"חיים חדשים\" 201"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "FUP7KVBT",
+   "score": 114.609,
+   "title": " חיים חדשים למדינת ישראל",
+   "date": "2018-05-01",
+   "group": null,
+   "passage": "מתוך \"חיים חדשים\", בהנחיית אורן לוי … חיים חדשים למדינת ישראל"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "AC8TwUD3",
+   "score": 114.508,
+   "title": "חיים חדשים למדינת ישראל",
+   "date": "2018-04-22",
+   "group": null,
+   "passage": "חיים חדשים למדינת ישראל 70 שנה כבר מאחורינו, האופק לפנינו, לאיזה מקום היינו חולמים לקחת את חיינו וחיי … הרהורים על חיים חדשים בישראל המתבגרת. … שיטת חיים חדשה."
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "TT3G5Pm1",
+   "score": 107.974,
+   "title": "החיים החדשים שבפתח",
+   "date": "2018-04-22",
+   "group": null,
+   "passage": "החיים החדשים שבפתח אם סבא של סבא שלנו היה רואה איך אנחנו חיים, הוא היה נדהם. … לשם מה בכלל אנו חיים? האם מתאים לנו לחיות כמו עבדים מודרניים בשביל שבועיים חופש בשנה? … ומתוך כך שנרגיש את החיים שלנו לא בתוך עצמנו בלבד אלא בתוך כולם, בכלי המשותף, תהיה זו תחושת חיים בלתי"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "S4xmLwNL",
+   "score": 107.974,
+   "title": "בניית יחסי אמון בזוגיות",
+   "date": "2021-12-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "qCIi8TMy",
+   "score": 107.974,
+   "title": "הפער המעמדי בארגונים",
+   "date": "2021-12-19",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "JMZzTBhj",
+   "score": 107.026,
+   "title": "לאן-חיים חדשים 2016",
+   "date": "2016-01-05",
+   "group": null,
+   "passage": "חד וחלק, אם לא היו גורמים שתומכים בדאעש במגוון דרכים, לא היו להם טנדרים יפנים חדשים, משאיות להעברת נפט … לאן-חיים חדשים 2016"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "k7EOLYDo",
+   "score": 90.999,
+   "title": "אמון בין הורים לילדים",
+   "date": "2021-12-05",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

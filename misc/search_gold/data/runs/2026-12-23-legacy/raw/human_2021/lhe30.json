@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lhe30",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הנקודה שבלב",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "JZkZxLgv",
+   "score": 0,
+   "title": "הנקודה שבלב",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "תוכנית ראיונות עם חברי ותלמידי \"קבלה לעם\" המתארים את דרכם האישית אל חכמת הקבלה. בהנחיית הבמאי והתסריטאי סמיון וינוקור"
+  }
+ ]
+}

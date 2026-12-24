@@ -1,0 +1,879 @@
+{
+ "session_id": "c0d2436f0829606c5ee9e1d9aece97d5",
+ "seconds": 34.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "c0d2436f0829606c5ee9e1d9aece97d5",
+  "cache_hit": false,
+  "query": "что такое человек и что такое животное в духовной работе",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"человек и животное в духовной работе\",\"size\":12,\"language\":\"ru\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"разница между человеком и животным\",\"filters\":{\"person\":[\"abcdefgh\"]},\"size\":12,\"language\":\"ru\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"человек животное эгоизм желание\",\"filters\":{\"content_type\":[\"SOURCE\"]},\"size\":12,\"language\":\"ru\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"אדם ובהמה בעבודה הרוחנית\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 12233,
+     "input_tokens": 11397,
+     "cached_input_tokens": 2349,
+     "uncached_input_tokens": 4,
+     "output_tokens": 836,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 12521
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 57896,
+     "input_tokens": 57628,
+     "cached_input_tokens": 11393,
+     "uncached_input_tokens": 2,
+     "output_tokens": 268,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1911
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 116929,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "W5jtPxWo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Что означает \"Знает бык владельца своего, а Исраэль не знает\" в духовной работе. 42 (1991) (в записи от 09.12.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-10-21",
+    "original_language": "he",
+    "reason": "Урок Рабаша «Что означает „Знает бык владельца своего, а Исраэль не знает“ в духовной работе», где прямо обсуждается сущностное различие между человеком и животным в духовной работе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Но человек говорит себе, что в этом заключается вся <em>разница</em> <em>между</em> <em>человеком</em> <em>и</em> <em>животным</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Ученик:  В начале статьи он пишет, что <em>разница</em> между <em>животными</em>, которые работают по наслаждению, и <em>человеком</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "А ответ, как сказано выше, таков, что главное отличие между <em>человеком</em> и <em>животным</em> в том, что у <em>животного</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ta0CNQxQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Предисловие к книге \"Паним меирот у-масбирот\", пункт 21",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-08-05",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по предисловию Бааль Сулама к книге «Паним меирот у-масбирот», где в фрагментах рассматривается разница между человеком и животным на духовном уровне.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Разница</em> <em>между</em> <em>человеком</em> <em>и</em> <em>животным</em> – тем, что человек съел с Древа познания."
+     },
+     {
+      "field": "content",
+      "text": "<em>И</em> там, внутри связи <em>между</em> вами, есть <em>и</em> клипа, <em>и</em> кдуша, <em>и</em> все миры, <em>и</em> парцуфы, <em>и</em> всевозможные состояния"
+     },
+     {
+      "field": "content",
+      "text": "Лайтман: Всё это из связи <em>между</em> нами <em>и</em> Творцом, когда мы начинаем получать от него высшую силу, как парцуф"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WF7W0Eey",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Предисловие к \"Устам мудрого\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-10-15",
+    "original_language": "he",
+    "reason": "Урок по введению к «Пři Хахам» Бааль Hасулама рассказывает о первом человеке как о уровне «животного» (бехема) и о начальной ступени, с которой начинается духовная работа.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>אדם</em> הראשון הוא רק פרוטוטייפ, הוא רק מבנה התחלתי שבא מהבורא ונקרא מלאך או <em>בהמה</em>, דרגת <em>בהמה</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: האם יש שלב <em>בעבודה</em> <em>הרוחנית</em> שאנחנו עושים פה, שבו נפטרים מכל הצרות?\nבטח.\n\nתלמיד: מתי?"
+     },
+     {
+      "field": "content.language",
+      "text": "הוא עושה, הוא חושב שהוא מחליט, אלא זה הכול \"<em>עבודה</em> בעיניים\", זה הכול שקר, הכול אנחנו עושים, פעילים כך"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-126378",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "ליצור מעצמי אדם",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-09-14",
+    "original_language": "he",
+    "reason": "Статья напрямую объясняет, чем человек отличается от животного («бегемота» желаний) в духовной работе: человек должен подняться над уровнем «бехемы» и создать в себе настоящего человека.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"תהרוג את <em>הבהמה</em> שלך\", \"תשתמש בה למאכל\", כדי שדרגת <em>האדם</em> תתעלה מעל דרגת <em>הבהמה</em>.\n\nמה אפשר לעשות לשם כך?"
+     },
+     {
+      "field": "content.language",
+      "text": "אני, הדומה ל *בורא* , לכן <em>האדם</em> נקרא \"<em>אדם\"</em> (מהמילה \"דומה\" לבורא), ואם לא, אז הוא <em>בהמה</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "במה <em>האדם</em> שבעולם שלנו נבדל <em>מהבהמה</em>? באותה \" *נקודה שבלב* \", אותו הזרע, שיוצר את ה\"אני\" העצמי שלו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZrivpTTN",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Статьи > Что такое человек и что такое животное в духовной работе",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямое совпадение с запросом: статья Рабаша «Что такое человек и что такое животное в духовной работе» (статья 7, 1991).",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VLuOsaN3",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Статьи > Нет общины меньше десяти",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья Рабаша прямо разбирает, что означает «человек» и что означает «животное» в духовной работе: «животным» назван тот, кто погряз в эгоизме.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Существует понятие \"человек\" и есть понятие \"<em>животное</em>\", ибо \"<em>животным</em>\" называется тот, кто погряз в <em>эгоизме</em>"
+     },
+     {
+      "field": "content",
+      "text": "В смысле \"<em>человек</em>\", а не \"<em>животное</em>\", как сказано выше."
+     },
+     {
+      "field": "content",
+      "text": "Прежде всего, нужно понять, что означает \"<em>человек</em>\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cgBmrh7R",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Учение Десяти Сфирот. Часть 1, глава 1, пункт 4",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-08-15",
+    "original_language": "he",
+    "reason": "Урок по тексту Бааль Сулама («Учение Десяти Сфирот», ч. 1, гл. 1, п. 4) прямо указывает разницу между человеком и животным: человек в отличие от животного поднимается над своей природой.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "<em>Разница</em> между <em>человеком</em> и <em>животным</em> заключается в том, что человек, в отличие от <em>животного</em>, поднимается"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wnMr7AQT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Предисловие к \"Устам мудрого\", урок 4",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2009-09-25",
+    "original_language": "he",
+    "reason": "Урок Рава Лайтмана по тексту Бааль Hасулама («Пři Хахам», урок 4) разбирает различие между человеком и животным: всё, что выше уровня животного, дано для духовного продвижения.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "בין <em>האדם</em> <em>לבהמה</em> ♦ כל הדברים שיש לנו מעל דרגת החי, הם כדי להביא אותנו לדרגה <em>הרוחנית</em>."
+     },
+     {
+      "field": "description.language",
+      "text": "♦ מלבד הרגשת <em>האדם</em> שנמצא בזה, כל המערכת <em>הרוחנית</em> היא טכנית ויבשה ♦ הרצון לקבל רוצה להחזיק את עצמו בקיום"
+     },
+     {
+      "field": "description.language",
+      "text": "בקבוצה, <em>האדם</em> צריך להגיע לבקשה מהבורא שיעזור לו ♦ <em>האדם</em> חייב לפעול בכל מה שאפשר, כדי שהלב ירצה להגיע להשפעה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "La6Oyogj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 364 - Достижение целей в объединённом мире",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2014-04-29",
+    "original_language": "he",
+    "reason": "Урок «Новая жизнь» объясняет, что разница между человеком и животным состоит в служении обществу и в духовном вознаграждении.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Невозможно передать словами суть этого вознаграждения – в этом <em>и</em> состоит <em>разница</em> <em>между</em> <em>человеком</em> <em>и</em> <em>животным</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Сейчас ты получаешь <em>животное</em> наполнение, но если будешь служить обществу, то станешь <em>человеком</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Если это человек, а не <em>животное</em>, то его всегда можно зажечь с помощью зависти, страсти, честолюбия."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KiKwmSz0",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письмо 12-1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-18",
+    "original_language": "he",
+    "reason": "Урок Лайтмана по письму Рабаша 12-1 говорит, что разница между человеком и животным лишь в облачении, то есть в келим.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "А вся <em>разница</em> <em>между</em> <em>человеком</em> <em>и</em> <em>животным</em> лишь в облачении, то есть в келим."
+     },
+     {
+      "field": "content",
+      "text": "разделения <em>между</em> большим <em>человеком</em> <em>и</em> маленьким, кроме как в облачении."
+     },
+     {
+      "field": "content.language",
+      "text": "величине кли, в него облачается свет, но это уже индивидуально, но в общем, нет разделения между большим <em>человеком</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KSOfcbkT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. А это для Йеуды",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-04-04",
+    "original_language": "he",
+    "reason": "Урок по Бааль Суламу содержит разбор того, в чем разница между человеком и животным на духовном уровне.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Лайтман: То есть если мы хотим отделить, различать, в чем есть <em>разница</em> <em>между</em> <em>человеком</em> <em>и</em> <em>животным</em> <em>и</em> вообще"
+     },
+     {
+      "field": "content",
+      "text": "<em>И</em> вся <em>разница</em> <em>между</em> этими двумя точками, самой низкой <em>и</em> самой высокой, <em>разница</em> в них, в хисаронах, в"
+     },
+     {
+      "field": "content",
+      "text": "Лайтман: <em>Разница</em> <em>между</em> ними, то есть это правая <em>и</em> левая линии, позже увидим их в исправленном виде."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cJ54Ykhm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Поручительство",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-10-02",
+    "original_language": "he",
+    "reason": "Урок по статье Бааль Сулама «Поручительство» разбирает разницу между человеком и животным через включенность в других.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Разница</em> <em>между</em> <em>человеком</em> <em>и</em> <em>животным</em> в том, что у Адама (человека) есть дополнительное желание в ощущении"
+     },
+     {
+      "field": "content",
+      "text": "не так, мы существуем по мере того, что мы включаемся друг в друга: <em>и</em> в этом <em>разница</em> <em>между</em> нами <em>и</em> <em>животным</em>"
+     },
+     {
+      "field": "content",
+      "text": "Так какая <em>разница</em> <em>между</em> <em>человеком</em> <em>и</em> <em>животным</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kPtFEutp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Вера выше знания\", урок 29",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-05-06",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана 29 по теме «Вера выше знания» разбирает 50-й отрывок, основанный на статье 7 Рабаша «Что такое человек и что такое животное».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "в вере выше знания». 50-й отрывок из второго тома трудов РАБАШа «Что <em>такое</em> «человек» и что <em>такое</em> «<em>животное</em>"
+     },
+     {
+      "field": "content",
+      "text": "[РАБАШ, статья 7 (1991) «<em>Что</em> <em>такое</em> «<em>человек</em>» <em>и</em> <em>что</em> <em>такое</em> «<em>животное</em>» <em>в</em> <em>духовной</em> <em>работе</em>»] (03:28)\nМ."
+     },
+     {
+      "field": "content",
+      "text": "[РАБАШ, статья 7 (1991) «<em>Что</em> <em>такое</em> «<em>человек</em>» <em>и</em> <em>что</em> <em>такое</em> «<em>животное</em>» <em>в</em> <em>духовной</em> <em>работе</em>»] (11:51)\nМ."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2Fvxojsb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Потребность в величии Творца\", урок 5",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-07-04",
+    "original_language": "he",
+    "reason": "Урок 5 по теме «Потребность в величии Творца» читает и разбирает цитату 12 из статьи Рабаша «Что такое человек и что такое животное в духовной работе».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Чтец: Мы продолжим с цитаты 12 из статьи РАБАШа «<em>Что</em> <em>такое</em> <em>человек</em> <em>и</em> <em>что</em> <em>такое</em> <em>животное</em> <em>в</em> <em>духовной</em> <em>работе</em>"
+     },
+     {
+      "field": "content",
+      "text": "Статья 7 (1991) «<em>Что</em> <em>такое</em> <em>человек</em> <em>и</em> <em>что</em> <em>такое</em> <em>животное</em> <em>в</em> <em>духовной</em> <em>работе</em>»]\nПовторение отрывка. (02:55"
+     },
+     {
+      "field": "content",
+      "text": "немного удержаться <em>в</em> <em>духовной</em> <em>работе</em>, <em>и</em> затем он приступает к <em>работе</em> <em>в</em> левой линии."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TfjQH4Rj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Работа в вере выше знания\", урок 38",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-11-08",
+    "original_language": "he",
+    "reason": "Урок 38 по теме «Работа в вере выше знания» содержит чтение и разбор статьи 7 Рабаша «Что такое человек и что такое животное в духовной работе».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "РАБАШ, статья 7 (1991) «<em>Что</em> <em>такое</em> «<em>человек</em>» <em>и</em> <em>что</em> <em>такое</em> «<em>животное</em>» <em>в</em> <em>духовной</em> <em>работе</em>»]\nЕще раз. [74."
+     },
+     {
+      "field": "content",
+      "text": "РАБАШ, статья 7 (1991) «<em>Что</em> <em>такое</em> «<em>человек</em>» <em>и</em> <em>что</em> <em>такое</em> «<em>животное</em>» <em>в</em> <em>духовной</em> <em>работе</em>»] (23:17-24:27)"
+     },
+     {
+      "field": "content",
+      "text": "<em>И</em> сейчас я хочу ответить ему перед всеми, <em>что</em> это большой подарок, когда <em>человек</em> чувствует, <em>что</em> он пуст"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4AtF9tGS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Статьи > Свобода",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья Бааль Сулама «Свобода» объясняет, что у животных нет свободного выбора, а преимущество человека в способности видеть далекую цель.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "А преимущество человека над <em>животными</em> состоит в том, что он может видеть далекую цель, другими словами"
+     },
+     {
+      "field": "content.language",
+      "text": "И нет у <em>животных</em> никакого свободного выбора, позволяющего выбрать страдания или отвергнуть наслаждение"
+     },
+     {
+      "field": "content.language",
+      "text": "И я уже привел тебя к пониманию, что главная суть человека, то есть его <em>эгоизм</em>, определяемый <em>желанием</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TXVKkajA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Берешит\", урок 7",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-10-27",
+    "original_language": "he",
+    "reason": "Урок Лайтмана по «Берешит» (урок 7), где объясняется, что человек отличается от животного, и разбирается разница между человеком и ангелом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Поэтому <em>разница</em> <em>между</em> ангелом <em>и</em> <em>человеком</em> в том, что у человека есть свобода выбора, а у ангела нет,"
+     },
+     {
+      "field": "content",
+      "text": "портить мир – в этом, в сущности, <em>разница</em> <em>между</em> <em>человеком</em> <em>и</em> <em>животным</em>."
+     },
+     {
+      "field": "content",
+      "text": "Вопрос (Болгария): Если человек достиг желания отдавать полностью, то какая <em>разница</em> <em>между</em> <em>человеком</em> <em>и</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-57707",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "הגֵן הנסתר של ההתפתחות",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-04-12",
+    "original_language": "he",
+    "reason": "Статья объясняет, что человека от животного отличает стремление к познанию Творца и присутствие духовной искры, из-за которой развивается человек.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "קיימים ארבעה סוגים של ניצוצות, ארבע דרגות, ולכן קיימים סוגים שונים של בני <em>אדם</em> שקרובים פחות או יותר ל"
+     },
+     {
+      "field": "content.language",
+      "text": "היתרון של <em>האדם</em> על פני <em>הבהמה</em>, זו ההשתוקקות שלו להכרת האלוקות, הבורא."
+     },
+     {
+      "field": "content.language",
+      "text": "וזה מוסבר על ידי נוכחותו של ה\"ניצוץ הרוחני\", שמתפתח בתוך <em>האדם</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-114483",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "אותיות שחורות, שמספרות על האור",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-04-03",
+    "original_language": "he",
+    "reason": "Статья говорит, что каждый рождается на уровне «животного» («дикий человек рождается») и что человеческий уровень строится светом в процессе работы.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "להסביר לנו מה זאת השפעה, זה כמו ללמד את הכלב להיות <em>אדם</em>: להבין, להרגיש, לקבל החלטות כמו <em>אדם</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>לאדם</em> אין כלים לגילוי *הבורא* , גילוי תכונת ההשפעה. הוא לא יודע, לא מבין ולא מרגיש את זה."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן אנחנו זקוקים לכל מיני \"אותיות <em>עבודה\"</em>, שהן נבנות בנו מתוך החושך."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-92621",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "הרצונות הפרטיים של האדם",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-06-12",
+    "original_language": "he",
+    "reason": "Статья описывает «животное» (бехема) как один из уровней личных желаний, с которыми ведётся духовная работа, и поясняет их роль в работе.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן <em>העבודה</em> נעשית גם עם ה\"עבד\" וגם עם <em>ה\"בהמה\"</em>, עם כל הרצונות כולם ובכל התנאים!"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>הבהמה</em> שלי, העבד שלי, וכולי, כל אלה הן דרגות של הרצונות שלי, כולם בתוכי. רק עליהם אני אחראי."
+     },
+     {
+      "field": "content.language",
+      "text": "*תשובתי:* לא, בכל מדרגה <em>רוחנית</em> הוא מתממש בשילוב של כולם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JOC7bqHi",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Книга \"Раскрытие Творца\" > Вопросы и ответы",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Вопросы и ответы из «Раскрытия Творца» описывают уровни желания (неживой, растительный, животный, человеческий) и различие между животным и человеческим видом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Неживой вид − это <em>животные</em> <em>желания</em> тела: попить, поесть, поспать, <em>желание</em> общаться с противоположным"
+     },
+     {
+      "field": "content.language",
+      "text": "То есть свет, Творец в 4 уровнях <em>желания</em> воспринимается в 4 ощущениях, как неживая, растительная, <em>животная</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Выполнять подобные духовным действия своими эгоистическими <em>желаниями</em> невозможно, поскольку весь <em>эгоизм</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Vii0BWAp",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Свобода воли",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Сборник трудов Бааль Сулама (МАК), статья «Свобода воли», сравнивает человека и животных и показывает, в чем разница между ними.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "в мере необходимости реализации третьей, духовной части.\n• В реализации <em>животных</em> и человеческих <em>желаний</em>"
+     },
+     {
+      "field": "content",
+      "text": "Несмотря на то что в основе нашей природы лежит лень и здоровый <em>эгоизм</em> – <em>желание</em> максимального получения"
+     },
+     {
+      "field": "content",
+      "text": "<em>Человек</em> пользуется разумом так же, как глаза микроскопом: после того как с помощью микроскопа <em>человек</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0sPJ7FRW",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Бааль Сулам. Свобода воли - конспект (2)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Конспект статьи Бааль Сулама «Свобода воли» о различии между человеком и животными; дает краткое изложение той же темы.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Взрослый <em>человек</em> определяет цель, и <em>желание</em> достичь ее дает ему энергию для движения к ней."
+     },
+     {
+      "field": "content.language",
+      "text": "Отсюда следует, что нет разницы между человеком и <em>животными</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Несмотря на то, что в основе нашей природы лежит лень и здоровый <em>эгоизм</em> — <em>желание</em> максимального получения"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tFundSFL",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Статьи > Что означает, что Эсав называется человеком поля, в духовной работе",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья Рабаша о том, что значит «человек поля», объясняет животный уровень в человеке и его отличие от человеческого уровня.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Но когда мы говорим, что <em>человек</em> использует <em>желание</em> отдачи, это означает, что <em>желание</em> получать не использует"
+     },
+     {
+      "field": "content",
+      "text": "Но Бааль Сулам сказал, что на самом деле, <em>желание</em> получать, когда <em>человек</em> желает работать только ради"
+     },
+     {
+      "field": "content.language",
+      "text": "человек поля\", так как он грабит людей, т.е. он грабит в себе свойство Человека, оставаясь на уровне <em>животного</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SDNL13Tm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Статьи > Что такое свойство разведчиков в духовной работе",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья РАБАШа о «соглядатаях» в работе разбирает понятия «человек» и «животное» (бехема) в духовной работе и опирается на первоисточник.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שפירושו בבחינת <em>עבודה</em> הוא, <em>שהאדם</em> צריך להיזהר מטענת המרגלים שלו, שרוצים להביא לו דעת <em>הבהמה</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן, הגם כשמתחיל <em>בעבודה</em>, הוא מתחיל \"שלא לשמה\", היינו לתועלת עצמו, כדמיון האנשים שהם בבחינת \"<em>הבהמה\"</em>, היינו"
+     },
+     {
+      "field": "content",
+      "text": "לכן אלה אנשים שרוצים להיות בחינת \"<em>אדם</em>\", כמו שאמרו חז\"ל \"אתם קרויין <em>אדם</em> ואין אומות העולם קרויין <em>אדם</em>\","
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 70129,
+    "input_tokens": 69025,
+    "cached_input_tokens": 13742,
+    "cache_write_tokens": 55277,
+    "uncached_input_tokens": 6,
+    "output_tokens": 1104,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00013742,
+    "estimated_cache_write_cost_usd": 0.006909625000000001,
+    "estimated_output_cost_usd": 0.000552,
+    "estimated_cost_usd": 0.007599645
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 46800,
+    "input_tokens": 40443,
+    "cached_input_tokens": 8553,
+    "cache_write_tokens": 2851,
+    "uncached_input_tokens": 29039,
+    "output_tokens": 6357,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0029039,
+    "estimated_cached_input_cost_usd": 8.553e-05,
+    "estimated_cache_write_cost_usd": 0.000356375,
+    "estimated_output_cost_usd": 0.0031785,
+    "estimated_cost_usd": 0.006524305
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 12849,
+     "input_tokens": 11266,
+     "cached_input_tokens": 0,
+     "cache_write_tokens": 2851,
+     "uncached_input_tokens": 8415,
+     "output_tokens": 1583,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0.125,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0008415,
+     "estimated_cached_input_cost_usd": 0,
+     "estimated_cache_write_cost_usd": 0.000356375,
+     "estimated_output_cost_usd": 0.0007915,
+     "estimated_cost_usd": 0.001989375
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 15739,
+     "input_tokens": 13511,
+     "cached_input_tokens": 2851,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10660,
+     "output_tokens": 2228,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.001066,
+     "estimated_cached_input_cost_usd": 2.8510000000000003e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.001114,
+     "estimated_cost_usd": 0.0022085100000000003
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 6290,
+     "input_tokens": 5436,
+     "cached_input_tokens": 2851,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 2585,
+     "output_tokens": 854,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0002585,
+     "estimated_cached_input_cost_usd": 2.8510000000000003e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000427,
+     "estimated_cost_usd": 0.00071401
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11922,
+     "input_tokens": 10230,
+     "cached_input_tokens": 2851,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 7379,
+     "output_tokens": 1692,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007379000000000001,
+     "estimated_cached_input_cost_usd": 2.8510000000000003e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000846,
+     "estimated_cost_usd": 0.00161241
+    }
+   ],
+   "rapid_gather_latency_ms": 14433,
+   "rapid_gathered_candidate_count": 46,
+   "rapid_classifier_result_count": 25,
+   "rapid_finalizer_result_count": 25,
+   "total_tokens": 116929,
+   "input_tokens": 109468,
+   "cached_input_tokens": 22295,
+   "cache_write_tokens": 58128,
+   "uncached_input_tokens": 29045,
+   "output_tokens": 7461,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0029045,
+   "estimated_cached_input_cost_usd": 0.00022295,
+   "estimated_cache_write_cost_usd": 0.007266000000000001,
+   "estimated_output_cost_usd": 0.0037305,
+   "estimated_cost_usd": 0.01412395
+  }
+ },
+ "query": {
+  "id": "ct03",
+  "kind": "exact",
+  "language": "ru",
+  "query": "что такое человек и что такое животное в духовной работе",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:27:22"
+}

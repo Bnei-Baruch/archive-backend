@@ -1,0 +1,495 @@
+{
+ "session_id": "86163d1cb435650cc94a4454214c7c90",
+ "seconds": 304.8,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "86163d1cb435650cc94a4454214c7c90",
+  "cache_hit": false,
+  "query": "new life",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43059,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "vakNgZIO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1000 – At The Threshold Of A New Life",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2018-04-22",
+    "original_language": "he",
+    "reason": "Episode 1000 of the New Life program, which matches the query's program name directly.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "In the <em>new</em> <em>life</em>, we will no longer fight with each other; rather, each one will fight with his ego that"
+     },
+     {
+      "field": "description",
+      "text": "Human nature must change so that we learn to enjoy <em>life</em> together in an infinite way rather than in a"
+     },
+     {
+      "field": "description",
+      "text": "There is a north star guiding us to exit this <em>life</em> into another eternal dimension where we will feel"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9ivBlvGo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1001 – New Life For The Nation Of Israel",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2018-04-22",
+    "original_language": "he",
+    "reason": "Episode 1001 of the New Life program, titled 'New Life For The Nation Of Israel'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1001 – <em>New</em> <em>Life</em> For The Nation Of Israel"
+     },
+     {
+      "field": "description.language",
+      "text": "<em>Life</em> teaches us that the nation of Israel is unique."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "z5lzRSgD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1320 – The Generation Gap",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2021-10-10",
+    "original_language": "he",
+    "reason": "Episode 1320 of the New Life program, 'The Generation Gap'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "It is impossible to convey the wisdom of <em>life</em> to younger generations, so we need to establish an environment"
+     },
+     {
+      "field": "description.language",
+      "text": "Only love can help us <em>communicate</em> and bridge the generation gap."
+     },
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1320 – The Generation Gap"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0dfYxz3G",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1204 – Trust",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2020-01-30",
+    "original_language": "he",
+    "reason": "Episode 1204 of the New Life program, 'Trust'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "No one will want to <em>communicate</em> with others, even with cell phones."
+     },
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1204 – Trust"
+     },
+     {
+      "field": "description",
+      "text": "<em>Life</em> is built upon mutual giving and receiving."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jB7kZvCq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1304 – Group Discussion",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2021-04-18",
+    "original_language": "he",
+    "reason": "Episode 1304 of the New Life program, 'Group Discussion'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1304 – Group Discussion"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "BIJugnG7",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1300 – Listening Connects",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2021-03-07",
+    "original_language": "he",
+    "reason": "Episode 1300 of the New Life program, 'Listening Connects'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1300 – Listening Connects"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ld0pIrKx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1296 –  An Ambassador Of Connection",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2021-01-31",
+    "original_language": "he",
+    "reason": "Episode 1296 of the New Life program, 'An Ambassador Of Connection'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1296 –  An Ambassador Of Connection"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kPTlQv6Z",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1290 –  Motivation At Work",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2020-12-13",
+    "original_language": "he",
+    "reason": "Episode 1290 of the New Life program, 'Motivation At Work'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1290 –  Motivation At Work"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QeR3nglQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1088 – Indifference",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2019-03-05",
+    "original_language": "he",
+    "reason": "Episode 1088 of the New Life program, 'Indifference'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1088 – Indifference"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qCIi8TMy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 1328 – Rank Discrepancy In Organizations",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2021-12-19",
+    "original_language": "he",
+    "reason": "Episode 1328 of the New Life program, 'Rank Discrepancy In Organizations'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 1328 – Rank Discrepancy In Organizations"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DebNHJ9f",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 648 – Exiting Myself To A New Life",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2015-11-10",
+    "original_language": "he",
+    "reason": "Episode 648 of the New Life program, 'Exiting Myself To A New Life'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 648 – Exiting Myself To A <em>New</em> <em>Life</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zf4lLwyI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "New Life with Kabbalist Dr. Michael Laitman",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2021-12-19",
+    "reason": "This is the 'New Life with Kabbalist Dr. Michael Laitman' program collection, which matches the query directly as a well-known series of talks on applying Kabbalah to life.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "<em>New</em> <em>Life</em> is a series of talks with Kabbalist Dr."
+     },
+     {
+      "field": "description",
+      "text": "society and nation can advance in better understanding our reality and how to achieve a harmonious <em>life</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> with Kabbalist Dr. Michael Laitman"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "2-279659",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Concept of a New Life",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-04-09",
+    "original_language": "en",
+    "reason": "Blog post 'The Concept of a New Life' introduces the core idea behind the query's phrase in an accessible format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "I think that after all humanity will agree, out of desperation to accept this principle of a <em>new</em> <em>life</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "700/laitman_600_01.jpg ) Question:* There is a parable in which a husband and wife move to live in a <em>new</em>"
+     },
+     {
+      "field": "content",
+      "text": "*Question:* So do we have to be on the verge of <em>life</em> and death?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ih55z0GX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Article based on \"New Life\" 20",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-11-01",
+    "original_language": "he",
+    "reason": "Article based on the 'New Life' program (episode 20), written by Oren Levi, covering the series content in written form.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Article based on \"<em>New</em> <em>Life</em>\" 20"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KJXUcgf1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Article based on \"New Life\" 733",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "Article based on the 'New Life' program (episode 733), a written companion to the series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Article based on \"<em>New</em> <em>Life</em>\" 733"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UZmp0X4r",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Article based on \"New Life\" 1098",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "Article based on the 'New Life' program (episode 1098), a written companion to the series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Article based on \"<em>New</em> <em>Life</em>\" 1098"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "iBiU6oro",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Article based on \"New Life\" 598",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "Article based on the 'New Life' program (episode 598), a written companion to the series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Article based on \"<em>New</em> <em>Life</em>\" 598"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aiDOii0L",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Article based on \"New Life\" 589",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "Article based on the 'New Life' program (episode 589), a written companion to the series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Article based on \"<em>New</em> <em>Life</em>\" 589"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "taG3MQ9h",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Article based on \"New Life\" 718",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "Article based on the 'New Life' program (episode 718), a written companion to the series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Article based on \"<em>New</em> <em>Life</em>\" 718"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "udRmU0uN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Article based on \"New Life\" 35",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "Article based on the 'New Life' program (episode 35), a written companion to the series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Article based on \"<em>New</em> <em>Life</em>\" 35"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KSrUn3bZ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "New Life",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2021-08-29",
+    "reason": "A 'New Life' collection that matches the query title exactly. It may overlap with the main program collection.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em>"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "len01",
+  "kind": "legacy",
+  "language": "en",
+  "query": "new life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים",
+  "weight": 1970.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/zf4lLwyI",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:54:23"
+}

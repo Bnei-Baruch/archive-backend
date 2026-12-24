@@ -1,0 +1,24 @@
+{
+ "query": {
+  "id": "ces03",
+  "kind": "idea",
+  "language": "es",
+  "query": "¿cómo influyen los pensamientos en la vida y la realidad?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "source": "site_search",
+ "seconds": 0.22,
+ "total": 1,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "posts",
+   "uid": "3-87203",
+   "score": 301.584,
+   "title": "¿Cómo influyen los pensamientos en la vida y la realidad?",
+   "date": "2022-03-12",
+   "group": null,
+   "passage": "*Respuesta :* Son ejercicios cabalistas, cuando, trabajar sobre sí mismo, sobre los deseos y pensamientos … hasta comenzar a unirse con otros en esos pensamientos, deseos, intenciones y metas. … Pueden estar, literalmente, a los extremos de la Tierra y sentirse cerca, como si hablaran."
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "lru01",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "введение в науку каббала",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah Article",
+  "weight": 593.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=bs_L2jMWyce_kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.69,
+ "total": 1238,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "lHiJiMFM",
+   "score": 531.993,
+   "title": "Введение в науку каббала",
+   "date": "2023-11-07",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 364.411,
+   "title": "Бааль Сулам > Предисловия > Введение в науку Каббала (Птиха)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "1IjgNSW1",
+   "score": 329.338,
+   "title": "Урок 7. Введение в науку каббала, пп. 101-111",
+   "date": "2023-10-10",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "niUbuLMh",
+   "score": 329.177,
+   "title": "Урок 6. Введение в науку каббала, пп. 56-64",
+   "date": "2023-09-26",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 291.134,
+   "title": "Бааль Сулам > Предисловия > Введение в науку Каббала (Птиха)",
+   "date": null,
+   "group": null,
+   "passage": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам) Введение в науку Каббала (Птиха) 1. … А все, что есть в них, в этих творениях, то есть все получаемое в желание получать, отпечатанное в них … каждом создании и в каждом творении, как в общем и целом, то есть в четырех мирах, так и в самом мельчайшем"
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "A0sLwiXO",
+   "score": 288.109,
+   "title": "Введение в науку каббала (Птиха)",
+   "date": "2022-02-23",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "h3FdlLJY",
+   "score": 247.465,
+   "title": "Бааль Сулам > Предисловия > Предисловие к Введению в науку каббала (к Птихе)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "6tr0R6F5",
+   "score": 223.607,
+   "title": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Бааль Сулам. Введение в \"Введение в науку Каббала\" - конспект",
+   "date": null,
+   "group": null,
+   "passage": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Бааль Сулам. Введение в \"Введение в науку Каббала\" - конспект"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "h3FdlLJY",
+   "score": 218.526,
+   "title": "Бааль Сулам > Предисловия > Предисловие к Введению в науку каббала (к Птихе)",
+   "date": null,
+   "group": null,
+   "passage": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам) Предисловие к Введению в науку каббала (к Птихе) 1) Сказано в книге … 2) И чтобы объяснить это до конца, я должен был бы представить здесь перед нами всю науку каббала. … Однако, в общем, в мере, достаточной для понимания начала вещей, оно станет ясным тебе в самой книге."
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "TqjMGk7E",
+   "score": 216.664,
+   "title": "Предисловие к Введению в науку каббала (к Птихе) 2023",
+   "date": "2023-08-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "Na9MmPeQ",
+   "score": 213.48,
+   "title": "Введение в науку каббала (клипы)",
+   "date": "2023-08-27",
+   "group": null,
+   "passage": "Введение в науку каббала (клипы)"
+  },
+  {
+   "rank": 12,
+   "result_type": "posts",
+   "uid": "1-320442",
+   "score": 142.704,
+   "title": "Введение в науку каббала. Передача 8",
+   "date": "2023-11-08",
+   "group": null,
+   "passage": "Введение в науку каббала. Передача 8"
+  },
+  {
+   "rank": 13,
+   "result_type": "posts",
+   "uid": "1-318947",
+   "score": 142.354,
+   "title": "Введение в науку каббала. Передача 7",
+   "date": "2023-10-11",
+   "group": null,
+   "passage": "Введение в науку каббала. Передача 7"
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "1-318360",
+   "score": 142.178,
+   "title": "Введение в науку каббала. Передача 6",
+   "date": "2023-09-27",
+   "group": null,
+   "passage": "Введение в науку каббала. Передача 6"
+  },
+  {
+   "rank": 15,
+   "result_type": "posts",
+   "uid": "1-317187",
+   "score": 141.794,
+   "title": "Введение в науку каббала. Передача 5",
+   "date": "2023-08-28",
+   "group": null,
+   "passage": "Введение в науку каббала. Передача 5"
+  }
+ ]
+}

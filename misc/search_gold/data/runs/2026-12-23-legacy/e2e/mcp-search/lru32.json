@@ -1,0 +1,241 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-14461",
+    "title": "Беседа с Семеном Винокуром",
+    "content_type": null,
+    "date": "2010-05-24",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Мой собеседник - режиссер и сценарист Семен Винокур."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Lw48VD4v",
+    "title": "Общественное мировоззрение Бааль Сулама и идея объединения",
+    "content_type": "LECTURE",
+    "date": "2024-08-09",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Доктор Эли Винокур об общественном мировоззрении Бааль Сулама и идее объединения"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "hOVA54iO",
+    "title": "Общественное мировоззрении Бааль Сулама и идея объединения",
+    "content_type": "LECTURE",
+    "date": "2024-07-26",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Доктор Эли Винокур об общественном мировоззрении Бааль Сулама и идее объединения"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-255134",
+    "title": "Отрывок из аудиокниги Семена Винокура \"Каббалист\" (клип)",
+    "content_type": null,
+    "date": "2019-11-06",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "TL8ab2Mw",
+    "title": "Приглашение на Международный конгресс 2020. Семен Винокур",
+    "content_type": "CLIP",
+    "date": "2020-01-13",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "LEhixhbu",
+    "title": "Клип \"Наш Дом\": Эли Винокур",
+    "content_type": "CLIP",
+    "date": "2013-12-23",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "oUT7aMwq",
+    "title": "Клип \"Наш Дом\": Семен Винокур",
+    "content_type": "CLIP",
+    "date": "2013-12-12",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ywjRxu3C",
+    "title": "Беседа Михаэля Лайтмана с кинорежиссером Семеном Винокуром, Ответы на вопросы, часть 1",
+    "content_type": "LESSON_PART",
+    "date": "2006-11-30",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "1lTlyMRf",
+    "title": "Интервью. Беседа Михаэля Лайтмана с кинорежиссером Семеном Винокуром, Ответы на вопросы, часть 2",
+    "content_type": "LESSON_PART",
+    "date": "2006-12-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "vcLrioLL",
+    "title": "Урок на тему \"Разбиение как возможность для исправления\"",
+    "content_type": "LESSON_PART",
+    "date": "2022-07-24",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Винокур: Хорошо. Давайте попробуем."
+     },
+     {
+      "text": "Винокур: Расстояние.\nМ. Лайтман: Отдаление.\nС. Винокур: Отдаление, дистанция.\nМ. Лайтман: Да.\nС."
+     },
+     {
+      "text": "Винокур: Расскажу, да, сейчас."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "hce0G6f5",
+    "title": "Бааль Сулам. Поручительство",
+    "content_type": "LESSON_PART",
+    "date": "2022-07-24",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Винокур: Вот именно этот отрывок мы хотим, чтоб Вы нам объяснили."
+     },
+     {
+      "text": "Винокур: Если можно, Рав?"
+     },
+     {
+      "text": "Винокур: Нет, ну вот эти пять строчек. В них всё на самом деле."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "4Zdb54wm",
+    "title": "Собрание товарищей, выпуск 12",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2010-07-30",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Семён Винокур вдохновенно рассказал о движении, объединяющем весь мир."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "05eLzz0m",
+    "title": "Глава Ноах, часть 1",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-04-08",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Винокур: Что такое духовное движение? \nМ."
+     },
+     {
+      "text": "Винокур: Это и есть душа?\nМ. Лайтман: Да."
+     },
+     {
+      "text": "Винокур: А как можно этого захотеть?\nМ."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "NWjX1w0U",
+    "title": "Глава Берешит, часть 1",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-02-16",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Винокур: У этой книги был автор?\nМ."
+     },
+     {
+      "text": "Винокур: Наступил день пятый."
+     },
+     {
+      "text": "Винокур: Это понятно.\nМ."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-290356",
+    "title": "ТВ программа \"Тайны вечной Книги. Пророки. Йешуа Бин Нун, ч.12\"",
+    "content_type": null,
+    "date": "2021-11-28",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Йешуа Бин Нун, ч.12\"\n\nВедущий программы – Семен Винокур, сценарист, кинорежиссер, продюсер."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.52,
+ "tool": "search",
+ "arguments": {
+  "query": "винокур",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

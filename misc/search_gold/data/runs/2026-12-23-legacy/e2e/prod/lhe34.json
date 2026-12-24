@@ -1,0 +1,406 @@
+{
+ "session_id": "931d0b1ff8b304bfdd046752df014741",
+ "seconds": 304.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "931d0b1ff8b304bfdd046752df014741",
+  "cache_hit": false,
+  "query": "בדרך לאמת",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 99653,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "20RhF76H",
+    "origin": "original",
+    "result_type": "units",
+    "title": " בדרך לאמת - חטאו של העם הנבחר",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "אולפן פתוח",
+    "date": "2020-04-20",
+    "original_language": "he",
+    "reason": "כותרת היחידה תואמת במדויק את שאילתת המשתמש \"בדרך לאמת\".",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>בדרך</em> <em>לאמת</em> - חטאו של העם הנבחר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Lr4KE54F",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בדרך לאמת - חטאו של העם הנבחר",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "סרטים",
+    "date": "2015-01-01",
+    "original_language": "he",
+    "reason": "יחידה בעלת אותה כותרת מדויקת \"בדרך לאמת\", עם מיכאל לייטמן כמרצה, ותיאור המציג את הסרט כהצעה לדרך.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "\"<em>בדרך</em> <em>לאמת\"</em> הוא סרט שכל מי שאכפת לו מישראל או העם היהודי צריך לראות היום."
+     },
+     {
+      "field": "title",
+      "text": "<em>בדרך</em> <em>לאמת</em> - חטאו של העם הנבחר"
+     },
+     {
+      "field": "description.language",
+      "text": "על רקע משבר עולמי רב-תחומי הולך ומחריף, ומול גל אנטישמי ואנטי-ישראלי הולך ומתעצם, אדם אחד מציע <em>דרך</em> לפתרון"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SxmVXbdM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "קליפ - \"בדרך לאמת\"",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2010-11-11",
+    "original_language": "he",
+    "reason": "קליפ הנושא את שם החיפוש המדויק \"בדרך לאמת\", ובו רגעים מכנס קבלה לעם העולמי לצלילי השיר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "קליפ - \"<em>בדרך</em> <em>לאמת</em>\""
+     },
+     {
+      "field": "description",
+      "text": "כל הרגעים הכי מרגשים מכנס \"קבלה לעם\" העולמי, בו השתתפו אנשים מכל רחבי העולם, לצלילי השיר הנוגע ללב \"<em>בדרך</em>"
+     },
+     {
+      "field": "description.language",
+      "text": "<em>לאמת\"</em>, בביצועו של זיו חלף"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dIM89QP5",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > דרך אמת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר רב\"ש רשומה 496 \"דרך אמת\" עוסק ישירות במושג הדרך לאמת ומהו ההבדל בין דרך שקר לדרך אמת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>דרך</em> <em>אמת</em>\nענין של <em>דרך</em> <em>אמת</em>. יש <em>דרך</em> שקר ויש <em>דרך</em> <em>אמת</em>, בענין הסיבה, המחיבת את האדם לעסוק בתורה ומצוות."
+     },
+     {
+      "field": "content.language",
+      "text": "והנה אלו, שהולכים <em>בדרך</em> <em>האמת</em>, היינו שרוצים לעשות נחת רוח ליוצרו, והם רואים, שכל מעשיהם אינם לשם שמים,"
+     },
+     {
+      "field": "content.language",
+      "text": "לכן \"<em>דרך</em> <em>אמת\"</em> נקרא, אם הסיבה המחיבת אותו, הוא מטעם להשפיע, שהוא שלא על מנת לקבל פרס."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "B4GcW87e",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סרטים עם משמעות. עם מיטב הבמאים, היוצרים, התסריטאים והשחקנים מבית \"קבלה לעם\" – סמיון וינוקור, עמית שליו, שלי פרץ, יגאל ומאשה רזניק",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2023-01-13",
+    "original_language": "he",
+    "reason": "מאמר על סרטים מבית קבלה לעם, שמציג את הסרט \"בדרך לאמת\" העוסק בפעילותו של הרב ד\"ר מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "<em>לאמת\"</em>, העוסק בפעילותו של הרב ד\"ר מיכאל לייטמן בהפצת חכמת הקבלה לכל העולם. 3) היוצרים והשחקנים מאשה ויגאל"
+     },
+     {
+      "field": "description",
+      "text": "מדבר על הסרטים והסדרות המתוכננים על התנ\"ך, על בעל הסולם ועוד. 2) עמית שלו - במאי ויוצר - מספר על סרטו \"<em>בדרך</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6R1mxPfU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רשומה 496. דרך אמת",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-07-29",
+    "original_language": "he",
+    "reason": "שיעור של לייטמן על רשומה 496 \"דרך אמת\" של רב\"ש; מתאים להסבר על המושג, אך אינו המקור עצמו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"<em>דרך</em> <em>אמת\"</em>\n\n\nקריין: רב\"ש ג', עמוד 1863, מאמר 496, \"<em>דרך</em> <em>אמת\"</em>. \n\n<em>דרך</em> <em>אמת</em>\n\n\"ענין של <em>דרך</em> <em>אמת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "והנה אלו, שהולכים <em>בדרך</em> <em>האמת</em>, היינו שרוצים לעשות נחת רוח ליוצרו, והם רואים, שכל מעשיהם אינם לשם שמים,"
+     },
+     {
+      "field": "content",
+      "text": "שאלה: האם כשאני מרגישה שאני נזקקת מהבורא <em>לאמת</em>, לחסדים, אני יכולה לקרוא לו בשם הזה, ולזמן את התכונה המסוימת"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ldLOoyS0",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"על סף לשמה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-11-28",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על הדרך לאמת דרך גילוי השקרים, והביטוי \"בדרך לאמת\" מופיע בו שוב ושוב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אדם הולך ומגלה שקרים, ויכול להגיד \"אני לא <em>בדרך</em> <em>האמת</em>, אני לא <em>בדרך</em> <em>לאמת\"</em>."
+     },
+     {
+      "field": "content",
+      "text": "תלמיד: אז הוא מסיק, שאם הוא ימשיך גם עכשיו ללכת <em>בדרך</em> <em>לאמת</em> כמו שהוא חשב עד עכשיו, אז הוא ימשיך להתקדם"
+     },
+     {
+      "field": "content.language",
+      "text": "מתוך שהוא הגיע לסוף השקר, אז יש לפניו עכשיו את <em>דרך</em> <em>האמת</em>, נקודת <em>האמת</em>.\n\nתלמיד: מה זה בעצם שקר <em>בדרך</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jvBshoxE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"לשמה נקרא אמת, לא לשמה נקרא שקר\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-04-28",
+    "original_language": "he",
+    "reason": "שיעור יומי שעוסק בדרך אל האמת והשקר ובמושג \"לשמה נקרא אמת\", והביטוי \"בדרך לאמת\" מופיע בו לאורך השיעור.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: אמרת שאנחנו פונים לבורא דרך ההתקשרות בינינו, וזה כבר סימן שאנחנו <em>בדרך</em> <em>לאמת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: מה אני יכול להשפיע לחברַי <em>בדרך</em> <em>לאמת</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "תגלה <em>בדרך</em> מה שיהיה. \n\nשאלה: איך אנחנו שאנחנו נמצאים על <em>דרך</em> השקר עוברים <em>מדרך</em> השקר <em>לדרך</em> <em>האמת</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QIr9WeGl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"לשמה נקרא אמת, לא לשמה נקרא שקר\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-04-27",
+    "original_language": "he",
+    "reason": "שיעור מאותה סדרה, שעוסק במעבר מהלא-לשמה ללשמה כ\"דרך לאמת\" ובעבודה בעשירייה כחלק מהדרך.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: אם למדנו השבוע שהלא לשמה זו עבודה עם חברים, העבודה שאנחנו צריכים להתקרב ללשמה וזה כבר <em>בדרך</em> <em>לאמת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "לא לשמה זה לא <em>בדרך</em> <em>לאמת</em>. לא לשמה זה מצב שממנו אנחנו צריכים לעלות <em>לאמת</em>, ללשמה."
+     },
+     {
+      "field": "content.language",
+      "text": "גם זה נכון, יש הרבה אנשים שחושבים שהם יודעים איך מגיעים ללשמה <em>בדרך</em> קצרה ובקפיצת <em>הדרך</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-1697",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "הליכה בדרך האמת",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-07-08",
+    "original_language": "he",
+    "reason": "רשומת בלוג \"הליכה בדרך האמת\" שעוסקת בהליכה בדרך האמת ובשאלה אם סטינו מהדרך.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "הליכה <em>בדרך</em> האמת"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלתו של נדב: בשיעור הבוקר אמרת שאדם יכול לסטות <em>מהדרך</em> אפילו מבלי שידע על כך."
+     },
+     {
+      "field": "content.language",
+      "text": "איך אני יכול לדעת שלא סטיתי <em>מהדרך</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4hP8fl02",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "הליכה על דרך האמת",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2009-11-12",
+    "reason": "אוסף בשם \"הליכה על דרך האמת\" שמרכז תכנים על אותו נושא ומתאים לחיפוש רחב יותר.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "r0GUBxQQ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > ענין חשיבות החברה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש על חשיבות החברה שמתייחס לעבודת דרך האמת ולהתנגדות העולם אליה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>האמת</em>, ולהיפך, הם תמיד בהתנגדות לאלו שהולכים <em>בדרך</em> <em>האמת</em>, והיות כי מחשבות של אנשים מתערבות זו בזו, נמצא"
+     },
+     {
+      "field": "content.language",
+      "text": ", שדיעותיהם של המתנגדים <em>לדרך</em> <em>האמת</em>, נכנסים לאלו שיש להם קצת תשוקה ללכת <em>בדרך</em> <em>האמת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "כי <em>דרך</em> <em>האמת</em> הוא דבר שצריך תמיד להתחזקות, משום שהיא נגד דעת העולם. כי דעת העולם הוא ידיעה וקבלה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "r3U7NLLb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > אגרות > אגרת סא",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "אגרת של רב\"ש (אגרת סא) שבה נדון מהו הסימן שהאדם הולך בדרך האמת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ידוע, שהאדם צריך תמיד לדעת ולבדוק את עצמו, אם הוא הולך <em>בדרך</em> <em>האמת</em>, שהוא <em>דרך</em> ישרה להמטרה שבשבילה נברא האדם"
+     },
+     {
+      "field": "content.language",
+      "text": "נמצא, שדעתו נוחה מפני יצרו, וזהו סימן יפה לו, היינו שזהו סימן שהולך <em>בדרך</em> <em>האמת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "וה' יעזור לנו שנלך <em>בדרך</em> <em>האמת</em>.\n\nברוך שלום הלוי\nבאאמו\"ר בעל הסולם זצקלה\"ה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qaIdjthd",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > ענין המרגלים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור של רב\"ש (רשומה 421) שמדבר על הליכה בדרך האמת והכח לכך שניתן מלמעלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואומר הזהר הקדוש שעל ידי שנותנין לו נשמה מלמעלה, אז יש לו כח ללכת <em>בדרך</em> <em>האמת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן הלשון הרע כל כך קשה, שאף על פי שהוא <em>אמת</em>, משום שזה נמשך משורש המרגלים, שכל מה שהאדם לא יכול ללכת <em>בדרך</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "ואז האדם נעשה נצרך לה', שיעזור לו, שיוכל ללכת <em>בדרך</em> <em>האמת</em>."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe34",
+  "kind": "legacy",
+  "language": "he",
+  "query": "בדרך לאמת",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "וידאו הפצה",
+  "weight": 11.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "Movie with rav_",
+    "unresolved": "text"
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: the film בדרך לאמת (סרטים)",
+    "result_type": "units",
+    "uid": "Lr4KE54F",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: the film בדרך לאמת, rebroadcast (אולפן פתוח)",
+    "result_type": "units",
+    "uid": "20RhF76H",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:13:46"
+}

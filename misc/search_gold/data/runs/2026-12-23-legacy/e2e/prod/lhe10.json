@@ -1,0 +1,346 @@
+{
+ "session_id": "fa5c54a3233f3c1f713077928ea1c56d",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "fa5c54a3233f3c1f713077928ea1c56d",
+  "cache_hit": false,
+  "query": "תע\"ס",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 65840,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "nzFCihBt",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "הקדמה לתלמוד עשר הספירות",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-03-27",
+    "reason": "אוסף של הקדמה לתלמוד עשר הספירות, מתאים למי שמחפש היכרות ראשונית ונגישה עם הספר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "הקדמה לתלמוד <em>עשר</em> <em>הספירות</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "xtKmrbb9",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > תלמוד עשר הספירות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "זהו המקור הראשי של תלמוד עשר הספירות (תע\"ס) של בעל הסולם, והוא מתאים ישירות לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SoWJRPDf",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ב'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר מתוך תלמוד עשר הספירות של בעל הסולם (כרך ב'), והוא תואם לחיפוש תע\"ס.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "J8U7Woot",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תלמוד עשר הספירות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-02-12",
+    "reason": "אוסף בשם \"תלמוד עשר הספירות\" שמרכז תכנים הקשורים ישירות לתע\"ס ויכול לשמש כנקודת כניסה ללימוד.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "MA5nMPOv",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "קטעים נבחרים משיעורים על תלמוד עשר הספירות (קליפ)",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2025-09-04",
+    "reason": "קטעים נבחרים משיעורים על תלמוד עשר הספירות, תכנים קצרים ונגישים להבנת הנושא.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "2qt4dD4P",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "מבנה העולמות העליונים - תע״ס",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-12-17",
+    "reason": "אוסף שיעורים בנושא מבנה העולמות העליונים בתוך תע\"ס, ומתאים לחיפוש על הספר ותכניו.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "k08f1ObM",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך א'. חלק ב'",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-12-23",
+    "reason": "אוסף של בעל הסולם, תלמוד עשר הספירות כרך א' חלק ב', המציג את הטקסט המקורי של הספר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "בעל הסולם. <em>תלמוד</em> <em>עשר</em> <em>הספירות</em>. כרך א'. חלק ב'"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "c361HVQj",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תלמוד עשר הספירות, חלק ד'",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-09-07",
+    "reason": "אוסף שיעורי התלמוד עשר הספירות, חלק ד', המלמד ישירות את הספר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תלמוד</em> <em>עשר</em> <em>הספירות</em>, חלק ד'"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "hZI89HhA",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תלמוד עשר הספירות, חלק ב'",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-06-12",
+    "reason": "אוסף שיעורי התלמוד עשר הספירות, חלק ב', המלמד ישירות את הספר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תלמוד</em> <em>עשר</em> <em>הספירות</em>, חלק ב'"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "eqy4c2gM",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תלמוד עשר הספירות, חלק א'",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-05-08",
+    "reason": "אוסף שיעורי התלמוד עשר הספירות, חלק א', המלמד ישירות את הספר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תלמוד</em> <em>עשר</em> <em>הספירות</em>, חלק א'"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "xAXHuXuD",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כוונה לפני לימוד תלמוד עשר הספירות ",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2021-05-12",
+    "reason": "אוסף העוסק בכוונה לפני לימוד תלמוד עשר הספירות, תוכן משלים שקשור ישירות ללימוד הספר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כוונה לפני לימוד <em>תלמוד</em> <em>עשר</em> <em>הספירות</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "0i1imBNI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תלמוד עשר הספירות. חלק י'",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2013-06-24",
+    "reason": "אוסף שיעורי התלמוד עשר הספירות, חלק י', המשך הלימוד בספר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תלמוד</em> <em>עשר</em> <em>הספירות</em>. חלק י'"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "OqZMFGHu",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > הקדמות > הקדמה לתלמוד עשר הספירות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "ההקדמה לתלמוד עשר הספירות של בעל הסולם מתארת את רקע הספר והסברו, ומתאימה למי שמחפש את תע\"ס.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>ס</em>) אמנם את הסתר הפנים הא', שהיה לו לפני זה, לא תיקן כלל, בתשובתו זאת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "e2jgBKLL",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך א'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "כרך א' של תלמוד עשר הספירות מאת בעל הסולם, מקור סמכותי מתוך הספר המבוקש.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cJfmz0It",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ג'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "כרך ג' של תלמוד עשר הספירות מאת בעל הסולם, מקור סמכותי מתוך הספר המבוקש.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lwWdDYpb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ה'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "כרך ה' של תלמוד עשר הספירות מאת בעל הסולם, מקור סמכותי מתוך הספר המבוקש.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vFzrs05u",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > תלמוד עשר הספירות > כרך ד'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "כרך ד' של תלמוד עשר הספירות מאת בעל הסולם, מקור סמכותי מתוך הספר המבוקש.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0G9OblvI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תלמוד עשר הספירות, חלק ט\"ז",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2005-12-12",
+    "reason": "אוסף שיעורי התלמוד עשר הספירות, חלק ט\"ז, המשך הלימוד בספר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תלמוד</em> <em>עשר</em> <em>הספירות</em>, חלק ט\"ז"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "ogrXC4LI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תלמוד עשר הספירות, חלק א'",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2003-05-25",
+    "reason": "אוסף שיעורי התלמוד עשר הספירות, חלק א', מהסדרה הישנה יותר של השיעורים על הספר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תלמוד</em> <em>עשר</em> <em>הספירות</em>, חלק א'"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe10",
+  "kind": "legacy",
+  "language": "he",
+  "query": "תע\"ס",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תע\"ס",
+  "weight": 173.1428571,
+  "comment": "groups Should show by default the last lesson?",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:48:22"
+}

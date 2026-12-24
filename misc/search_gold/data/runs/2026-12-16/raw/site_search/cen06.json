@@ -1,0 +1,13 @@
+{
+ "query": {
+  "id": "cen06",
+  "kind": "idea",
+  "language": "en",
+  "query": "how do i remove my greed",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "source": "site_search",
+ "seconds": 0.22,
+ "total": 0,
+ "hits": []
+}

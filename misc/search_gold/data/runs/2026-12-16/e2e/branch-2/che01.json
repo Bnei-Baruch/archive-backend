@@ -1,0 +1,20 @@
+{
+ "session_id": "bdecd2ac20739457616410172df8f143",
+ "seconds": 36.7,
+ "state": "failed",
+ "result_status": 422,
+ "result": {
+  "error": "reasoning search failed",
+  "status": "error"
+ },
+ "error": "result 422",
+ "query": {
+  "id": "che01",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך הכי נכון ללמוד את חכמת הקבלה",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:18:09"
+}

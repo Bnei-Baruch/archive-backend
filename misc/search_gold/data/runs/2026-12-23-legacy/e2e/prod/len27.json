@@ -1,0 +1,352 @@
+{
+ "session_id": "98e59035273629ea6922a727f7cc5515",
+ "seconds": 965.0,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "98e59035273629ea6922a727f7cc5515",
+  "cache_hit": false,
+  "query": "kabbalah revealed",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43518,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "OdxTF0rb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Kabbalah revealed. Perception of reality",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Kabbalah revealed",
+    "date": "2006-08-01",
+    "original_language": "en",
+    "reason": "Title matches the query exactly. It is an installment of the 'Kabbalah revealed' series, dated 2006, on perception of reality.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Kabbalah</em> <em>revealed</em>. Perception of reality"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4hDMJFbX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Kabbalah revealed. Сorrecting the World",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Kabbalah revealed",
+    "date": "2006-08-01",
+    "original_language": "en",
+    "reason": "Title matches the query exactly. It is an installment of the 'Kabbalah revealed' series, dated 2006, on correcting the world.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Kabbalah</em> <em>revealed</em>. Сorrecting the World"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HBPDCspF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Kabbalah revealed. The force of development and the meaning of suffering",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Kabbalah revealed",
+    "date": "2006-08-01",
+    "original_language": "en",
+    "reason": "Title matches the query exactly. It is an installment of the 'Kabbalah revealed' series, dated 2006, on the force of development and the meaning of suffering.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Kabbalah</em> <em>revealed</em>. The force of development and the meaning of suffering"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-232775",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Why Is Kabbalah Revealed?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-03-05",
+    "original_language": "en",
+    "reason": "Article titled \"Why Is Kabbalah Revealed?\" directly addresses the query phrase.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Why Is <em>Kabbalah</em> <em>Revealed</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "We have to <em>reveal</em> the upper world. Therefore, <em>Kabbalah</em> is <em>revealed</em>."
+     },
+     {
+      "field": "content",
+      "text": "In order to see this in advance, <em>Kabbalah</em> exists.\n[278699]\nFrom KabTV’s “Questions about Kabbalistic"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qdXXoxiE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Kabbalah Revealed",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Films",
+    "date": "2003-09-16",
+    "original_language": "ru",
+    "reason": "Unit titled \"Kabbalah Revealed\" by Michael Laitman, a direct match to the query with an introductory focus on the topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Kabbalah</em> <em>Revealed</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "organ, then <em>Kabbalah</em> is <em>revealed</em> to him, otherwise, it remains concealed."
+     },
+     {
+      "field": "content.language",
+      "text": "But, he <em>revealed</em> it in the form of a historical account.\n\nThen, there was the Talmud."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "946KH4AF",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Kabbalah revealed",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2006-08-01",
+    "reason": "Collection titled exactly \"Kabbalah revealed\", a grouping of lessons on the query topic that suits a broad audience.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "1s6AhgW7",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Kabbalah revealed. Free Will. Part 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Kabbalah revealed",
+    "date": "2006-08-01",
+    "original_language": "en",
+    "reason": "Unit \"Kabbalah revealed. Free Will. Part 1\" is part of the \"Kabbalah revealed\" lesson series.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "19ttSQD1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Kabbalah revealed. There Is none else beside him. Part 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Kabbalah revealed",
+    "date": "2006-08-01",
+    "original_language": "en",
+    "reason": "Unit \"Kabbalah revealed. There Is none else beside him. Part 1\" is part of the \"Kabbalah revealed\" lesson series.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Jr7cyb4n",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Kabbalah revealed. There Is none else beside him. Part 2",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Kabbalah revealed",
+    "date": "2006-08-01",
+    "original_language": "en",
+    "reason": "Unit \"Kabbalah revealed. There Is none else beside him. Part 2\" is part of the \"Kabbalah revealed\" lesson series.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-352305",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Wisdom of Kabbalah Is Revealed Gradually",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2026-11-20",
+    "original_language": "en",
+    "reason": "Article \"The Wisdom of Kabbalah Is Revealed Gradually\" covers the query theme in an accessible way.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "The Wisdom of <em>Kabbalah</em> Is <em>Revealed</em> Gradually"
+     },
+     {
+      "field": "content.language",
+      "text": "( http://www.kabbalah.info/ ) cannot be <em>revealed</em> all at once.* It is <em>revealed</em> only gradually as people"
+     },
+     {
+      "field": "content.language",
+      "text": "He said: “Read from the definition of the essence of the wisdom of <em>Kabbalah</em> that it is the revelation"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-352857",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Essence of Kabbalah: Revealing the Oneness of the Creator",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2026-11-30",
+    "original_language": "en",
+    "reason": "Article \"The Essence of Kabbalah: Revealing the Oneness of the Creator\" discusses the revelation of Kabbalah and matches the query terms.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "The Essence of <em>Kabbalah</em>: Revealing the Oneness of the Creator"
+     },
+     {
+      "field": "content",
+      "text": "Why is it said that the essence of <em>Kabbalah</em> is the revelation of His Godliness to the creations in this"
+     },
+     {
+      "field": "content.language",
+      "text": "laitman_527_03.jpg ) The Oneness of the Creator ( http://laitman.com/tag/creator/ ) is what we must <em>reveal</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-260270",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "What The Science Of Kabbalah Reveals",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-04-29",
+    "original_language": "en",
+    "reason": "Article \"What The Science Of Kabbalah Reveals\" explores what Kabbalah reveals, closely related to the query.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "What The Science Of <em>Kabbalah</em> Reveals"
+     },
+     {
+      "field": "content.language",
+      "text": "Exactly in the form in which we perceive it, we also clearly perceive what <em>Kabbalah</em> <em>reveals</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Since <em>Kabbalah</em> <em>reveals</em> the upper world to us and gives us the whole perspective of the transition from"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-175431",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Time When Kabbalah Is Revealed",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-01-24",
+    "original_language": "en",
+    "reason": "Article \"The Time When Kabbalah Is Revealed\" addresses the query theme of Kabbalah being revealed.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "The Time When <em>Kabbalah</em> Is <em>Revealed</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Therefore, even though <em>Kabbalah</em> is being <em>revealed</em>, it is apparent that a great deal of time is needed"
+     },
+     {
+      "field": "content.language",
+      "text": "Then, <em>Kabbalah</em> was <em>revealed</em>. It began explaining that it had the solution to these problems."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-2115",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "&#8220;Kabbalah Revealed&#8221; Is A Bestseller",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-12-08",
+    "original_language": "en",
+    "reason": "Blog post about the bestselling book 'Kabbalah Revealed'. It includes related material with purchase and free download links for the book.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Related Material:\nPurchase the Book <em>Kabbalah</em> <em>Revealed</em> in English\n<em>Kabbalah</em> <em>Revealed</em> – Free Download"
+     },
+     {
+      "field": "content.language",
+      "text": "Norma Editorial Group,” reports that the book Cabalá para Aprendices (a translation of the English book <em>Kabbalah</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Revealed</em> ( http://www.kabbalahbooks.info/product_info.php?"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len27",
+  "kind": "legacy",
+  "language": "en",
+  "query": "kabbalah revealed",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah Revealed",
+  "weight": 43.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "resolved from the 2021 text expectation: TV program Kabbalah Revealed",
+    "result_type": "collections",
+    "uid": "946KH4AF",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:20:27"
+}

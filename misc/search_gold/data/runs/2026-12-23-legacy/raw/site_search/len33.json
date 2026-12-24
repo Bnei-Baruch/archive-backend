@@ -1,0 +1,168 @@
+{
+ "query": {
+  "id": "len33",
+  "kind": "legacy",
+  "language": "en",
+  "query": "psalm",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תהילים",
+  "weight": 11.0,
+  "comment": "",
+  "expected": []
+ },
+ "source": "site_search",
+ "seconds": 0.27,
+ "total": 759,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "ZUAiL2wT",
+   "score": 3000,
+   "title": "שונות > תהילים > תהילים פרק א",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "O4R8TF2s",
+   "score": 210.371,
+   "title": "Baal HaSulam > A Sage’s Fruit - Talks (heb) > A Psalm of Asaph",
+   "date": null,
+   "group": null,
+   "passage": "Baal HaSulam > A Sage’s Fruit - Talks (heb) > A Psalm of Asaph"
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "fQl2m75K",
+   "score": 203.7,
+   "title": "Tradition of Israel - Scripture - Writings - Psalms",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "NlESBGzL",
+   "score": 186.261,
+   "title": "Various > Psalms - Tehilim",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "fkhnCgy3",
+   "score": 184.898,
+   "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Ki Tisa > Explaining the Psalm “The Heavens Tell”",
+   "date": null,
+   "group": null,
+   "passage": "Explaining the Psalm “The Heavens Tell” 56. “The heavens tell the glory of God.” “Heavens” is ZA. … Rashbi > Zohar for All > Vol. 10 > New Zohar, Ki Tisa > Explaining the Psalm “The Heavens Tell”"
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "mVOa4vZh",
+   "score": 172.456,
+   "title": "Michael Laitman > Summaries of Psalms (rus)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "XmZdDMdS",
+   "score": 172.456,
+   "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Summaries of Psalms (rus)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "c1z8fUea",
+   "score": 164.928,
+   "title": "Rashbi > Zohar for All > Vol. 5 > Truma [Donation] > A Psalm, a Song for the Sabbath Day",
+   "date": null,
+   "group": null,
+   "passage": "A Psalm, a Song for the Sabbath Day 214) “A psalm, a song for the Sabbath day.” … This is “A psalm, a song.” … This is why it is written, “A psalm, a song for the Sabbath day,” when Malchut praises ZA, who is called"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "TdxXtcqf",
+   "score": 160.556,
+   "title": "Michael Laitman > Summaries of Psalms for Twitter (rus)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "uspRWF11",
+   "score": 160.556,
+   "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Summaries of Psalms for Twitter (rus)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "PW905OyJ",
+   "score": 159.315,
+   "title": "Baal HaSulam > Shamati > 101. A Commentary on the Psalm, “For the Winner over Roses”",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "4J0HCOhJ",
+   "score": 150.64,
+   "title": "Psalms",
+   "date": "2010-04-28",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "PW905OyJ",
+   "score": 150.193,
+   "title": "Baal HaSulam > Shamati > 101. A Commentary on the Psalm, “For the Winner over Roses”",
+   "date": null,
+   "group": null,
+   "passage": "A Commentary on the Psalm, “For the Winner over Roses” I heard on Adar Aleph 23, February 28, 1943 “For … Baal HaSulam > Shamati > 101. A Commentary on the Psalm, “For the Winner over Roses”"
+  },
+  {
+   "rank": 14,
+   "result_type": "sources",
+   "uid": "LcvoBxcv",
+   "score": 150.193,
+   "title": "Baal HaSulam > Poems of Baal HaSulam > A Psalm – His Foundation Is in the Mountains of Holiness",
+   "date": null,
+   "group": null,
+   "passage": "A Psalm – His Foundation Is in the Mountains of Holiness The light of Atzilut is sublime and pure It … Baal HaSulam > Poems of Baal HaSulam > A Psalm – His Foundation Is in the Mountains of Holiness"
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "68k1cMmG",
+   "score": 119.398,
+   "title": "Rashbi > Zohar for All > Vol. 5 > Truma [Donation] > The Lord Is My Shepherd; I Shall Not Want",
+   "date": null,
+   "group": null,
+   "passage": "The Lord Is My Shepherd; I Shall Not Want 808) “A psalm for David: The Lord is my shepherd; I shall not … What is the difference between “A psalm for David,” and “For David, a psalm”? … “A psalm for David” indicates that the Shechina was over him and then he said the psalm."
+  }
+ ]
+}

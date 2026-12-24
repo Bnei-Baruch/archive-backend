@@ -1,0 +1,454 @@
+{
+ "session_id": "d2cde53c647fd30cfa553aa447174e6b",
+ "seconds": 962.8,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d2cde53c647fd30cfa553aa447174e6b",
+  "cache_hit": false,
+  "query": "workshop",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 38686,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "EDgaex3m",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-03",
+    "original_language": "he",
+    "reason": "Titled simply \"Workshop\", a direct match for the query term.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "woyXVmwh",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Congress summary workshop",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-12-04",
+    "original_language": "en",
+    "reason": "Titled 'Congress summary workshop', a workshop-related item connected to a congress.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Congress summary <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JEuO72Pk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Workshop Unity",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-09-25",
+    "original_language": "he",
+    "reason": "Titled 'Workshop Unity' with Michael Laitman listed as lecturer, a direct match for the query.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Workshop</em> Unity"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EI6eI6mg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Workshop Unity",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-09-20",
+    "original_language": "he",
+    "reason": "Titled 'Workshop Unity' with Michael Laitman listed as lecturer, a direct match for the query.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Workshop</em> Unity"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tZQtKykv",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Workshop 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-09-04",
+    "original_language": "he",
+    "reason": "Titled 'Workshop 1' with Michael Laitman listed as lecturer, a direct match for the query and part of a numbered series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Workshop</em> 1"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uQQ8UZB5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Workshop Unity \"Sukkoth\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-09-18",
+    "original_language": "he",
+    "reason": "Titled 'Workshop Unity \"Sukkoth\"' with Michael Laitman listed as lecturer, a direct match for the query.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Workshop</em> Unity \"Sukkoth\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "D6XD0jIc",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-01-09",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qgxsTVR8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-01-06",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kRaTunHk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-15",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit from October 2024, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "R5vQUBtk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-13",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit from October 2024, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "NQLQ9vga",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-08",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit from October 2024, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YPhhSkzx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-07",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit from October 2024, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MIuxtohD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-06",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit from October 2024, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KCoWV6pt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-05",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit from October 2024, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "NiByB1LE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-01",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit from October 2024, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "D0QUlVFZ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity workshop",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-30",
+    "original_language": "he",
+    "reason": "A \"Unity workshop\" unit from September 2024, matching the workshop term in its title and highlighted text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wAFItkRQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity Workshop",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-12-10",
+    "original_language": "he",
+    "reason": "Titled 'Unity Workshop', a direct match for the query 'workshop' in the Unity workshop format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity <em>Workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nDtpH1PR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Workshop 2",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-12-03",
+    "original_language": "he",
+    "reason": "Titled 'Workshop 2', a direct match for the query and part of a numbered workshop series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Workshop</em> 2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uMU60fNV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Interim Summary Workshop",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-01-09",
+    "original_language": "ru",
+    "reason": "Titled 'Interim Summary Workshop', a direct match for the query as a workshop session.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Interim Summary <em>Workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JUuj1bI3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "World Kli Workshop",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-01-07",
+    "original_language": "ru",
+    "reason": "Titled 'World Kli Workshop', a direct match for the query in the World Kli workshop format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "World Kli <em>Workshop</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IIOpL5vh",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Workshop \"Play\"",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2019-05-25",
+    "original_language": "he",
+    "reason": "Titled 'Workshop \"Play\"', a direct match for the query as a workshop session.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Workshop</em> \"Play\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GRXvLhbH",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Workshop for the preparation of questions in the ten",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-01-08",
+    "original_language": "ru",
+    "reason": "Titled 'Workshop for the preparation of questions in the ten', a direct match for the query in a ten-related workshop context.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Workshop</em> for the preparation of questions in the ten"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len28",
+  "kind": "legacy",
+  "language": "en",
+  "query": "workshop",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "סדנאות",
+  "weight": 41.3,
+  "comment": "",
+  "expected": []
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:36:29"
+}

@@ -1,0 +1,151 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "rw4zkyI3",
+    "title": "Супружество",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "BdfLfqsa",
+    "title": "Брак",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "GimZtdHR",
+    "title": "Сексуальность",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "8f0WjIv5",
+    "title": "Развод",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "BMeF4yJe",
+    "title": "Любовь в отношениях",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "mgz4wkdD",
+    "title": "Незамужняя женщина",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ooROMWKO",
+    "title": "Супружество",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2017-06-20",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "sjbwnCSu",
+    "title": "Супружество и любовь",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2019-07-02",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Супружество существует с древних времен у всех народов, во всех культурах."
+     },
+     {
+      "text": "В прежние времена супружество вообще не связывали с любовью, а сегодня она стала главным условием для"
+     },
+     {
+      "text": "Тема супружества интересует многих из нас."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "OYnHnk51",
+    "title": "Семинар единства: Супружество",
+    "content_type": "WOMEN_LESSON",
+    "date": "2014-01-17",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "f2BfA5ME",
+    "title": "Ступени возвышения. Супружество",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-10-02",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "qp9J1WCz",
+    "title": "Коронавирус. Супружество. Карантин – проверка на прочность",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2020-03-31",
+    "description": "",
+    "highlights": [
+     {
+      "text": "вместе и учатся чему-то, как и что может улучшить их жизнь, помочь им овладеть новыми горизонтами в их супружестве"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.58,
+ "tool": "search",
+ "arguments": {
+  "query": "супружество",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

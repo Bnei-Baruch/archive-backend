@@ -1,0 +1,188 @@
+{
+ "session_id": "c3dbdad6d0f28d68ee1d47ad4231474d",
+ "seconds": 303.9,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "c3dbdad6d0f28d68ee1d47ad4231474d",
+  "cache_hit": false,
+  "query": "תיאטרון",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 33166,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "bpTqDgA9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "התיאטרון של החיים",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-21",
+    "original_language": "he",
+    "reason": "תוכנית של אורן לוי שמציגה את נושא התיאטרון באופן נגיש ומעניין, ומסבירה מדוע הצגה נתפסת כחוויה סוחפת, עם קישור לחיי היומיום ולמשחק החיים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>התיאטרון</em> של החיים\nלמה הצגת <em>תיאטרון</em> זו חוויה כל כך סוחפת?"
+     },
+     {
+      "field": "content.language",
+      "text": "הוא יקנה לנו חכמה פנימית, יחסוך כאבים וטעויות, ויסייע לנו להצליח במשחק החיים, <em>התיאטרון</em> הגדול."
+     },
+     {
+      "field": "content.language",
+      "text": "כשאנחנו באים <em>לתיאטרון</em>, אנו מכינים את עצמנו מראש להיות תחת השפעה של סביבה מלאכותית שמציגה לנו מקרה מיוחד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vXMNcijP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "משחק החיים. עם ישראל (סשה) דמידוב, שחקן תיאטרון וקולנוע",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2022-02-14",
+    "original_language": "he",
+    "reason": "ראיון עם סשה דמידוב, שחקן תיאטרון וקולנוע, העוסק במשחק החיים ומתייחס לתיאטרון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "משחק החיים. עם ישראל (סשה) דמידוב, שחקן <em>תיאטרון</em> וקולנוע"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kS1uefob",
+    "origin": "original",
+    "result_type": "units",
+    "title": " תיאטרון רוחני",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מאחורי הקלעים",
+    "date": "2010-06-15",
+    "original_language": "he",
+    "reason": "שיחה עם השחקן יגאל רזניק על תיאטרון רוחני, על מה נחשב למוצלח בעולמנו, בהנחיית ישראל (סשה) דמידוב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "ישראל (סשה) דמידוב מארח את השחק יגאל רזניק בשיחה על <em>תיאטרון</em> רוחני, מה ומי נחשב למוצלח בעולם שלנו, ועל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zwPfS0qC",
+    "origin": "original",
+    "result_type": "units",
+    "title": " הצגות תיאטרון לחיבור",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים (קטעים נבחרים)",
+    "date": "2014-08-13",
+    "original_language": "en",
+    "reason": "תכנית של מיכאל לייטמן על הצגות תיאטרון לחיבור: מדוע הן מרגשות, למה שימשו בעבר ולמה הן משמשות היום.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "מדוע הצגות <em>תיאטרון</em> מעוררות בנו התרגשות, למה שימשו בעבר ולמה משמשות היום ואילו הצגות נפתח לילדינו כך שדרכן"
+     },
+     {
+      "field": "title",
+      "text": "הצגות <em>תיאטרון</em> לחיבור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tUjcP6Q5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "תיאטרון",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שלבי הסולם",
+    "date": "2009-11-09",
+    "original_language": "ru",
+    "reason": "שיעור או תכנית בשם 'תיאטרון' מאת מיכאל לייטמן, המתייחסת ישירות לנושא התיאטרון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תיאטרון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "BXsqsNo7",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תיאטרון בני ברוך",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2011-08-03",
+    "reason": "אוסף 'תיאטרון בני ברוך' שמרכז הפקות ותכנים תיאטרליים של הארגון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תיאטרון</em> בני ברוך"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "LuQQfJVY",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "תיאטרון",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2009-08-26",
+    "reason": "אוסף בשם 'תיאטרון' שמרכז תכנים בנושא, ומאפשר לצפות בסדרה של פריטים קשורים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>תיאטרון</em>"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe33",
+  "kind": "legacy",
+  "language": "he",
+  "query": "תיאטרון",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תאטרון",
+  "weight": 13.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "Group theater sections",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:13:44"
+}

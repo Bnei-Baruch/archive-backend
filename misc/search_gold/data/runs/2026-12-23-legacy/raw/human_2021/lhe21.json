@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lhe21",
+  "kind": "legacy",
+  "language": "he",
+  "query": "סעודה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "meals",
+   "score": 0,
+   "title": "landing page: meals",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

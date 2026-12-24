@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lhe29",
+  "kind": "legacy",
+  "language": "he",
+  "query": "נשים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "women_lessons",
+   "score": 0,
+   "title": "landing page: women_lessons",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "Mx6yjJ5F",
+   "score": 0,
+   "title": "נשים",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "מגזין המוקדש לעולמן של הנשים. ארבע נשים שונות מדברות על הכול: קריירה, סגנון חיים, רוחניות, אהבה, יחסים ועוד"
+  }
+ ]
+}

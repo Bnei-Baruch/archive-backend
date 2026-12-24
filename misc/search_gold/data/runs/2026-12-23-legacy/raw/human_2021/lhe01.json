@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lhe01",
+  "kind": "legacy",
+  "language": "he",
+  "query": "542",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "AsNLozeK",
+   "score": 0,
+   "title": " משה - המנהיג האידאלי",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2015-03-26",
+   "passage": "מה אפיין את משה שהנהיג את עם ישראל, מדוע מנהיג אמיתי לעם ישראל הוא מנהיג רוחני ואיך הוא משמש כמקשר בין העם לכוח העליון?"
+  }
+ ]
+}

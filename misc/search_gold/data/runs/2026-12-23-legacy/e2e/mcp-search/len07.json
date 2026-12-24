@@ -1,0 +1,177 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "PSm9413t",
+    "title": "Music",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "plofKLaL",
+    "title": "Music",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "Xq4Ixfow",
+    "title": "Kabbalistic music",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "d4QpAyaJ",
+    "title": "Classical music",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "Cnaq8C6l",
+    "title": "Music Clips",
+    "content_type": "CLIPS",
+    "date": "2021-04-23",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "kzhM2p2p",
+    "title": "Baal HaSulam > A Sage’s Fruit - Talks (heb) > The Pleasantness of Songs and Melodies",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "ujh4ebbR",
+    "title": "Melodies of the Heart",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2011-07-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "AVnYzRe1",
+    "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-09",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Part 2: Music, Melody, and Song in the Wisdom of Kabbalah, \nWe are reading, as a preparation for the"
+     },
+     {
+      "text": "that will take place this coming Thursday and Friday, selected excerpts from the sources on the topic: Music"
+     },
+     {
+      "text": "Student: I, totally, agree and sympathize but it's a question that comes up not only in music but in"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "VsNRVDan",
+    "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-06",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Part 2: Music, Melody and Song in the Wisdom of Kabbalah."
+     },
+     {
+      "text": "Because there's the music that we hear and connect, there's music that the friends wrote."
+     },
+     {
+      "text": "Question (Petah Tikva Center):  There's a lot of types of music, happy music, or aggressive music, even"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "GM9MjY5Y",
+    "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+    "content_type": "LIKUTIM",
+    "date": "2024-09-02",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Music, Melody, and Song in the Wisdom of Kabbalah - Selected Excerpts from the sources\n\n1."
+     },
+     {
+      "text": "Baal HaSulam, “The Pleasantness of Songs and Music”\nThe tune is the medium between the corporeal and"
+     },
+     {
+      "text": "Machshava Tova\nWhen you are in the company of Hassidim [members of the Hassidut movement] when they play music"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "uAJqj1iU",
+    "title": "Can music be used in education?",
+    "content_type": "ARTICLE",
+    "date": "2023-01-28",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Can music be used in education?"
+     },
+     {
+      "text": "There are numerous examples of how music and songs are used in education in order to let students absorb"
+     },
+     {
+      "text": "Moreover, by learning various subjects through music, the students themselves learn how to teach others"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.33,
+ "tool": "search",
+ "arguments": {
+  "query": "music",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}
