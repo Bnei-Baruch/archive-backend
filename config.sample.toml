@@ -75,7 +75,7 @@ gather-per-minute=10 # gather: several searches and embeddings per call; calls p
 gather-concurrent=4 # gather calls running at once in this process; 0 disables
 # Reading tools (get_lesson_outline, read_text, find_in_text): texts from [assets_service] (doc2html); lesson
 # chapters, speakers, times and annotations from archive-stt's public API. Empty: texts without markup.
-archive-stt-url="https://ai-tools.kab.info/archive-stt"
+archive-stt-url="" # e.g. "http://archive_stt:8770" (archive-docker, docker-compose-stt.yml)
 archive-stt-timeout="5s"
 
 [vector]

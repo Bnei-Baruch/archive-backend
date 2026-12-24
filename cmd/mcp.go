@@ -47,7 +47,7 @@ func mcpFn(cmd *cobra.Command, args []string) {
 	viper.SetDefault("mcp.gather-per-minute", 10)
 	viper.SetDefault("mcp.gather-concurrent", 4)
 	viper.SetDefault("mcp.semantic-search-concurrent", 4)
-	viper.SetDefault("mcp.archive-stt-url", "https://ai-tools.kab.info/archive-stt")
+	viper.SetDefault("mcp.archive-stt-url", "")
 	viper.SetDefault("mcp.archive-stt-timeout", 5*time.Second)
 
 	log.Infof("Starting archive MCP server version %s", version.Version)
