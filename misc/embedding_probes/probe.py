@@ -44,7 +44,10 @@ def split_words(text, target):
     return [" ".join(ws[i * len(ws) // parts:(i + 1) * len(ws) // parts]) for i in range(parts)]
 
 
-def paragraph_chunks(paras, target, mx):
+def paragraph_chunks(paras, target, mx, overlap="para"):
+    """overlap: "para" (production: the next window starts with the last paragraph of the one before when the two fit
+    in target), "none" (windows end to end), "half" (the next window starts at the paragraph where the first half of
+    the one before ends)."""
     ps = []
     for t in paras:
         n = len(t.split())
@@ -67,7 +70,16 @@ def paragraph_chunks(paras, target, mx):
         ranges.append((a, b))
         if b >= len(ps):
             break
-        a = b - 1 if b - 1 > a and ps[b - 1][1] + ps[b][1] <= target else b
+        if overlap == "none":
+            a = b
+        elif overlap == "half":
+            half, s, n = sum(w for _, w in ps[a:b]) / 2, 0, a
+            while n < b - 1 and s + ps[n][1] <= half:
+                s += ps[n][1]
+                n += 1
+            a = max(n, a + 1)
+        else:
+            a = b - 1 if b - 1 > a and ps[b - 1][1] + ps[b][1] <= target else b
     if len(ranges) >= 2:
         (p0, _), (l0, l1) = ranges[-2], ranges[-1]
         if sum(n for _, n in ps[l0:l1]) < TAIL_WORDS and sum(n for _, n in ps[p0:l1]) <= mx:
@@ -99,16 +111,16 @@ def header(p, s=None):
 
 # ---- variants: each yields (doc, text to embed, extra payload) ----
 
-def cut(doc, target, mx, whole_segments=False, with_header=False):
+def cut(doc, target, mx, whole_segments=False, with_header=False, overlap="para"):
     p = doc["payload"]
     segs = list(usable_segments(doc)) if doc.get("segments") is not None else None
     if segs is not None:
         for s in segs:
-            pieces = [s["text"]] if whole_segments else paragraph_chunks(paragraphs(s["text"]), target, mx)
+            pieces = [s["text"]] if whole_segments else paragraph_chunks(paragraphs(s["text"]), target, mx, overlap)
             for t in pieces:
                 yield (header(p, s) + "\n\n" + t if with_header else t), {"chapter_type": s.get("type")}
     else:
-        for t in paragraph_chunks(doc.get("paragraphs") or [], target, mx):
+        for t in paragraph_chunks(doc.get("paragraphs") or [], target, mx, overlap):
             yield (header(p) + "\n\n" + t if with_header else t), {}
 
 
@@ -124,6 +136,9 @@ VARIANTS = {
     "small": ("small windows, 100/150 words, inside segments", lambda d: cut(d, 100, 150)),
     "w700": ("larger windows, 500/700 words, inside segments", lambda d: cut(d, 500, 700)),
     "w1000": ("larger windows, 700/1000 words, inside segments", lambda d: cut(d, 700, 1000)),
+    "ov_none": ("production sizes 300/450, windows end to end (no overlap)", lambda d: cut(d, 300, 450, overlap="none")),
+    "ov_half": ("production sizes 300/450, each window overlapping half of the one before",
+                lambda d: cut(d, 300, 450, overlap="half")),
 }
 
 

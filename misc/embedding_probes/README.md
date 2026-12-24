@@ -52,6 +52,8 @@ The GPU is shared with the production index: run builds when no full re-index is
 | `seg_whole` | an archive-stt segment whole, never cut (only the service's token limit cuts it: the halves are averaged) |
 | `small` | windows of 100/150 words inside segments (small-to-big: find by small, show the segment) |
 | `w700`, `w1000` | larger windows inside segments, 500/700 and 700/1000 words |
+| `ov_none` | production sizes, no overlap: windows end to end (production repeats ~19% of words: one paragraph) |
+| `ov_half` | production sizes, each window overlaps half of the one before (paragraph-aligned) |
 
 The service takes at most 1,024 tokens (`EMBEDDINGS_MAX_TOKENS`); an input over it is embedded in halves whose
 vectors are averaged, so `seg_whole` and `w1000` are partly averages until the limit is raised (bge-m3 takes 8,192).
