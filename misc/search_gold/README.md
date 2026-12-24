@@ -11,12 +11,45 @@ The index is still growing (audio-only lessons are being added to Qdrant, segmen
 so the set is built to be **re-collected**: every collection is a dated run with a manifest, and grades live
 outside the runs, so a new run only needs grades for candidates that were not graded before.
 
-In git: scripts, `data/queries.json`, `data/labels.jsonl`, and per run `manifest.json`, `pool.json` and `rank/`
-(ranker scores, rapid classifier labels, metrics — the baseline to compare against), raw source dumps (`raw/`) and
-end-to-end search outputs (`e2e*/`, what each search showed: re-score without running it again). Grading rules:
-`grading_rules_legacy.md`. Kept local (gitignored): `todo*.jsonl`, `pool.md` (re-render it) and the subagents'
-working files (`data/parts/`; their grades are all in `data/labels.jsonl`). Source material (Chronicles exports, server logs) is never added; addresses
-and keys stay in config.toml / the environment.
+Two query sets: `data/queries.json` (40 questions, the semantic side) and `data/queries_legacy.json` (100 short,
+mostly navigational searches with the 2021 human expectations). Grades of both are in one file, `data/labels.jsonl`.
+
+In git: scripts, both query sets, `data/labels.jsonl`, the grading rules (`grading_rules_questions.md`,
+`grading_rules_legacy.md`), and per run `manifest.json`, `pool.json`, `rank/` (ranker scores, rapid classifier
+labels, metrics — the baseline to compare against), raw source dumps (`raw/`) and end-to-end outputs (`e2e*/`, what
+each search showed: re-score without running it again). Kept local (gitignored): `todo*.jsonl`, `pool.md`
+(re-render it) and the subagents' working files (`data/parts/`; their grades are all in `data/labels.jsonl`).
+Source material (Chronicles exports, server logs) is never added; addresses and keys stay in config.toml / the
+environment.
+
+## Quick start
+
+**Never send eval queries to production** (`https://kabbalahmedia.info/backend`): use a local server or staging.
+The runs of 2026-12-16 and 2026-12-23 took the site search from prod once; their dumps are in git, re-use them.
+
+Environment (needed for Qdrant collection, `dense` and `e2e.py todo`; the rest runs without it), either in
+`config.toml [vector]` (addresses, model) or as variables:
+
+```bash
+export VECTOR_EMBEDDING_URL=...       # OpenAI-compatible /embeddings of bge-m3
+export VECTOR_QDRANT_URL=...
+export VECTOR_EMBEDDING_API_KEY=...
+export VECTOR_QDRANT_API_KEY=...      # defaults to the embedding key
+```
+
+What to run, by what you changed (commands from `misc/search_gold`; details in the sections below):
+
+| changed | run | compare with |
+|---|---|---|
+| the vector index (new collection, segments) or site search | `gold.py collect` into a new dated run, `gold.py pool`, `gold.py todo`, grade, `rank.py` | `gold.py compare` with the last run; `rank/metrics.json` |
+| ranking of a fixed pool (reranker, sort) | `rank.py <run> --rankers ...` (no grading needed: the pool is graded) | the table `rank.py` prints |
+| the AI search (backend code, prompts, models) | `e2e.py run <run> --name <variant> --base http://localhost:8080 [--queries data/queries_legacy.json]`, `e2e.py todo`, grade, `e2e.py score` | earlier `e2e/<name>/` of the same run |
+| the MCP tools | `mcp_eval.py <run> --base <local or staging>/mcp`, then as above | `e2e/mcp-*/` |
+| nothing, just look | `e2e.py score <run>`, `rank.py <run>`, `legacy_e2e_compare.py` | — |
+
+Grading: `todo.jsonl` lines → Opus subagents with `grading_rules_questions.md` (question set) or
+`grading_rules_legacy.md` (legacy set), ~150 lines per subagent → append their output to `data/labels.jsonl`.
+Only results never graded before need grades, so a repeat run is cheap.
 
 ## Files
 
@@ -29,6 +62,7 @@ and keys stay in config.toml / the environment.
 | `data/queries_legacy.json` | 100 legacy queries (he 34, ru 33, en 33) with their parsed human expectations (`expected`) |
 | `grading_rules_legacy.md` | rules the grading subagents follow on the legacy set (shown bucket, MCP lookups for unsure cases) |
 | `legacy_e2e_compare.py` | pool rankers vs e2e runs on the legacy set under one ideal |
+| `grading_rules_questions.md` | rules the grading subagents follow on the question set |
 | `data/labels_legacy_human.jsonl` | the human expectations as grade-2 labels (`human-2021`; 3 queries `claude-from-2021-text`) |
 | `e2e.py` | end to end: rapid reasoning search through the API of any backend, grade what is shown, score |
 | `mcp_eval.py` | public MCP tools (`search`, `gather` variants) over the gold queries, saved in the e2e format |
@@ -73,12 +107,13 @@ R=misc/search_gold/data/runs/$(date +%F)
 python3 misc/search_gold/gold.py collect misc/search_gold/data/queries.json $R --note "what changed"
 python3 misc/search_gold/gold.py pool   $R
 python3 misc/search_gold/gold.py todo   $R     # only new candidates need grades
-# grade todo.jsonl → append lines to data/labels.jsonl
+# grade todo.jsonl (rules: grading_rules_questions.md) → append lines to data/labels.jsonl
 python3 misc/search_gold/gold.py render $R
 python3 misc/search_gold/gold.py compare misc/search_gold/data/runs/2026-12-16 $R
 ```
 
-`--sources` picks sources (e.g. only `archive_chunks_v2`), `--only` picks query ids; re-running a source in a
+`--sources` picks sources (e.g. only `archive_chunks_v2`), `--only` picks query ids, `--site` the backend of
+`site_search` (default prod: pass a local or staging backend, or collect only `archive_chunks_v2`); re-running a source in a
 run overwrites its raw files and updates its manifest entry.
 
 ## Ranking eval (run 2026-12-16)
@@ -107,14 +142,15 @@ IDS=che01,che02,che03,che04,che05,ct01
 
 # 1. one run per backend / variant (--name is the column in the table; --deb only on a local server: adds cost)
 python3 misc/search_gold/e2e.py run $R --name branch --base http://localhost:8080 --ids $IDS --deb
-python3 misc/search_gold/e2e.py run $R --name prod   --base https://kabbalahmedia.info/backend --ids $IDS
+python3 misc/search_gold/e2e.py run $R --name master --base http://localhost:8080 --ids $IDS   # e.g. master built in a worktree
+#    not production: the existing e2e/prod/ outputs were a one-off
 #    already saved queries are skipped; --force re-runs them; for a repeat run use another name (branch-2)
 
 # 2. shown results without a grade → <run>/e2e/todo.jsonl, with the unit's best Qdrant passage for the query
 source ~/.archive-backend.env
 python3 misc/search_gold/e2e.py todo $R          # --depth 10 by default
 
-# 3. grade todo.jsonl (Opus subagents, same rules as above) and append the lines to data/labels.jsonl
+# 3. grade todo.jsonl (Opus subagents, grading_rules_questions.md or grading_rules_legacy.md) and append the lines to data/labels.jsonl
 
 # 4. table: nDCG@10, share of grade 2 / grade ≥1 in the top 10, results shown, still ungraded, seconds
 python3 misc/search_gold/e2e.py score $R
@@ -176,7 +212,7 @@ so it is used here as anchors in a graded pool, not as the whole judgment.
 source ~/.archive-backend.env
 R=misc/search_gold/data/runs/2026-12-23-legacy
 python3 misc/search_gold/legacy.py select           # round robin over buckets by weight, 34/33/33 per he/ru/en
-python3 misc/search_gold/legacy.py verify           # every expected uid against the public API
+python3 misc/search_gold/legacy.py verify           # every expected uid against the public API (prod: done once, re-use)
 python3 misc/search_gold/gold.py collect misc/search_gold/data/queries_legacy.json $R
 python3 misc/search_gold/legacy.py expected $R      # expectations as a pool source (human_2021)
 python3 misc/search_gold/gold.py pool $R && python3 misc/search_gold/gold.py todo $R
@@ -215,7 +251,7 @@ hits on top. English is the weakest language (ES 0.71, MRR 0.59).
 ### AI search and MCP on the legacy set (2026-12-24)
 
 ```bash
-python3 e2e.py run $R --name prod --base https://kabbalahmedia.info/backend --queries data/queries_legacy.json --max-wait 360
+python3 e2e.py run $R --name prod --base <backend> --queries data/queries_legacy.json --max-wait 360   # was prod, once: do not repeat
 python3 mcp_eval.py $R --base https://staging-archive.kabbalahmedia.info/mcp --variants mcp-search --queries data/queries_legacy.json --pause 0.6
 python3 mcp_eval.py $R --base https://staging-archive.kabbalahmedia.info/mcp --variants mcp-gather --queries data/queries_legacy.json --pause 6.5
 python3 e2e.py todo $R --queries data/queries_legacy.json     # 608 ungraded shown results, graded opus-subagent-legacy-e2e
