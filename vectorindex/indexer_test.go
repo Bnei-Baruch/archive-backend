@@ -330,3 +330,43 @@ func TestCleanPostText(t *testing.T) {
 func TestSqueezeSpaces(t *testing.T) {
 	eq(t, squeezeSpaces("\u200fשאלה:   לאיזה\u200e  דרגה\n  \ufffd \n"), "שאלה: לאיזה דרגה\n\n")
 }
+
+func TestDumpDocs(t *testing.T) {
+	f := &fakeServices{assets: map[string]string{"TrEn0001": "one\n\ntwo"}}
+	srv := httptest.NewServer(f.handler(t))
+	defer srv.Close()
+	dump := filepath.Join(t.TempDir(), "docs.jsonl")
+	ix := &Indexer{Opt: Options{TargetWords: 300, MaxWords: 450, STTLanguages: []string{"he"}, Workers: 1, DryRun: true, Dump: dump, DumpDocs: true},
+		Assets: f, STT: NewSTT(srv.URL, 0)}
+	docs := []Doc{
+		{UnitUID: "U1", FileUID: "TrEn0001", Language: "en", ContentType: "LESSON_PART"},
+		{UnitUID: "Heard001", Language: "he", ContentType: "LESSON_PART", Untranscribed: true},
+		{UnitUID: "post:4-77", FileUID: "post:4-77", Language: "he", ContentType: "BLOG_POST", Text: "Title\nbody"},
+	}
+	if err := ix.Run(context.Background(), docs); err != nil {
+		t.Fatal(err)
+	}
+	raw, err := ioutil.ReadFile(dump)
+	if err != nil {
+		t.Fatal(err)
+	}
+	byID := map[string]map[string]interface{}{}
+	for _, l := range strings.Split(strings.TrimSpace(string(raw)), "\n") {
+		var d map[string]interface{}
+		if err := json.Unmarshal([]byte(l), &d); err != nil {
+			t.Fatal(err)
+		}
+		byID[d["doc_id"].(string)] = d
+	}
+	eq(t, len(byID), 3)
+	eq(t, byID["TrEn0001"]["paragraphs"], []interface{}{"one", "two"})
+	heard := byID["Audio002"] // the media file's id, as the indexer keys it
+	eq(t, []interface{}{heard["segments_source"], heard["paragraphs"], heard["payload"].(map[string]interface{})["unit_uid"]}, []interface{}{"audio", nil, "Heard001"})
+	eq(t, len(heard["segments"].([]interface{})), 1)
+	eq(t, byID["post:4-77"]["paragraphs"], []interface{}{"Title", "body"})
+	if strings.Contains(strings.Join(f.sttPaths, " "), "post:") {
+		t.Fatalf("blog posts have no markup: %v", f.sttPaths)
+	}
+	s := ix.Stats()
+	eq(t, []int{s.Docs, s.BySegments, s.ByParagraphs}, []int{3, 1, 2})
+}

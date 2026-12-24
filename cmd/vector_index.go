@@ -34,12 +34,12 @@ See docs/vector-index.md.`,
 }
 
 var vi struct {
-	collection, progress, dump, since, uidsFile string
-	languages, contentTypes, sttLanguages       []string
-	target, max, workers, batch, limit          int
-	maxReplay                                   float64
-	dryRun, noTranscripts, noUntranscribed      bool
-	noPDF, noBlogs, noTweets                    bool
+	collection, progress, dump, since, uidsFile      string
+	languages, contentTypes, sttLanguages            []string
+	target, max, workers, batch, limit               int
+	maxReplay                                        float64
+	dryRun, dumpDocs, noTranscripts, noUntranscribed bool
+	noPDF, noBlogs, noTweets                         bool
 }
 
 func init() {
@@ -48,6 +48,7 @@ func init() {
 	f.StringVar(&vi.progress, "progress", "vector-index-progress.tsv", "done documents, to resume")
 	f.BoolVar(&vi.dryRun, "dry-run", false, "cut and count only: no embeddings, no writes")
 	f.StringVar(&vi.dump, "dump", "", "with --dry-run: write the chunks as JSON lines to this file")
+	f.BoolVar(&vi.dumpDocs, "dump-docs", false, "with --dry-run --dump: write the documents uncut instead (paragraphs, archive-stt segments at their largest), for chunking probes")
 	f.StringVar(&vi.since, "since", "", "only units or files created since yyyy-mm-dd")
 	f.StringVar(&vi.uidsFile, "uids", "", "only these content units (a file, one uid per line)")
 	f.StringSliceVar(&vi.languages, "languages", nil, "only these languages")
@@ -69,6 +70,9 @@ func init() {
 
 func vectorIndexFn(cmd *cobra.Command, args []string) {
 	log.SetFormatter(&log.TextFormatter{FullTimestamp: true})
+	if vi.dumpDocs && (!vi.dryRun || vi.dump == "") {
+		log.Fatal("--dump-docs needs --dry-run and --dump")
+	}
 	if vi.target < 50 || vi.max < vi.target {
 		log.Fatal("--target-words must be at least 50 and --max-words at least --target-words")
 	}
@@ -95,7 +99,7 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 	ix := &vectorindex.Indexer{
 		Opt: vectorindex.Options{Collection: vi.collection, TargetWords: vi.target, MaxWords: vi.max,
 			STTLanguages: vi.sttLanguages, MaxReplayShare: vi.maxReplay, Workers: vi.workers, EmbedBatch: vi.batch,
-			DryRun: vi.dryRun, Dump: vi.dump, Progress: vi.progress},
+			DryRun: vi.dryRun, Dump: vi.dump, DumpDocs: vi.dumpDocs, Progress: vi.progress},
 		Assets: integration.NewDefaultAssetsService(viper.GetString("assets_service.url"), 600*time.Second),
 	}
 	if u := viper.GetString("vector-index.archive-stt-url"); u != "" {

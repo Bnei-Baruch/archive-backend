@@ -33,6 +33,7 @@ type Options struct {
 	EmbedBatch     int
 	DryRun         bool   // cut and count, no embeddings and no writes
 	Dump           string // with DryRun: the chunks as JSON lines
+	DumpDocs       bool   // with Dump: the documents uncut instead (paragraphs, archive-stt segments at their largest), for chunking probes
 	Progress       string // done docs, "doc_id\tversion"; a doc whose version did not change is skipped
 }
 
@@ -163,6 +164,9 @@ type draft struct {
 }
 
 func (ix *Indexer) doc(ctx context.Context, d Doc) error {
+	if ix.Opt.DumpDocs {
+		return ix.dumpDoc(ctx, d)
+	}
 	if !ix.bySegments(d) && d.Text == "" { // known without fetching the text
 		ix.mu.Lock()
 		seen := ix.done[d.FileUID] == "paragraphs"
@@ -303,6 +307,62 @@ func (ix *Indexer) cut(ctx context.Context, d Doc) ([]draft, string, string, err
 
 // bidiMarks are the direction marks pdftotext and OCR put around Hebrew runs: invisible, noise for embeddings.
 var bidiMarks = strings.NewReplacer("\u200e", "", "\u200f", "", "\u202a", "", "\u202b", "", "\u202c", "", "\u202d", "", "\u202e", "", "\ufffd", "")
+
+// Largest segments archive-stt cuts (its limits): for probes that cut or join segments themselves.
+const (
+	dumpSegmentTarget = 1000
+	dumpSegmentMax    = 2000
+)
+
+// dumpDoc writes one document uncut: its payload, its text's paragraphs (not for lessons heard only) and its
+// archive-stt segments when it has markup on this very text.
+func (ix *Indexer) dumpDoc(ctx context.Context, d Doc) error {
+	out := map[string]interface{}{}
+	docID := d.FileUID
+	if ix.bySegments(d) {
+		seg, err := ix.STT.Segments(ctx, d.UnitUID, d.Language, dumpSegmentTarget, dumpSegmentMax)
+		if err != nil {
+			return err
+		}
+		if seg != nil && (d.Untranscribed || seg.Source == "transcript" && seg.Transcript != nil && seg.Transcript.FileUID == d.FileUID) {
+			if d.Untranscribed {
+				docID = seg.Media.FileUID
+			}
+			out["segments"], out["segments_rev"], out["segments_source"] = seg.Segments, seg.Rev, seg.Source
+		}
+	}
+	if docID == "" {
+		ix.count(func(s *Stats) { s.Empty++ })
+		return nil
+	}
+	if !d.Untranscribed {
+		text := d.Text
+		var err error
+		switch {
+		case text != "":
+		case d.Format == "pdf":
+			if text, err = ix.Assets.PDF2Text(ctx, d.FileUID); err != nil {
+				return fmt.Errorf("pdf2text: %w", err)
+			}
+			text = squeezeSpaces(text)
+		default:
+			if text, err = ix.Assets.Doc2Text(ctx, d.FileUID); err != nil {
+				return fmt.Errorf("doc2text: %w", err)
+			}
+		}
+		out["paragraphs"] = Paragraphs(text)
+	}
+	out["doc_id"], out["payload"] = docID, basePayload(d, docID, "")
+	ix.mu.Lock()
+	defer ix.mu.Unlock()
+	ix.stats.Docs++
+	if _, ok := out["segments"]; ok {
+		ix.stats.BySegments++
+	} else {
+		ix.stats.ByParagraphs++
+	}
+	return ix.dump.Encode(out)
+}
 
 // squeezeSpaces folds the runs of spaces pdftotext -layout puts between columns and words, without direction marks.
 func squeezeSpaces(text string) string {
