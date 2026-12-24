@@ -55,6 +55,30 @@ url_template="https://kabbalahmedia.info/imaginary/thumbnail?url=http%%3A%%2F%%2
 [cache]
 refresh-search-stats="5m"
 
+[vector]
+# semantic_search reasoning tool (vector search over lesson passages); used only when llm.enabled=true.
+# Disabled: the tool is not registered and no URLs or keys are needed. See docs/semantic-search-tool.md.
+enabled=false
+embedding-url="" # OpenAI-compatible base ending with /v1, e.g. "https://<ai-trns host>/ai-trns/v1"
+embedding-api-key="" # service key; also used for Qdrant when qdrant-api-key is empty (one ai-trns key serves both)
+embedding-model="bge-m3" # must be the model the collection was indexed with
+qdrant-url="" # Qdrant ("http://<host>:6333") or the read-only ai-trns proxy ("https://<ai-trns host>/ai-trns/qdrant")
+qdrant-api-key=""
+collection="" # e.g. "archive_chunks" (ideally a Qdrant alias)
+timeout="10s" # per HTTP call; the reasoning run context can cancel earlier
+rapid-semantic-sort=true # rapid search: order results inside a classifier label by query–candidate embedding similarity
+
+[vector-index]
+# archive-backend vector-index: builds a Qdrant collection for semantic_search (see docs/vector-index.md).
+# Empty values fall back to [vector]. The indexer writes to Qdrant directly (the ai-trns proxy is read-only),
+# so it runs inside the network with a write key; it never writes to [vector].collection or what its alias points to.
+archive-stt-url="" # archive-stt public API, e.g. "http://<host>:8770"; empty: paragraph windows only
+embedding-url=""
+embedding-api-key=""
+embedding-model=""
+qdrant-url=""
+qdrant-api-key=""
+
 [llm]
 enabled=false # opt in to AI initialization and /search/reasoning routes; disabled by default, no AI credentials required
 reasoning-search-mode="both" # "both" (default when unset/empty), "rapid", or "non-rapid"; disabled request modes return HTTP 403
@@ -82,6 +106,7 @@ reasoning-search-planning-provider="openai" # "openai", "openrouter", "ollama", 
 reasoning-search-verification-enabled=false
 reasoning-search-verification-provider="openai" # "openai", "openrouter", "ollama", "xai", "zai", "arcee", "deepseek", "claude", "cohere", "stub"; defaults to llm.provider when empty
 reasoning-search-verification-max-input-tokens=20000 # skip verification when accumulated reasoning/planning tokens are >= this value
+# NOTE (2026-12-09): real runs use ~40k-75k tokens (Claude Haiku 5.5), so with 20000 verification is skipped on practically every run. Raise it (e.g. 150000) if verification should run.
 
 [openai]
 token="sk-..."
@@ -392,7 +417,7 @@ ai-tools-batch-concurrency=3 # concurrent internal reader batches for query_sour
 # reasoning-search-draft-max-output-tokens=1500
 # reasoning-search-planning-model="claude-sonnet-4-6"
 # reasoning-search-planning-effort=""
-# reasoning-search-planning-max-output-tokens=1500
+# reasoning-search-planning-max-output-tokens=8000 # default 8000 for Claude: 5.x models think by default and the limit includes thinking
 # reasoning-search-verification-model="claude-sonnet-4-6"
 # reasoning-search-verification-effort=""
 # reasoning-search-verification-max-output-tokens=2000

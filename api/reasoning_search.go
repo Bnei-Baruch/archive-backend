@@ -45,6 +45,7 @@ const (
 	reasoningSearchDisplayHighlightMaxItems     = 3
 	reasoningSearchDisplayHighlightMaxRunes     = 450
 	reasoningSearchRapidClassificationBatchSize = 20
+	reasoningSearchRapidClassificationAttempts  = 2
 	reasoningSearchRapidGoodResultsThreshold    = 6
 	reasoningSearchRapidSearchSize              = 12
 	defaultReasoningSearchMaxQueryCharacters    = 1600
@@ -346,10 +347,12 @@ func ReasoningSearchCacheHandler(c *gin.Context) {
 		return
 	}
 	reasoningStage := workflowSession.Stages[llm.ReasoningWorkflowStageReasoning]
+	started := time.Now()
 	if err := storeReasoningSearchCachedResponse(runtime, db, r, sessionID, cachedEntry, reasoningStage.MaxFollowups); err != nil {
 		NewInternalError(err).Abort(c)
 		return
 	}
+	logReasoningSearchRun(runtime, r, sessionID, "cache", started, nil)
 
 	c.JSON(http.StatusOK, gin.H{
 		"cache_hit":  true,
@@ -1911,42 +1914,77 @@ func ensureRapidClassifications(ctx context.Context, runtime *llm.Runtime, sessi
 			end = len(pending)
 		}
 		batch := pending[start:end]
-		payload := struct {
-			Query            string                                  `json:"query"`
-			PreviousResponse *reasoningSearchPreviousResponseContext `json:"previous_response,omitempty"`
-			Results          []reasoningSearchCandidateInput         `json:"results"`
-		}{
-			Query:            query,
-			PreviousResponse: buildReasoningSearchPreviousResponseContext(session.RapidFollowupSeed),
-			Results:          reasoningSearchCandidateInputs(batch),
+		classifyBatch := func(candidates []llm.ReasoningSearchResult) (rapidClassificationResponse, *llm.ReasoningSearchDebugInfo, error) {
+			payload := struct {
+				Query            string                                  `json:"query"`
+				PreviousResponse *reasoningSearchPreviousResponseContext `json:"previous_response,omitempty"`
+				Results          []reasoningSearchCandidateInput         `json:"results"`
+			}{
+				Query:            query,
+				PreviousResponse: buildReasoningSearchPreviousResponseContext(session.RapidFollowupSeed),
+				Results:          reasoningSearchCandidateInputs(candidates),
+			}
+			var input bytes.Buffer
+			encoder := json.NewEncoder(&input)
+			encoder.SetEscapeHTML(false)
+			if err := encoder.Encode(payload); err != nil {
+				return rapidClassificationResponse{}, nil, err
+			}
+			promptCacheKey := llm.BuildShardedPromptCacheKey(
+				fmt.Sprintf("reasoning-search-rapid-classifier:m=%s:e=%s", stage.Model, stage.ReasoningEffort),
+				sessionID,
+			)
+			response := rapidClassificationResponse{}
+			var debug *llm.ReasoningSearchDebugInfo
+			var err error
+			// One retry when the model returns unparseable JSON (code fences, an unescaped quote such as in רב"ש):
+			// a malformed batch must not fail the whole run. Provider errors and cancellation are not retried here.
+			for attempt := 1; attempt <= reasoningSearchRapidClassificationAttempts; attempt++ {
+				response = rapidClassificationResponse{}
+				debug, err = service.GetStructuredOutputWithDebugInfo(
+					ctx,
+					llm.ReasoningSearchRapidClassificationResponseJSONSchema,
+					stage.Model,
+					&stage.MaxTokens,
+					[]llm.LLMBotMessage{
+						{Role: "system", Content: classifierSystemMessage},
+						{Role: "user", Content: strings.TrimSpace(input.String())},
+					},
+					&promptCacheKey,
+					&stage.ReasoningEffort,
+					deb,
+					&response,
+				)
+				if err == nil || !llm.IsInvalidStructuredOutput(err) || ctx.Err() != nil || attempt == reasoningSearchRapidClassificationAttempts {
+					break
+				}
+				log.Warnf("Rapid Reasoning Search classifier returned invalid JSON session=%s attempt=%d, retrying: %v", sessionID, attempt, err)
+			}
+			return response, debug, err
 		}
-		var input bytes.Buffer
-		encoder := json.NewEncoder(&input)
-		encoder.SetEscapeHTML(false)
-		if err := encoder.Encode(payload); err != nil {
-			return err
-		}
-		response := rapidClassificationResponse{}
-		promptCacheKey := llm.BuildShardedPromptCacheKey(
-			fmt.Sprintf("reasoning-search-rapid-classifier:m=%s:e=%s", stage.Model, stage.ReasoningEffort),
-			sessionID,
-		)
-		debug, err := service.GetStructuredOutputWithDebugInfo(
-			ctx,
-			llm.ReasoningSearchRapidClassificationResponseJSONSchema,
-			stage.Model,
-			&stage.MaxTokens,
-			[]llm.LLMBotMessage{
-				{Role: "system", Content: classifierSystemMessage},
-				{Role: "user", Content: strings.TrimSpace(input.String())},
-			},
-			&promptCacheKey,
-			&stage.ReasoningEffort,
-			deb,
-			&response,
-		)
+		response, debug, err := classifyBatch(batch)
 		if err != nil {
 			return err
+		}
+		if usage := rapidMainModelUsage(debug); usage != nil {
+			runs = append(runs, *usage)
+		}
+		// The model sometimes stops after the first item of a batch. Ask once more for the candidates it skipped;
+		// candidates still missing after that fall back to not_relevant below.
+		if skipped := rapidClassificationSkippedCandidates(batch, response.Results); len(skipped) > 0 && ctx.Err() == nil {
+			log.Infof("Rapid Reasoning Search classifier skipped candidates session=%s batch=%d skipped=%d, asking again", sessionID, len(batch), len(skipped))
+			retryResponse, retryDebug, retryErr := classifyBatch(skipped)
+			if retryErr != nil {
+				if ctx.Err() != nil {
+					return ctx.Err()
+				}
+				log.Warnf("Rapid Reasoning Search classifier retry for skipped candidates failed session=%s: %v", sessionID, retryErr)
+			} else {
+				response.Results = append(response.Results, retryResponse.Results...)
+			}
+			if usage := rapidMainModelUsage(retryDebug); usage != nil {
+				runs = append(runs, *usage)
+			}
 		}
 		evidenceRevisions := map[string]int{}
 		var candidatesByUID map[string]llm.ReasoningSearchResult
@@ -1993,9 +2031,7 @@ func ensureRapidClassifications(ctx context.Context, runtime *llm.Runtime, sessi
 			}
 			classifications = append(classifications, item)
 		}
-		if usage := rapidMainModelUsage(debug); usage != nil {
-			runs = append(runs, *usage)
-		}
+		scoreRapidClassificationsSemantically(ctx, runtime.RapidEmbedder, sessionID, query, batch, classifications)
 		if err := ctx.Err(); err != nil {
 			return err
 		}
@@ -2004,6 +2040,24 @@ func ensureRapidClassifications(ctx context.Context, runtime *llm.Runtime, sessi
 		}
 	}
 	return nil
+}
+
+// rapidClassificationSkippedCandidates returns the batch candidates the classifier did not return.
+func rapidClassificationSkippedCandidates(batch []llm.ReasoningSearchResult, returned []llm.ReasoningSearchRapidClassification) []llm.ReasoningSearchResult {
+	returnedUIDs := map[string]bool{}
+	for _, item := range returned {
+		if normalizeRapidRelevance(item.Relevance) != "" {
+			returnedUIDs[strings.TrimSpace(item.MDBUID)] = true
+		}
+	}
+	skipped := []llm.ReasoningSearchResult{}
+	for _, candidate := range batch {
+		uid := strings.TrimSpace(candidate.MDBUID)
+		if uid != "" && !returnedUIDs[uid] {
+			skipped = append(skipped, candidate)
+		}
+	}
+	return skipped
 }
 
 func rapidClassificationPendingCandidates(session *llm.ReasoningWorkflowSession) []llm.ReasoningSearchResult {
@@ -2116,6 +2170,16 @@ func sortRapidVisibleResults(results []llm.ReasoningSearchResult, classification
 		rightRelevance := rapidRelevanceRank(classifications[results[j].MDBUID].Relevance)
 		if leftRelevance != rightRelevance {
 			return leftRelevance > rightRelevance
+		}
+
+		// Inside a label: query–candidate similarity when available (see reasoning_search_rapid_semantic.go).
+		// Scored results go first so the order stays consistent if one batch could not be scored.
+		left, right := classifications[results[i].MDBUID], classifications[results[j].MDBUID]
+		if left.HasSemanticScore != right.HasSemanticScore {
+			return left.HasSemanticScore
+		}
+		if left.HasSemanticScore && left.SemanticScore != right.SemanticScore {
+			return left.SemanticScore > right.SemanticScore
 		}
 
 		leftScore := rapidResultSortScore(results[i], uiLanguage)
@@ -2581,10 +2645,14 @@ func executeReasoningSearchForSessionByMode(ctx context.Context, runtime *llm.Ru
 	if err != nil {
 		return err
 	}
+	started := time.Now()
 	if session.Rapid {
-		return executeRapidReasoningSearchForSession(ctx, runtime, db, r, responseSessionID)
+		err = executeRapidReasoningSearchForSession(ctx, runtime, db, r, responseSessionID)
+	} else {
+		err = executeReasoningSearchForSession(ctx, runtime, db, r, responseSessionID, enableDraft)
 	}
-	return executeReasoningSearchForSession(ctx, runtime, db, r, responseSessionID, enableDraft)
+	logReasoningSearchRun(runtime, r, responseSessionID, "run", started, err)
+	return err
 }
 
 func executeRapidReasoningSearchForSession(ctx context.Context, runtime *llm.Runtime, db *sql.DB, r ReasoningSearchRequest, responseSessionID string) (err error) {

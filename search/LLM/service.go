@@ -46,4 +46,12 @@ type Runtime struct {
 	AIToolsConfig  *AIToolsConfig
 	DraftConfig    *ReasoningSearchDraftConfig
 	RapidConfig    *ReasoningSearchRapidConfig
+	// RapidEmbedder is optional (nil unless [vector] is enabled with rapid-semantic-sort): the rapid classifier
+	// stores a query–candidate similarity per candidate, which orders results inside one relevance label.
+	RapidEmbedder TextEmbedder
+}
+
+// TextEmbedder returns one vector per input, in input order (integration.EmbeddingClient).
+type TextEmbedder interface {
+	Embed(ctx context.Context, inputs []string) ([][]float32, string, error)
 }

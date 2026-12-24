@@ -1,0 +1,282 @@
+[
+ {
+  "id": "che01",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך הכי נכון ללמוד את חכמת הקבלה",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che02",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך להגדיל את חשיבות הבורא",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che03",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך לא להפוך את התפילה למכאנית",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che04",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך לנהל מחלוקת",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che05",
+  "kind": "idea",
+  "language": "he",
+  "query": "האם ניתן לשחזר מידע מגלגול קודם?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che06",
+  "kind": "idea",
+  "language": "he",
+  "query": "האם המקובל מרגיש כאב",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che07",
+  "kind": "idea",
+  "language": "he",
+  "query": "אמונה למעלה מהדעת – לפני או אחרי המחסום?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che08",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך להתפלל נכון על חבר",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che09",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך להתייחס אל העבר",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "che10",
+  "kind": "idea",
+  "language": "he",
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru01",
+  "kind": "idea",
+  "language": "ru",
+  "query": "что делать со страхом",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru02",
+  "kind": "idea",
+  "language": "ru",
+  "query": "почему люди меня раздражают",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru03",
+  "kind": "idea",
+  "language": "ru",
+  "query": "как маасер помогает удерживать правильное намерение",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru04",
+  "kind": "idea",
+  "language": "ru",
+  "query": "как относиться ко внешнему миру",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru05",
+  "kind": "idea",
+  "language": "ru",
+  "query": "можно ли измерить развитие десятки?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru06",
+  "kind": "idea",
+  "language": "ru",
+  "query": "как проводить выяснения в десятке и не поругаться",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru07",
+  "kind": "idea",
+  "language": "ru",
+  "query": "как помочь подругам в падении",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru08",
+  "kind": "idea",
+  "language": "ru",
+  "query": "почему не работают молитвы",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru09",
+  "kind": "idea",
+  "language": "ru",
+  "query": "как быстро перейти из левой линии в правую",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cru10",
+  "kind": "idea",
+  "language": "ru",
+  "query": "у кого учился каббале моисей?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen01",
+  "kind": "idea",
+  "language": "en",
+  "query": "how not to become a burden for loved ones",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen02",
+  "kind": "idea",
+  "language": "en",
+  "query": "how does the upper light work?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen03",
+  "kind": "idea",
+  "language": "en",
+  "query": "is suffering a punishment from god?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen04",
+  "kind": "idea",
+  "language": "en",
+  "query": "what is a second nature",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen05",
+  "kind": "idea",
+  "language": "en",
+  "query": "why is the importance of friends necessary?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen06",
+  "kind": "idea",
+  "language": "en",
+  "query": "how do i remove my greed",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen07",
+  "kind": "idea",
+  "language": "en",
+  "query": "how to fill a deficiency",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen08",
+  "kind": "idea",
+  "language": "en",
+  "query": "how to ovecome obstacles in our work",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen09",
+  "kind": "idea",
+  "language": "en",
+  "query": "can everyone heal others?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "cen10",
+  "kind": "idea",
+  "language": "en",
+  "query": "when was the bible written?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ces01",
+  "kind": "idea",
+  "language": "es",
+  "query": "¿por qué parece que tras el esfuerzo, en lugar de progresar, retrocedemos?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ces02",
+  "kind": "idea",
+  "language": "es",
+  "query": "¿que es amar al prójimo?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ces03",
+  "kind": "idea",
+  "language": "es",
+  "query": "¿cómo influyen los pensamientos en la vida y la realidad?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ces04",
+  "kind": "idea",
+  "language": "es",
+  "query": "¿qué es la humildad en cabalá?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ces05",
+  "kind": "idea",
+  "language": "es",
+  "query": "cómo se llama la luz que sale de azmuto",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ct01",
+  "kind": "exact",
+  "language": "he",
+  "query": "מהו כריתת ברית בעבודה",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ct02",
+  "kind": "exact",
+  "language": "he",
+  "query": "מהו ההבדל בין חוק למשפט, בעבודה",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ct03",
+  "kind": "exact",
+  "language": "ru",
+  "query": "что такое человек и что такое животное в духовной работе",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ct04",
+  "kind": "exact",
+  "language": "en",
+  "query": "what to look for in the assembly of friends",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ {
+  "id": "ct05",
+  "kind": "exact",
+  "language": "en",
+  "query": "why is the torah called “middle line” in the work?",
+  "source": "chronicles 2025-10..2026-10"
+ }
+]
