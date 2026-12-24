@@ -4815,3 +4815,611 @@
 {"query_id": "len23", "result_type": "collections", "uid": "zf4lLwyI", "grade": 2, "grader": "human-2021", "at": "2026-12-23", "note": "human 2021 expectation; model graded 1: whole New Life series"}
 {"query_id": "len29", "result_type": "collections", "uid": "946KH4AF", "grade": 2, "grader": "human-2021", "at": "2026-12-23", "note": "human 2021 expectation; model graded 0: program collection not tied to Kosinec as far as known"}
 {"query_id": "len29", "result_type": "units", "uid": "voo2mKrE", "grade": 2, "grader": "human-2021", "at": "2026-12-23", "note": "human 2021 expectation; model graded 0: Laitman daily lesson clip, not Kosinec"}
+{"query_id": "lru28", "result_type": "units", "uid": "WpIpr0MA", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TV episode on open letter; not Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "LmVzTAog", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "1O1EMReC", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "KSOhDjL5", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "YkCg0RF5", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "ZLCc4nyD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "units", "uid": "dtkOFloc", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "source excerpts on dvekut; quotes one letter only"}
+{"query_id": "lru28", "result_type": "sources", "uid": "GW2ZAf5C", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "hJYWFwxg", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "b1zQfKle", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "7XDwRi1f", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "V7H2ld8J", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "DvjrPmWd", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "YsBDndDL", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "LpOSTRQu", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "Ldgel5zV", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one letter; user wants Letters section"}
+{"query_id": "lru28", "result_type": "sources", "uid": "b8SHlrfH", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash Letters section itself"}
+{"query_id": "lru28", "result_type": "units", "uid": "KECYkhGn", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on Rabash letters; partial"}
+{"query_id": "lru28", "result_type": "units", "uid": "G4liEb0z", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on Rabash letters; partial"}
+{"query_id": "lru28", "result_type": "units", "uid": "NnwOOCV3", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on Rabash letters; partial"}
+{"query_id": "lru28", "result_type": "units", "uid": "bIgXPp8b", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on Rabash letters; partial"}
+{"query_id": "lru28", "result_type": "units", "uid": "FcRKHF0A", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on Rabash letters; partial"}
+{"query_id": "lru28", "result_type": "units", "uid": "bdEiKl9e", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on Rabash letters; partial"}
+{"query_id": "lru28", "result_type": "units", "uid": "ZMZR57FM", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on Rabash letters; partial"}
+{"query_id": "lru28", "result_type": "units", "uid": "iHlJfUau", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on Rabash letters; partial"}
+{"query_id": "len03", "result_type": "units", "uid": "UTXxE1EJ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson about preparing for the congress"}
+{"query_id": "len03", "result_type": "units", "uid": "kc23gg7P", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson only mentions the congress"}
+{"query_id": "len03", "result_type": "units", "uid": "oJWXEEtr", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson only mentions the congress"}
+{"query_id": "len03", "result_type": "tags", "uid": "JkMUT06L", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Kabbalah convention topic page"}
+{"query_id": "len03", "result_type": "units", "uid": "ZW34wKQJ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TV episode about a convention"}
+{"query_id": "len03", "result_type": "collections", "uid": "euc0KZ7A", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "len03", "result_type": "collections", "uid": "zameGCSq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "len03", "result_type": "collections", "uid": "kjJg1okl", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "len03", "result_type": "collections", "uid": "HtdM6foA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "len03", "result_type": "collections", "uid": "nDiIdEiW", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "len03", "result_type": "collections", "uid": "p7Gs3xVt", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "len03", "result_type": "collections", "uid": "4MjW0WBq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "len03", "result_type": "collections", "uid": "7DPMcz0z", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "len03", "result_type": "collections", "uid": "oYf0d7KX", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "lhe11", "result_type": "collections", "uid": "jTy3Lcwp", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TV series on convention preparation"}
+{"query_id": "lhe11", "result_type": "units", "uid": "W0BIVvQ0", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "episode of convention preparation program"}
+{"query_id": "lhe11", "result_type": "units", "uid": "C7gQHGgC", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson preparing for a convention"}
+{"query_id": "lhe11", "result_type": "units", "uid": "wBP3zP0S", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "episode of convention preparation program"}
+{"query_id": "lhe11", "result_type": "units", "uid": "cfYFQziZ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "episode of convention preparation program"}
+{"query_id": "lhe11", "result_type": "units", "uid": "ZW34wKQJ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "episode of convention preparation program"}
+{"query_id": "lhe11", "result_type": "units", "uid": "dvsuMQcC", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "episode of convention preparation program"}
+{"query_id": "lhe11", "result_type": "units", "uid": "fn2LquQv", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "episode of convention preparation program"}
+{"query_id": "lhe11", "result_type": "units", "uid": "BjDxgXzc", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "episode of convention preparation program"}
+{"query_id": "lhe11", "result_type": "collections", "uid": "zameGCSq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "lhe11", "result_type": "collections", "uid": "p7Gs3xVt", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "lhe11", "result_type": "collections", "uid": "4MjW0WBq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "lhe11", "result_type": "collections", "uid": "EJss32Mt", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one convention; user wants conventions overall"}
+{"query_id": "lhe17", "result_type": "units", "uid": "6T0Qt773", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TV episode on Rabash's method"}
+{"query_id": "lhe17", "result_type": "collections", "uid": "h4yZttSo", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "program series on Rabash's articles"}
+{"query_id": "lhe17", "result_type": "units", "uid": "ZxL8yHRV", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on a Rabash record"}
+{"query_id": "lhe17", "result_type": "collections", "uid": "sfIs6mxE", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "program series on Rabash's articles"}
+{"query_id": "lhe17", "result_type": "collections", "uid": "hKeLshzT", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "program on Rabash's book Shlavei HaSulam; partial"}
+{"query_id": "lhe17", "result_type": "units", "uid": "g4TT3MiJ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson on a Rabash record"}
+{"query_id": "lhe17", "result_type": "units", "uid": "VrgqBjuq", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson centrally about Rabash the kabbalist"}
+{"query_id": "lhe17", "result_type": "units", "uid": "msfbYCf4", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "episode on one Rabash excerpt"}
+{"query_id": "lhe17", "result_type": "units", "uid": "ub16XPmI", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Q&A episode; one topic on Rabash lessons"}
+{"query_id": "lhe17", "result_type": "units", "uid": "csoXWfCb", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash recording on TES; partial"}
+{"query_id": "lhe17", "result_type": "units", "uid": "9nbi5LFj", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Baal HaSulam lesson; Rabash mentioned in passing"}
+{"query_id": "lru14", "result_type": "units", "uid": "Up998sFN", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unrelated lesson; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "kRrTfUo0", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unrelated lesson; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "ZIZaqsCg", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "other radio program; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "zZWgNxkO", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "other radio program; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "jEw6DIhR", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "other radio program; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "4Zd7nIMz", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "other radio program; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "gcdMhYT6", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "other radio program; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "D1sdGcAZ", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "other radio program; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "9MhSOZ0w", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "other radio program; not the blog radio version"}
+{"query_id": "lru14", "result_type": "units", "uid": "lytlByCS", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "other radio program; not the blog radio version"}
+{"query_id": "len32", "result_type": "units", "uid": "nu2UPWpw", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unrelated; not the Marshmallow kids program"}
+{"query_id": "len32", "result_type": "sources", "uid": "btYyM6yY", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unrelated; not the Marshmallow kids program"}
+{"query_id": "len32", "result_type": "units", "uid": "WNLZBAt5", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unrelated; not the Marshmallow kids program"}
+{"query_id": "len32", "result_type": "units", "uid": "TCnjhwvU", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unrelated; not the Marshmallow kids program"}
+{"query_id": "len32", "result_type": "units", "uid": "3PFX9z3c", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unrelated; not the Marshmallow kids program"}
+{"query_id": "len32", "result_type": "units", "uid": "hBoV5mV7", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unrelated; not the Marshmallow kids program"}
+{"query_id": "len32", "result_type": "posts", "uid": "2-56397", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "blog post on Marshmallow children's musical"}
+{"query_id": "len32", "result_type": "units", "uid": "tykgIYQh", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "clip from Marshmallow TV program"}
+{"query_id": "len32", "result_type": "units", "uid": "tK09jmHn", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Marshmallow film; one item of kids content"}
+{"query_id": "len11", "result_type": "units", "uid": "lP6tGj3u", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "mentions integral education in passing; not Opening Doors"}
+{"query_id": "len11", "result_type": "units", "uid": "EVv78GL7", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "mentions integral education in passing; not Opening Doors"}
+{"query_id": "len11", "result_type": "units", "uid": "dk10Uqlc", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "mentions integral education in passing; not Opening Doors"}
+{"query_id": "len11", "result_type": "posts", "uid": "2-101471", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "mentions integral education in passing; not Opening Doors"}
+{"query_id": "len11", "result_type": "posts", "uid": "2-44146", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "blog post on integral education; not Opening Doors program"}
+{"query_id": "len11", "result_type": "posts", "uid": "2-45651", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "blog post on integral education; not Opening Doors program"}
+{"query_id": "len11", "result_type": "posts", "uid": "2-84173", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "blog post on integral education; not Opening Doors program"}
+{"query_id": "len11", "result_type": "units", "uid": "M13owsEM", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "mentions integral education in passing; not Opening Doors"}
+{"query_id": "lru27", "result_type": "units", "uid": "KCoWV6pt", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one seminar; user wants workshops overall"}
+{"query_id": "lru27", "result_type": "units", "uid": "uMU60fNV", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one seminar; user wants workshops overall"}
+{"query_id": "lru27", "result_type": "units", "uid": "JUuj1bI3", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one seminar; user wants workshops overall"}
+{"query_id": "lru27", "result_type": "units", "uid": "GRXvLhbH", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one seminar; user wants workshops overall"}
+{"query_id": "lru27", "result_type": "units", "uid": "wAFItkRQ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one seminar; user wants workshops overall"}
+{"query_id": "lru27", "result_type": "units", "uid": "nDtpH1PR", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one seminar; user wants workshops overall"}
+{"query_id": "lru27", "result_type": "units", "uid": "woyXVmwh", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one seminar; user wants workshops overall"}
+{"query_id": "lru27", "result_type": "units", "uid": "IIOpL5vh", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one seminar; user wants workshops overall"}
+{"query_id": "lhe08", "result_type": "sources", "uid": "kVVhuoxu", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "section of Zohar for All"}
+{"query_id": "lhe08", "result_type": "units", "uid": "ZXbJkjtu", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar lesson part"}
+{"query_id": "lhe08", "result_type": "sources", "uid": "KeWP6tLN", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "section of Zohar for All"}
+{"query_id": "lhe08", "result_type": "sources", "uid": "IPGwdkek", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "section of Zohar for All"}
+{"query_id": "lhe08", "result_type": "collections", "uid": "i3z8u1ip", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar lesson series; partial"}
+{"query_id": "lhe08", "result_type": "collections", "uid": "R25HIPAm", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar LaAm lesson collection"}
+{"query_id": "lhe08", "result_type": "collections", "uid": "epJwSoWa", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar lesson series; partial"}
+{"query_id": "lhe26", "result_type": "units", "uid": "f7WY7n3B", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "lesson with friends-gathering preparation questions"}
+{"query_id": "lhe26", "result_type": "units", "uid": "s5O1ydis", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "unity workshop on importance of preparation"}
+{"query_id": "lhe26", "result_type": "units", "uid": "OGTUDayA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one preparatory friends gathering"}
+{"query_id": "lhe26", "result_type": "units", "uid": "K2ewyDd0", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one preparatory friends gathering"}
+{"query_id": "lhe26", "result_type": "units", "uid": "zYVdpfNf", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one preparatory friends gathering"}
+{"query_id": "lhe26", "result_type": "units", "uid": "DzCBVIiv", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one preparatory friends gathering"}
+{"query_id": "len21", "result_type": "units", "uid": "mamBtwis", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "word match only; user wants meals section"}
+{"query_id": "len21", "result_type": "units", "uid": "Grw8YRcH", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "word match only; user wants meals section"}
+{"query_id": "len21", "result_type": "units", "uid": "ggiiwjK2", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "word match only; user wants meals section"}
+{"query_id": "len21", "result_type": "units", "uid": "cCclJ5cg", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "word match only; user wants meals section"}
+{"query_id": "len21", "result_type": "sources", "uid": "HujVytxA", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "word match only; user wants meals section"}
+{"query_id": "lhe16", "result_type": "units", "uid": "yMts7dAL", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "compilation titled Good Environment; related"}
+{"query_id": "lhe16", "result_type": "sources", "uid": "4AtF9tGS", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "source on choosing environment; related"}
+{"query_id": "lhe16", "result_type": "sources", "uid": "hw2BkqhM", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "source on choosing environment; related"}
+{"query_id": "lhe16", "result_type": "sources", "uid": "oQiMx1rl", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "source on choosing environment; related"}
+{"query_id": "lhe16", "result_type": "sources", "uid": "wUb2fOWP", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Shamati on caring for environment; related"}
+{"query_id": "lru18", "result_type": "tags", "uid": "6IV7PkkL", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Pesach topic page"}
+{"query_id": "lru18", "result_type": "units", "uid": "JJk1wnvg", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Pesach lesson; partial"}
+{"query_id": "lru18", "result_type": "tags", "uid": "J33av520", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Egyptian exile topic; related to Pesach"}
+{"query_id": "lru18", "result_type": "units", "uid": "5NtbT2nA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TV episode on Pesach"}
+{"query_id": "lru18", "result_type": "units", "uid": "GSCc6huD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Pesach lesson; partial"}
+{"query_id": "lhe19", "result_type": "units", "uid": "LWAzBfi4", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "a talk with Rav; one item of talks"}
+{"query_id": "lhe19", "result_type": "units", "uid": "UT4zNhs1", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "a talk with Rav; one item of talks"}
+{"query_id": "lhe19", "result_type": "units", "uid": "PR0OoeeO", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "a talk with Rav; one item of talks"}
+{"query_id": "lhe19", "result_type": "units", "uid": "OEz42AKh", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "a talk with Rav; one item of talks"}
+{"query_id": "lhe19", "result_type": "units", "uid": "n8by3KC6", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "a talk with Rav; one item of talks"}
+{"query_id": "lru16", "result_type": "tags", "uid": "8f0WjIv5", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "related family topic page; not marriage itself"}
+{"query_id": "lru16", "result_type": "tags", "uid": "mgz4wkdD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "related family topic page; not marriage itself"}
+{"query_id": "lru16", "result_type": "tags", "uid": "GimZtdHR", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "related family topic page; not marriage itself"}
+{"query_id": "lru16", "result_type": "tags", "uid": "BMeF4yJe", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Love in relationships topic; close to marriage"}
+{"query_id": "len22", "result_type": "units", "uid": "EdUSTuNB", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "off topic, no Learning Center relation"}
+{"query_id": "len22", "result_type": "units", "uid": "XEHBRWwy", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "off topic, no Learning Center relation"}
+{"query_id": "len22", "result_type": "sources", "uid": "NlESBGzL", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "off topic, no Learning Center relation"}
+{"query_id": "lhe07", "result_type": "tags", "uid": "ZziuOpqE", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Korban Pesach topic; related"}
+{"query_id": "lhe07", "result_type": "sources", "uid": "ydMTRnMV", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar section on Pesach"}
+{"query_id": "lhe07", "result_type": "units", "uid": "5NtbT2nA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TV episode on Pesach"}
+{"query_id": "lru32", "result_type": "units", "uid": "t9PfQwLC", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "wine word match; not lecturer Vinokur"}
+{"query_id": "lru32", "result_type": "sources", "uid": "cGO0h5sW", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "wine word match; not lecturer Vinokur"}
+{"query_id": "lru32", "result_type": "sources", "uid": "ZEPIzcHJ", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "wine word match; not lecturer Vinokur"}
+{"query_id": "lru20", "result_type": "units", "uid": "LGrzjXj1", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one women's lesson; user wants women lessons"}
+{"query_id": "lru20", "result_type": "units", "uid": "soVKAa8p", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one women's lesson; user wants women lessons"}
+{"query_id": "lru20", "result_type": "units", "uid": "CfIHgSjK", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "one women's lesson; user wants women lessons"}
+{"query_id": "len25", "result_type": "units", "uid": "xu6MQyMy", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "not Italian-language content section"}
+{"query_id": "len25", "result_type": "units", "uid": "SZtATEci", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "not Italian-language content section"}
+{"query_id": "lru33", "result_type": "units", "uid": "fn1UH6yG", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Sochi congress lesson; related to Sochi group"}
+{"query_id": "lru33", "result_type": "units", "uid": "Pipzji7Y", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Sochi congress lesson; related to Sochi group"}
+{"query_id": "lhe33", "result_type": "tags", "uid": "acMeGwUz", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Theater topic page"}
+{"query_id": "len18", "result_type": "sources", "uid": "DrsQS1MO", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "ze5dolz3", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "zCY8AVzl", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "RgsXf1yr", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "37cdWCQP", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "t1K8lcXU", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "hrAUBvUI", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "F8yCmcC4", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "FWrR48Bb", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Library text, word match only; not the TV program"}
+{"query_id": "len18", "result_type": "units", "uid": "ccQhyidk", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson excerpt clip with the phrase; not the TV program"}
+{"query_id": "len18", "result_type": "units", "uid": "elhnNjT5", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson excerpt clip with the phrase; not the TV program"}
+{"query_id": "len18", "result_type": "units", "uid": "khGxNt6J", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson excerpt clip with the phrase; not the TV program"}
+{"query_id": "len18", "result_type": "units", "uid": "Jpm8p4ps", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson quoting the phrase; not the TV program"}
+{"query_id": "len18", "result_type": "units", "uid": "XDeXjQ55", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson quoting the phrase; not the TV program"}
+{"query_id": "len18", "result_type": "units", "uid": "o0M6eByC", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson quoting the phrase; not the TV program"}
+{"query_id": "len18", "result_type": "sources", "uid": "UgpkiWIP", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash letter quoting the phrase; not the program"}
+{"query_id": "len18", "result_type": "units", "uid": "l6xqBpLF", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson excerpt clip with the phrase; not the TV program"}
+{"query_id": "len18", "result_type": "units", "uid": "nXSIHx8c", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson excerpt clip with the phrase; not the TV program"}
+{"query_id": "len18", "result_type": "posts", "uid": "4-87789", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post titled with phrase; not the TV program"}
+{"query_id": "len13", "result_type": "collections", "uid": "J8U7Woot", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TV program on Study of the Ten Sefirot; partial"}
+{"query_id": "len13", "result_type": "collections", "uid": "fxX7hsRq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Program on the Ten Sefirot; partial"}
+{"query_id": "len13", "result_type": "units", "uid": "5Ytf7nOu", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Intro program, only mentions sefirotic tree"}
+{"query_id": "len13", "result_type": "sources", "uid": "F4OmLKdG", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Preface opens by explaining the ten Sefirot centrally"}
+{"query_id": "len13", "result_type": "sources", "uid": "IE2sFFPH", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "General preface, treats Sefirot partly"}
+{"query_id": "len13", "result_type": "sources", "uid": "nZicYkes", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TES section, technical sefirot detail"}
+{"query_id": "len13", "result_type": "sources", "uid": "PtDrdt9v", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TES section, technical sefirot detail"}
+{"query_id": "len13", "result_type": "sources", "uid": "uFXxOf8q", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar section on ten Sefirot of blocking; partial"}
+{"query_id": "len13", "result_type": "sources", "uid": "WHhza84o", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Shamati article on man and the Sefirot; partial"}
+{"query_id": "len13", "result_type": "collections", "uid": "kMuGAINU", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TES lesson series; related, not the concept itself"}
+{"query_id": "len13", "result_type": "collections", "uid": "Nzyr5aKR", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson series on Introduction to TES; partial"}
+{"query_id": "len13", "result_type": "collections", "uid": "LIItrqtv", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson series on Introduction to TES; partial"}
+{"query_id": "len13", "result_type": "collections", "uid": "2NdYlVgr", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson series on Introduction to TES; partial"}
+{"query_id": "len13", "result_type": "collections", "uid": "c361HVQj", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TES part lesson series; partial"}
+{"query_id": "len13", "result_type": "collections", "uid": "hZI89HhA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TES part lesson series; partial"}
+{"query_id": "len13", "result_type": "collections", "uid": "eqy4c2gM", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TES part lesson series; partial"}
+{"query_id": "len04", "result_type": "units", "uid": "J4cDQAJy", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Shamati clip, part of Shamati series"}
+{"query_id": "len04", "result_type": "units", "uid": "16f0Fw7M", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Shamati clip, part of Shamati series"}
+{"query_id": "len04", "result_type": "units", "uid": "819jR6Wp", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Shamati clip, part of Shamati series"}
+{"query_id": "len04", "result_type": "units", "uid": "2CPuisHd", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Shamati clip, part of Shamati series"}
+{"query_id": "len04", "result_type": "posts", "uid": "2-318238", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post about Shamati; related"}
+{"query_id": "len04", "result_type": "sources", "uid": "ogAG7Q0h", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of one Shamati article"}
+{"query_id": "len04", "result_type": "sources", "uid": "WGtjOrPm", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of one Shamati article"}
+{"query_id": "len04", "result_type": "sources", "uid": "cuFXlgfU", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of one Shamati article"}
+{"query_id": "len04", "result_type": "sources", "uid": "pqsh4HGz", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of one Shamati article"}
+{"query_id": "len04", "result_type": "sources", "uid": "Hlcb9v71", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of one Shamati article"}
+{"query_id": "len04", "result_type": "sources", "uid": "VRCdWdI0", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of one Shamati article"}
+{"query_id": "len04", "result_type": "sources", "uid": "3ybHEzdu", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of one Shamati article"}
+{"query_id": "len04", "result_type": "sources", "uid": "rKYq43C2", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Shamati article"}
+{"query_id": "lru17", "result_type": "units", "uid": "ZJiNWErk", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on a Rabash article"}
+{"query_id": "lru17", "result_type": "units", "uid": "mOiW9M7C", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Only mentions Rabash"}
+{"query_id": "lru17", "result_type": "units", "uid": "tzLxt84H", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Excerpt compilation quoting Rabash"}
+{"query_id": "lru17", "result_type": "units", "uid": "9B6Wf7fE", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk about Rabash and his articles"}
+{"query_id": "lru17", "result_type": "units", "uid": "AdzyiTYZ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk about missing Rabash"}
+{"query_id": "lru17", "result_type": "units", "uid": "3uU0yTwk", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Story about Rabash"}
+{"query_id": "lru17", "result_type": "units", "uid": "g4nRi7Ua", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk on criticism, Rabash anecdote only"}
+{"query_id": "lru17", "result_type": "units", "uid": "0ggzZW8B", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk on prayer, mentions Rabash"}
+{"query_id": "lru17", "result_type": "units", "uid": "uKg4B2Yc", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash original talk recording"}
+{"query_id": "lru17", "result_type": "units", "uid": "Bx0u8nQE", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash original audio recording, one item"}
+{"query_id": "lru17", "result_type": "units", "uid": "eOAMTbH9", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash original audio recording, one item"}
+{"query_id": "lru17", "result_type": "units", "uid": "XMXIrKAb", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash original audio recording, one item"}
+{"query_id": "lru17", "result_type": "units", "uid": "Ulz5QEvq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash original audio recording, one item"}
+{"query_id": "lhe14", "result_type": "units", "uid": "TdjzLkOX", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash lesson, mentions singing in passing"}
+{"query_id": "lhe14", "result_type": "units", "uid": "9iaTQNsd", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Program on Kabbalistic music and songwriting"}
+{"query_id": "lhe14", "result_type": "units", "uid": "8zefuDZd", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk on melody, partly about songs"}
+{"query_id": "lhe14", "result_type": "units", "uid": "jlacdRyO", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Collection of convention songs and clips"}
+{"query_id": "lhe14", "result_type": "units", "uid": "kYxkMRWO", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip on spiritual root of songs"}
+{"query_id": "lhe14", "result_type": "collections", "uid": "Wf6hSJ3m", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Songs collection"}
+{"query_id": "lhe14", "result_type": "collections", "uid": "BXHikr5F", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Songs collection"}
+{"query_id": "lhe14", "result_type": "collections", "uid": "KazQDx3r", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Songs collection"}
+{"query_id": "lhe14", "result_type": "collections", "uid": "uN3ZT2Xr", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Songs collection"}
+{"query_id": "lhe14", "result_type": "collections", "uid": "smsNxE2W", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Songs collection"}
+{"query_id": "len16", "result_type": "units", "uid": "sBarChBF", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Simhat Torah excerpts, different thing"}
+{"query_id": "len16", "result_type": "units", "uid": "qtiVhVfQ", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Simhat Torah excerpts, different thing"}
+{"query_id": "len16", "result_type": "units", "uid": "LEjW2zqR", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Simhat Torah excerpts, different thing"}
+{"query_id": "len16", "result_type": "sources", "uid": "2bscFWf4", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Matan Torah article, shares word only"}
+{"query_id": "len16", "result_type": "sources", "uid": "Odf7GUTo", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar section on written and oral Torah; related"}
+{"query_id": "len16", "result_type": "collections", "uid": "HiOIXeF7", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Matan Torah lesson series, shares word only"}
+{"query_id": "len16", "result_type": "collections", "uid": "Ub260QTj", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Matan Torah lesson series, shares word only"}
+{"query_id": "len16", "result_type": "collections", "uid": "CTR9FjCC", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Matan Torah lesson series, shares word only"}
+{"query_id": "len16", "result_type": "collections", "uid": "w7sBBakI", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Matan Torah lesson series, shares word only"}
+{"query_id": "lru07", "result_type": "sources", "uid": "ALlyoveA", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Preface to the Zohar, not Zohar LaAm"}
+{"query_id": "lru07", "result_type": "sources", "uid": "hMIU3Zqg", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Part of the Zohar book"}
+{"query_id": "lru07", "result_type": "sources", "uid": "f8zL1Pcv", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Part of the Zohar book"}
+{"query_id": "lru07", "result_type": "sources", "uid": "K8PGCnrW", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Part of the Zohar book"}
+{"query_id": "lru07", "result_type": "posts", "uid": "1-46774", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post about the Zohar LaAm book"}
+{"query_id": "lru07", "result_type": "units", "uid": "hUtAvIuH", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TV episode discussing Zohar LaAm book"}
+{"query_id": "lru07", "result_type": "units", "uid": "iyxiwwVN", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Meal on the Zohar for the people; related"}
+{"query_id": "lru07", "result_type": "posts", "uid": "1-15738", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post on talk about Zohar for the people"}
+{"query_id": "lru07", "result_type": "collections", "uid": "R25HIPAm", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar lesson series; partial"}
+{"query_id": "lru15", "result_type": "posts", "uid": "1-154405", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Concert of Baal HaSulam's music"}
+{"query_id": "lru15", "result_type": "units", "uid": "4rKJWoLb", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Program on Baal HaSulam's musical works"}
+{"query_id": "lru15", "result_type": "posts", "uid": "4-170762", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Post on Baal HaSulam as musician and composer"}
+{"query_id": "lru15", "result_type": "units", "uid": "XyOdw9Vt", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Article on music, mentions Baal HaSulam"}
+{"query_id": "lru15", "result_type": "posts", "uid": "4-123151", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Concert of Baal HaSulam melodies"}
+{"query_id": "lru15", "result_type": "posts", "uid": "4-162685", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Post on Baal HaSulam melodies"}
+{"query_id": "lru15", "result_type": "posts", "uid": "4-97601", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Baal HaSulam music in festival concert"}
+{"query_id": "lru15", "result_type": "units", "uid": "9iaTQNsd", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Program on Kabbalistic music, partly his melodies project"}
+{"query_id": "lhe05", "result_type": "units", "uid": "PFtAXovM", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Excerpt compilation, words only; not the TV program"}
+{"query_id": "lhe05", "result_type": "units", "uid": "N5MfaUtQ", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson clip, words only; not the TV program"}
+{"query_id": "lhe05", "result_type": "units", "uid": "YDOkGVaX", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "New Life excerpt on Kabbalists' writings; different program"}
+{"query_id": "lhe05", "result_type": "posts", "uid": "4-170970", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post, words only; not the TV program"}
+{"query_id": "lhe05", "result_type": "units", "uid": "byQXsdXP", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson, words only; not the TV program"}
+{"query_id": "lhe05", "result_type": "sources", "uid": "LJx5XRtd", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Source compilation, words only; not the TV program"}
+{"query_id": "lhe05", "result_type": "units", "uid": "kjrr0kPD", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on Kabbalists' writings; not the TV program"}
+{"query_id": "lhe30", "result_type": "units", "uid": "XE4yHDDI", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Mentions the term only; user wanted the book"}
+{"query_id": "lhe30", "result_type": "units", "uid": "VERqyPSA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on Shamati article about point in heart"}
+{"query_id": "lhe30", "result_type": "units", "uid": "D7vCxLJz", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Mentions the term only; user wanted the book"}
+{"query_id": "lhe30", "result_type": "sources", "uid": "XzkCbPBH", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Source text on the point in the heart"}
+{"query_id": "lhe30", "result_type": "units", "uid": "wEBY4Pvy", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Mentions the term only; user wanted the book"}
+{"query_id": "lhe30", "result_type": "units", "uid": "rxWSMvpu", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Mentions the term only; user wanted the book"}
+{"query_id": "lhe30", "result_type": "units", "uid": "sknZavBu", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Mentions the term only; user wanted the book"}
+{"query_id": "lhe02", "result_type": "posts", "uid": "4-168259", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post sharing words 'new life'"}
+{"query_id": "lhe02", "result_type": "units", "uid": "DA5ZkbXr", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson mentioning new life, not the program"}
+{"query_id": "lhe02", "result_type": "units", "uid": "9ivBlvGo", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of New Life"}
+{"query_id": "lhe02", "result_type": "units", "uid": "DebNHJ9f", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of New Life"}
+{"query_id": "lhe02", "result_type": "units", "uid": "vakNgZIO", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of New Life"}
+{"query_id": "lhe25", "result_type": "units", "uid": "fWtHJQ8V", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Different date or numeric match only"}
+{"query_id": "lhe25", "result_type": "units", "uid": "rtC5MW7D", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Different date or numeric match only"}
+{"query_id": "lhe25", "result_type": "units", "uid": "fskkYCgq", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Different date or numeric match only"}
+{"query_id": "lhe25", "result_type": "units", "uid": "nttRzU83", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Different date or numeric match only"}
+{"query_id": "lhe25", "result_type": "units", "uid": "tVPGAwQ0", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Different date or numeric match only"}
+{"query_id": "lru22", "result_type": "units", "uid": "IUHGXlG9", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Off topic (tzimtzum lesson), spurious match"}
+{"query_id": "lru22", "result_type": "units", "uid": "WNqCtenS", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Off topic (tzimtzum lesson), spurious match"}
+{"query_id": "lru22", "result_type": "units", "uid": "j1oV9wAP", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Off topic (tzimtzum lesson), spurious match"}
+{"query_id": "lru22", "result_type": "posts", "uid": "1-25563", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post word match, not Sviva Tova"}
+{"query_id": "lru22", "result_type": "units", "uid": "jLL3czpW", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Song named Sviva, different item"}
+{"query_id": "len09", "result_type": "units", "uid": "TL219RQc", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Excerpt compilation centrally on arvut"}
+{"query_id": "len09", "result_type": "units", "uid": "W9j10m26", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Excerpt compilation centrally on arvut"}
+{"query_id": "len09", "result_type": "units", "uid": "7Pw3Lwuj", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Excerpt compilation centrally on arvut"}
+{"query_id": "len09", "result_type": "units", "uid": "bgyN4F8F", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Excerpt compilation centrally on arvut"}
+{"query_id": "len33", "result_type": "units", "uid": "jffBGGkY", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Only passing mention of psalms"}
+{"query_id": "len33", "result_type": "sources", "uid": "RgsXf1yr", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar passage mentioning a psalm"}
+{"query_id": "len33", "result_type": "units", "uid": "cHEQ8Y6T", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson quoting a psalm in passing"}
+{"query_id": "len33", "result_type": "units", "uid": "1m43jQFv", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Article about the Book of Psalms"}
+{"query_id": "lru23", "result_type": "units", "uid": "vaIghha6", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single meal event, one item of meals section"}
+{"query_id": "lru23", "result_type": "units", "uid": "H87NjRGe", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single meal event, one item of meals section"}
+{"query_id": "lru23", "result_type": "sources", "uid": "aUo4OvBi", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash article on meal concept, word match"}
+{"query_id": "lru23", "result_type": "units", "uid": "m1bveVpK", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single meal event, one item of meals section"}
+{"query_id": "lhe23", "result_type": "units", "uid": "V8sYrT37", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "New Life episode on couple relationships"}
+{"query_id": "lhe23", "result_type": "units", "uid": "sjbwnCSu", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "New Life episode on couple relationships"}
+{"query_id": "lhe23", "result_type": "units", "uid": "eFIiHTml", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "New Life episode on couple relationships"}
+{"query_id": "lhe28", "result_type": "units", "uid": "ePIfDMgb", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Short talk about youth community starting; uncertain"}
+{"query_id": "lhe28", "result_type": "units", "uid": "d3Eftkia", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "2003 lesson with a new group, not the Young Group; unsure"}
+{"query_id": "lhe28", "result_type": "units", "uid": "MHidSxsS", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Question mentions young group in passing"}
+{"query_id": "lru30", "result_type": "units", "uid": "pay6i9Ts", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "New Life episode on the Book of Psalms"}
+{"query_id": "lru30", "result_type": "sources", "uid": "ZUAiL2wT", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One chapter of Psalms"}
+{"query_id": "lru30", "result_type": "posts", "uid": "1-113395", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post on Psalms; unsure if full text"}
+{"query_id": "lhe21", "result_type": "units", "uid": "Zpl4d0rx", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single meal event, one item of meals section"}
+{"query_id": "lhe21", "result_type": "tweets", "uid": "329231013400150017", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tweet mentioning a meal"}
+{"query_id": "len23", "result_type": "units", "uid": "Eumgl3Jo", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "New Life episode on conception and pregnancy"}
+{"query_id": "len23", "result_type": "units", "uid": "fqVvlGQ9", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "New Life pregnancy/embryo episode"}
+{"query_id": "lru24", "result_type": "units", "uid": "CiUHkaD8", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "New Life episode on depression, health"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "yjvHgSdc", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "EY97KSCU", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "mmnCkYgm", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "nfrYkE1S", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "x7KSdDwM", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "sources", "uid": "nfrYkE1S", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Torah text of one portion"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "670UzT2C", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "R6YnMZZW", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "7smJ1Uzr", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "EtjFb5Ws", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "FtIGggbC", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "WjTITKNI", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "tags", "uid": "Raan2pVq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Tag for one weekly portion, not the weekly portion section"}
+{"query_id": "lhe09", "result_type": "units", "uid": "KbahKmYw", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of the weekly portion program"}
+{"query_id": "lhe09", "result_type": "units", "uid": "aOwoZ0KK", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of the weekly portion program"}
+{"query_id": "lhe09", "result_type": "units", "uid": "7iKd5Lyr", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of the weekly portion program"}
+{"query_id": "lhe09", "result_type": "units", "uid": "jZ7VTFHL", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of the weekly portion program"}
+{"query_id": "lhe09", "result_type": "units", "uid": "Ll9J8uNf", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of the weekly portion program"}
+{"query_id": "lhe09", "result_type": "units", "uid": "QJCk8XA2", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of the weekly portion program"}
+{"query_id": "len02", "result_type": "units", "uid": "OdA7gBiz", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single Zohar for All lesson, one part of the Zohar"}
+{"query_id": "len02", "result_type": "units", "uid": "CCQXdtBK", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single Zohar for All lesson, one part of the Zohar"}
+{"query_id": "len02", "result_type": "sources", "uid": "u4TdgN6t", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Shamati article on understanding the Zohar"}
+{"query_id": "len02", "result_type": "units", "uid": "MnphqPag", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip about the Zohar, not the book itself"}
+{"query_id": "len02", "result_type": "sources", "uid": "TScwsRdr", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One section of New Zohar, part of the book"}
+{"query_id": "len02", "result_type": "sources", "uid": "LBSIOcRm", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One section of New Zohar, part of the book"}
+{"query_id": "len02", "result_type": "sources", "uid": "Zn8UxZLY", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One section of New Zohar, part of the book"}
+{"query_id": "len02", "result_type": "sources", "uid": "KDBYTtT8", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One section of New Zohar, part of the book"}
+{"query_id": "len02", "result_type": "collections", "uid": "i3z8u1ip", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson series on the Zohar Introduction, one part"}
+{"query_id": "len02", "result_type": "collections", "uid": "TvjI12EN", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson series on the Zohar Introduction, one part"}
+{"query_id": "len02", "result_type": "collections", "uid": "02Z6onuY", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson series on the Zohar Introduction, one part"}
+{"query_id": "len02", "result_type": "collections", "uid": "QpoP3NiP", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson series on the Zohar Introduction, one part"}
+{"query_id": "len02", "result_type": "collections", "uid": "R25HIPAm", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated Zohar for All lesson series, not the book itself"}
+{"query_id": "len02", "result_type": "collections", "uid": "FbNAUthR", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated Zohar for All lesson series, not the book itself"}
+{"query_id": "len02", "result_type": "collections", "uid": "AT7IPye6", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated Zohar for All lesson series, not the book itself"}
+{"query_id": "lru09", "result_type": "units", "uid": "53WMbmJ5", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk about studying TES, not the book"}
+{"query_id": "lru09", "result_type": "units", "uid": "rVLimcTD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single TES lesson part"}
+{"query_id": "lru09", "result_type": "sources", "uid": "cJfmz0It", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume/part of TES"}
+{"query_id": "lru09", "result_type": "sources", "uid": "vFzrs05u", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume/part of TES"}
+{"query_id": "lru09", "result_type": "sources", "uid": "QryM4tO1", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume/part of TES"}
+{"query_id": "lru09", "result_type": "sources", "uid": "lwWdDYpb", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume/part of TES"}
+{"query_id": "lru09", "result_type": "sources", "uid": "Pscnn3pP", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume/part of TES"}
+{"query_id": "lru09", "result_type": "units", "uid": "Jdik7F3F", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of TES TV program"}
+{"query_id": "lru09", "result_type": "units", "uid": "gSJAY6dL", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of TES TV program"}
+{"query_id": "lru09", "result_type": "units", "uid": "O0wr6ax7", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of TES TV program"}
+{"query_id": "lru09", "result_type": "units", "uid": "7uLuVRCu", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of TES TV program"}
+{"query_id": "lru09", "result_type": "units", "uid": "IUe9hTJN", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of TES TV program"}
+{"query_id": "lru09", "result_type": "units", "uid": "gx4bylGv", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One episode of TES TV program"}
+{"query_id": "lru09", "result_type": "units", "uid": "ESGSjcdU", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk about studying TES without drawings"}
+{"query_id": "len30", "result_type": "tags", "uid": "9TGgp6wF", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "MAK graduates lesson tag, not the morning lesson"}
+{"query_id": "len30", "result_type": "units", "uid": "7N5TzYEc", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single daily lesson part"}
+{"query_id": "len30", "result_type": "units", "uid": "Tb0SaQjS", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single daily lesson part"}
+{"query_id": "len30", "result_type": "units", "uid": "03lN82df", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single daily lesson part"}
+{"query_id": "len30", "result_type": "units", "uid": "1qmQrTw6", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single daily lesson part"}
+{"query_id": "len30", "result_type": "collections", "uid": "Jpihr0M5", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Numbered course lesson series, not the daily lesson"}
+{"query_id": "len30", "result_type": "collections", "uid": "9XUxjb6o", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Numbered course lesson series, not the daily lesson"}
+{"query_id": "len30", "result_type": "collections", "uid": "0Cgm0gXo", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Numbered course lesson series, not the daily lesson"}
+{"query_id": "len30", "result_type": "collections", "uid": "d45yMoRp", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Numbered course lesson series, not the daily lesson"}
+{"query_id": "len30", "result_type": "units", "uid": "o3Yx5Gim", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single daily lesson part"}
+{"query_id": "len30", "result_type": "units", "uid": "S6EgS4bN", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single daily lesson part"}
+{"query_id": "lru01", "result_type": "posts", "uid": "1-316607", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post for one episode on the Preface"}
+{"query_id": "lru01", "result_type": "posts", "uid": "1-316036", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post for one episode on the Preface"}
+{"query_id": "lru01", "result_type": "units", "uid": "UqCBNg5n", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single lesson episode on parts of the Preface"}
+{"query_id": "lru01", "result_type": "units", "uid": "Dt8vW1sI", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single lesson episode on parts of the Preface"}
+{"query_id": "lru01", "result_type": "collections", "uid": "0xDZZlpT", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated lesson series on the Preface, not the article itself"}
+{"query_id": "lru01", "result_type": "collections", "uid": "XQYf1a0Q", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated lesson series on the Preface, not the article itself"}
+{"query_id": "lru01", "result_type": "collections", "uid": "itqMesbA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated lesson series on the Preface, not the article itself"}
+{"query_id": "lru01", "result_type": "collections", "uid": "f4Hftg5p", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated lesson series on the Preface, not the article itself"}
+{"query_id": "lru01", "result_type": "collections", "uid": "CHh4L9tj", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated lesson series on the Preface, not the article itself"}
+{"query_id": "lru01", "result_type": "collections", "uid": "g93Ze9Al", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated lesson series on the Preface, not the article itself"}
+{"query_id": "lru01", "result_type": "collections", "uid": "WZK0YvVx", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Dated lesson series on the Preface, not the article itself"}
+{"query_id": "len10", "result_type": "units", "uid": "yMts7dAL", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Women congress named Sviva Tova, not the site"}
+{"query_id": "len10", "result_type": "units", "uid": "AWJfuLtv", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Good environment program; only shares words with site name"}
+{"query_id": "len10", "result_type": "units", "uid": "9OUjeSvp", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Good environment program; only shares words with site name"}
+{"query_id": "len10", "result_type": "units", "uid": "stELTN6T", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Good environment program; only shares words with site name"}
+{"query_id": "len10", "result_type": "units", "uid": "WcT7IFKi", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Good environment program; only shares words with site name"}
+{"query_id": "len10", "result_type": "units", "uid": "VSVazTnG", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Good environment program; only shares words with site name"}
+{"query_id": "len10", "result_type": "units", "uid": "1u0bG6a8", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Women congress lesson, not the Sviva Tova site"}
+{"query_id": "len10", "result_type": "sources", "uid": "wUb2fOWP", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Shamati article mentioning good environment, not the site"}
+{"query_id": "len10", "result_type": "posts", "uid": "2-58627", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post on good environment, not the site"}
+{"query_id": "lhe10", "result_type": "units", "uid": "txw0QpX8", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Selected excerpts of a morning lesson; no TES shown"}
+{"query_id": "lhe10", "result_type": "sources", "uid": "XbIg5x0b", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of one TES part"}
+{"query_id": "lhe10", "result_type": "sources", "uid": "cJfmz0It", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume of TES"}
+{"query_id": "lhe10", "result_type": "sources", "uid": "vFzrs05u", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume of TES"}
+{"query_id": "lhe10", "result_type": "sources", "uid": "lwWdDYpb", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume of TES"}
+{"query_id": "lhe10", "result_type": "sources", "uid": "QryM4tO1", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume of TES"}
+{"query_id": "lhe10", "result_type": "sources", "uid": "SoWJRPDf", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One volume of TES"}
+{"query_id": "lhe10", "result_type": "collections", "uid": "MA5nMPOv", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clips collection from TES lessons"}
+{"query_id": "lhe10", "result_type": "collections", "uid": "k08f1ObM", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson series on one TES part"}
+{"query_id": "lhe03", "result_type": "units", "uid": "QeDYXIxW", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Opening ceremony; only shares the word"}
+{"query_id": "lhe03", "result_type": "sources", "uid": "6j1K5WQ1", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar passage titled with the word only"}
+{"query_id": "lhe03", "result_type": "units", "uid": "j5UjBhBf", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Hanukkah lesson; word only"}
+{"query_id": "lhe03", "result_type": "sources", "uid": "SOibuJuk", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of General Preface, another ptiha article"}
+{"query_id": "lhe03", "result_type": "sources", "uid": "5sLqsXjD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of Preface to Sulam commentary, another ptiha"}
+{"query_id": "lhe03", "result_type": "collections", "uid": "Na9MmPeQ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clips collection on Preface to Wisdom of Kabbalah"}
+{"query_id": "lhe03", "result_type": "sources", "uid": "QH14QIWF", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of Introduction to the Preface, related text"}
+{"query_id": "lhe03", "result_type": "sources", "uid": "6tr0R6F5", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Summary of Introduction to the Preface, related text"}
+{"query_id": "lhe20", "result_type": "units", "uid": "WmDpQ43b", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson discussing drawings, not drawings content itself"}
+{"query_id": "lhe20", "result_type": "units", "uid": "rtC5MW7D", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson discussing drawings, not drawings content itself"}
+{"query_id": "lhe20", "result_type": "units", "uid": "7AEd9J0H", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson discussing drawings, not drawings content itself"}
+{"query_id": "lhe20", "result_type": "units", "uid": "MJAZyKkz", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson discussing drawings, not drawings content itself"}
+{"query_id": "lhe20", "result_type": "units", "uid": "sgqDqGHD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson discussing drawings, not drawings content itself"}
+{"query_id": "lhe20", "result_type": "units", "uid": "DvjvkXKN", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson discussing drawings, not drawings content itself"}
+{"query_id": "lhe20", "result_type": "units", "uid": "zjORsrVt", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson discussing drawings, not drawings content itself"}
+{"query_id": "lhe20", "result_type": "units", "uid": "kMZd5v1v", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson discussing drawings, not drawings content itself"}
+{"query_id": "lhe31", "result_type": "sources", "uid": "EVtHRlzz", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Letter 55, sibling letter, wrong number"}
+{"query_id": "lhe31", "result_type": "sources", "uid": "0syWpVDi", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Letter 55, sibling letter, wrong number"}
+{"query_id": "lhe31", "result_type": "sources", "uid": "X48ut8mT", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Letter 53/54, sibling letter, wrong number"}
+{"query_id": "lhe31", "result_type": "sources", "uid": "pT4ptnxl", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Letter 53/54, sibling letter, wrong number"}
+{"query_id": "lhe31", "result_type": "sources", "uid": "jbyb9WrB", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Letter 9, unrelated to letter 50"}
+{"query_id": "lhe31", "result_type": "sources", "uid": "Wn5BUr9y", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Letter 3, unrelated to letter 50"}
+{"query_id": "lhe31", "result_type": "sources", "uid": "hcBy8i3l", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Letter 51, sibling letter, wrong number"}
+{"query_id": "lhe13", "result_type": "tags", "uid": "mgz4wkdD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Related relationship subtopic tag, not couplehood itself"}
+{"query_id": "lhe13", "result_type": "tags", "uid": "GimZtdHR", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Related relationship subtopic tag, not couplehood itself"}
+{"query_id": "lhe13", "result_type": "tags", "uid": "8f0WjIv5", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Related relationship subtopic tag, not couplehood itself"}
+{"query_id": "lhe13", "result_type": "units", "uid": "TKFBCnpS", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Article centrally on couple relationship"}
+{"query_id": "lhe13", "result_type": "units", "uid": "udRmU0uN", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Article centrally on couple relationship"}
+{"query_id": "lhe34", "result_type": "units", "uid": "BGNiqa0N", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Different clip with similar name"}
+{"query_id": "lhe34", "result_type": "units", "uid": "qxiUdqr4", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson; only shares words"}
+{"query_id": "lhe34", "result_type": "units", "uid": "SxmVXbdM", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip with song of same name, not the film; unsure"}
+{"query_id": "lhe34", "result_type": "units", "uid": "B4GcW87e", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Program about films, including Baderech LaEmet"}
+{"query_id": "lhe34", "result_type": "units", "uid": "QIr9WeGl", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on truth; only shares words"}
+{"query_id": "lru26", "result_type": "units", "uid": "bYjQyuKB", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson part; only shares words"}
+{"query_id": "lru26", "result_type": "units", "uid": "CFtgYHbp", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson part; only shares words"}
+{"query_id": "lru26", "result_type": "units", "uid": "wvBySHo4", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One clip of the Article of the day series"}
+{"query_id": "lru26", "result_type": "units", "uid": "10owpcHQ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One clip of the Article of the day series"}
+{"query_id": "lru26", "result_type": "units", "uid": "Ui923I7A", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One clip of the Article of the day series"}
+{"query_id": "len20", "result_type": "sources", "uid": "adbhRvVY", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Not the book Wondrous Wisdom; shares words"}
+{"query_id": "len20", "result_type": "units", "uid": "uHJqadeD", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Not the book Wondrous Wisdom; shares words"}
+{"query_id": "len20", "result_type": "units", "uid": "nVIl2kfa", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Not the book Wondrous Wisdom; shares words"}
+{"query_id": "len20", "result_type": "units", "uid": "dWtqkmPo", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Not the book Wondrous Wisdom; shares words"}
+{"query_id": "lhe06", "result_type": "sources", "uid": "VQgwvH3M", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Source passage on Shabbat holiness; not mainly about it"}
+{"query_id": "lhe06", "result_type": "units", "uid": "RQ4nC8R6", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash lesson: why Shabbat is called Sh-Bat"}
+{"query_id": "lhe06", "result_type": "sources", "uid": "cv6KIbx1", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Baal HaSulam talk centrally about Shabbat"}
+{"query_id": "lhe06", "result_type": "units", "uid": "AnzGDumW", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash lesson centrally about Shabbat in the work"}
+{"query_id": "len05", "result_type": "units", "uid": "hvWnnHpg", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single TES lesson part"}
+{"query_id": "len05", "result_type": "units", "uid": "fr46apLX", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Intention before studying TES, not the book"}
+{"query_id": "len05", "result_type": "units", "uid": "PEvltUSj", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single TES lesson part"}
+{"query_id": "len24", "result_type": "units", "uid": "SHH47Qf8", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson only mentions Jerusalem"}
+{"query_id": "len24", "result_type": "units", "uid": "xfv0UcI2", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Item on Jerusalem Day, related to Jerusalem"}
+{"query_id": "len24", "result_type": "units", "uid": "yHpoKaYA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Item on Jerusalem Day, related to Jerusalem"}
+{"query_id": "lru13", "result_type": "units", "uid": "De3yFzbY", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on weekly portion Bereshit"}
+{"query_id": "lru13", "result_type": "sources", "uid": "LYIh0z6u", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar passage on the word Bereshit"}
+{"query_id": "lru13", "result_type": "sources", "uid": "QOJbMIqN", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar Lock and Key; only mentions BeReshit"}
+{"query_id": "lhe32", "result_type": "units", "uid": "G6kYJ3dr", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Drori only mentioned in a lesson"}
+{"query_id": "lhe32", "result_type": "units", "uid": "DHn001JO", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Unrelated lesson; no Drori"}
+{"query_id": "lhe32", "result_type": "units", "uid": "SQoNHpMO", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Unrelated lesson; no Drori"}
+{"query_id": "lru31", "result_type": "units", "uid": "4KGtfs12", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single abridged morning lesson"}
+{"query_id": "lru31", "result_type": "units", "uid": "HD8G3lc4", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single abridged morning lesson"}
+{"query_id": "lru31", "result_type": "units", "uid": "7Tvh8bsn", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Single daily morning lesson part"}
+{"query_id": "lru12", "result_type": "sources", "uid": "xtKmrbb9", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "TES, one of Baal HaSulam's works"}
+{"query_id": "lru12", "result_type": "sources", "uid": "qMeV5M3Y", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Baal HaSulam articles, part of his works"}
+{"query_id": "lhe24", "result_type": "units", "uid": "TVPG1yOW", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson sources centrally on workshops"}
+{"query_id": "lhe12", "result_type": "units", "uid": "pusWE9km", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Convention compilation quoting one Shamati article, not the book"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "MfpB9Nez", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar passage only shares the word"}
+{"query_id": "lhe12", "result_type": "units", "uid": "jwJE7PBv", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Word match only, not about Shamati"}
+{"query_id": "lhe12", "result_type": "units", "uid": "WALMZnHA", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Word match only, not about Shamati"}
+{"query_id": "lhe12", "result_type": "units", "uid": "wT79BQ0U", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Word match only, not about Shamati"}
+{"query_id": "lhe12", "result_type": "units", "uid": "OrM8sib1", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Only mentions reading Shamati in passing"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "WGtjOrPm", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Abridged Shamati article: part of the book, not the book"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "cuFXlgfU", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Abridged Shamati article: part of the book, not the book"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "Hlcb9v71", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Abridged Shamati article: part of the book, not the book"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "ogAG7Q0h", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Abridged Shamati article: part of the book, not the book"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "pqsh4HGz", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Abridged Shamati article: part of the book, not the book"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "VRCdWdI0", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Abridged Shamati article: part of the book, not the book"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "3ybHEzdu", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Abridged Shamati article: part of the book, not the book"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "tC6IKFpR", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar passage only shares the word"}
+{"query_id": "lhe12", "result_type": "sources", "uid": "LEufXurR", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar passage only shares the word"}
+{"query_id": "lhe12", "result_type": "units", "uid": "ffEpY2Vm", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk on one Shamati article"}
+{"query_id": "lhe12", "result_type": "units", "uid": "bo9scyXJ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Talk on one Shamati article"}
+{"query_id": "lhe12", "result_type": "collections", "uid": "dA1wsJcr", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip series reading Shamati articles, not the book itself"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "LGZCVGnC", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "The women topic page"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "iWPWpSNy", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "N8sNVBuE", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "Uf4wMks7", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "nm2qPMDk", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "PGWxQW0w", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "doBIQQNE", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "gFxI4orx", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "lhe29", "result_type": "tags", "uid": "k771G29J", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Topic unrelated to women"}
+{"query_id": "lhe29", "result_type": "units", "uid": "lEHHgqDn", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "lhe29", "result_type": "units", "uid": "ngMdQq6m", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "lhe29", "result_type": "units", "uid": "rFkqAWsf", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "lhe29", "result_type": "units", "uid": "pHEcdp6Z", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "lhe29", "result_type": "units", "uid": "Eyz4Wf9f", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "lhe29", "result_type": "units", "uid": "4SThUQPD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "lhe29", "result_type": "units", "uid": "niu8YM4M", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "lhe29", "result_type": "units", "uid": "ycTdKt8n", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "len08", "result_type": "tags", "uid": "iWPWpSNy", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "len08", "result_type": "tags", "uid": "nm2qPMDk", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "len08", "result_type": "tags", "uid": "PGWxQW0w", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "len08", "result_type": "tags", "uid": "doBIQQNE", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Narrower women-related topic page"}
+{"query_id": "len08", "result_type": "units", "uid": "xmYlzKaM", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Article on women's prayer gathering, one item"}
+{"query_id": "len08", "result_type": "tags", "uid": "k771G29J", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Topic unrelated to women"}
+{"query_id": "len08", "result_type": "units", "uid": "X8hYIDlM", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "len08", "result_type": "units", "uid": "Ub9ocMA1", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "len08", "result_type": "units", "uid": "OEuvFQhi", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "len08", "result_type": "collections", "uid": "z9GNvMVm", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women's congress collection"}
+{"query_id": "len08", "result_type": "units", "uid": "lEHHgqDn", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "len08", "result_type": "units", "uid": "ngMdQq6m", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "len08", "result_type": "units", "uid": "bquOQYVR", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One women lesson, not the women section"}
+{"query_id": "lhe04", "result_type": "units", "uid": "KIKnH1rE", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "wglqlUOu", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "ww2ElihI", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "3S3URVBT", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "qo7Gndnq", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "lNFn54aM", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "rxWSMvpu", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "aE7JIFIV", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "GygG8vhN", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "OQYBck2B", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "lhe04", "result_type": "units", "uid": "7GYP6dpi", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/compilation centrally on There Is None Else Besides Him"}
+{"query_id": "len12", "result_type": "units", "uid": "GUENwW7O", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash memorial day lesson, about Rabash but not his writings"}
+{"query_id": "len12", "result_type": "units", "uid": "Zhx2dPsg", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Program episode on Rabash's social writings"}
+{"query_id": "len12", "result_type": "units", "uid": "UkWxhmRg", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash memorial day lesson, about Rabash but not his writings"}
+{"query_id": "len12", "result_type": "units", "uid": "VrgqBjuq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Webinar about Rabash, one item"}
+{"query_id": "len12", "result_type": "units", "uid": "3FSxxoSD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Rabash recording"}
+{"query_id": "len12", "result_type": "units", "uid": "7g9vluQT", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Program not about Rabash"}
+{"query_id": "len12", "result_type": "units", "uid": "msfbYCf4", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Only quotes Rabash"}
+{"query_id": "len12", "result_type": "units", "uid": "uKg4B2Yc", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Rabash conversation item"}
+{"query_id": "len12", "result_type": "units", "uid": "eOAMTbH9", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Rabash recording"}
+{"query_id": "len12", "result_type": "sources", "uid": "SJDw9tHs", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Rabash source section (Prefaces), not his main writings root"}
+{"query_id": "len01", "result_type": "units", "uid": "vakNgZIO", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "9ivBlvGo", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "z5lzRSgD", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "0dfYxz3G", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "jB7kZvCq", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "BIJugnG7", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "Ld0pIrKx", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "kPTlQv6Z", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "QeR3nglQ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "len01", "result_type": "units", "uid": "qCIi8TMy", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One New Life episode, query names the series"}
+{"query_id": "lhe15", "result_type": "units", "uid": "TQjRc6JB", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on one 1988 Rabash article"}
+{"query_id": "lhe15", "result_type": "units", "uid": "CahzG0ki", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on one 1988 Rabash article"}
+{"query_id": "lhe15", "result_type": "units", "uid": "qI5UcFk9", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on one 1988 Rabash article"}
+{"query_id": "lhe15", "result_type": "units", "uid": "KAES5bLj", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on one 1988 Rabash article"}
+{"query_id": "lhe15", "result_type": "units", "uid": "i2HZnjYd", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on one 1988 Rabash article"}
+{"query_id": "lhe15", "result_type": "units", "uid": "GgRZqFem", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on one 1988 Rabash article"}
+{"query_id": "lhe15", "result_type": "units", "uid": "f9bR3P16", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on one 1988 Rabash article"}
+{"query_id": "lhe15", "result_type": "units", "uid": "YDGsUs1X", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on one 1988 Rabash article"}
+{"query_id": "lhe15", "result_type": "units", "uid": "O9C8dxWU", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "1985 article source excerpts, not 1988"}
+{"query_id": "lhe22", "result_type": "units", "uid": "DbBOKUOd", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/program centrally on dissemination of Kabbalah"}
+{"query_id": "lhe22", "result_type": "collections", "uid": "ZNZCqldj", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Unity evening themed partly on dissemination"}
+{"query_id": "lhe22", "result_type": "units", "uid": "XaSLmXqJ", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson/program centrally on dissemination of Kabbalah"}
+{"query_id": "lhe22", "result_type": "sources", "uid": "euK8EscW", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Shofar of Messiah: main source on dissemination"}
+{"query_id": "lhe22", "result_type": "units", "uid": "qBJtmmiV", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Convention lesson on importance of dissemination"}
+{"query_id": "lhe22", "result_type": "units", "uid": "rXQkWJ74", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on Shofar of Messiah, dissemination article"}
+{"query_id": "lhe22", "result_type": "units", "uid": "OB76Dyb6", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on Shofar of Messiah, dissemination article"}
+{"query_id": "lhe22", "result_type": "units", "uid": "myHFbZ6h", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on Shofar of Messiah, dissemination article"}
+{"query_id": "lru10", "result_type": "units", "uid": "E2Miz4TA", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip about webinar as group, not webinars section"}
+{"query_id": "lru10", "result_type": "units", "uid": "YBnAU0nd", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip excerpted from a webinar, not webinars section"}
+{"query_id": "lru10", "result_type": "units", "uid": "whaEpCc5", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip excerpted from a webinar, not webinars section"}
+{"query_id": "lru10", "result_type": "units", "uid": "aDvC8ID9", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip excerpted from a webinar, not webinars section"}
+{"query_id": "lru10", "result_type": "units", "uid": "0LWBHN3T", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip excerpted from a webinar, not webinars section"}
+{"query_id": "lru10", "result_type": "units", "uid": "c7o7iXrF", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip excerpted from a webinar, not webinars section"}
+{"query_id": "lru10", "result_type": "units", "uid": "vNKGF9mC", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip excerpted from a webinar, not webinars section"}
+{"query_id": "lru10", "result_type": "units", "uid": "Ws84RwvO", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip excerpted from a webinar, not webinars section"}
+{"query_id": "lhe01", "result_type": "sources", "uid": "BxJzssYr", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Psalm 142 number match, unrelated"}
+{"query_id": "lhe01", "result_type": "units", "uid": "q5cL6YQL", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip from New Life 542, not the episode itself"}
+{"query_id": "lhe01", "result_type": "units", "uid": "sEJb6DPF", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip from New Life 542, not the episode itself"}
+{"query_id": "lhe01", "result_type": "units", "uid": "GhfvfE8e", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Clip from New Life 542, not the episode itself"}
+{"query_id": "lhe01", "result_type": "sources", "uid": "QxU94KkH", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar item number match, unrelated"}
+{"query_id": "lhe01", "result_type": "sources", "uid": "LCmuEqAO", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Zohar item number match, unrelated"}
+{"query_id": "len06", "result_type": "units", "uid": "rtC5MW7D", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on the Preface, not the source text"}
+{"query_id": "len06", "result_type": "units", "uid": "QeK4am4z", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on the Preface, not the source text"}
+{"query_id": "len06", "result_type": "units", "uid": "sS5l1Ekt", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on the Preface, not the source text"}
+{"query_id": "len06", "result_type": "units", "uid": "pmFbHDiL", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on the Preface, not the source text"}
+{"query_id": "len06", "result_type": "units", "uid": "H3sORFTY", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on the Preface, not the source text"}
+{"query_id": "len06", "result_type": "units", "uid": "qXZyMjQl", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on the Preface, not the source text"}
+{"query_id": "lru05", "result_type": "units", "uid": "KIKnH1rE", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Centrally on There Is None Else Besides Him"}
+{"query_id": "lru05", "result_type": "units", "uid": "lNFn54aM", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Centrally on There Is None Else Besides Him"}
+{"query_id": "lru05", "result_type": "units", "uid": "6bxvrIFe", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Centrally on There Is None Else Besides Him"}
+{"query_id": "lru05", "result_type": "units", "uid": "3S3URVBT", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Centrally on There Is None Else Besides Him"}
+{"query_id": "lru05", "result_type": "collections", "uid": "p7Gs3xVt", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Centrally on There Is None Else Besides Him"}
+{"query_id": "len28", "result_type": "units", "uid": "woyXVmwh", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One workshop item, not workshops section"}
+{"query_id": "len28", "result_type": "units", "uid": "JEuO72Pk", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One workshop item, not workshops section"}
+{"query_id": "len28", "result_type": "units", "uid": "EI6eI6mg", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One workshop item, not workshops section"}
+{"query_id": "len28", "result_type": "units", "uid": "tZQtKykv", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One workshop item, not workshops section"}
+{"query_id": "len28", "result_type": "units", "uid": "uQQ8UZB5", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One workshop item, not workshops section"}
+{"query_id": "len27", "result_type": "units", "uid": "nT3tvVip", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Kabbalah Revealed episode, query names series"}
+{"query_id": "len27", "result_type": "units", "uid": "MEv2qOXh", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Kabbalah Revealed episode, query names series"}
+{"query_id": "len27", "result_type": "units", "uid": "3xQyTGlJ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Kabbalah Revealed episode, query names series"}
+{"query_id": "len27", "result_type": "units", "uid": "HBPDCspF", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One Kabbalah Revealed episode, query names series"}
+{"query_id": "lru02", "result_type": "units", "uid": "2nJwNkhC", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on Shamati 1, not the source text"}
+{"query_id": "lru02", "result_type": "sources", "uid": "udjDlN06", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Sibling Shamati article quoting the phrase"}
+{"query_id": "lru02", "result_type": "sources", "uid": "JMcmIr1P", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Sibling Shamati article quoting the phrase"}
+{"query_id": "lru02", "result_type": "units", "uid": "EjV75Rxl", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Lesson on a different Shamati article"}
+{"query_id": "len15", "result_type": "units", "uid": "U6MtaJkf", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Convention lesson, not a webinar"}
+{"query_id": "len15", "result_type": "units", "uid": "2Bopk8m0", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One virtual lesson, not webinars section"}
+{"query_id": "len15", "result_type": "units", "uid": "dohml4OW", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "One virtual lesson, not webinars section"}
+{"query_id": "len31", "result_type": "sources", "uid": "eNwJXy4s", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Unrelated source text"}
+{"query_id": "len31", "result_type": "sources", "uid": "SMsTmV9E", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Unrelated source text"}
+{"query_id": "len31", "result_type": "units", "uid": "GTYZDNR1", "grade": 2, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Conversation with painter Zenita Komad"}
+{"query_id": "lru19", "result_type": "posts", "uid": "1-209652", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Post on secret of reading Zohar, not the course"}
+{"query_id": "lru19", "result_type": "units", "uid": "fC2rrnhh", "grade": 0, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Newspaper issue, not the course"}
+{"query_id": "lru19", "result_type": "posts", "uid": "1-201670", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Blog post on Secret of Zohar lesson, one item"}
+{"query_id": "lru08", "result_type": "units", "uid": "RDq99gxT", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Part of Moscow congress 2011, not the congress collection"}
+{"query_id": "lru08", "result_type": "units", "uid": "soGBCTAO", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Part of Moscow congress 2011, not the congress collection"}
+{"query_id": "lru08", "result_type": "units", "uid": "VIppiG83", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Part of Moscow congress 2006"}
+{"query_id": "len07", "result_type": "tags", "uid": "d4QpAyaJ", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Classical music topic, narrower than music section"}
+{"query_id": "len07", "result_type": "units", "uid": "GM9MjY5Y", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Compilation on music in Kabbalah, not music section"}
+{"query_id": "lru06", "result_type": "units", "uid": "wb2P2Sy0", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Different New Life episode, not number 1"}
+{"query_id": "lru06", "result_type": "units", "uid": "2iXLBRgU", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Different New Life episode, not number 1"}
+{"query_id": "len14", "result_type": "posts", "uid": "2-267478", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Post about TES commentary on Tree of Life, not the book"}
+{"query_id": "lru03", "result_type": "units", "uid": "ZUc66E35", "grade": 1, "grader": "opus-subagent-legacy-e2e", "at": "2026-12-24", "note": "Noah episode of weekly portion program, not that series"}

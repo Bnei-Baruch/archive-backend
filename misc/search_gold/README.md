@@ -208,3 +208,32 @@ The reverse of the question set (dense 0.77, ES 0.41 there): on short and naviga
 dense re-ranking are weak (they return passages, not the named program, collection, source or section), and fusing
 them with ES costs 0.17 nDCG. A ranker for both kinds needs to know the query kind, or to keep ES's grammar/intent
 hits on top. English is the weakest language (ES 0.71, MRR 0.59).
+
+### AI search and MCP on the legacy set (2026-12-24)
+
+```bash
+python3 e2e.py run $R --name prod --base https://kabbalahmedia.info/backend --queries data/queries_legacy.json --max-wait 360
+python3 mcp_eval.py $R --base https://staging-archive.kabbalahmedia.info/mcp --variants mcp-search --queries data/queries_legacy.json --pause 0.6
+python3 mcp_eval.py $R --base https://staging-archive.kabbalahmedia.info/mcp --variants mcp-gather --queries data/queries_legacy.json --pause 6.5
+python3 e2e.py todo $R --queries data/queries_legacy.json     # 608 ungraded shown results, graded opus-subagent-legacy-e2e
+python3 legacy_e2e_compare.py
+```
+
+The prod run was a one-off: from now on do not send eval queries to prod, use staging or a local server. Prod rapid
+answered 95 of 100 (one process died on a dropped connection); median 304 s, 13 runs 960–1130 s: the runs hit the
+five-minute run deadline (on 12-16 rapid took ~26 s), so the prod numbers may be of cut-short runs.
+MCP on staging: search median 0.5 s, gather 1.4 s.
+
+95 queries, one ideal for all (every graded result of the query, pool and e2e):
+
+| | es | dense | oracle | prod rapid | mcp search | mcp gather |
+|---|---|---|---|---|---|---|
+| nDCG@10 | **0.74** | 0.58 | 0.88 | 0.66 | 0.67 | 0.61 |
+| P2@10 | 0.29 | 0.21 | 0.35 | 0.23 | 0.24 | 0.21 |
+| MRR@10 | **0.75** | 0.46 | 0.87 | 0.44 | 0.64 | 0.47 |
+| success@3 | **0.79** | 0.53 | 0.87 | 0.53 | 0.69 | 0.56 |
+
+On navigational queries the site search (ES with grammar/intent hits) is best; AI rapid finds as much (P2 ≈ ES)
+but puts the named thing low (MRR 0.44): its sort is relevance label, then type/evidence/date, not "the named
+collection/section first". gather (fusion with semantic) is below plain MCP search, as dense is below ES. English is
+the weakest everywhere (prod MRR 0.32).
