@@ -326,3 +326,7 @@ func TestCleanPostText(t *testing.T) {
 	eq(t, cleanPostText("Title\n*528.04 ( https://x.com/a.jpg ) Question:*  Why?  https://t.co/abc\n𝗪𝗲 𝗻𝗲𝗲𝗱"),
 		"Title\n528.04 Question: Why?\nWe need")
 }
+
+func TestSqueezeSpaces(t *testing.T) {
+	eq(t, squeezeSpaces("\u200fשאלה:   לאיזה\u200e  דרגה\n  \ufffd \n"), "שאלה: לאיזה דרגה\n\n")
+}

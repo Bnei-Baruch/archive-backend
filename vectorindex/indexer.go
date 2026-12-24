@@ -301,9 +301,12 @@ func (ix *Indexer) cut(ctx context.Context, d Doc) ([]draft, string, string, err
 	return out, version, d.FileUID, nil
 }
 
-// squeezeSpaces folds the runs of spaces pdftotext -layout puts between columns and words.
+// bidiMarks are the direction marks pdftotext and OCR put around Hebrew runs: invisible, noise for embeddings.
+var bidiMarks = strings.NewReplacer("\u200e", "", "\u200f", "", "\u202a", "", "\u202b", "", "\u202c", "", "\u202d", "", "\u202e", "", "\ufffd", "")
+
+// squeezeSpaces folds the runs of spaces pdftotext -layout puts between columns and words, without direction marks.
 func squeezeSpaces(text string) string {
-	lines := strings.Split(text, "\n")
+	lines := strings.Split(bidiMarks.Replace(text), "\n")
 	for i, l := range lines {
 		lines[i] = strings.Join(strings.Fields(l), " ")
 	}
