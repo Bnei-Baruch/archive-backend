@@ -48,6 +48,11 @@ Name: `semantic_search`. Strict JSON schema (`additionalProperties: false`).
 3. Group chunks by `unit_uid`; keep the best score and the 1-2 best chunks per unit.
 4. Re-check access in PostgreSQL with the existing public/published rules (`secure = 0`, `published`, file
    `removed_at IS NULL`). The index may lag behind MDB; non-public units must never leak.
+   Blog posts and tweets are indexed with `unit_uid` `post:{blog_id}-{wp_id}` / `tweet:{twitter_id}` (see
+   `vector-index.md`): a post must still be shown (`blog_posts.filtered` false), a tweet must still exist. They are
+   returned with Elasticsearch's ids and result types (`{blog_id}-{wp_id}` / `posts`, `twitter_id` / `tweets`), as
+   the candidate pool and `api/reasoning_search_metadata.go` know them; the public tool gives them the `post:` /
+   `tweet:` ids and links of its `search`.
 5. Report candidates with `llm.ReportReasoningPartialResults`: `MDBUID`, `ResultType`, `ContentType`, `Title`, `Date`,
    with empty `Highlights`. Report the best matched chunk text as evidence with `llm.ReportReasoningResultEvidence`
    only: the rapid classifier reads both highlights and evidence, and display highlights are built from evidence (see

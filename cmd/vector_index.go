@@ -24,9 +24,9 @@ import (
 
 var vectorIndexCmd = &cobra.Command{
 	Use:   "vector-index",
-	Short: "Index public transcripts and archive-stt lessons into a Qdrant collection for semantic_search",
-	Long: `Cuts public transcripts (paragraph windows) and lessons marked up by archive-stt (segments cut by meaning,
-with their annotations) into passages, embeds them with the ai-trns embedding service and writes them to a
+	Short: "Index public transcripts, archive-stt lessons, blog posts and tweets into a Qdrant collection for semantic_search",
+	Long: `Cuts public transcripts (doc/docx, or PDF where a unit has no doc/docx; paragraph windows), lessons marked
+up by archive-stt (segments cut by meaning, with their annotations), blog posts and tweets into passages, embeds them with the ai-trns embedding service and writes them to a
 Qdrant collection. Resumable: done documents are kept in --progress and skipped unless their markup changed.
 Never writes to the collection the server searches ([vector].collection or the collection its alias points to).
 See docs/vector-index.md.`,
@@ -39,6 +39,7 @@ var vi struct {
 	target, max, workers, batch, limit          int
 	maxReplay                                   float64
 	dryRun, noTranscripts, noUntranscribed      bool
+	noPDF, noBlogs, noTweets                    bool
 }
 
 func init() {
@@ -60,6 +61,9 @@ func init() {
 	f.IntVar(&vi.limit, "limit", 0, "at most this many transcripts (testing)")
 	f.BoolVar(&vi.noTranscripts, "no-transcripts", false, "skip the MDB transcripts")
 	f.BoolVar(&vi.noUntranscribed, "no-untranscribed", false, "skip archive-stt lessons without a transcript")
+	f.BoolVar(&vi.noPDF, "no-pdf", false, "skip PDFs of units without a doc/docx in that language (needs archive-unzip's pdf2text)")
+	f.BoolVar(&vi.noBlogs, "no-blogs", false, "skip blog posts")
+	f.BoolVar(&vi.noTweets, "no-tweets", false, "skip tweets")
 	RootCmd.AddCommand(vectorIndexCmd)
 }
 
@@ -92,7 +96,7 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 		Opt: vectorindex.Options{Collection: vi.collection, TargetWords: vi.target, MaxWords: vi.max,
 			STTLanguages: vi.sttLanguages, MaxReplayShare: vi.maxReplay, Workers: vi.workers, EmbedBatch: vi.batch,
 			DryRun: vi.dryRun, Dump: vi.dump, Progress: vi.progress},
-		Assets: integration.NewAssetsService(viper.GetString("assets_service.url")),
+		Assets: integration.NewDefaultAssetsService(viper.GetString("assets_service.url"), 600*time.Second),
 	}
 	if u := viper.GetString("vector-index.archive-stt-url"); u != "" {
 		ix.STT = vectorindex.NewSTT(u, 60*time.Second)
@@ -121,6 +125,17 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 		log.Infof("vector-index: %d transcripts", len(ts))
 		docs = append(docs, ts...)
 	}
+	if !vi.noPDF {
+		ps, err := vectorindex.PDFs(ctx, db, scope)
+		utils.Must(err)
+		log.Infof("vector-index: %d PDFs of units without a doc/docx in their language", len(ps))
+		if len(ps) > 0 { // fail now, not after hours, on an archive-unzip without pdf2text
+			if _, err := ix.Assets.PDF2Text(ctx, ps[0].FileUID); err != nil {
+				log.Fatalf("vector-index: pdf2text %s: %v (an archive-unzip without pdf2text? run with --no-pdf)", ps[0].FileUID, err)
+			}
+		}
+		docs = append(docs, ps...)
+	}
 	if ix.STT != nil && !vi.noUntranscribed {
 		for _, lang := range vi.sttLanguages {
 			if len(vi.languages) > 0 && !containsString(vi.languages, lang) {
@@ -137,6 +152,19 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 			log.Infof("vector-index: %d archive-stt lessons without a transcript in %s (%d public)", len(uids), lang, len(us))
 			docs = append(docs, us...)
 		}
+	}
+
+	if !vi.noBlogs {
+		bs, err := vectorindex.BlogPosts(ctx, db, scope)
+		utils.Must(err)
+		log.Infof("vector-index: %d blog posts", len(bs))
+		docs = append(docs, bs...)
+	}
+	if !vi.noTweets {
+		ts, err := vectorindex.Tweets(ctx, db, scope)
+		utils.Must(err)
+		log.Infof("vector-index: %d tweets", len(ts))
+		docs = append(docs, ts...)
 	}
 
 	start := time.Now()

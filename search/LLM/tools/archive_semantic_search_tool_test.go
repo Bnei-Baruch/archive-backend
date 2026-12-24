@@ -120,3 +120,36 @@ func TestArchiveSemanticSearchSchemaIsStrict(t *testing.T) {
 	params := definition.Parameters.(map[string]interface{})
 	require.Equal(t, false, params["additionalProperties"])
 }
+
+func TestArchiveSemanticSearchBlogPostsAndTweets(t *testing.T) {
+	hit := func(uid, text, lang string) integration.VectorHit {
+		return integration.VectorHit{Score: 0.7, Payload: map[string]interface{}{"unit_uid": uid, "file_uid": uid, "text": text, "language": lang}}
+	}
+	searcher := &fakeSemanticSearcher{groups: []integration.VectorGroup{
+		{ID: "post:4-77", Hits: []integration.VectorHit{hit("post:4-77", "פוסט", "he")}},
+		{ID: "tweet:555", Hits: []integration.VectorHit{hit("tweet:555", "a tweet", "en")}},
+	}}
+	tool := newTestArchiveSemanticSearch(searcher, &fakeSemanticEmbedder{})
+	units := tool.core.units.(*fakeSemanticUnits)
+	units.posts = map[archiveBlogPostKey]archiveBlogPostMeta{{BlogID: 4, WPID: 77}: {BlogID: 4, WPID: 77, BlogName: "laitman-co-il", Title: "כותרת", PostedAt: "2020-05-01"}}
+	units.tweets = map[string]archiveTweetMeta{"555": {TwitterID: "555", Username: "laitman", TweetAt: "2021-01-02"}}
+
+	output, err := tool.Execute(context.Background(), json.RawMessage(`{"query":"q","content_types":["BLOG_POST","R_TWEET"]}`))
+	require.NoError(t, err)
+	var got archiveSemanticOutput
+	require.NoError(t, json.Unmarshal([]byte(output), &got))
+	require.Len(t, got.Results, 2)
+
+	post := got.Results[0]
+	require.Equal(t, "blog_post", post.Type)
+	require.Equal(t, "post:4-77", post.UID)
+	require.Equal(t, "כותרת", post.Title)
+	require.Equal(t, "https://kabbalahmedia.info/he/publications/blog/laitman-co-il/77", post.URL)
+	require.Equal(t, post.URL, post.Passage.URL)
+
+	tweet := got.Results[1]
+	require.Equal(t, "tweet", tweet.Type)
+	require.Equal(t, "tweet:555", tweet.UID)
+	require.Equal(t, "R_TWEET", tweet.ContentType)
+	require.Contains(t, tweet.URL, "555")
+}

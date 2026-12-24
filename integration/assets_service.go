@@ -63,7 +63,16 @@ func (s *DefaultAssetsService) Doc2HTML(ctx context.Context, fileUID string) (st
 const maxDoc2HTMLBytes = 32 << 20
 
 func (s *DefaultAssetsService) Doc2Text(ctx context.Context, uid string) (string, error) {
-	req, err := http.NewRequestWithContext(ctx, http.MethodGet, s.baseUrl+"/doc2text/"+uid, nil)
+	return s.fetchText(ctx, "doc2text", uid)
+}
+
+// PDF2Text is a PDF file's text (archive-unzip pdf2text: pdftotext, OCR when that gives nothing usable).
+func (s *DefaultAssetsService) PDF2Text(ctx context.Context, uid string) (string, error) {
+	return s.fetchText(ctx, "pdf2text", uid)
+}
+
+func (s *DefaultAssetsService) fetchText(ctx context.Context, endpoint, uid string) (string, error) {
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, s.baseUrl+"/"+endpoint+"/"+uid, nil)
 	if err != nil {
 		return "", fmt.Errorf("http.NewRequestWithContext: %w", err)
 	}

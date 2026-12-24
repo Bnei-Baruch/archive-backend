@@ -77,10 +77,16 @@ type fakeServices struct {
 	deleted  []string
 	upserted []Point
 	assets   map[string]string
+	pdfs     map[string]string
+	sttPaths []string
 }
 
 func (f *fakeServices) Doc2Text(ctx context.Context, uid string) (string, error) {
 	return f.assets[uid], nil
+}
+
+func (f *fakeServices) PDF2Text(ctx context.Context, uid string) (string, error) {
+	return f.pdfs[uid], nil
 }
 
 func (f *fakeServices) handler(t *testing.T) http.Handler {
@@ -148,6 +154,9 @@ func (f *fakeServices) handler(t *testing.T) http.Handler {
 		 "segments":[{"n":0,"type":"other","title":"","start":0,"end":5,"p_start":0,"p_end":0,"speakers":["rav"],"words":2,"part":1,"parts":1,"text":"heard words","annotations":[]}]}`)
 	})
 	mux.HandleFunc("/cus/", func(w http.ResponseWriter, r *http.Request) { // other lessons: archive-stt's "no markup"
+		f.mu.Lock()
+		f.sttPaths = append(f.sttPaths, r.URL.Path)
+		f.mu.Unlock()
 		w.Header().Set("Content-Type", "application/json")
 		w.WriteHeader(http.StatusNotFound)
 		fmt.Fprint(w, `{"detail":"no markup for this lesson (in this language, of this revision)"}`)
@@ -257,4 +266,63 @@ func TestSegmentsNotFound(t *testing.T) {
 	if _, err := stt.Segments(context.Background(), "OldServer", "he", 300, 450); err == nil {
 		t.Fatal("a 404 without archive-stt's detail must be an error, not \"no markup\"")
 	}
+}
+
+func TestIndexerPDFBlogsTweets(t *testing.T) {
+	f := &fakeServices{pdfs: map[string]string{"Pdf00001": "First    line   of\n\n   a  page   "}}
+	srv := httptest.NewServer(f.handler(t))
+	defer srv.Close()
+	progress := filepath.Join(t.TempDir(), "progress.tsv")
+	newIx := func() *Indexer {
+		return &Indexer{
+			Opt: Options{Collection: "v2", TargetWords: 300, MaxWords: 450, STTLanguages: []string{"he"},
+				Workers: 1, EmbedBatch: 64, Progress: progress},
+			Assets: f, STT: NewSTT(srv.URL, 0), Embed: NewEmbedder(srv.URL+"/v1", "k", "bge-m3", 0), Qdrant: NewQdrant(srv.URL, "k", 0),
+		}
+	}
+	blog := Doc{UnitUID: "post:4-77", FileUID: "post:4-77", Language: "he", ContentType: "BLOG_POST", Date: "2020-05-01",
+		Title: "Title", Text: "Title\nbody", Extra: map[string]interface{}{"blog_id": int64(4), "wp_id": int64(77), "blog_name": "laitman-co-il"}}
+	docs := []Doc{
+		{UnitUID: "Source01", FileUID: "Pdf00001", Language: "he", ContentType: "SOURCE", Format: "pdf"},
+		blog,
+		{UnitUID: "tweet:123", FileUID: "tweet:123", Language: "en", ContentType: "R_TWEET", Text: "a tweet",
+			Extra: map[string]interface{}{"twitter_id": "123", "twitter_username": "laitman"}},
+	}
+	ix := newIx()
+	if err := ix.Run(context.Background(), docs); err != nil {
+		t.Fatal(err)
+	}
+	s := ix.Stats()
+	eq(t, []int{s.Docs, s.BySegments, s.ByParagraphs, s.Failed}, []int{3, 0, 3, 0})
+	if len(f.sttPaths) != 0 {
+		t.Fatalf("PDFs, blog posts and tweets have no archive-stt markup; asked %v", f.sttPaths)
+	}
+	byDoc := map[string]map[string]interface{}{}
+	for _, p := range f.upserted {
+		byDoc[p.Payload["doc_id"].(string)] = p.Payload
+	}
+	pdf := byDoc["Pdf00001"]
+	eq(t, []interface{}{pdf["text"], pdf["format"], pdf["unit_uid"]}, []interface{}{"First line of\na page", "pdf", "Source01"})
+	b := byDoc["post:4-77"]
+	eq(t, []interface{}{b["unit_uid"], b["file_uid"], b["content_type"], b["text"], b["blog_name"], b["wp_id"], b["date"]},
+		[]interface{}{"post:4-77", "post:4-77", "BLOG_POST", "Title\nbody", "laitman-co-il", 77.0, "2020-05-01T00:00:00Z"})
+	tw := byDoc["tweet:123"]
+	eq(t, []interface{}{tw["content_type"], tw["twitter_username"], tw["date"]}, []interface{}{"R_TWEET", "laitman", nil})
+
+	// unchanged: skipped; an edited post is indexed again
+	f.upserted = nil
+	blog.Text = "Title\nedited body"
+	docs[1] = blog
+	ix = newIx()
+	if err := ix.Run(context.Background(), docs); err != nil {
+		t.Fatal(err)
+	}
+	s = ix.Stats()
+	eq(t, []int{s.Docs, s.Skipped, len(f.upserted)}, []int{1, 2, 1})
+	eq(t, f.upserted[0].Payload["text"], "Title\nedited body")
+}
+
+func TestCleanPostText(t *testing.T) {
+	eq(t, cleanPostText("Title\n*528.04 ( https://x.com/a.jpg ) Question:*  Why?  https://t.co/abc\n𝗪𝗲 𝗻𝗲𝗲𝗱"),
+		"Title\n528.04 Question: Why?\nWe need")
 }

@@ -22,7 +22,7 @@ var archiveSemanticContentTypes = []string{
 	consts.CT_LESSON_PART, consts.CT_VIRTUAL_LESSON, consts.CT_WOMEN_LESSON, consts.CT_LECTURE, consts.CT_FULL_LESSON,
 	consts.CT_EVENT_PART, consts.CT_FRIENDS_GATHERING, consts.CT_MEAL, consts.CT_VIDEO_PROGRAM_CHAPTER, consts.CT_CLIP,
 	consts.CT_SOURCE, consts.CT_ARTICLE, consts.CT_RESEARCH_MATERIAL, consts.CT_LIKUTIM, consts.CT_KITEI_MAKOR,
-	consts.CT_KTAIM_NIVCHARIM,
+	consts.CT_KTAIM_NIVCHARIM, consts.CT_BLOG_POST, consts.SCT_TWEET,
 }
 
 // ArchiveSemanticSearchTool is the public meaning-based search for external agents (MCP): the semantic_search core
@@ -127,9 +127,9 @@ func (t *ArchiveSemanticSearchTool) Definition() llm.ReasoningToolDefinition {
 	return llm.ReasoningToolDefinition{
 		Name:  semanticSearchToolName,
 		Title: "Search the archive by meaning",
-		Description: "Meaning-based (vector) search over passages of lesson transcripts, programs, library texts and " +
-			"articles. Finds passages that express an idea in other words and across languages: a question in Russian " +
-			"or English finds Hebrew lessons. Returns content units, best first, each with its best passage, the " +
+		Description: "Meaning-based (vector) search over passages of lesson transcripts, programs, library texts, " +
+			"articles, blog posts and tweets. Finds passages that express an idea in other words and across languages: a question in Russian " +
+			"or English finds Hebrew lessons. Returns content units, blog posts and tweets, best first, each with its best passage, the " +
 			"passage's time in the recording when known, and links that open the unit page at that passage. The " +
 			"search tool is better for exact quotes, names and titles; units without text are not indexed, and the " +
 			"index can lag the archive by weeks.",
@@ -150,7 +150,8 @@ func (t *ArchiveSemanticSearchTool) Definition() llm.ReasoningToolDefinition {
 				},
 				"content_types": stringArray("Only these content types: LESSON_PART (part of a daily lesson) and other "+
 					"lessons, VIDEO_PROGRAM_CHAPTER (TV program), CLIP, EVENT_PART (convention item), SOURCE (library text), "+
-					"ARTICLE, LIKUTIM / KITEI_MAKOR / KTAIM_NIVCHARIM (excerpt collections).", archiveSemanticContentTypes),
+					"ARTICLE, LIKUTIM / KITEI_MAKOR / KTAIM_NIVCHARIM (excerpt collections), BLOG_POST (Dr. Laitman's blog), "+
+					"R_TWEET (his tweets).", archiveSemanticContentTypes),
 				"collection": map[string]interface{}{
 					"type":        "string",
 					"description": "Only content of this collection uid (a daily lesson, convention, program, series).",
@@ -228,7 +229,9 @@ func (t *ArchiveSemanticSearchTool) resolve(ctx context.Context, units []semanti
 	}
 	uids := make([]string, 0, len(units))
 	for _, unit := range units {
-		uids = append(uids, unit.MDBUID)
+		if unit.ResultType == "" {
+			uids = append(uids, unit.MDBUID)
+		}
 	}
 	started := time.Now()
 	meta, collections, lecturers, err := t.metadata(ctx, uids, normalizePostgreSQLToolLanguage(language))
@@ -237,8 +240,15 @@ func (t *ArchiveSemanticSearchTool) resolve(ctx context.Context, units []semanti
 		return nil, err
 	}
 	for _, unit := range units {
+		if len(unit.Passages) == 0 {
+			continue
+		}
+		if unit.ResultType != "" { // a blog post or a tweet: the core checked it in MDB
+			ret = append(ret, t.postItem(unit, language))
+			continue
+		}
 		m, ok := meta[unit.MDBUID]
-		if !ok || len(unit.Passages) == 0 {
+		if !ok {
 			continue
 		}
 		best := unit.Passages[0]
@@ -281,6 +291,27 @@ func (t *ArchiveSemanticSearchTool) resolve(ctx context.Context, units []semanti
 		ret = append(ret, item)
 	}
 	return ret, nil
+}
+
+// postItem is a blog post or tweet result, with the ids, types and links of the search tool.
+func (t *ArchiveSemanticSearchTool) postItem(unit semanticSearchToolUnit, language string) archiveSemanticItem {
+	best := unit.Passages[0]
+	item := archiveSemanticItem{
+		Title:       unit.Title,
+		ContentType: unit.ContentType,
+		Date:        unit.Date,
+		Score:       math.Round(unit.Score*1000) / 1000,
+		Passage:     archiveSemanticPassage{Text: truncateRunes(best.Text, archiveSemanticSearchPassageRunes), Language: best.Language},
+	}
+	if unit.ResultType == consts.ES_RESULT_TYPE_TWEETS {
+		item.Type, item.UID = archiveResultTypeTweet, archiveTweetIDPrefix+unit.MDBUID
+		item.URL = t.links.Tweet(unit.TwitterUsername, unit.MDBUID)
+	} else {
+		item.Type, item.UID = archiveResultTypeBlogPost, archiveBlogPostIDPrefix+unit.MDBUID
+		item.URL = t.links.BlogPost(firstNonEmpty(language, best.Language), unit.BlogName, unit.WPID)
+	}
+	item.Passage.URL = item.URL
+	return item
 }
 
 func containsString(values []string, value string) bool {

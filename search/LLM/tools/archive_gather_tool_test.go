@@ -183,3 +183,33 @@ func TestGatherKeepsSemanticResultsWhenSearchFails(t *testing.T) {
 		t.Fatalf("every call failed: %v", err)
 	}
 }
+
+func TestGatherSemanticTypesFollowResultTypes(t *testing.T) {
+	tool, _, _ := gatherFixture(nil)
+	cases := []struct {
+		resultTypes, contentTypes, want []string
+		skipped                         bool
+	}{
+		{resultTypes: []string{"blog_post"}, want: []string{"BLOG_POST"}},
+		{resultTypes: []string{"tweet", "source"}, want: []string{"SOURCE", "R_TWEET"}},
+		{resultTypes: []string{"collection"}, skipped: true},
+		{resultTypes: []string{"blog_post"}, contentTypes: []string{"LESSON_PART"}, skipped: true},
+		{resultTypes: []string{"content_unit", "blog_post"}, contentTypes: []string{"LESSON_PART", "BLOG_POST"}, want: []string{"LESSON_PART", "BLOG_POST"}},
+	}
+	for _, c := range cases {
+		got, note := tool.semanticArgs(archiveGatherArgs{Query: "q", ResultTypes: c.resultTypes, ContentTypes: c.contentTypes})
+		if c.skipped {
+			if got != nil || note == "" {
+				t.Fatalf("%v %v: want skipped, got %+v", c.resultTypes, c.contentTypes, got)
+			}
+			continue
+		}
+		if got == nil || strings.Join(got.ContentTypes, ",") != strings.Join(c.want, ",") {
+			t.Fatalf("%v %v: got %+v (%s), want %v", c.resultTypes, c.contentTypes, got, note, c.want)
+		}
+	}
+	got, _ := tool.semanticArgs(archiveGatherArgs{Query: "q", ResultTypes: []string{"content_unit"}})
+	if containsString(got.ContentTypes, "SOURCE") || containsString(got.ContentTypes, "BLOG_POST") || containsString(got.ContentTypes, "R_TWEET") || len(got.ContentTypes) == 0 {
+		t.Fatalf("content units: %v", got.ContentTypes)
+	}
+}

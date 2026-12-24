@@ -9,6 +9,16 @@ Code: `vectorindex/` and `cmd/vector_index.go`.
   `quotation`, not `zz`/`xx`) of a public unit (`secure = 0`, published, file not removed). One file per unit
   and language. Unit types without text of their own are skipped (`LELO_MIKUD`, `PUBLICATION`, `SONG`, `BOOK`,
   `BLOG_POST`, `UNKNOWN`). Sources, Kitei Makor, Likutim and articles are included, as in v1.
+- **PDFs** where a unit has no doc/docx in that language (mostly SOURCE), the same public rules, through
+  archive-unzip's `pdf2text` (pdftotext, OCR when that gives nothing usable); runs of spaces are folded.
+  `--no-pdf` skips them; the command checks `pdf2text` on one file before it starts.
+- **Blog posts** (`blog_posts`, not `filtered`, as Elasticsearch takes them) and **tweets** (`twitter_tweets`):
+  their text is in MDB: title and content without HTML, links, `*` marks, NFKC-normalized (tweets use "bold"
+  math letters). Language by blog / account, as in `es/blog_index.go` and `es/tweeter_index.go`. Their
+  `unit_uid` = `file_uid` = `doc_id` is `post:<blog_id>-<wp_id>` (the MCP ids) or `tweet:<twitter_id>`; `content_type`
+  `BLOG_POST` / `R_TWEET`; date `posted_at` / `tweet_at`; payload also `blog_id`, `wp_id`, `blog_name` or
+  `twitter_id`, `twitter_username`. Their version in `--progress` is `text@<hash>`: an edited post is indexed
+  again. `--no-blogs`, `--no-tweets` skip them.
 - **Lessons heard only**: the units archive-stt marked up without a transcript (`GET /cus?lang=`), from their
   heard words. `file_uid` / `doc_id` is the media file's.
 
@@ -32,6 +42,7 @@ v1's fields, so `semantic_search` works unchanged: `unit_uid`, `file_uid`, `lang
 | Field | | |
 |---|---|---|
 | `doc_id` | keyword | the points of one document, replaced together |
+| `format` | | `pdf` for PDFs |
 | `chunking` | keyword | `segments` / `paragraphs` |
 | `words` | | chunk size |
 | `chapter_type` | keyword | segments: `reading` / `commentary` / `qa` / `other` |

@@ -16,9 +16,10 @@ import (
 	log "github.com/Sirupsen/logrus"
 )
 
-// TextSource is doc2text (integration.AssetsService).
+// TextSource is archive-unzip's doc2text and pdf2text (integration.DefaultAssetsService).
 type TextSource interface {
 	Doc2Text(ctx context.Context, uid string) (string, error)
+	PDF2Text(ctx context.Context, uid string) (string, error)
 }
 
 // Options of one indexing run.
@@ -162,7 +163,7 @@ type draft struct {
 }
 
 func (ix *Indexer) doc(ctx context.Context, d Doc) error {
-	if !ix.bySegments(d) { // known without fetching the text
+	if !ix.bySegments(d) && d.Text == "" { // known without fetching the text
 		ix.mu.Lock()
 		seen := ix.done[d.FileUID] == "paragraphs"
 		ix.mu.Unlock()
@@ -275,20 +276,45 @@ func (ix *Indexer) cut(ctx context.Context, d Doc) ([]draft, string, string, err
 			return nil, "", "", nil
 		}
 	}
-	text, err := ix.Assets.Doc2Text(ctx, d.FileUID)
-	if err != nil {
-		return nil, "", "", fmt.Errorf("doc2text: %w", err)
+	text, version := d.Text, "paragraphs"
+	switch {
+	case text != "":
+		// blog posts and tweets: their text is in MDB and can be edited; a new version is indexed again
+		sum := md5.Sum([]byte(text))
+		version = fmt.Sprintf("text@%x", sum[:4])
+	case d.Format == "pdf":
+		var err error
+		if text, err = ix.Assets.PDF2Text(ctx, d.FileUID); err != nil {
+			return nil, "", "", fmt.Errorf("pdf2text: %w", err)
+		}
+		text = squeezeSpaces(text)
+	default:
+		var err error
+		if text, err = ix.Assets.Doc2Text(ctx, d.FileUID); err != nil {
+			return nil, "", "", fmt.Errorf("doc2text: %w", err)
+		}
 	}
 	var out []draft
 	for _, c := range ParagraphChunks(Paragraphs(text), ix.Opt.TargetWords, ix.Opt.MaxWords) {
 		out = append(out, draft{c, basePayload(d, d.FileUID, "paragraphs")})
 	}
-	return out, "paragraphs", d.FileUID, nil
+	return out, version, d.FileUID, nil
+}
+
+// squeezeSpaces folds the runs of spaces pdftotext -layout puts between columns and words.
+func squeezeSpaces(text string) string {
+	lines := strings.Split(text, "\n")
+	for i, l := range lines {
+		lines[i] = strings.Join(strings.Fields(l), " ")
+	}
+	return strings.Join(lines, "\n")
 }
 
 // bySegments: archive-stt may have the doc cut by meaning.
+// bySegments: archive-stt may have markup for this doc (a lesson transcript or a lesson heard only in its
+// languages); PDFs, blog posts and tweets have none.
 func (ix *Indexer) bySegments(d Doc) bool {
-	return ix.STT != nil && contains(ix.Opt.STTLanguages, d.Language)
+	return ix.STT != nil && d.Format == "" && d.Text == "" && contains(ix.Opt.STTLanguages, d.Language)
 }
 
 func basePayload(d Doc, docID, chunking string) map[string]interface{} {
@@ -300,10 +326,17 @@ func basePayload(d Doc, docID, chunking string) map[string]interface{} {
 	if cols == nil {
 		cols = []string{}
 	}
-	return map[string]interface{}{
+	p := map[string]interface{}{
 		"doc_id": docID, "unit_uid": d.UnitUID, "file_uid": docID, "language": d.Language,
 		"content_type": d.ContentType, "date": date, "title": d.Title, "collection_uids": cols, "chunking": chunking,
 	}
+	if d.Format != "" {
+		p["format"] = d.Format
+	}
+	for k, v := range d.Extra {
+		p[k] = v
+	}
+	return p
 }
 
 func (ix *Indexer) segmentDrafts(d Doc, seg *Segments, docID string) []draft {

@@ -391,20 +391,28 @@ func (t *ArchiveGatherTool) semanticArgs(args archiveGatherArgs) (*archiveSemant
 	if len(args.Sources) > 0 || len(args.Persons) > 0 || len(args.Tags) > 0 || len(args.Collections) > 1 {
 		return nil, skipped
 	}
-	if len(args.ResultTypes) > 0 && !containsString(args.ResultTypes, archiveResultTypeContentUnit) && !containsString(args.ResultTypes, archiveResultTypeSource) {
-		return nil, skipped
-	}
 	semantic := &archiveSemanticSearchArgs{Query: args.Query, Language: args.Language, StartDate: args.StartDate, EndDate: args.EndDate, Size: semanticSearchMaxSize}
 	if len(args.Collections) == 1 {
 		semantic.Collection = args.Collections[0]
 	}
 	contentTypes := args.ContentTypes
-	if len(args.ResultTypes) > 0 && !containsString(args.ResultTypes, archiveResultTypeContentUnit) {
-		contentTypes = []string{consts.CT_SOURCE} // sources only
-	} else if len(args.ResultTypes) > 0 && !containsString(args.ResultTypes, archiveResultTypeSource) && len(contentTypes) == 0 {
-		for _, ct := range archiveSemanticContentTypes {
-			if ct != consts.CT_SOURCE {
-				contentTypes = append(contentTypes, ct)
+	if len(args.ResultTypes) > 0 {
+		allowed := archiveSemanticTypesFor(args.ResultTypes)
+		if len(allowed) == 0 {
+			return nil, skipped
+		}
+		if len(contentTypes) == 0 {
+			contentTypes = allowed
+		} else {
+			kept := []string{}
+			for _, ct := range contentTypes {
+				if containsString(allowed, ct) {
+					kept = append(kept, ct)
+				}
+			}
+			contentTypes = kept
+			if len(kept) == 0 {
+				return nil, skipped
 			}
 		}
 	}
@@ -417,6 +425,27 @@ func (t *ArchiveGatherTool) semanticArgs(args archiveGatherArgs) (*archiveSemant
 		return nil, "semantic search skipped: these content types are not in the semantic index"
 	}
 	return semantic, ""
+}
+
+// archiveSemanticTypesFor is the semantic index's content types of these search result types: content units are
+// everything but sources, blog posts and tweets (each its own result type); collections and tags are not indexed.
+func archiveSemanticTypesFor(resultTypes []string) []string {
+	ret := []string{}
+	for _, ct := range archiveSemanticContentTypes {
+		rt := archiveResultTypeContentUnit
+		switch ct {
+		case consts.CT_SOURCE:
+			rt = archiveResultTypeSource
+		case consts.CT_BLOG_POST:
+			rt = archiveResultTypeBlogPost
+		case consts.SCT_TWEET:
+			rt = archiveResultTypeTweet
+		}
+		if containsString(resultTypes, rt) {
+			ret = append(ret, ct)
+		}
+	}
+	return ret
 }
 
 func (t *ArchiveGatherTool) runSemantic(ctx context.Context, args *archiveSemanticSearchArgs) (*archiveSemanticOutput, error) {
