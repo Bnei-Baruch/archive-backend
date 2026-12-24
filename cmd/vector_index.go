@@ -128,6 +128,10 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 			}
 			uids, err := ix.STT.Untranscribed(ctx, lang)
 			utils.Must(err)
+			if len(uids) > 0 { // fail now, not after hours, on an archive-stt without /segments
+				_, err := ix.STT.Segments(ctx, uids[0], lang, vi.target, vi.max)
+				utils.Must(err)
+			}
 			us, err := vectorindex.Units(ctx, db, uids, lang, scope)
 			utils.Must(err)
 			log.Infof("vector-index: %d archive-stt lessons without a transcript in %s (%d public)", len(uids), lang, len(us))

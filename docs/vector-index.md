@@ -54,6 +54,9 @@ archive-backend vector-index --collection archive_chunks_v2                # eve
 archive-backend vector-index --collection archive_chunks_v2 --since 2026-12-01
 ```
 
+It checks first that archive-stt serves `/segments`: only archive-stt's own JSON 404 means "no markup"; any
+other 404 (an older archive-stt) is an error, or every lesson heard only would be left out without a word.
+
 Needs MDB, doc2text (`assets_service.url`), `[vector-index]` (or `[vector]`) embedding and Qdrant URLs and
 keys, and optionally `archive-stt-url`. The collection is created on first write (cosine, on-disk vectors, int8
 quantization in RAM, as v1). It refuses `[vector].collection` and what that alias points to: switch the alias

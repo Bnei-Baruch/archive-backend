@@ -16,6 +16,7 @@ import (
 	"strings"
 	"sync"
 	"testing"
+	"time"
 )
 
 func para(n int, w string) string {
@@ -146,7 +147,11 @@ func (f *fakeServices) handler(t *testing.T) http.Handler {
 		fmt.Fprint(w, `{"uid":"Heard001","language":"he","rev":1,"source":"audio","transcript":null,"media":{"file_uid":"Audio002"},
 		 "segments":[{"n":0,"type":"other","title":"","start":0,"end":5,"p_start":0,"p_end":0,"speakers":["rav"],"words":2,"part":1,"parts":1,"text":"heard words","annotations":[]}]}`)
 	})
-	mux.HandleFunc("/cus/", func(w http.ResponseWriter, r *http.Request) { http.NotFound(w, r) })
+	mux.HandleFunc("/cus/", func(w http.ResponseWriter, r *http.Request) { // other lessons: archive-stt's "no markup"
+		w.Header().Set("Content-Type", "application/json")
+		w.WriteHeader(http.StatusNotFound)
+		fmt.Fprint(w, `{"detail":"no markup for this lesson (in this language, of this revision)"}`)
+	})
 	return mux
 }
 
@@ -231,5 +236,25 @@ func TestDryRunDump(t *testing.T) {
 	eq(t, []interface{}{c["doc_id"], c["text"], c["words"]}, []interface{}{"TrEn0001", "one\ntwo", 2.0})
 	if _, err := os.Stat("vector-index-progress.tsv"); err == nil {
 		t.Fatal("a dry run must not write progress")
+	}
+}
+
+func TestSegmentsNotFound(t *testing.T) {
+	mux := http.NewServeMux()
+	mux.HandleFunc("/cus/NoMarkup/segments", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Set("Content-Type", "application/json")
+		w.WriteHeader(http.StatusNotFound)
+		fmt.Fprint(w, `{"detail":"no markup for this lesson (in this language, of this revision)"}`)
+	})
+	srv := httptest.NewServer(mux) // any other path: the router's plain "404 page not found"
+	defer srv.Close()
+	stt := NewSTT(srv.URL, 5*time.Second)
+
+	seg, err := stt.Segments(context.Background(), "NoMarkup", "he", 300, 450)
+	if err != nil || seg != nil {
+		t.Fatalf("no markup: want nil, nil; got %v, %v", seg, err)
+	}
+	if _, err := stt.Segments(context.Background(), "OldServer", "he", 300, 450); err == nil {
+		t.Fatal("a 404 without archive-stt's detail must be an error, not \"no markup\"")
 	}
 }
