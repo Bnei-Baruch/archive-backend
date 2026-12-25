@@ -1,0 +1,955 @@
+{
+ "session_id": "3e6f71f2c08baf332bc0dd6e87897a01",
+ "seconds": 32.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "3e6f71f2c08baf332bc0dd6e87897a01",
+  "cache_hit": false,
+  "query": "איך להגדיל את חשיבות הבורא",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"להגדיל את חשיבות הבורא\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"חשיבות הבורא\",\"size\":12,\"language\":\"he\",\"filters\":{\"content_type\":[\"SOURCE\"]}}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"how to increase the importance of the Creator\",\"size\":12,\"language\":\"en\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11873,
+     "input_tokens": 11401,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 472,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 7237
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 58224,
+     "input_tokens": 58049,
+     "cached_input_tokens": 11397,
+     "uncached_input_tokens": 2,
+     "output_tokens": 175,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1667
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 106538,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "jSTiVuT4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "יונקים גדלות המטרה מהחברים",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2022-01-08",
+    "original_language": "he",
+    "reason": "שיעור העוסק ישירות בנושא של ינקת גדלות המטרה מהחברים, ומתייחס לשאלה של הגדלת חשיבות הבורא דרך החברה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אם שני חברים יושבים ביחד, וחושבים, <em>איך</em> <em>להגדיל</em> <em>את</em> <em>חשיבות</em> של <em>הבורא</em>, כבר יש להם כח לקבל התחזקות על גדלות"
+     },
+     {
+      "field": "content.language",
+      "text": "ע\"י שהחברים מדברים מרוממות ה', התעורר ע\"י זה חשק ורצון להתבטל לפני <em>הבורא</em>, כי מתחיל להרגיש ענין תשוקה"
+     },
+     {
+      "field": "content.language",
+      "text": "שיש בו על החברים, בזמן שהוא רואה, שיש להם תכונות יותר יפות, ממה שיש לו, זה נותן לו תנופה, שירכוש מהם <em>את</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5nFEyQo3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך א'. חלק א', הסתכלות פנימית",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-05-03",
+    "original_language": "he",
+    "reason": "שיעור על כתבי בעל הסולם (ללימוד עשר הספירות) שבו נדון במפורש איך להגדיל את חשיבות הבורא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>how</em> do we come <em>to</em> <em>the</em> Dvekut with <em>the</em> <em>Creator</em>, <em>how</em> do we come <em>to</em> <em>the</em> revelation <em>of</em> <em>the</em> <em>Creator</em>, <em>how</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>the</em> <em>Creator</em>, what does it mean that we need <em>to</em> receive <em>the</em> <em>importance</em> <em>of</em> <em>the</em> environment from <em>the</em> <em>Creator</em>"
+     },
+     {
+      "field": "content",
+      "text": "S. (01:01:03) <em>How</em> <em>to</em> <em>increase</em> <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em> for all these actions because <em>to</em> bestow is"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-171737",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "להגיע למגע עם הבורא",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-10-10",
+    "original_language": "he",
+    "reason": "מאמר בעברית שעוסק ישירות בשאלה כיצד להגדיל את חשיבות הבורא מול האירועים השליליים שאדם חווה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>חשיבות</em> האירועים השליליים שאני חווה <em>ולהגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em>, או שיותר נכון להקטין <em>את</em> <em>חשיבות</em> ה\"אני\", העצמיות"
+     },
+     {
+      "field": "content.language",
+      "text": "*שאלה:* נניח שהגיע אליי זימון מהמשטרה או ממס הכנסה, האם עליי לראות <em>את</em> <em>הבורא</em> שמאחור מייד, כלומר <em>להגדיל</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "אתה נמצא במגע עם <em>הבורא</em>. אם אתה משתדל להגיע למגע עם <em>הבורא</em>, כך זה אמור להסתדר אצלך. תנסה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-348864",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "How to Increase the Importance of the Creator",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2026-09-08",
+    "original_language": "en",
+    "reason": "פוסט בשם \"איך להגדיל את חשיבות הבורא\" שעוסק ישירות בשאלה, ומבוסס על שיעור קבלה יומי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "t=1536749002 ) Question:* Our task is <em>to</em> <em>increase</em> <em>the</em> awareness <em>of</em> <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em> in others"
+     },
+     {
+      "field": "content",
+      "text": "*Answer:* You are obliged <em>to</em> <em>increase</em> <em>the</em> awareness <em>of</em> <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em> in others."
+     },
+     {
+      "field": "content",
+      "text": "Throughout today’s day, you take care <em>to</em> determine for us <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em>, <em>how</em> we must"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "oR4gtgR7",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > סדר ישיבת התועדות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר מכתבי הרב\"ש (סדר ישיבת התועדות) שבו מופיע בדיוק הרעיון של חברים היושבים יחד וחושבים כיצד להגדיל את חשיבות הבורא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, אם שני חברים יושבים ביחד, וחושבים, <em>איך</em> <em>להגדיל</em> <em>את</em> <em>חשיבות</em> של <em>הבורא</em>, כבר יש להם כח לקבל התחזקות"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>את</em> <em>חשיבות</em> להיות מגע כל שהוא עם <em>הבורא</em>, באיזה אופן שתהיה, והיות שיש דעת רבים בזה, אז כל אחד יכול לקבל"
+     },
+     {
+      "field": "content.language",
+      "text": "ולאחר שדברו בהישיבה על <em>חשיבות</em> ונחיצות החברה, אז מתחיל סדר של תיקונים, <em>איך</em> ובמה נוכל לחזק <em>את</em> החברה, שיהיה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "swRcZglf",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > ענין חשיבות הכרת הרע",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש על חשיבות הכרת הרע, שבו נאמר שעל האדם להעריך תחילה את חשיבות הבורא ולתת עצות איך להשיג את גדלותו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן מוטל על האדם, ראשית כל, להעריך <em>חשיבות</em> <em>הבורא</em>, ולתת עצות איך להשיג גדלות ה'."
+     },
+     {
+      "field": "content",
+      "text": "ענין <em>חשיבות</em> הכרת הרע\nתשמ\"ז - מאמר ב'\n1987 - מאמר 2\n\n\nבזה\"ק בראשית (חלק ב' ובהסולם אות רי\"ח, רי\"ט) כתוב"
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, שכל מעשי המצות שהוא עושה, יהיו על הכוונה, שע\"י זה ישיג גדלות <em>וחשיבות</em> <em>הבורא</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CP7TYbSP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרווח ביציאה לעשירייה העולמית - התכווצות והתפשטות",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2019-11-08",
+    "original_language": "he",
+    "reason": "יחידת לימוד הכוללת את הרעיון של חברים החושבים כיצד להגדיל את גדלות הבורא, בהקשר של העשירייה העולמית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אם שני חברים יושבים ביחד, וחושבים <em>איך</em> <em>להגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em>, כבר יש להם כח לקבל התחזקות על גדלות <em>הבורא</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "וכל מה שמתרבים השינויים ביותר ומתחברים ביחד לעבוד <em>את</em> <em>הבורא</em>, נתגלה אחדותו הפשוט ביותר, ע\"י שריבוי דעות"
+     },
+     {
+      "field": "content.language",
+      "text": "הרוצה לעבוד <em>את</em> <em>הבורא</em>, צריך לכלול עצמו עם כל הנבראים, שלא ישאיר לעצמו, רק מה שצריך לחיבור הכלל."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MEhIgU2U",
+    "origin": "original",
+    "result_type": "units",
+    "title": "יונקים גדלות המטרה מהחברים",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2022-01-01",
+    "original_language": "he",
+    "reason": "שיעור על חשיבות החברים שמתייחס לרעיון של הגדלת חשיבות הבורא ולעבודה משותפת בקבוצה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, אם שני חברים יושבים ביחד, וחושבים, <em>איך</em> <em>להגדיל</em> <em>את</em> <em>חשיבות</em> של <em>הבורא</em>, כבר יש להם כח לקבל התחזקות"
+     },
+     {
+      "field": "content.language",
+      "text": "וגם יש לזכור, שעד כמה שהחברים יכולים להעריך <em>את</em> <em>חשיבות</em> וגדלות ה', מכל מקום, צריכים עוד ללכת למעלה מהדעת"
+     },
+     {
+      "field": "content",
+      "text": "ע\"י שהחברים מדברים מרוממות ה', התעורר ע\"י זה חשק ורצון להתבטל לפני <em>הבורא</em>, כי מתחיל להרגיש ענין תשוקה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6eUIkaZh",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רשומה 17. ענין שכינה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-23",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן הכולל שאלות ישירות על איך להגדיל את חשיבות הבורא ואת חשיבות כללות נשמת ישראל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: <em>איך</em> אנחנו יכולים <em>להגדיל</em> <em>את</em> <em>החשיבות</em> של כללות נשמת ישראל בינינו?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>איך</em> <em>להגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em> לכזאת מדרגה, כך שלא נוכל לעשות בכלל שום דבר בלי הכוונה בעל מנת להשפיע?"
+     },
+     {
+      "field": "content.language",
+      "text": "עוד <em>להגדיל</em> <em>את</em> כלי הקבלה שלנו, <em>שהבורא</em> יתגלה שם בצורה עוד יותר גדולה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eGi4pl3S",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. פתיחה לפירוש הסולם, אות י\"ג",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-05-30",
+    "original_language": "he",
+    "reason": "שיעור על הקדמת בעל הסולם (סעיף 13) שבו נדונה מחשבה על חשיבות הבורא והגברתה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Student: Yes, he's engaged with <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em> and <em>how</em> <em>to</em> <em>increase</em> <em>the</em> <em>importance</em> <em>of</em> bestowal"
+     },
+     {
+      "field": "content",
+      "text": "<em>to</em> resemble <em>the</em> quality <em>of</em> bestowal and <em>how</em> <em>to</em> <em>increase</em> <em>the</em> <em>importance</em> <em>of</em> Bina in essence."
+     },
+     {
+      "field": "content",
+      "text": "So, this whole Malchut rising <em>to</em> Bina is born out <em>of</em> <em>the</em> <em>importance</em> <em>of</em> remaining adhered <em>to</em> <em>the</em> upper"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lLLVWgWf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. רשומה 36. שומע תפילה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-06-14",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על מאמר של הרב\"ש שעוסק בבקשה ובתפילה להגדיל את חשיבות הבורא בעשירייה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כאן הוא נותן לך <em>את</em> ההזדמנות, שתתחיל להתעורר, להתאושש מהמצב הזה, <em>ולהגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em> בעולם."
+     },
+     {
+      "field": "content.language",
+      "text": "הוא נותן לך הזדמנות <em>להגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em> בעולם כשאין לו שום <em>חשיבות</em> בעולם שלך."
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: למה דווקא בעשירייה אנחנו צריכים <em>להגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eFCqNeAn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, קעד. ענין הסתר",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-10-11",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על בעל הסולם שעוסק ישירות בשאלה כיצד להגדיל את חשיבות הבורא ואת גדלותו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "גדלות <em>הבורא</em>. \n\nשאלה: איך אני יכולה <em>להגדיל</em> דרישה, או <em>חשיבות</em> למשהו שנסתר ממני, למשהו שלא קיים בשבילי."
+     },
+     {
+      "field": "content.language",
+      "text": "כי הוא מספק לנו מפתח בנוגע למידה בה עלינו <em>להגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em> בעינינו."
+     },
+     {
+      "field": "content.language",
+      "text": "קודם כל אנחנו צריכים <em>להגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-38773",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים על העבודה הרוחנית בקבוצה – חלק ט&quot;ז",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-08-14",
+    "original_language": "he",
+    "reason": "פוסט מהבלוג שמצטט ומסביר את הרעיון של הגדלת חשיבות הבורا בעבודה הרוחנית בקבוצה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "זאת אומרת, אם שני חברים יושבים ביחד וחושבים, <em>איך</em> <em>להגדיל</em> <em>את</em> <em>חשיבות</em> של *<em>הבורא</em> ( http://laitman.co.il/tag"
+     },
+     {
+      "field": "content",
+      "text": "אהבה עצמית, היינו שלא יחשוב עתה <em>איך</em> למלאות <em>את</em> הרצון לקבל שלו, אלא יחשוב עכשיו עד כמה שאפשר רק על אהבת"
+     },
+     {
+      "field": "content",
+      "text": "ומאהבת חברים הוא יכול להגיע לאהבת <em>הבורא</em>, היינו שרוצה להשפיע להבורא נחת רוח."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-23246",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מי חשוב יותר?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-02-17",
+    "original_language": "he",
+    "reason": "מאמר שעוסק בשאלה מי חשוב יותר, אני או הבורא, וכיצד הסביבה והקבוצה עוזרות להגדיל את חשיבות הבורא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "הסביבה בנויה בצורה כזאת, שאם ארצה, היא תעזור לי <em>להגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em> יותר <em>מהחשיבות</em> של עצמי."
+     },
+     {
+      "field": "content",
+      "text": "אני חייב תמיד לבדוק <em>את</em> זה ותמיד לפנות ל *קבוצה* כדי להגביה <em>את</em> <em>חשיבות</em> <em>הבורא</em>, <em>חשיבות</em> תכונת *ההשפעה* ו *"
+     },
+     {
+      "field": "content",
+      "text": "אם אני פועל נכון, הסביבה מסוגלת כל הזמן לספק לי חומר דלק להתקדמות, כדי שאחשיב דווקא <em>את</em> <em>הבורא</em>, המטרה,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-100150",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "בוחר את הדרך הקשה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-10-10",
+    "original_language": "he",
+    "reason": "מאמר שמתאר את המאמץ להגדיל את חשיבות הבורא כחלק מבחירה חופשית בעבודה הרוחנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "והרבה יותר קל לעשות פעולה שהיא נגד <em>הבורא</em>, אבל למרות הכול, אתה משתוקק <em>לבורא</em>, אתה משתדל <em>להגדיל</em> <em>את</em> <em>חשיבות</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>הבורא</em> כדי לעשות פעולה לכבודו, לכבוד תכונת ההשפעה, אז זו נקראת בחירה חופשית."
+     },
+     {
+      "field": "content",
+      "text": "בחירה חופשית היא בלתי אפשרית אם אני מפחד ממשהו, אם אני מתבייש, או שמאוד רוצה <em>את</em> השכר."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-82031",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "החלק הלימודי של העולם",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-01-24",
+    "original_language": "he",
+    "reason": "מאמר שמסביר שיש להקטין את עצמי ולהגדיל את חשיבות הבורא, וזו תשובה ישירה לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לשם כך אני צריך להקטין <em>את</em> עצמי, להוריד <em>את</em> עצמי <em>בחשיבות</em> <em>ולהגדיל</em> <em>את</em> <em>חשיבות</em> <em>הבורא</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "מתוך זה שאני מפתח ומגדיל <em>את</em> <em>חשיבות</em> <em>הבורא</em> כדי לעשות לו נחת רוח ללא שום קשר לעצמי."
+     },
+     {
+      "field": "content.language",
+      "text": "כלומר אנחנו מפתחים בתוכנו הרגשת <em>חשיבות</em> <em>הבורא</em> כדי להתחבר עימו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-349109",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Artificial Actions",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2026-09-13",
+    "original_language": "en",
+    "reason": "פוסט העוסק בהתעוררות מחדש של גדלות הבורא בכל מצב, ומקשר לחומר בנושא איך להגדיל את חשיבותו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Related Material:\nA Rumor About <em>the</em> Greatness <em>of</em> <em>the</em> <em>Creator</em>\n<em>How</em> <em>to</em> <em>Increase</em> <em>the</em> <em>Importance</em> <em>of</em> <em>the</em> <em>Creator</em>"
+     },
+     {
+      "field": "content",
+      "text": "*Answer:* In every state, you will have <em>to</em> awaken <em>the</em> awareness <em>of</em> <em>the</em> same greatness <em>of</em> <em>the</em> <em>Creator</em>"
+     },
+     {
+      "field": "content",
+      "text": "You will reach a state <em>of</em> despair because you are unable <em>to</em> reveal <em>the</em> greatness <em>of</em> <em>the</em> <em>Creator</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-287377",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Mercy for a Friend",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-08-01",
+    "original_language": "en",
+    "reason": "פוסט העוסק בצורך להגביר תחילה את חשיבות הבורא לפני בקשה מחבר או מהחברה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Related Material:\nWhat And <em>How</em> <em>To</em> Ask <em>The</em> <em>Creator</em>\n<em>How</em> Can We Ask <em>The</em> <em>Creator</em> For Anything?"
+     },
+     {
+      "field": "content",
+      "text": "*Answer:* First you must <em>increase</em> <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "*Question:* And <em>how</em> can we ask for a friend or for society if the <em>Creator</em> is not <em>important</em> at this moment"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-323283",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Keep the Creator in Focus",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-02-09",
+    "original_language": "en",
+    "reason": "פוסט העוסק בשמירה על הבורא בפוקוס ובקשר אליו, ונוגע לשאלת הגברת החשיבות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>How</em> can we ensure that all <em>the</em> gifts <em>the</em> <em>Creator</em> gives do not extinguish <em>the</em> Hissaron , but only <em>increase</em>"
+     },
+     {
+      "field": "content",
+      "text": "*Answer:* It depends on <em>how</em> you relate <em>to</em> <em>the</em> connection between you and <em>the</em> <em>Creator</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "https://laitman.com/wp-content/gallery/headshots_100-300/laitman_237.jpg ) Question:* You said that the <em>Creator’s</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vMcdZ1OR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > סדר ישיבת החברים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך סדר ישיבת החברים שמביא את אותו רעיון של הגדלת חשיבות הבורא בחשיבה משותפת של החברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, אם שני חברים יושבים ביחד, וחושבים, <em>איך</em> <em>להגדיל</em> <em>את</em> <em>חשיבות</em> של <em>הבורא</em>, כבר יש להם כוח לקבל התחזקות"
+     },
+     {
+      "field": "content.language",
+      "text": "לאחר שדיברו בהישיבה על <em>חשיבות</em> ונחיצות החברה, אז מתחיל סדר של תיקונים, <em>איך</em> ובמה נוכל לחזק <em>את</em> החברה, שיהיה"
+     },
+     {
+      "field": "content",
+      "text": "ולפי שיעורו, שהחברה עם מחשבותיהם בעת ההתוועדות חשבו בגדלות ה', כל אחד לפי שיעורו גרמו לו <em>חשיבות</em> בגדלות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "O1QnO4re",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > הכנה ללימוד",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתחברים אל המקור העוסק בהכנה ללימוד ובכוונה שהלימוד והמצוות ישיגו את גדלות וחשיבות הבורא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "את המטרה בעת לימוד התורה, שיהיה תמיד לנגד עיניו, שהוא רוצה לקבל מהלימוד, שהלימוד ישפיע גדלות וחשיבות <em>הבורא</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "לשכוח את המטרה בעת לימוד התורה, שיהיה תמיד לנגד עיניו, שהוא רוצה לקבל מהלימוד, שהלימוד ישפיע גדלות <em>וחשיבות</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "תורה ומצוות על הכוונה, שעל ידי זה יזכה להתקרבות ה', שישיג גדלות ה', בכדי שיוכל לעשות לו נחת רוח מטעם <em>חשיבות</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-247770",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Reaching Contact With The Creator",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-10-20",
+    "original_language": "en",
+    "reason": "מאמר באנגלית שעוסק באותו נושא, הגדלת חשיבות הבורא בעקבות אירועים שליליים, וזו גרסה נוספת של התוכן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>importance</em> <em>of</em> negative events I undergo and <em>increase</em> <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em> or should I minimize"
+     },
+     {
+      "field": "content.language",
+      "text": "of negative events I undergo and <em>increase</em> the <em>importance</em> of the <em>Creator</em> or should I minimize the <em>importance</em>"
+     },
+     {
+      "field": "content",
+      "text": "this, i.e., <em>increase</em> His <em>importance</em> at that moment and then automatically decrease <em>the</em> <em>importance</em> <em>of</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-113321",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Moving From Corporeal Fear To Spiritual Fear",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-09-11",
+    "original_language": "en",
+    "reason": "פוסט העוסק בהגברת חשיבות הבורא ומטרת הפחד הרוחני, ומקשר לנושא החשיבות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Therefore, we have <em>to</em> <em>increase</em> <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em>, <em>the</em> <em>importance</em> <em>of</em> <em>the</em> goal, through <em>the</em>"
+     },
+     {
+      "field": "content",
+      "text": "If <em>the</em> environment impresses me with <em>the</em> greatness and <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em>, I will begin <em>to</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "If the <em>Creator</em> is <em>important</em> to me, then the most <em>important</em> thing for me is not the blows that I receive"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "RC0sIfsZ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > מנוחה ושמחה אור ליהודים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש שבו מובא שהמנוחה והשמחה באות מההרגשה של חשיבות הבורא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "נמצא, מזה שיש לו מנוחה, היינו שזכה להרגיש את <em>חשיבות</em> <em>הבורא</em>, שזה גרם לו שהגוף מסכים עכשיו לעבוד רק בעל"
+     },
+     {
+      "field": "content",
+      "text": "מה שאם כן אם הוא משמש איש פשוט שאין <em>חשיבות</em> בזה שמשמש אותו, אז אין הגוף ראוי לעבוד לטובת הזולת, ומכל שכן"
+     },
+     {
+      "field": "content.language",
+      "text": ", אז באה לו מנוחה מהיגיעה שלו מה שהגוף לא היה רוצה לעבוד בעל מנת להשפיע, מטעם שלא היה מרגיש את <em>חשיבות</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5K0Fa5zc",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > מהו שדוקא בליל פסח, שואלים ד' קשיות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש שעוסק בהערכת חשיבות הבורא וגדלותו, כחלק ממענה לשאלות ליל הסדר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מה שאין כן אלו אנשים שהם רוצים לעבוד מטעם <em>חשיבות</em> <em>הבורא</em>, שהם צריכים תמיד להתגבר באמונת <em>חשיבות</em> וגדלות <em>הבורא</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "לכן אין שם ענין עליות וירידות, להאמין בגדלות <em>וחשיבות</em> <em>הבורא</em>, אלא שם שייך רק ענין שעוסק בתורה ומצות, או"
+     },
+     {
+      "field": "content.language",
+      "text": ", שרק <em>חשיבות</em> וגדלות <em>הבורא</em> זהו הוא מחייב אותם לקיים תו\"מ, בכדי להגיע לדביקות ה', ואלו אנשים צריכים תמיד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uHWIXsHt",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > על משכבי בלילות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש על בקשה מה' שיגלה את חשיבות המלכות ועל השוואת חשיבות הבורא בעבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "היינו, שאז הוא יכול לצייר לעצמו עד כמה שמפסיד עם התרשלותו בעבודה, שהוא יכול לעשות השואה בין <em>חשיבות</em> <em>הבורא</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "מבקשים מה', היות שמלכות שמים היא בשפלות, והיא בבחינת \"שכינתא בעפרא\", לכן אנו רוצים, שה' יגלה לנו את <em>החשיבות</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "ולכן אנו צריכים להסתכל על <em>החשיבות</em> של הנותן, ואנו צריכים לקבל מזה חיים ושמחה, מזה שאנו זכינו לקיים, מה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9oYWkHzF",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > מהו \"מסרת גבורים ביד חלשים\" בעבודה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש על הצורך להתפלל ולהשתדל לראות את גדלות וחשיבות הבורא כשאין לאדם כוח לכך.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואם אין האדם מסוגל לראות את גדלות <em>וחשיבות</em> <em>הבורא</em>, מטעם שהרע שבאדם מראה לשון הרע על <em>הבורא</em>, אז האדם צריך"
+     },
+     {
+      "field": "content.language",
+      "text": "להתפלל לה', שה' יעזור לו, שיהיה בידו כח להתגבר, ולומר למעלה מהדעת \"אני רוצה להאמין בגדלות <em>וחשיבות</em> ה'"
+     },
+     {
+      "field": "content.language",
+      "text": "כמו כן האדם, כשרוצה לאהוב את ה', האדם צריך להשתדל לראות את הגדלות <em>וחשיבות</em> של ה'."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-291",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Practical Advice by Rabash",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-05-05",
+    "original_language": "en",
+    "reason": "עצות מעשיות של הרב\"ש כיצד להגביר את חשיבות הבורא בעזרת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "heighten <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em>, <em>to</em> be in touch with <em>the</em> <em>Creator</em>, and <em>to</em> receive help from <em>the</em>"
+     },
+     {
+      "field": "content",
+      "text": "Thus, if two friends sit together and think about <em>how</em> <em>to</em> <em>increase</em> <em>the</em> <em>importance</em> <em>of</em> <em>the</em> <em>Creator</em>, they"
+     },
+     {
+      "field": "content",
+      "text": "one <em>to</em> feel <em>the</em> <em>importance</em> <em>of</em> <em>the</em> greatness <em>of</em> <em>the</em> <em>Creator</em>."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 70097,
+    "input_tokens": 69450,
+    "cached_input_tokens": 22705,
+    "cache_write_tokens": 46739,
+    "uncached_input_tokens": 6,
+    "output_tokens": 647,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00022705,
+    "estimated_cache_write_cost_usd": 0.0058423749999999995,
+    "estimated_output_cost_usd": 0.0003235,
+    "estimated_cost_usd": 0.006393525
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 36441,
+    "input_tokens": 30613,
+    "cached_input_tokens": 8565,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 22048,
+    "output_tokens": 5828,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0022048,
+    "estimated_cached_input_cost_usd": 8.565e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.002914,
+    "estimated_cost_usd": 0.005204449999999999
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10752,
+     "input_tokens": 8968,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 6113,
+     "output_tokens": 1784,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0006113000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000892,
+     "estimated_cost_usd": 0.00153185
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 16852,
+     "input_tokens": 14052,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 11197,
+     "output_tokens": 2800,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0011197,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0014,
+     "estimated_cost_usd": 0.00254825
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 8837,
+     "input_tokens": 7593,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 4738,
+     "output_tokens": 1244,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0004738,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000622,
+     "estimated_cost_usd": 0.00112435
+    }
+   ],
+   "rapid_gather_latency_ms": 8904,
+   "rapid_gathered_candidate_count": 39,
+   "rapid_classifier_result_count": 28,
+   "rapid_finalizer_result_count": 28,
+   "total_tokens": 106538,
+   "input_tokens": 100063,
+   "cached_input_tokens": 31270,
+   "cache_write_tokens": 46739,
+   "uncached_input_tokens": 22054,
+   "output_tokens": 6475,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0022053999999999997,
+   "estimated_cached_input_cost_usd": 0.00031269999999999996,
+   "estimated_cache_write_cost_usd": 0.0058423749999999995,
+   "estimated_output_cost_usd": 0.0032375,
+   "estimated_cost_usd": 0.011597975
+  }
+ },
+ "query": {
+  "id": "che02",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך להגדיל את חשיבות הבורא",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:29:31"
+}

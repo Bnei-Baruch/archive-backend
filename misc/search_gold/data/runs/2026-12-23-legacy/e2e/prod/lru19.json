@@ -1,0 +1,332 @@
+{
+ "session_id": "c6ff92e540c772b14b8a73b28c055295",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "c6ff92e540c772b14b8a73b28c055295",
+  "cache_hit": false,
+  "query": "секрет зоар",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43395,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "Cmt7Noy5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Секрет Зоар",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2011-01-09",
+    "original_language": "ru",
+    "reason": "Материал с точным названием «Секрет Зоар», автор Михаэль Лайтман. Прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Секрет</em> <em>Зоар</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-311631",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Секрет Зоар",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-04-19",
+    "original_language": "ru",
+    "reason": "Статья с точным совпадением названия «Секрет Зоар», где в формате вопросов и ответов разбирается, как читать и воспринимать Книгу Зоар.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* <em>Книга Зоар</em> написана на рубеже изгнания из духовного постижения, и поэтому она ближе к нам в"
+     },
+     {
+      "field": "content.language",
+      "text": "Если ты будешь переписывать <em>Книгу Зоар</em> на другой язык, он все-таки будет искажать тебе это."
+     },
+     {
+      "field": "content",
+      "text": "А <em>Зоар</em> написан в таком стиле, который ярче и сильнее всего воздействует на нас, потому что в его словах"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Lh4xt0W5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Секрет Зоар. Книга, меняющая реальность",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2017-02-05",
+    "original_language": "ru",
+    "reason": "Лекционная программа Михаэля Лайтмана «Секрет Зоар. Книга, меняющая реальность» с точным совпадением темы. Подходит для знакомства с темой широкой аудитории.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Секрет</em> чтения <em>Книги Зоар</em>\nВопрос: Каков <em>секрет</em> чтения <em>Книги Зоар</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "Книга, меняющая реальность\n\n<em>Зоар</em> – средство духовного развития\nВопрос: Что означает слово \"<em>Зоар</em>\"?"
+     },
+     {
+      "field": "content.language",
+      "text": "Перипетии <em>Книги Зоар</em>\nВопрос: Как и сколько времени писалась <em>Книга Зоар</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-33868",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Секрет Зоар (клип)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-02-06",
+    "original_language": "ru",
+    "reason": "Клип с названием «Секрет Зоар», близкий по теме к запросу, но это краткий медиаматериал, а не развернутое объяснение.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Секрет</em> <em>Зоар</em> (клип)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-201670",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Урок на русском языке, 05.02.17",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-02-05",
+    "original_language": "ru",
+    "reason": "Запись блога от 05.02.2017 с урокской темой «Секрет Зоар». Это урок на эту тему, а не первоисточник, но он хорошо дополняет основной результат.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Урок на тему \"<em>Секрет</em> <em>Зоар</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3nUfsuID",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 5 > Пкудэй > Чертог любви, Хесед",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Отрывок первоисточника «Зоар» из раздела «Чертог любви» с упоминанием «секретов». Полезен для углубления темы.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Поскольку здесь оно, хранение всех высших сокровищ, и поэтому <em>секреты</em> Господина его скрыты в нем."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eLLBhAFn",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 5 > Пкудэй > Седьмой чертог – святая святых",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Отрывок первоисточника «Зоар» из раздела «Пкудэй» с фразой «Это секрет». Полезен для углубления темы.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "сверху вниз, таким же оно должно быть снизу вверх, чтобы установить связь, как подобает\"».\n\n833) «\"Это <em>секрет</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4KVXVhB0",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 5 > Ваякэль > Дополнительная душа",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Отрывок первоисточника «Зоар» о дополнительной душе, где говорится о знании «секрета этой мудрости». Полезен для углубления темы.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Малхут, \"наделяет душами всех тех мудрецов, которые знают <em>секрет</em> этой мудрости."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7IHxnpC2",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 5 > Ваякэль > Намерение молитвы",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Отрывок первоисточника «Зоар» о намерении молитвы, где упоминается «секрет» молитвы. Полезен для углубления темы.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "И отвечает: \"Но отсюда мы изучали <em>секрет</em> к молитве."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "oFDvZarW",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 5 > Пкудэй",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Пкудэй» из первоисточника «Зоар» с упоминанием «секретов» Господина. Полезен для углубления темы.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "сверху вниз, таким же оно должно быть снизу вверх, чтобы установить связь, как подобает\"».\n\n833) «\"Это <em>секрет</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Поскольку здесь оно, хранение всех высших сокровищ, и поэтому <em>секреты</em> Господина его скрыты в нем."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FuTpWjGu",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 5 > Ваякэль > Небосводы Эденского сада",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Отрывок первоисточника «Зоар» о небосводах Эденского сада с упоминанием «секрета». Связь с запросом слабая.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "И <em>секрет</em> в том, что если бы это место\", т.е."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "F8yCmcC4",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 5 > Ваякэль",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Ваякэль» из первоисточника «Зоар», где упоминается «секрет» в контексте молитвы и мудрости. Может быть полезен для углубления.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Малхут, \"наделяет душами всех тех мудрецов, которые знают <em>секрет</em> этой мудрости."
+     },
+     {
+      "field": "content.language",
+      "text": "218) «\"Но <em>секрет</em> этого в том, что когда святой трон\", Малхут, \"довершившись, включается в письменную"
+     },
+     {
+      "field": "content.language",
+      "text": "И отвечает: \"Но отсюда мы изучали <em>секрет</em> к молитве."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4Yy6KdCg",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 5 > Ваякэль > Тайна книги Торы",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Отрывок первоисточника «Зоар» о тайне книги Торы, где упоминается «секрет» этого. Полезен для углубления темы.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "218) «\"Но <em>секрет</em> этого в том, что когда святой трон\", Малхут, \"довершившись, включается в письменную"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4Bt1Zjti",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 4 > Бо",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Отрывок первоисточника «Зоар» из раздела «Бо», где рабби Шимон раскрывает «секрет учения коэнов». Полезен для углубления темы.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Рабби Шимон раскрывал им <em>секрет</em> \"учения коэнов\"."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru19",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "секрет зоар",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Course",
+  "weight": 71.8,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/cu/Lh4xt0W5?language=ru",
+    "result_type": "units",
+    "uid": "Lh4xt0W5",
+    "missing": false
+   },
+   {
+    "raw": "https://lp.kabacademy.com/way_to_yourself/?utm_source=IS_edu.kabacademy&utm_medium=Ret&utm_campaign=7_MO_RUS_INT_vesna_2018",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:34:04"
+}

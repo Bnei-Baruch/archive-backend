@@ -1,0 +1,229 @@
+{
+ "query": {
+  "id": "len29",
+  "kind": "legacy",
+  "language": "en",
+  "query": "kosinec",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מרצה-חבר",
+  "weight": 24.3,
+  "comment": "(1) \"Kabbalah Revealed\" - https://kabbalahmedia.info/programs/c/946KH4AF - should be organized according to lesson numbers, not according to date. Also, there are some title changes needed in the series (fixing of spelling and grammar errors). (2) The 5 songs that are currently the first results here need to be re-categorized from \"Lesson Part\" to \"Music.\" Also, each of the songs don't work - needs fixing. Also, they should be grouped in a new section called \"Tony Kosinec - Songs.\"",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/946KH4AF",
+    "result_type": "collections",
+    "uid": "946KH4AF",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons/cu/voo2mKrE",
+    "result_type": "units",
+    "uid": "voo2mKrE",
+    "missing": false
+   },
+   {
+    "raw": "Tony Kosinec - Songs",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.02,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "EFH1KZ6K",
+   "score": 0.3809,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "fr",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 251,
+   "passage": "A partir de là, après que Jacob a étendu la lumière de la ligne médiane dans le Massakh de Hirik, il est écrit à son propos « et il boitait de sa cuisse ». Sa cuisse signifie la Sefira Netsakh de ZA, appelée « Israël », car les deux Sefirot NH sont appelées « ses deux cuisses ». Il interprète le verset « et le soleil se leva sur lui alors qu’il passait sur Péniel, et il boitait de sa cuisse », comme signifiant que le lever du soleil, la troisième lumière, est la raison directe du boitement de sa cuisse, car le Massakh de Hirik étend le niveau de Behina Aleph, qui est VAK sans GAR. Bien qu’il a"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "zlS5F3oB",
+   "score": 0.3767,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "he",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 293,
+   "passage": "אמר לו הכועס, אם לא אחזת בי והתקפת אותי, היה הרג נמצא בעולם. כי בעוד שהתקיפו זה את זה ואחזו זה בזה, הצטנן כעסו על שיצא להרוג. יצא אותו חכם והוכיח, מי סבל הכעס וכוח הדין של אותו אדם, מי שעמד על הפתח לעכב אותו מלצאת. 308. כך אמר הקב\"ה, שהוא קו האמצעי, לישראל: בניי, אל תפחדו מהדינים של קו שמאל, כי אני עומד על הפתח, לעכב את הדינים מלצאת. אבל התעודדו ביום הזה ותנו לי כוח בשופר. שע\"י קול שופר מעורר קו האמצעי את המסך דחיריק, שזה כל כוחו למעט קו השמאל ולהמתיק אותו בימין. וזולתו אין כוח שיוכל לייחד השמאל בימין. שאם נמצא קול שופר כראוי ומכוונים בו למטה, הקול ההוא עולה ומעורר את המסך דחיריק בקו האמצעי, ו"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "vL1EWaFg",
+   "score": 0.3759,
+   "title": "הרב\"ש. מהו, אוכל פירותיהם בעולם הזה והקרן קיימת לעולם הבא, בעבודה. 34 (1991)",
+   "content_type": "LESSON_PART",
+   "language": "de",
+   "date": "2002-07-17",
+   "chunking": "paragraphs",
+   "words": 225,
+   "passage": "So ist es. Denk nicht, dass die neun ersten Sefirot irgendwelche Dinge zwischen dem einen und dem anderen sind. Nein. Die neun ersten Sefirot sind klare Eigenschaften, richtig abgeschlossen, sehr genau definiert, und auch ihr Gebrauch ist entweder so oder so, dazwischen gibt es nichts. Man kann nicht ein bisschen in der Kedusha und ein bisschen in der Klipa sein — entweder das eine oder das andere, es hängt nur davon ab, mit welcher Intensität. Aber entweder das eine oder das andere. Verstehst du. Das erinnert mich an die Kaschrut: ein bisschen mehr koscher, ein bisschen weniger koscher. Das s"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "LL2q6L7e",
+   "score": 0.3744,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "ru",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 216,
+   "passage": "227) «\"Смотри, в час, когда коэн внизу, в этом мире, простирает руки, тогда высший дух\", т.е. Бина, \"светит и выходит. И все свечи\", т.е. все сфирот Зеир Анпина, \"светят. И света нисходят и светят, и соединяются друг с другом до тех пор, пока не начнет светить лик Кнессет Исраэль\", Малхут. \"И всё это – благодаря главному свету, коэну\", т.е. Хеседу. \"И когда коэн пробуждается внизу, пробуждается наверху, и деяниями внизу вызывается пробуждение наверху\"». 228) «\"Поэтому: \"И будет в конце дней: станет гора храма Творца вершиной гор, и возвысится над холмами, и устремятся к Нему все народы\"255 – и"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "U1u6YAav",
+   "score": 0.3741,
+   "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 2. Inner Observation. Chapter 7, item 83  (17.12.2007)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2026-11-23",
+   "chunking": "paragraphs",
+   "words": 260,
+   "passage": "You can say, well, it's even more. Where is the rest in Keter? So that's not in the coarseness, but it goes sideways. Keter, Hochma, Bina, Zeir Anpin, Malchut here. They cause the Keter. They don't have their own coarseness. But it's an example, because if you take something else, if you take these ten Sefirot and these ten Sefirot, so it's like a tree, it's endless. So there's also a cascading of coarseness, there can’t be other way. So it depends on what we're speaking about. We always have to define it. Otherwise, until our perception won't be emotional in our brains, we won't be able to sw"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "2nRmuWOC",
+   "score": 0.3708,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "ru",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 355,
+   "passage": "Колодец, выкопанный старейшинами 29) «\"Колодец, выкопанный старейшинами, вырыли его знатные народа\". \"Колодец\"36 – это Кнессет Исраэль\", т.е. Малхут. \"Выкопанный старейшинами\"36 – это Аба ве-Има, которые породили\" Малхут. \"Вырыли его знатные народа\"36 – это праотцы\", т.е. ХАГАТ Зеир Анпина, \"как написано: \"Знатные народов собрались – народ Всесильного Авраамова\"». И «Всесильный Авраамов»37 – это Хесед Зеир Анпина, от которого исходят Гвура и Тиферет. И «вырыли его знатные народа»36 – означает, что исправили ее, чтобы благословиться от них с помощью ступени праведника\", т.е. Есода Зеир Анпина, "
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "JvT8fiKx",
+   "score": 0.3683,
+   "title": "זוהר לעם. ויקרא, פרשת ויקרא, אות ש\"ה, שיעור 13, ערב",
+   "content_type": "LESSON_PART",
+   "language": "he",
+   "date": "2010-05-26",
+   "chunking": "paragraphs",
+   "words": 225,
+   "passage": "\"שח) כך אמר הקב\"ה, קו האמצעי, לישראל, בניי לא תפחדו מן הדינים של קו שמאל, כי אני עומד על הפתח, לעכב את הדינים מלצאת. אבל התעודדו ביום הזה ותנו לי כוח בשופר. שע\"י קול שופר מעורר קו האמצעי את המסך דחיריק, שזה כל כוחו למעט קו השמאל ולהמתיקו בימין. וזולתו אין כוח שיוכל לייחד השמאל בימין.\" עכשיו בעל הסולם מתחיל לספר לנו על ידי איזה תיקון אנחנו יכולים לייחד את ימין ושמאל. כשיוצא לנו מסך דחיריק, זה נקרא מסך שמקטין את שני הקווים האלו, ימין ושמאל, עוטף אותם יחד, קושר אותם יחד, שזה תחילת עקידת יצחק. וזה התפקיד של \"קול שופר\". \"שאם נמצא קול שופר כראוי ומכוונים בו למטה, הקול ההוא עולה ומעורר את המסך דחיריק"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "ydQ9vGgT",
+   "score": 0.3669,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "fr",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 297,
+   "passage": "Il y a deux lettres sont les deux Yessodot, Tsadik et Tsédek, l’une monte l’autre descend. Le Zivoug dans le Yessod lasculin – appelé Tsadik – en étendant Hassadim n’est que VAK, dont l’illumination n’est que de bas en haut parce que seule l’illumination de GAR illumine de haut en bas. Il s’avère que l’illumination du Zivoug de Hassadim du Tsadik est ascendante, illuminant de bas en haut. C’est pourquoi il a été dit « une monte ». L’illumination du Zivoug de Hokhma qui s’étend dans Yessod de Noukva, Tsédek – car elle est GAR – illumine de haut en bas. Son illumination descend à tous les inféri"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "NXTkFF64",
+   "score": 0.3669,
+   "title": "Zohar for All, Beresheet, chapter Toldot, item 182, lesson 8",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2010-03-05",
+   "chunking": "paragraphs",
+   "words": 200,
+   "passage": "The lentil stew is the Mochin that extend from the middle line, called Jacob, light of Hochma that is clothed in Hassadim and that shines in all the perfection. However, they lack the GAR de GAR, which are the seniority. This is so because due to the extension of the middle line over the Masach de Hirik, to clothe the Hochma in Hassadim, the GAR de GAR from the Mochin diminish. “And Esau came in from the field and he was weary” because he extended the Mochin of seniority there, which lack the clothing of Hassadim. And he became weary to death because this was before he came to Jacob to ask him"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "NslF3LJh",
+   "score": 0.3662,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 240,
+   "passage": "The level of Hassadim complemented all of them, and they were all connected by it, included in one another as one Behina, for in the absence of one of them, that wholeness would have been denied. Now, however, they have all four colors HB HG, since HB came out through MI ELEH, which are Holam Shuruk, and HG through the Masach in Hirik. They complement one another and became one voice. Also, ZA is called a “voice,” which is the Hirik on which the level of Hassadim came out, connected MI ELEH in the holy name Elokim, and the lower one, who complements the upper one, is rewarded with the same mea"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "XbIXaXXe",
+   "score": 0.3649,
+   "title": "הרב\"ש. הכנה לקבלת התורה מהו - א. 18 (1987)",
+   "content_type": "LESSON_PART",
+   "language": "he",
+   "date": "2012-10-26",
+   "chunking": "paragraphs",
+   "words": 299,
+   "passage": "זה לא נראה בצורה החיצונית, לא. הפעולות החיצוניות שלנו צריכות להיות כמו שהן. אם אני אתחבק עם כל אחד שאני אראה כאשר אני עולה במדרגות, האם זה סימן שאני נעשיתי עוּבר הרוחני? אני לא מתאר לעצמי את הדברים בצורה חיצונית, היחסים הם יחסים ממש רגילים, אין שום סימן. בקבוצה שבקוצ'ק החליטו שלפעמים הם עושים זאת בצורה הפוכה. היה להם אז מורה שרצה להנהיג, לתקופת מה, שכל אחד יראה לאחרים דווקא זלזול גמור, כדי לזרז את ההתפתחות. שכל אחד יבלבל את האחרים כדי לתת לכל אחד ואחד מהם הכבדה בדרך. כך שהחבר יראה שחברים כאילו לא במקום ולא אכפת להם מכלום, ואיך הוא בכל זאת משתדל לראות בהם גדולי הדור. זה לא בשבילנו, אנחנו לא מסו"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "a4t9TlBV",
+   "score": 0.3648,
+   "title": "Weekly Parshah \"Tazria-Metzorah\": The Book of Zohar,  selected excerpts",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "en",
+   "date": "2010-04-16",
+   "chunking": "paragraphs",
+   "words": 204,
+   "passage": "Also, the circumcision of the covenant is to remove the foreskin, the impure serpent from the covenant, the holy Yesod. We may ask why is it that once he says that the eighth day is Bina, meaning from below upwards, and once he says that the eighth day is Yesod, meaning from above downwards. It is so because of the inverse relation between the Kelim and the lights, since in the light, the lower enters first and we begin from below; and in the Kelim, the upper ones complete first and we begin from above downwards. 33) This is so because when the holy nation gathers to remove the foreskin from t"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "dExUosWs",
+   "score": 0.364,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "ru",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 212,
+   "passage": "548) «„А затем великий коэн соединяет святое имя, и это: „Любовью вечной возлюбил Ты нас”, где любовь – это Хесед, свойство коэна. „Единство”, которое коэн соединяет, – „это: „Слушай, Исраэль! Творец – Всесильный наш, Творец один”. А затем левиты,1004 которые пробуждаются, чтобы играть мелодию, и это: „И будет, если послушаетесь … Берегитесь, чтобы не прельстилось сердце ваше””, и это соответствует левой линии, Гвуре, „и это песнопение левитов”, т.е. что песнопения левитов – они от левой линии, „чтобы пробудить эту сторону”, левую сторону, „этим жертвоприношением”, т.е. молитвой, которая вмест"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "nlveCmSI",
+   "score": 0.3636,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 204,
+   "passage": "Also, the circumcision of the covenant is to remove the foreskin, the impure serpent from the covenant, the holy Yesod. We may ask why is it that once he says that the eighth day is Bina, meaning from below upwards, and once he says that the eighth day is Yesod, meaning from above downwards. It is so because of the inverse relation between the Kelim and the lights, since in the light, the lower enters first and we begin from below; and in the Kelim, the upper ones complete first and we begin from above downwards. 33) This is so because when the holy nation gathers to remove the foreskin from t"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "YT80k4ZD",
+   "score": 0.3636,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 204,
+   "passage": "Also, the circumcision of the covenant is to remove the foreskin, the impure serpent from the covenant, the holy Yesod. We may ask why is it that once he says that the eighth day is Bina, meaning from below upwards, and once he says that the eighth day is Yesod, meaning from above downwards. It is so because of the inverse relation between the Kelim and the lights, since in the light, the lower enters first and we begin from below; and in the Kelim, the upper ones complete first and we begin from above downwards. 33) This is so because when the holy nation gathers to remove the foreskin from t"
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "query": {
+  "id": "len07",
+  "kind": "legacy",
+  "language": "en",
+  "query": "music",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מוזיקה",
+  "weight": 398.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/engkab/kabbalah-music/melodies-of-baal-hasulam",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "http://www.kabbalah.info/engkab/mmedia.htm",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?topic=VUpFlBnu_jwqdSTx0_Xq4Ixfow",
+    "result_type": "tags",
+    "uid": "Xq4Ixfow",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?topic=VUpFlBnu_jwqdSTx0_Xq4Ixfow",
+    "result_type": "tags",
+    "uid": "Xq4Ixfow",
+    "missing": false
+   },
+   {
+    "raw": "http://www.kabbalah.info/engkab/kabbalah-music/music-inspired-by-kabbalah",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.31,
+ "total": 1056,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tags",
+   "uid": "PSm9413t",
+   "score": 212.68,
+   "title": "Kabbalah in our world - Culture - Art - Music",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "plofKLaL",
+   "score": 207.49,
+   "title": "The Wisdom of Kabbalah - What Is Kabbalah? - Music",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "Xq4Ixfow",
+   "score": 192.621,
+   "title": "The Wisdom of Kabbalah - What Is Kabbalah? - Kabbalistic music",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "Xq4Ixfow",
+   "score": 192.621,
+   "title": "The Wisdom of Kabbalah - What Is Kabbalah? - Kabbalistic music",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "Cnaq8C6l",
+   "score": 143.955,
+   "title": "Music Clips",
+   "date": "2021-04-23",
+   "group": null,
+   "passage": "Music Clips"
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "kzhM2p2p",
+   "score": 143.108,
+   "title": "Baal HaSulam > A Sage’s Fruit - Talks (heb) > The Pleasantness of Songs and Melodies",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "ujh4ebbR",
+   "score": 114.836,
+   "title": "Melodies of the Heart",
+   "date": "2011-07-11",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "AVnYzRe1",
+   "score": 100.263,
+   "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+   "date": "2024-09-09",
+   "group": null,
+   "passage": "Part 2: Music, Melody, and Song in the Wisdom of Kabbalah, We are reading, as a preparation for the … that will take place this coming Thursday and Friday, selected excerpts from the sources on the topic: Music … Student: I, totally, agree and sympathize but it's a question that comes up not only in music but in"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "VsNRVDan",
+   "score": 100.243,
+   "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+   "date": "2024-09-06",
+   "group": null,
+   "passage": "Part 2: Music, Melody and Song in the Wisdom of Kabbalah. … Because there's the music that we hear and connect, there's music that the friends wrote. … Question (Petah Tikva Center): There's a lot of types of music, happy music, or aggressive music, even"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "uAJqj1iU",
+   "score": 92.132,
+   "title": "Can music be used in education?",
+   "date": "2023-01-28",
+   "group": null,
+   "passage": "Can music be used in education? … There are numerous examples of how music and songs are used in education in order to let students absorb … Moreover, by learning various subjects through music, the students themselves learn how to teach others"
+  },
+  {
+   "rank": 11,
+   "result_type": "posts",
+   "uid": "2-232682",
+   "score": 88.06,
+   "title": "The Power Of Music",
+   "date": "2021-02-25",
+   "group": null,
+   "passage": "Music is a remedy from stress, from pain, from depression. … What is there in music that heals and cleanses and raises? *Answer:* Music affects the ear. … He must understand this music. The Papuans will not understand Bach."
+  },
+  {
+   "rank": 12,
+   "result_type": "posts",
+   "uid": "2-227237",
+   "score": 87.224,
+   "title": "Music Of The Soul",
+   "date": "2020-12-07",
+   "group": null,
+   "passage": "calibrate myself to be good to my friends and through them to the Creator, then I tune myself as a musical … Music Of The Soul"
+  },
+  {
+   "rank": 13,
+   "result_type": "posts",
+   "uid": "2-323749",
+   "score": 83.884,
+   "title": "Light Is the Music of the Soul",
+   "date": "2025-02-18",
+   "group": null,
+   "passage": "It is like the vibration of a string that creates the voice of a musical instrument, and this is called … Light Is the Music of the Soul"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "y9UT3gGM",
+   "score": 81.85,
+   "title": "Talk about music",
+   "date": "2011-04-09",
+   "group": null,
+   "passage": "Talk about music"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "Z0MbntX9",
+   "score": 81.367,
+   "title": "Talk about Music",
+   "date": "2008-07-15",
+   "group": null,
+   "passage": "Talk about Music"
+  }
+ ]
+}

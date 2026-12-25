@@ -86,7 +86,7 @@ func (c *TimeLogMap) Store(key string, value time.Duration) {
 	c.mx.Lock()
 	defer c.mx.Unlock()
 	c.m[key] = value
-	fmt.Printf("%s - %s\n", key, value.String())
+	log.Debugf("%s - %s", key, value.String())
 }
 
 func (c *TimeLogMap) ToMap() map[string]time.Duration {

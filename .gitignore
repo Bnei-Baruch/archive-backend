@@ -17,10 +17,14 @@ assets/
 
 # local evaluation runs (results, logs)
 misc/semantic_eval/
-# search gold set: commit queries, grades, manifests and pools; keep raw source dumps and working files local
+# search gold set: commit queries, grades, manifests, pools, source dumps and e2e answers; keep working files local
 misc/search_gold/data/parts/
-misc/search_gold/data/runs/*/raw/
 misc/search_gold/data/runs/*/todo*.jsonl
+misc/search_gold/data/runs/*/e2e*/todo*.jsonl
 misc/search_gold/data/runs/*/pool.md
-misc/search_gold/data/runs/*/e2e/
 __pycache__/
+# MCP stress test: commit the tool, reports and summaries; keep raw calls, logs and monitor dumps local
+misc/mcp_stress/runs/**/*
+!misc/mcp_stress/runs/**/
+!misc/mcp_stress/runs/**/REPORT.md
+!misc/mcp_stress/runs/**/summary.json

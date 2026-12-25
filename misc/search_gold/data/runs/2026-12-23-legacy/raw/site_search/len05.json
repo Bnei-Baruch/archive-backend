@@ -1,0 +1,199 @@
+{
+ "query": {
+  "id": "len05",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tes",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תע\"ס",
+  "weight": 676.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_L2jMWyce_OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9_e2jgBKLL",
+    "result_type": "sources",
+    "uid": "e2jgBKLL",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.28,
+ "total": 990,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 3000,
+   "title": "Baal HaSulam > Study of the Ten Sefirot",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 2940,
+   "title": "Baal HaSulam > Study of the Ten Sefirot",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "XbIg5x0b",
+   "score": 167.086,
+   "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. TES, Part 1, Histaklut Pnimit (modified)",
+   "date": null,
+   "group": null,
+   "passage": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. TES, Part 1, Histaklut Pnimit (modified)"
+  },
+  {
+   "rank": 4,
+   "result_type": "posts",
+   "uid": "2-334243",
+   "score": 136.145,
+   "title": "Studying TES",
+   "date": "2025-09-28",
+   "group": null,
+   "passage": "wp-content/gallery/headshots_100-300/laitman_256.jpg ) Question:* When we study “The Preface” ( Pticha ) or TES … Studying TES"
+  },
+  {
+   "rank": 5,
+   "result_type": "posts",
+   "uid": "2-333175",
+   "score": 109.722,
+   "title": "To Whom TES Is Revealed",
+   "date": "2025-09-04",
+   "group": null,
+   "passage": "laitman.com/wp-content/gallery/headshots_100-300/laitman_250_0.jpg ) Question:* How can one strive to study TES … *Question:* To whom is TES revealed? To one who thinks about this or to one who is patient? … To Whom TES Is Revealed"
+  },
+  {
+   "rank": 6,
+   "result_type": "posts",
+   "uid": "2-348457",
+   "score": 92.775,
+   "title": "The Difference Between Studying Rabash’s Articles and TES",
+   "date": "2026-09-01",
+   "group": null,
+   "passage": "Question:* What is the difference between studying Rabash’s articles and The Study of the Ten Sefirot ( TES … Then we move on to TES after having been awakened by the article and realizing what we want from life … The Difference Between Studying Rabash’s Articles and TES"
+  },
+  {
+   "rank": 7,
+   "result_type": "posts",
+   "uid": "2-335911",
+   "score": 92.158,
+   "title": "The Correct Intention During the Study of TES",
+   "date": "2025-11-05",
+   "group": null,
+   "passage": "laitman.com/wp-content/gallery/headshots_100-300/Laitman_137.gif ) Question:* When my friends and I discuss TES … *Question:* What is the correct intention when we study TES ? … Kli at the same level and for it to be able to model the various possibilities that we read about in TES"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "53WMbmJ5",
+   "score": 86.418,
+   "title": "Conversations With Kabbalist Dr. Michael Laitman - To pray and learn TES",
+   "date": "2025-04-01",
+   "group": null,
+   "passage": "Conversations With Kabbalist Dr. Michael Laitman - To pray and learn TES"
+  },
+  {
+   "rank": 9,
+   "result_type": "posts",
+   "uid": "2-319422",
+   "score": 86.085,
+   "title": "<i>TES</i>—The Personal Diary of a Kabbalist",
+   "date": "2024-12-13",
+   "group": null,
+   "passage": "the main thing is to attract the light, why do we analyze the structure of the worlds described in TES … But when studying TES , like all else, we first have to think about the soul, where all the elements … TES tells us how this true reality is revealed to us within our desires."
+  },
+  {
+   "rank": 10,
+   "result_type": "posts",
+   "uid": "2-267036",
+   "score": 84.339,
+   "title": "Why Is It So Difficult to Study TES?",
+   "date": "2022-08-22",
+   "group": null,
+   "passage": "-700/laitman_548_02-jpg.jpg ) Comment:* When you teach certain levels of the Study of Ten Sefirot ( TES … Why Is It So Difficult to Study TES?"
+  },
+  {
+   "rank": 11,
+   "result_type": "posts",
+   "uid": "2-89435",
+   "score": 75.68,
+   "title": "Why Don’t I Understand TES?",
+   "date": "2013-09-13",
+   "group": null,
+   "passage": "wp-content/gallery/headshots_100-300/laitman_209.jpg ) Question:* I feel a complete detachment from TES … As a result, I hit a wall and felt a tremendous repulsion to TES. … There are people who study TES and are very happy about it because they don’t have an internal demand"
+  },
+  {
+   "rank": 12,
+   "result_type": "posts",
+   "uid": "2-20212",
+   "score": 74.404,
+   "title": "TES: A Kabbalist’s Personal Diary",
+   "date": "2011-04-14",
+   "group": null,
+   "passage": "the Light upon ourselves, why do we so thoroughly discuss the structure of the worlds described in TES … But when we study TES , as any other source, we first of all must think of the soul since it is there … And TES describes in what form this authentic reality is being revealed to us within our desires."
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "f1zSHQht",
+   "score": 72.036,
+   "title": "Baal HaSulam, TES, Volume 3, Part 8",
+   "date": "2008-01-01",
+   "group": null,
+   "passage": "Baal HaSulam, TES, Volume 3, Part 8"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "bCaXby1J",
+   "score": 72.036,
+   "title": "Baal HaSulam, TES, Volume 1, Part 3",
+   "date": "2008-01-01",
+   "group": null,
+   "passage": "Baal HaSulam, TES, Volume 1, Part 3"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "xxo01QHQ",
+   "score": 72.036,
+   "title": "Baal HaSulam, TES, Volume 6, Part 15",
+   "date": "2008-01-01",
+   "group": null,
+   "passage": "Baal HaSulam, TES, Volume 6, Part 15"
+  }
+ ]
+}

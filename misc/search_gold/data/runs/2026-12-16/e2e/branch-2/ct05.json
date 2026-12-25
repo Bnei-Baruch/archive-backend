@@ -1,0 +1,796 @@
+{
+ "session_id": "90073cc21a6372c86f142e396e5ff009",
+ "seconds": 14.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "90073cc21a6372c86f142e396e5ff009",
+  "cache_hit": false,
+  "query": "why is the torah called “middle line” in the work?",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"middle line Torah\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"קו האמצעי תורה\",\"size\":12}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"why the Torah is called the middle line, the middle line between right and left lines\",\"size\":10}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13327,
+     "input_tokens": 12833,
+     "cached_input_tokens": 12742,
+     "uncached_input_tokens": 4,
+     "output_tokens": 494,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 4464
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 25158,
+     "input_tokens": 25123,
+     "cached_input_tokens": 12829,
+     "uncached_input_tokens": 2,
+     "output_tokens": 35,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 611
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 72245,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "semantic_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "fRA8LXdh",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Articles > Why Is the Torah Called “Middle Line” in the Work? - 1",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash article directly titled 'Why Is the Torah Called Middle Line in the Work?' (Part 1), answering the query's exact question.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Why Is the Torah Called “Middle Line” in the Work? - 1\nArticle No. 12, 1990\nThe Zohar writes (Miketz, Item 238), “Come and see, each day when the sun rises, a single bird awakens on a tree in the Garden of Eden and calls three times, and the announcer calls out loud, ‘Who among you who sees and does not see, who are in the world without knowing why they exist, and do not observe the glory of their Master, the Torah stands before them and they do"
+     },
+     {
+      "field": "content",
+      "text": "This <em>is</em> <em>why</em> Shabbat <em>is</em> <em>called</em> “Shabbat of peace,” since Yesod, which <em>is</em> <em>the</em> <em>middle</em> <em>line</em>, makes peace"
+     },
+     {
+      "field": "content",
+      "text": "<em>Torah</em> means “<em>middle</em> <em>line</em>,” which <em>is</em> ZA, who <em>is</em> <em>called</em> “<em>Torah</em>,” which unites <em>the</em> two lines with one another"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QYFQxHQL",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Articles > Why Is the Torah Called “Middle Line” in the Work?-2",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash article 'Why Is the Torah Called Middle Line in the Work?-2' explains that the Torah is the middle line including right and left, directly answering the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Why Is the Torah Called “Middle Line” in the Work?-2\nArticle No. 19, 1990\nIt is written in The Zohar (Yitro, Item 293), “The Tanna Rabbi Yehuda says, ‘The Torah was given on the side of Gevura.’ Rabbi Yosi said, ‘Thus, the Torah is on the left side.’ He told him, ‘She returned to the right, as it is written, ‘On his right, a fiery law unto them.’ And it is written, ‘Your right, O Lord, glorious in power.’’ Thus, we find that left is included in t"
+     },
+     {
+      "field": "content",
+      "text": "<em>The</em> answer <em>is</em> that <em>the</em> <em>Torah</em> <em>is</em> <em>the</em> <em>middle</em> <em>line</em> and Jacob <em>is</em> <em>the</em> <em>middle</em> <em>line</em>, comprising right and left"
+     },
+     {
+      "field": "content",
+      "text": "<em>is</em> <em>called</em> <em>Torah</em>, <em>the</em> <em>middle</em> <em>line</em> between <em>the</em> right and <em>the</em> left."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9yxKM7Bs",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, VaYetze > A Rod of Moist Poplar and Of Almond and Chestnut",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar source text linking Torah to holding the middle line, directly addressing why the Torah is connected with the middle line.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מי שאוחז <em>בתורה</em>, <em>התורה</em> סומכת אותו ומחזיקה אותו על ירכיה, נו\"ה, שלא יסור לימין ולשמאל, אלא <em>בקו</em> <em>האמצעי</em>,"
+     },
+     {
+      "field": "content.language",
+      "text": "שבחינת <em>התורה</em>, ת\"ת, המאירה מבין חו\"ג, מידתו של יעקב, נקראת מקל, מלשון קול."
+     },
+     {
+      "field": "content.language",
+      "text": "אשריהם ישראל, שהקב\"ה נתן להם <em>התורה</em>, לגלות להם סודות עליונים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ok8Mcwxg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash. Why Is the Torah Called “Middle Line” in the Work?-2. 19 (1990)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-07-19",
+    "original_language": "he",
+    "reason": "Morning lesson reading and discussing the Rabash article 'Why Is the Torah Called Middle Line' Part 2, with Rav's introduction on the middle line.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "eaves a possibility for differences in the audio\nPart 1:\nRabash. Article No. 19 (1990). Why Is the Torah Called “Middle Line” in the Work?-2\n1. Rav’s Introduction: Yes, we will learn what is the middle line, why the Torah is given in the middle line and what is the middle line itself. Why is it so important in our work. Go ahead.\nReading (00:52) Why is the Torah called the “ Middle Line”.\n2. S. (35:12) We read this article with the ten last eveni"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "odDyiX3a",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash. Art. 12 (1990). Why Is the Torah Called “Middle Line” in the Work? - 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2002-03-05",
+    "original_language": "he",
+    "reason": "Morning lesson from 2002 discussing the Rabash article on the Torah as the middle line, Part 1.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "rsetzt und nicht redaktionell bearbeitet.\n—\nRohabschrift ohne endgültige Korrekturen. Fehler möglich.\nMorgenunterricht 05.03.2002\nBuch „Schriften des Rabash\", Band 2, Artikel „Was bedeutet es, dass die Tora die mittlere Linie genannt wird, in der Arbeit – 1\"\nRav: Wir haben den Artikel gelesen „Was bedeutet es, dass die Tora die mittlere Linie genannt wird, in der Arbeit\". Die Tora wird „Tora des Lebens\" genannt, weil sie Leben gib"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "a2GadJdH",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Work with Faith Above Reason\" (09.11.2020)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-12-06",
+    "original_language": "he",
+    "reason": "Lesson by Michael Laitman that reads and discusses the Rabash article on the Torah as the middle line.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Student: Should I read? I should read? Okay.\nReading:  75. Rabash. Article 19 (1990), “Why Is the Torah Called “Middle Line” in the Work? - 2”\nOur sages said about that, “The Creator said, ‘I have created the evil inclination; I have created the Torah as a spice.’” It follows that the Torah that he engages in is so it will be a spice, meaning that through the Torah, he will be able to overcome the evil and walk on the path of Hesed, called “right"
+     },
+     {
+      "field": "title",
+      "text": "Lesson on <em>the</em> topic of \"<em>Work</em> with Faith Above Reason\" (09.11.2020)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jDaEIxcL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Ushpizin Jacob  - Sefirat Tifferet\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-10-05",
+    "original_language": "he",
+    "reason": "Lesson quoting the Rabash article that the Torah is the middle line and Jacob is the middle line, comprising right and left.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ird, which is Tifferet, which is the meaning of “A whole man,” Jacob, who is Tifferet, and whole means wholeness? We asked, “What is wholeness, that Jacob is called ‘A whole man?’”The answer is that the Torah is the middle line and Jacob is the middle line, comprising right and left, hence there is wholeness. In other words, there is a mingling of Hochma and Hassadim. In the work, this means that a person should consist of both actions—called Ha…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Z7TRvTpK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Darkness Will Shine As The Light",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2020-12-11",
+    "original_language": "he",
+    "reason": "Lesson referencing Rabash Article 19 'Why Is the Torah Called Middle Line in the Work?' among its texts.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article 19 (1990), \"<em>Why</em> <em>Is</em> <em>the</em> <em>Torah</em> <em>Called</em> “<em>Middle</em> <em>Line</em>” <em>in</em> <em>the</em> <em>Work</em>?"
+     },
+     {
+      "field": "content",
+      "text": "<em>The</em> <em>work</em> above <em>the</em> disruptions <em>is</em> done <em>in</em> <em>the</em> Ten, because <em>the</em> Creator <em>is</em> found behind <em>the</em> friends."
+     },
+     {
+      "field": "content",
+      "text": "This <em>is</em> <em>called</em> “<em>the</em> exaltedness of <em>the</em> Creator,” which one extends when having <em>the</em> contradictions, <em>called</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ALRo7gQa",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 3 > Miketz",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar Miketz passage stating the Torah is the middle line that unites the two lines, the source behind the query.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "The Torah is the middle line, ZA, which unites the two lines in one another. And because they are on the edges, either on the right or on the left, and do not try to adhere to the middle line that stands before them.\nTherefore, it is better for them not to be created than to be created. Why will they rise without understanding? Because they will not be rewarded with Mochin, which are extended from YESHSUT. Woe unto them when the days of evil awak"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9KPqmbNV",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Assorted Notes > Three Lines - 4",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash note on the middle line, noting Moses is Daat, the middle line, explaining the middle line concept.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Conversely, Moses certainly included the middle line, since Moses is called Daat, which is the middle line, as it is written in The Zohar, that Jacob is regarded as Tifferet, and Moses is regarded as Daat. Hence, Moses’ quality was for the sake of the Creator, which is why they did not say, “The dispute between Moses and Korah” is called “not for the sake of the Creator,” since the quality of Moses is certainly regarded for the sake of the Creato"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8luhcWA2",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 7 > Pinchas > The Offerings - 1",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar Pinchas passage identifying the Torah as the middle line.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "and a drink of wine and water of the <em>Torah</em>, the <em>middle</em> <em>line</em>, which is called <em>Torah</em>, by which all the"
+     },
+     {
+      "field": "content.language",
+      "text": "That is, the illuminations that come from the left <em>line</em> of separation, without correction of the <em>middle</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "The VAK de Hochma of the left, which are united in the right by the <em>middle</em> <em>line</em>, are pure tallow."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5EcABSEr",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Jethro",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar passage stating the middle line is called Torah, supporting the query's concept.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "comes to teach Torah to those children that departed from the world while emitting scent, prematurely, meaning that He wishes to correct them in the middle line, for their light of the left to unite with the right, since the middle line is called Torah, they are the first in those matters. That is, the ear has not heard them before, meaning their light of the left is from the left line, which precedes the correction of the middle line, so they a"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uZOx3983",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 7 > Korach > And Korah Took",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar Korach passage describing the Torah as the middle line, which is called Torah.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Korah came to blemish the peace above—the <em>Torah</em>, the <em>middle</em> <em>line</em>, which is called “<em>Torah</em>,” and makes"
+     },
+     {
+      "field": "content.language",
+      "text": "The Levites are left <em>line</em>, Gevura. Korah wished to substitute the right with the left."
+     },
+     {
+      "field": "content.language",
+      "text": "How sublime are the words of <em>Torah</em>, how precious they are."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "54jQc1kQ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 3 > VaYetze > Rabbi Hiya Said to Elijah",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar source describing those who cling to the middle line called Torah.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Those who engage in <em>Torah</em>, who cling to the <em>middle</em> <em>line</em>, called “<em>Torah</em>,” the holy city, Nukva, stands"
+     },
+     {
+      "field": "content.language",
+      "text": "This is why it is written, “Unless the Lord,” the <em>middle</em> <em>line</em>, “guards the city, the watchman keeps awake"
+     },
+     {
+      "field": "content.language",
+      "text": "This is the upper <em>Torah</em>, ZA, called, “the voice of Jacob,” and while the voice does not stop, the speech"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nM9pMrxD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Finding the Good in the Friend",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2021-07-08",
+    "original_language": "he",
+    "reason": "Lesson on Rabash Article 19 part 2 as its study text, discussing the topic within the lesson.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 19 (1990), <em>Why</em> <em>Is</em> <em>the</em> <em>Torah</em> <em>Called</em> “<em>Middle</em> <em>Line</em>” <em>in</em> <em>the</em> <em>Work</em> – 2\nOne must believe"
+     },
+     {
+      "field": "content",
+      "text": "This <em>is</em> because it <em>is</em> <em>the</em> essence of creation that man <em>is</em> <em>called</em> “creature” only with respect to himself"
+     },
+     {
+      "field": "content",
+      "text": "This <em>is</em> <em>why</em> they said that when <em>the</em> evil inclination comes and shows him <em>the</em> lowliness of <em>the</em> friends"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CZFVv3mY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "To Hear The Voice of the Creator",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2023-05-16",
+    "original_language": "he",
+    "reason": "Unit that references Rabash Article 19 on the middle line topic among other Rabash texts.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 19 (1990), \"<em>Why</em> <em>Is</em> <em>the</em> <em>Torah</em> <em>Called</em> '<em>Middle</em> <em>Line</em>' <em>in</em> <em>the</em> <em>Work</em>?"
+     },
+     {
+      "field": "content",
+      "text": "<em>In</em> other words, he will be rewarded with <em>the</em> delight and pleasure that <em>is</em> found <em>in</em> <em>Torah</em> and Mitzvot."
+     },
+     {
+      "field": "content",
+      "text": "This <em>is</em> when it <em>is</em> <em>called</em> “seeing <em>the</em> voices,” and then each one lives <em>in</em> a world that <em>is</em> utterly good"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8WaZTZCj",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Assorted Notes > Three Generations, Three Lines",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash note 'Three Generations, Three Lines' linking the Torah to the middle line.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "should interpret that three generations means three lines, since one who has been rewarded with the <em>middle</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "with the <em>middle</em> <em>line</em> is guaranteed that the <em>Torah</em> will not depart from him, since all the cessations"
+     },
+     {
+      "field": "content.language",
+      "text": "By intimation, we should interpret that three generations means three <em>lines</em>, since one who has been rewarded"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TOXNpvou",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Jethro > HaVaYaH Elokim Elokeicha Elokeinu",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar passage stating the middle line called Torah unites the left at Sinai.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "At that time, when Israel took upon themselves the <em>middle</em> <em>line</em>, called “<em>Torah</em>,” which unites the left"
+     },
+     {
+      "field": "content.language",
+      "text": "It has been explained that the voice of words means that the <em>middle</em> <em>line</em>, called “voice,” clothes the"
+     },
+     {
+      "field": "content.language",
+      "text": "Everything came out from the voice of words by the <em>middle</em> <em>line</em> clothing the illumination of Hochma in"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WUefGVPT",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 2 > Lech Lecha > On What Does the World Stand?",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar passage stating the middle line is the Torah by which the world exists.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>middle</em> <em>line</em>, which is the <em>Torah</em>, the world exists and those pillars and plinths—the three <em>lines</em> of ZA"
+     },
+     {
+      "field": "content.language",
+      "text": "After the <em>middle</em> <em>line</em> came out, the two <em>lines</em> froze and stood because of the <em>middle</em> <em>line</em>, Tifferet, Ruach"
+     },
+     {
+      "field": "content.language",
+      "text": ", to draw the <em>middle</em> <em>line</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "68VkBNLm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "There Is None Else Besides Him",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2020-02-16",
+    "original_language": "he",
+    "reason": "Lesson that cites Baal HaSulam/Rabash Article 19 'Why Is the Torah Called Middle Line' in discussing the work.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Baal Hasulam, Article 19 (1990) <em>Why</em> <em>Is</em> <em>the</em> <em>Torah</em> <em>Called</em> “<em>Middle</em> <em>Line</em>” <em>in</em> <em>the</em> <em>Work</em>?"
+     },
+     {
+      "field": "content",
+      "text": "This <em>is</em> <em>why</em> <em>the</em> Creator hides Himself <em>in</em> dresses, and this dressing <em>is</em> <em>called</em> Lo Lishma [not for Her"
+     },
+     {
+      "field": "content",
+      "text": "This <em>is</em> because it <em>is</em> <em>the</em> essence of creation that man <em>is</em> <em>called</em> “creature” only with respect to himself"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZWV7sRUB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"Weekly Torah Portion\": VaYetze",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Weekly Torah Portion",
+    "date": "2012-11-21",
+    "original_language": "he",
+    "reason": "Lesson on Parashat Vayetzei describing acquiring the middle line and its role in spiritual work.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אז אחרי שהוא מצא את <em>הקו</em> <em>האמצעי</em> בחלום, בתחילת הפרשה, עכשיו הוא מבצע את <em>הקו</em> <em>האמצעי</em> בעבודתו אצל לבן בצאן"
+     },
+     {
+      "field": "content.language",
+      "text": "ובזה רוכשים את <em>הקו</em> <em>האמצעי</em>. אחרי <em>הקו</em> <em>האמצעי</em>, שוב יש לנו תוספת רצון לקבל, יורדים, נופלים."
+     },
+     {
+      "field": "content.language",
+      "text": "מה שכן, כאן האדם ממשיך את <em>הקו</em> <em>האמצעי</em> שהתחיל עימו, בזה שראה בחלום סולם יעקב."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jLJCVASq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"Weekly Torah Portion\": VaYetze",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Weekly Torah Portion",
+    "date": "2011-11-30",
+    "original_language": "he",
+    "reason": "Lesson on Parashat Vayetzei discussing the middle line as Jacob's line, the path between right and left, which relates to the query's 'middle line' concept.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ועכשיו מדברים כבר על יעקב, <em>הקו</em> <em>האמצעי</em>. אברהם זה ימין, יצחק זה שמאל ויעקב, <em>קו</em> <em>אמצעי</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "בבארות הקודמות שעשו אבותינו, אז זה היה עדיין <em>בקו</em> ימין או <em>בקו</em> שמאל, וכאן זה <em>בקו</em> <em>האמצעי</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "ולכן הוא המיוחד שבאבות, מפני <em>שהקו</em> <em>האמצעי</em> הוא <em>הקו</em> שכולל בתוכו את כל התכונות, גם הרעות וגם הטובות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CPGYpNVU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"Weekly Torah Portion\": VaYeshev",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Weekly Torah Portion",
+    "date": "2011-12-16",
+    "original_language": "he",
+    "reason": "Lesson on Parashat Vayeshev discussing the middle line and how a person combines traits within it.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כי יעקב הוא נמצא בתכונה הזו <em>בקו</em> <em>האמצעי</em> שבראש, ויוסף נמצא בסוף <em>הקו</em> <em>האמצעי</em>, בכניסה למלכות כי הוא יסוד."
+     },
+     {
+      "field": "content.language",
+      "text": "זה <em>הקו</em> <em>אמצעי</em>.\n\nדני: מה הכוונה תכונות, כשאתה אומר שכל אחד מייצג תכונה. מה זה כעס? קנאה?"
+     },
+     {
+      "field": "content.language",
+      "text": "אבל עדיין <em>הקו</em> <em>האמצעי</em> הזה, יעקב, הוא שייך לדרגת ההחלטה שבאדם, עוד לא לדרגת הביצוע."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Rzm1ssq6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"Weekly Torah Portion\": VaYeshev",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Weekly Torah Portion",
+    "date": "2012-12-04",
+    "original_language": "he",
+    "reason": "Lesson on Parashat Vayeshev explaining the middle line as a unique line that combines right and left, related to the query.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "גם ראובן מקשר בין יוסף ליעקב, כי הוא נמצא גם <em>בקו</em> <em>האמצעי</em>, אבל בתחילת <em>הקו</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "משה: דיברת על שני הכוחות, על <em>קו</em> ימין <em>וקו</em> שמאל, ועל <em>הקו</em> <em>אמצעי</em>."
+     },
+     {
+      "field": "content",
+      "text": "לכן אברהם היה צריך כביכול לקשור את יצחק ולהעלותו לעולה על מנת לתקן את <em>קו</em> שמאל כנגד <em>קו</em> ימין שהוא אברהם"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 38485,
+    "input_tokens": 37956,
+    "cached_input_tokens": 25571,
+    "cache_write_tokens": 12379,
+    "uncached_input_tokens": 6,
+    "output_tokens": 529,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00025571,
+    "estimated_cache_write_cost_usd": 0.0015473750000000001,
+    "estimated_output_cost_usd": 0.0002645,
+    "estimated_cost_usd": 0.002068185
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 33760,
+    "input_tokens": 31218,
+    "cached_input_tokens": 10074,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 21144,
+    "output_tokens": 2542,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0021144000000000002,
+    "estimated_cached_input_cost_usd": 0.00010074,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.001271,
+    "estimated_cost_usd": 0.0034861400000000004
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10970,
+     "input_tokens": 10254,
+     "cached_input_tokens": 3358,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 6896,
+     "output_tokens": 716,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0006896000000000001,
+     "estimated_cached_input_cost_usd": 3.358e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000358,
+     "estimated_cost_usd": 0.00108118
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 13123,
+     "input_tokens": 11898,
+     "cached_input_tokens": 3358,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 8540,
+     "output_tokens": 1225,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.000854,
+     "estimated_cached_input_cost_usd": 3.358e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0006125,
+     "estimated_cost_usd": 0.00150008
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 9667,
+     "input_tokens": 9066,
+     "cached_input_tokens": 3358,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5708,
+     "output_tokens": 601,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005708000000000001,
+     "estimated_cached_input_cost_usd": 3.358e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0003005,
+     "estimated_cost_usd": 0.00090488
+    }
+   ],
+   "rapid_gather_latency_ms": 5075,
+   "rapid_gathered_candidate_count": 33,
+   "rapid_classifier_result_count": 24,
+   "rapid_finalizer_result_count": 24,
+   "total_tokens": 72245,
+   "input_tokens": 69174,
+   "cached_input_tokens": 35645,
+   "cache_write_tokens": 12379,
+   "uncached_input_tokens": 21150,
+   "output_tokens": 3071,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.002115,
+   "estimated_cached_input_cost_usd": 0.00035644999999999996,
+   "estimated_cache_write_cost_usd": 0.0015473750000000001,
+   "estimated_output_cost_usd": 0.0015355,
+   "estimated_cost_usd": 0.005554325000000001
+  }
+ },
+ "query": {
+  "id": "ct05",
+  "kind": "exact",
+  "language": "en",
+  "query": "why is the torah called “middle line” in the work?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:23:59"
+}

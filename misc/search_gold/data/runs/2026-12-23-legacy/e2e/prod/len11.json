@@ -1,0 +1,198 @@
+{
+ "session_id": "3663b0e3624db0a01e8b3c597abca661",
+ "seconds": 304.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "3663b0e3624db0a01e8b3c597abca661",
+  "cache_hit": false,
+  "query": "integral-education_opening-doors",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 44391,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "nh24Cn1H",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"The Wisdom of Connection\": Opening Doors",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "The Wisdom of Connection",
+    "date": "2014-03-02",
+    "original_language": "en",
+    "reason": "Title matches the query directly: TV program \"The Wisdom of Connection: Opening Doors\" by Michael Laitman, which fits the integral education and opening-doors terms in the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "TV Program \"The Wisdom of Connection\": <em>Opening</em> <em>Doors</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-101471",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Pass Through The Barrier",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-03-21",
+    "original_language": "en",
+    "reason": "Blog post from the World Zohar Week Integral Education Convention (Day Three). Highlights discuss a door and an opening in the context of integral education.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "you dissolve within the group of ten, the wall also dissolves.\n[130210]\nFrom the World Zohar Week “<em>Integral</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Education</em> Convention” Day Three 2/4/14 , Lesson 1\n\nRelated Material:\nFacing A Wall Of Ego\nA <em>Door</em>, An"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Opening</em>, An Entrance\nSandpaper On Egoism – Balm On The Heart"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-44146",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Lessons About A New World: Let The Air Out Of The Balloon But Not The Demons Out Of The Bottle",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-01-21",
+    "original_language": "en",
+    "reason": "Blog post on integral education that describes opening inner doors and the new vision the education gives the student.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "But also, the moment he comes to study the <em>integral</em> <em>education</em>, he will immediately begin to understand"
+     },
+     {
+      "field": "content.language",
+      "text": "He is left isolated from society and feels as though “demons” have burst out of the bottle, <em>opening</em> inner"
+     },
+     {
+      "field": "content.language",
+      "text": "The <em>education</em> gives him a new vision, a new approach to the world."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-45651",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "An Altruistic “Shirt” For Egoism",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-02-05",
+    "original_language": "en",
+    "reason": "Blog post drawn from a Talk on Integral Education (#7), with the highlight 'All the doors are open before you', matching both the integral education and opening doors themes.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "your benefit, now you openly and sincerely use it in the opposite direction.\n[67683]\nFrom a “Talk on <em>Integral</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "All the <em>doors</em> are <em>open</em> before you."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Education</em>” #7, 12/14/11\n\nRelated Material:\nEvil Robed In Goodness\nLove Conquers All\nThe Truth Is In"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-84173",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Studying And Teaching Others",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-06-25",
+    "original_language": "en",
+    "reason": "Blog post on teaching integral education and Kabbalah, with the phrase 'the doors are open to everyone'. It touches both themes more loosely.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "We are pioneers, the first generation that studies in order to teach others Kabbalah and <em>integral</em> <em>education</em>"
+     },
+     {
+      "field": "content",
+      "text": "It was not exactly in one year that the “bell rang” and everyone rushed to Kabbalah as into the open <em>doors</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "So, the International Kabbalah Academy and <em>Education</em> Center will develop further, but you should not"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "M13owsEM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Opening the locked gates\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-08-01",
+    "original_language": "he",
+    "reason": "Lesson by Michael Laitman titled \"Opening the locked gates\". It shares the opening-doors theme but does not appear to address integral education.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Lesson on the topic of \"<em>Opening</em> the locked gates\""
+     },
+     {
+      "field": "content.language",
+      "text": "S. (01: 33:05 ) The first <em>door</em> <em>opens</em> and there's another <em>opening</em> there?\nR."
+     },
+     {
+      "field": "content.language",
+      "text": "and he is also the <em>door</em> and he's also the wall where there is no <em>opening</em> and no <em>door</em> relative to the"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len11",
+  "kind": "legacy",
+  "language": "en",
+  "query": "integral-education_opening-doors",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נושא חינוך אינטגראלי",
+  "weight": 275.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/programs/cu/nh24Cn1H?language=en",
+    "result_type": "units",
+    "uid": "nh24Cn1H",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:09:36"
+}

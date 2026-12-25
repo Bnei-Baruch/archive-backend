@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lhe21",
+  "kind": "legacy",
+  "language": "he",
+  "query": "סעודה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "סעודות",
+  "weight": 49.2,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/meals",
+    "result_type": "landing_pages",
+    "uid": "meals",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.29,
+ "total": 4149,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "meals",
+   "score": 3000,
+   "title": "landing page: meals",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "PXXPBhZS",
+   "score": 100.116,
+   "title": "רב\"ש > רשומות > 269. אין אדם טורח בסעודה ומפסידה",
+   "date": null,
+   "group": null,
+   "passage": "אין אדם טורח בסעודה ומפסידה \"חזקה, אין אדם טורח בסעודה ומפסידה\" (כתובות י'). … שנותן כל ימי חייו עבור תורה ועבודה מי יקח את זה, הלא לזה אין מקום בעולם האמת, ויש כלל שאין אדם טורח בסעודה … ויש כלל, אין אדם טורח בסעודה ומפסידה."
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "dR8LlklG",
+   "score": 95.604,
+   "title": "רשב\"י > זוהר לעם > כרך ו' > אמור > סעודה שלישית של שבת שבערב יו\"ט",
+   "date": null,
+   "group": null,
+   "passage": "סעודה שלישית של שבת שבערב יו\"ט 116. … בדומה למלך, שעשה סעודה לבנו יחידו, והעטיר אותו בעטרה עליונה, והמלך הפקיד אותו על הכול. … סעודה שלישית של שבת, כשנקרה בה אורח, יו\"ט, האם עוזבים אותה או אין עוזבים אותה?"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "Ls2VI8IF",
+   "score": 88.401,
+   "title": "סעודה",
+   "date": "2026-12-19",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "OQmUqjdS",
+   "score": 88.401,
+   "title": "סעודה",
+   "date": "2026-12-19",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "j8XtWGrT",
+   "score": 88.401,
+   "title": "סעודה",
+   "date": "2026-12-18",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "MAc7zclR",
+   "score": 88.401,
+   "title": "סעודה",
+   "date": "2026-12-18",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "fjiLphKU",
+   "score": 88.401,
+   "title": "סעודה",
+   "date": "2026-12-12",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "Uz5Ms6U6",
+   "score": 88.401,
+   "title": "סעודה",
+   "date": "2026-12-12",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "IK5zKjJ6",
+   "score": 88.401,
+   "title": "סעודה",
+   "date": "2026-12-11",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "vaIghha6",
+   "score": 88.401,
+   "title": "סעודה",
+   "date": "2026-12-11",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "m1bveVpK",
+   "score": 88.4,
+   "title": "סעודה",
+   "date": "2026-12-05",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "H87NjRGe",
+   "score": 88.4,
+   "title": "סעודה",
+   "date": "2026-12-05",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "ip16nuoC",
+   "score": 88.4,
+   "title": "סעודה",
+   "date": "2026-12-04",
+   "group": null,
+   "passage": "סעודה"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "NMRgkreW",
+   "score": 88.4,
+   "title": "סעודה",
+   "date": "2026-12-04",
+   "group": null,
+   "passage": "סעודה"
+  }
+ ]
+}

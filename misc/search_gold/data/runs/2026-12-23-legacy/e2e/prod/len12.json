@@ -1,0 +1,453 @@
+{
+ "session_id": "fd1299feab1c8bc856ad1ff3faaf6e5b",
+ "seconds": 1126.9,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "fd1299feab1c8bc856ad1ff3faaf6e5b",
+  "cache_hit": false,
+  "query": "rabash",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43908,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_sources_by_author"
+  ],
+  "results": [
+   {
+    "mdb_uid": "mALPFlKy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Memorial Day for Rav Baruch Shalom Halevi Ashlag (Rabash)\" (03.10.2019)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-16",
+    "original_language": "he",
+    "reason": "Lesson dedicated to the Rabash Memorial Day, focused on his role and legacy.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "All we need is to implement <em>Rabash</em> in our inner work, and through our inner work on <em>Rabash</em> to understand"
+     },
+     {
+      "field": "content.language",
+      "text": "Question (Moscow):  Why, after the departure of <em>Rabash</em>, the <em>Rabash</em> group did not survive after him?"
+     },
+     {
+      "field": "title",
+      "text": "Lesson on the topic of \"Memorial Day for Rav Baruch Shalom Halevi Ashlag (<em>Rabash</em>)\" (03.10.2019)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GUENwW7O",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash Memorial Day",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-16",
+    "original_language": "he",
+    "reason": "Unit dedicated to Rabash Memorial Day, directly about this Kabbalist.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em> Memorial Day"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UkWxhmRg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash Memorial Day  (Yahrzeit)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-09-27",
+    "original_language": "he",
+    "reason": "Unit dedicated to Rabash Memorial Day (Yahrzeit), directly about this Kabbalist.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em> Memorial Day  (Yahrzeit)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VrgqBjuq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Great Kabbalists: RABASH",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2016-10-09",
+    "original_language": "ru",
+    "reason": "Program dedicated to Rabash (Baruch Shalom HaLevi Ashlag) as part of 'The Great Kabbalists' series, which fits a name search for him.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Baruch Shalom HaLevi Ashlag (<em>Rabash</em>) was our closest link from the chain of the great kabbalists, through"
+     },
+     {
+      "field": "description",
+      "text": "<em>Rabash</em> explains to us the entire process which we have to carry out, the reaction towards it, and the"
+     },
+     {
+      "field": "description.language",
+      "text": "through in order to reach adhesion with the Upper Force, are explained in such a structured manner as in <em>Rabash’s</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uKg4B2Yc",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Conversation \"Rabash, Sukkot-1987\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "A conversation led by Rabash from 1987, offering direct access to his teaching.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Conversation \"<em>Rabash</em>, Sukkot-1987\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "h4yZttSo",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Rabash - The Social Writings",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "reason": "Collection of Rabash's social writings, a body of his main works in the archive.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em> - The Social Writings"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "eOAMTbH9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 90: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-04-30",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 90: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SJDw9tHs",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Prefaces",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Root collection of Rabash's written prefaces, a main library item for his writings.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "b8SHlrfH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Letters",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Root collection of Rabash's letters, a main library item for his writings.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rQ6sIUZK",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Articles",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Root collection of Rabash's articles, a main library item for his writings.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2GAdavz0",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Assorted Notes",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Root collection of Rabash's assorted notes, a main library item for his writings.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CkyOE05Q",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Concealment and Revelation",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash's collected writings on concealment and revelation, a main library item for his work.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7nvXTd0T",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 114: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 114: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uuqKXcGF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 120: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 120: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "yxDw83fs",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 104: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 104: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2H8pdJjA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 122: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 122: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xeqcTS61",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 112: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 112: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "BWJKO1cO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 124: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 124: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "l4pBLh0g",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 81: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 81: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "yZ1RzqWl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 3: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 3: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GcTAU24M",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 106: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 106: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mK3Ikbn9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash, Recording No. 110: Ari. Tree of Life ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Rabash lesson recording on the Ari's Tree of Life, showing his teaching on the Ari.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>, Recording No. 110: Ari. Tree of Life"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len12",
+  "kind": "legacy",
+  "language": "en",
+  "query": "rabash",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מקובל",
+  "weight": 263.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/b8SHlrfH",
+    "result_type": "sources",
+    "uid": "b8SHlrfH",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:28:18"
+}

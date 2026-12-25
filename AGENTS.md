@@ -76,6 +76,13 @@ Replay-provider sessions use `chat_reasoning_sessions.go`.
 - `elasticsearch_search` defaults to and caps `size` at 15 results per call; the model can page with `from`. Every hit of a page becomes a pool candidate (same cap). This tool-specific cap does not change regular-search pagination.
 - Model-facing tool JSON is marshaled without HTML escaping (`llm.MarshalModelJSON`). One tool output is capped at 40,000 bytes: the last items of its largest list are dropped with a `truncation_note`, or the output is replaced by a retryable `tool_output_too_large` error. This keeps requests below long-context price tiers.
 
+## Public MCP Server
+- `archive-backend mcp` (`cmd/mcp.go`): public read-only MCP server for external agents, own process; `[mcp]` config. Design and decisions: `docs/mcp-server.md`.
+- Runs no model and ignores `llm.enabled`: `common.InitDataStores()`, not `common.Init()`. Tools come from `NewPublicArchiveTools` (`search/LLM/tools/manager.go`); never expose tools that call a paid model.
+- `mcp/` holds the protocol and transport only and must not depend on `api/`. Tests: `go test ./mcp/ ./search/LLM/...`.
+- Archive knowledge and search strategy are shared with the reasoning prompts through `search/LLM/archive_knowledge.go`; editing them changes the site's AI search (hashes pinned by `TestReasoningSearchPromptsUnchanged`; recheck on the gold set).
+- Public tools check public/published access in MDB for every result, return `url` links (rules in `search/LLM/tools/site_links.go`, ported from the frontend's `canonicalLink`), and never return engine or database error details.
+
 ## Configuration
 - `[llm].provider` defaults to `openai`. Exact keys, defaults, fallback rules, and validation live in `search/LLM/service_factory.go` and `config.sample.toml`.
 - Stage provider selection uses `llm.reasoning-search-<stage>-provider`: planning, verification, draft, rapid-gather, rapid-classifier, rapid-finalizer. Enable flags are under `[llm]`; draft provider falls back to `llm.ai-tools-provider`.

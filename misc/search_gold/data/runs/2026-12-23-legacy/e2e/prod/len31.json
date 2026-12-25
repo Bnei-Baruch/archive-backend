@@ -1,0 +1,117 @@
+{
+ "session_id": "4fdd457fe61b2f0b3d83e39e97938883",
+ "seconds": 962.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "4fdd457fe61b2f0b3d83e39e97938883",
+  "cache_hit": false,
+  "query": "zenita komad",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 32772,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "GTYZDNR1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"Conversations\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Talks",
+    "date": "2015-05-08",
+    "original_language": "en",
+    "reason": "Unit titled 'Conversation with German painter Zenita Komad' (2015), with both name terms highlighted in the title. It matches the queried name directly.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיחה עם ציירת גרמנית <em>זניטה</em> <em>קומד</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-129599",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Kunst Und Kirche Interview",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2015-07-10",
+    "original_language": "en",
+    "reason": "Blog post about an interview the author gave to Austrian artist Zenita Komad, published in Kunst und Kirche. It is directly about her and her work.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "periodical, Kunst und Kirche , published an article based on an interview I gave to the Austrian artist  <em>Zenita</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Komad</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-225803",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "“How Can We Bridge The Political Divide In America?” (Quora)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-11-16",
+    "original_language": "en",
+    "reason": "Quora-style post that uses Zenita Komad's artwork \"One Goal\" as its image. She is credited only as the image artist, not as a subject.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Watch the video here [1:31:48]\n\nImage: “One Goal” by <em>Zenita</em> <em>Komad</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-215686",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "“What Are The Most Lucrative Future Careers Or Professions?” (Quora)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-06-30",
+    "original_language": "en",
+    "reason": "Quora-style post that uses Zenita Komad's artwork \"One Goal\" as its image. She is credited only as the image artist, not as a subject.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Above image: “One Goal” by <em>Zenita</em> <em>Komad</em>, 2015, taken from “Interdependence: How You Depend on Everyone"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len31",
+  "kind": "legacy",
+  "language": "en",
+  "query": "zenita komad",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "סופר לא מקובל",
+  "weight": 13.0,
+  "comment": "",
+  "expected": []
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:36:29"
+}

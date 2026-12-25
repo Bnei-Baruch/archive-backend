@@ -1,0 +1,200 @@
+{
+ "query": {
+  "id": "lhe07",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פסח",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "חגים",
+  "weight": 177.75,
+  "comment": "מדור חגים groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/c/sf8vI7rz?language=he",
+    "result_type": "collections",
+    "uid": "sf8vI7rz",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/events/holidays?holidays=RWqjxgkj",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=g3ml0jum_1nyptSIo_RWqjxgkj",
+    "result_type": "tags",
+    "uid": "RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/sQLBSVm9",
+    "result_type": "units",
+    "uid": "sQLBSVm9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/zGraxAov",
+    "result_type": "units",
+    "uid": "zGraxAov",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.5,
+ "total": 2580,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "holidays",
+   "score": 3000,
+   "title": "landing page: holidays",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "mcJIt2Vv",
+   "score": 1476.5,
+   "title": "אר\"י > שער הכוונות לפסח - קיצור > דרוש א - בענין פסח ויציאת מצרים",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "mcJIt2Vv",
+   "score": 1148.998,
+   "title": "אר\"י > שער הכוונות לפסח - קיצור > דרוש א - בענין פסח ויציאת מצרים",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "38uamvNv",
+   "score": 1142.302,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "EdWb7H1g",
+   "score": 1130.879,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "zxWHpUXv",
+   "score": 178.514,
+   "title": "פסח",
+   "date": "2026-04-08",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "a0K75AVw",
+   "score": 166.611,
+   "title": "פסח",
+   "date": "2023-04-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "dCt7kztK",
+   "score": 145.109,
+   "title": "רב\"ש > רשומות > 929. קרבן פסח",
+   "date": null,
+   "group": null,
+   "passage": "קרבן פסח \"על מצות ומרורים יאכלוהו\". ש\"קרבן\" נקרא התקרבות לה'. … \"פסח\", נקרא שקירב אותם ופסח על דברים רעים שבהם, והסתכל רק על המעשים טובים שבהם. … וזה גרם להם לידי קרבן פסח, שה' קירב אותם."
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "pyJnMXn6",
+   "score": 145.109,
+   "title": "רשב\"י > זוהר לעם > כרך ז' > בהעלותך > פסח שני",
+   "date": null,
+   "group": null,
+   "passage": "פסח שני 65. ויעשו בני ישראל את הפסח במועדו. מהו שכתוב, ויעשו? היה צריך לומר, ויאכלו. … ועל זה מביאים פסח שני. 74. מצווה לשחוט הפסח בזמנו. … והמצווה שאחריה, פסח ראשון ופסח שני, לאכול אותם כמשפטם."
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "D5HYFrAi",
+   "score": 145.109,
+   "title": "רב\"ש > רשומות > 918. ענין פסח",
+   "date": null,
+   "group": null,
+   "passage": "ענין פסח ברחא דאלבא בפסח איהו נפש השכלית ליל שמורים מצה שמורה. … ואף על פי שבליל פסח לא היו רק מילה ולא פריעה, וגדלות נקרא בחינת פריעה. … ואיך אפשר להיות בחינת גדלות בליל פסח."
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "vAlA47x2",
+   "score": 142.261,
+   "title": "רשב\"י > זוהר לעם > כרך ז' > בהעלותך > פסח במועדו ופסח שני",
+   "date": null,
+   "group": null,
+   "passage": "פסח במועדו ופסח שני 56. … וידבר ה' אל משה במדבר סיני בשנה השנית לצאתם מארץ מצרים בחודש הראשון לאמור, ויעשו בני ישראל את הפסח במועדו … מהו הטעם, שהקב\"ה הזהיר את בני ישראל במדבר סיני על הפסח? והרי כבר נאמר להם במצרים."
+  },
+  {
+   "rank": 12,
+   "result_type": "tags",
+   "uid": "RWqjxgkj",
+   "score": 134.214,
+   "title": "מסורת ישראל - חגים ומועדים של ישראל - פסח",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "tags",
+   "uid": "RWqjxgkj",
+   "score": 134.214,
+   "title": "מסורת ישראל - חגים ומועדים של ישראל - פסח",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "sources",
+   "uid": "t1K8lcXU",
+   "score": 131.991,
+   "title": "בעל הסולם > הגדה של פסח",
+   "date": null,
+   "group": null,
+   "passage": "אמץ גבורותיך הפלאת בפסח, בראש כל מועדות נשאת פסח, גלית לאזרחי חצות ליל פסח, ואמרתם זבח פסח. … פסח. … זבח פסח."
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "glwcL3bh",
+   "score": 131.991,
+   "title": "רשב\"י > זוהר לעם > כרך ו' > אמור > זיווג בליל פסח",
+   "date": null,
+   "group": null,
+   "passage": "זיווג בליל פסח 132. … כלומר, שיש זיווג ז\"א ומלכות בליל פסח בתכלית השלמות, עד שאין בה מיעוט. … הזיווג הגדול דזו\"ן בליל פסח, משום שציוותה התורה השבתת שׂאור ועשיית קורבן פסח ביום י\"ד, שלא מצאנו כזה"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lhe26",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הכנה לישיבת החברים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "Fs4Pajlx",
+   "score": 0,
+   "title": "שיעור בנושא \"ישיבת החברים\"",
+   "content_type": "LESSON_PART",
+   "date": "2016-12-19",
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "WhVeEvxC",
+   "score": 0,
+   "title": "רב\"ש > מאמרים > מה לדרוש מאסיפת חברים",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

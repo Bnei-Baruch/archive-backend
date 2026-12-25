@@ -1,0 +1,427 @@
+{
+ "session_id": "e95173e4a0d7c6ec3affd2fdd2c35e11",
+ "seconds": 12.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "e95173e4a0d7c6ec3affd2fdd2c35e11",
+  "cache_hit": false,
+  "query": "האם ניתן לשחזר מידע מגלגול קודם?",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"האם ניתן לשחזר מידע מגלגול קודם? זיכרון מגלגולים קודמים\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"גלגול קודם לשחזר מידע\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"gilgul previous reincarnation memory Kabbalah\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"גלגולים\",\"size\":12,\"filters\":{\"content_type\":[\"SOURCE\"]}}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13551,
+     "input_tokens": 12849,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 702,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5366
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"זכירת גלגולים קודמים\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"לשחזר את הגלגולים הקודמים שלנו\",\"size\":12,\"filters\":{\"content_type\":[\"LESSON_PART\",\"LECTURE\",\"LESSONS_SERIES\",\"ARTICLE\",\"VIDEO_PROGRAM_CHAPTER\",\"CLIP\"]}}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 17057,
+     "input_tokens": 16683,
+     "cached_input_tokens": 12845,
+     "uncached_input_tokens": 2,
+     "output_tokens": 374,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 2734
+   },
+   {
+    "number": 3,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 18018,
+     "input_tokens": 17970,
+     "cached_input_tokens": 16681,
+     "uncached_input_tokens": 2,
+     "output_tokens": 48,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 663
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 63442,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "semantic_search",
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "4-172923",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "האם ניתן לשחזר מידע מגלגול קודם?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-02-18",
+    "original_language": "he",
+    "reason": "המאמר נושא את השאלה המדויקת של המשתמש על שחזור מידע מגלגול קודם, ובתשובה מופיע הסבר שלימוד חכמת הקבלה מחזיר את הידע שנרכש קודם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמד את \"חכמת הקבלה\" אז כל <em>הידע</em> שרכשת <em>קודם</em> לכן יחזור אליך במהרה ותתחיל להרגיש ולתפוס אותו כאמת שמובנת"
+     },
+     {
+      "field": "title",
+      "text": "<em>האם</em> <em>ניתן</em> <em>לשחזר</em> <em>מידע</em> <em>מגלגול</em> <em>קודם</em>?"
+     },
+     {
+      "field": "content",
+      "text": "-----------------------------------------------\n\n*תשובתי:* אם תלמד את \"חכמת הקבלה\" אז כל הידע שרכשת <em>קודם</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TQckRTXo",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ד' > יתרו > אנוכי ה' אלקיך - ב'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "המקור מזוהר לעם מתאר ארבעה גלגולים של אותה נשמה ונענשים על גלגולים ראשונים, ונוגע בהמשכיות הנשמה בין גלגולים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כי אב ובן ושלישי ורביעי, ארבעה <em>גלגולים</em> אלו, אחד הוא, שהם נשמה אחת, כשלא נתקן ולא דאג להיתקן."
+     },
+     {
+      "field": "content.language",
+      "text": "וכן להפך מזה, כשנתקן כראוי במשך זמן <em>הגלגולים</em> ועומד על קיומו, אז כתוב עליו, ועושה חסד."
+     },
+     {
+      "field": "content.language",
+      "text": "וע\"כ נענש על <em>הגלגולים</em> הראשונים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Cf8fJmUS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > מפה ולמעלה אינו נבחן לבחינת כלי",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "רב\"ש כותב שהמקבל אינו יודע מהגלגולים שעברו לפני קבלת המתנה, וזה קרוב לשאלת הזיכרון מגלגולים קודמים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אבל המקבל אינו יודע מכל אלה <em>הגלגולים</em>, שעברו מטרם שהוא מקבל את המתנה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8HGXFFx3",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > לאיזה דרגה האדם צריך להגיע שלא יצטרך להתגלגל",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "רב\"ש מאמר על הדרגה שהאדם צריך להגיע אליה כדי שלא יצטרך להתגלגל, ומזכיר את שער הגלגולים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "הנה בשער <em>הגלגולים</em> (דף י' טור ב') כתוב שם, \"שכל בני ישראל מוכרחים להתגלגל עד שיושלמו בכל הנרנח\"י."
+     },
+     {
+      "field": "content.language",
+      "text": "אבל הגם שכל אדם נולד במדרגה הכי קטנה, יחד עם זה אמרו (עיין בשער <em>הגלגולים</em>, דף י\"א טור ב') \"כי כל אדם יכול"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "e54hQd2m",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > אגרות > אגרת יט",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "המקור של בעל הסולם באגרות מזכיר את הנשמה טרם התלבשה בגלגולים, אך אינו עונה ישירות על שאלת שחזור מידע מגלגול קודם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ביאה, ע\"ד שאמרו \"תקע ביבמתו\", שה\"ס הזווג דקוב\"ה ושכינתיה, מעילא לתתא [מלמעלה למטה], טרם התלבשה הנשמה <em>בגלגולים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9GTYgyk9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ט' באב\", שיעור 5",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-07-26",
+    "original_language": "he",
+    "reason": "השיעור עוסק בעיקר בעבודה הרוחנית של עם ישראל ובשבירה, ומזכיר בחלקו נשמות שהתגלגלו בגלגולים קודמים, אך אינו דן ישירות באפשרות לשחזר מידע מגלגול קודם.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אנחנו עברנו שבירה, כל מי <em>שחזר</em> לפה זה נשמות שכבר התגלגלו והיו <em>בגלגולים</em> <em>הקודמים</em> ושעברו <em>את</em> בתי המקדש הראשון"
+     },
+     {
+      "field": "content.language",
+      "text": "\"עם ישראל\", הקבוצה <em>שלנו</em> שכך נקראת, זה מה שהיא צריכה, זה היעוד <em>שלנו</em>, לא בשביל שום דבר אחר."
+     },
+     {
+      "field": "content",
+      "text": "<em>את</em> הגישה <em>שלנו</em> ולעבוד למען הכלל, זאת אומרת להתחבר בצורה מוחלטת, להיעלם שם, וזו צריכה להיות העבודה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kZK4SbBf",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ז' > פנחס > צדיק גמור וצדיק שאינו גמור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "המקור מדבר על צדיק גמור שאינו מגולגל, נושא קשור לגלגולים אך לא לשחזור מידע.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אלא צדיק גמור, ידוע כי הוא לא לקח <em>גלגולים</em> עקומים, כלומר, שאינו מגולגל."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zaSMdeSP",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ט' > זוהר חדש, יתרו > גלגול אדה\"ר באברהם יצחק ויעקב",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "המקור עוסק בשלושת הגלגולים של אדם הראשון באברהם, יצחק ויעקב, ויכול לתת רקע על המושג גלגול.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וזהו שכתוב, הן כל אלה יפעל אל פעמיים שלוש עם גבר, שהם שלושת <em>הגלגולים</em> של אדה\"ר באברהם יצחק יעקב."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uZaC5Ws5",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > פרי חכם - שיחות > צמצום א' - 2",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "פרי חכם מזכיר צורך בגלגולים רבים ונקשר להסבר על הכניסה לארץ, רקע כללי לנושא הגלגולים.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן  היה צריך <em>לגלגולים</em> רבים, ומשה רבינו ע\"ה, נקבר בסוד אותה הצולמא, ולא הכניסם לארץ, כדי שיתגלו כל הפרטים"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 48626,
+    "input_tokens": 47502,
+    "cached_input_tokens": 42276,
+    "cache_write_tokens": 5218,
+    "uncached_input_tokens": 8,
+    "output_tokens": 1124,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 8.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00042276,
+    "estimated_cache_write_cost_usd": 0.0006522499999999999,
+    "estimated_output_cost_usd": 0.0005620000000000001,
+    "estimated_cost_usd": 0.00163781
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 14816,
+    "input_tokens": 13691,
+    "cached_input_tokens": 10098,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 3593,
+    "output_tokens": 1125,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.00035930000000000006,
+    "estimated_cached_input_cost_usd": 0.00010098000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0005625000000000001,
+    "estimated_cost_usd": 0.00102278
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 3947,
+     "input_tokens": 3820,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 454,
+     "output_tokens": 127,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 4.5400000000000006e-05,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 6.35e-05,
+     "estimated_cost_usd": 0.00014256000000000002
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 6630,
+     "input_tokens": 5783,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 2417,
+     "output_tokens": 847,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00024170000000000002,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0004235,
+     "estimated_cost_usd": 0.00069886
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 4239,
+     "input_tokens": 4088,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 722,
+     "output_tokens": 151,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 7.22e-05,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 7.55e-05,
+     "estimated_cost_usd": 0.00018136000000000004
+    }
+   ],
+   "rapid_gather_latency_ms": 8764,
+   "rapid_gathered_candidate_count": 13,
+   "rapid_classifier_result_count": 9,
+   "rapid_finalizer_result_count": 9,
+   "total_tokens": 63442,
+   "input_tokens": 61193,
+   "cached_input_tokens": 52374,
+   "cache_write_tokens": 5218,
+   "uncached_input_tokens": 3601,
+   "output_tokens": 2249,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0003601000000000001,
+   "estimated_cached_input_cost_usd": 0.00052374,
+   "estimated_cache_write_cost_usd": 0.0006522499999999999,
+   "estimated_output_cost_usd": 0.0011245,
+   "estimated_cost_usd": 0.00266059
+  }
+ },
+ "query": {
+  "id": "che05",
+  "kind": "idea",
+  "language": "he",
+  "query": "האם ניתן לשחזר מידע מגלגול קודם?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T16:37:41"
+}

@@ -1,0 +1,340 @@
+{
+ "session_id": "b51d6c4f32fa0e46cbc5f1de100f6cab",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "b51d6c4f32fa0e46cbc5f1de100f6cab",
+  "cache_hit": false,
+  "query": "женский урок",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 42474,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_collections"
+  ],
+  "results": [
+   {
+    "mdb_uid": "lEHHgqDn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-03-28",
+    "original_language": "he",
+    "reason": "Урок «Женский урок» с Михаэлем Лайтманом; прямо соответствует запросу о женских уроках.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ngMdQq6m",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-03-27",
+    "original_language": "he",
+    "reason": "Урок «Женский урок» с Михаэлем Лайтманом, прямое соответствие запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ycTdKt8n",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок \"Ибур (Зарождение)\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-08-07",
+    "original_language": "he",
+    "reason": "Женский урок «Ибур (Зарождение)» с Михаэлем Лайтманом; относится к женским урокам и теме запроса.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em> \"Ибур (Зарождение)\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OEuvFQhi",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-11-21",
+    "original_language": "he",
+    "reason": "Урок «Женский урок» с Михаэлем Лайтманом, прямое соответствие запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Joa9TzuF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок \"Молитва\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-02-20",
+    "original_language": "he",
+    "reason": "Женский урок «Молитва» с Михаэлем Лайтманом; относится к женским урокам.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em> \"Молитва\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LGrzjXj1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок \"Распространение\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-09-05",
+    "original_language": "he",
+    "reason": "Женский урок «Распространение» с Михаэлем Лайтманом (05.09.2020). Название прямо соответствует запросу, а в выдержках упоминается женский урок на тему распространения.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Чтец: Мы переходим к <em>женскому</em> <em>уроку</em>. Наш <em>урок</em> на тему распространение."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Женский</em> <em>урок</em>, 5 сентября 2020 года.\nОбязанность Бней Баруха по отношению к человечеству."
+     },
+     {
+      "field": "content",
+      "text": "Мы откроем <em>урок</em> с нашим дорогим Равом и после этого мы встретимся с представителями группы, кто пишет"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "soVKAa8p",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок \"Молитва\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-07-18",
+    "original_language": "he",
+    "reason": "Женский урок «Молитва» с Михаэлем Лайтманом (18.07.2020), мировой женский урок. Название и содержание прямо соответствуют запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Женский</em> <em>урок</em> \"Молитва\"\n\nЧтец: Мы на мировом <em>женском</em> <em>уроке</em> «Молитва».\nМ."
+     },
+     {
+      "field": "content.language",
+      "text": "Каждая <em>женская</em> десятка должна составить молитву, отправить ее в центральную <em>женскую</em> организацию, которая"
+     },
+     {
+      "field": "content",
+      "text": "И в нашей жизни <em>женский</em> хисарон является самым естественным, внутренним, и Творец в особенности считается"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CfIHgSjK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок \"Настроить сердце\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-05-15",
+    "original_language": "he",
+    "reason": "Женский урок «Настроить сердце» с Михаэлем Лайтманом (15.05.2021). Название прямо соответствует запросу, тема связана с изучением ТЭС для женщин.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Женский</em> <em>урок</em>, 15 мая 2021г\nНастроить сердце\n\nЧтец: Мы на <em>женском</em> <em>уроке</em>, тема «Настроить сердце».\nМ."
+     },
+     {
+      "field": "content.language",
+      "text": "W INFO: Какая должна быть связь между всеми десятками мирового <em>женского</em> кли для того, чтобы всех усилить"
+     },
+     {
+      "field": "content.language",
+      "text": "намерении обсуждая ТЭС, еще больше не запутаться или есть какие-то особенности изучения именно для <em>женских</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TG0bQYDT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок \"Важность распространения\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-05-08",
+    "original_language": "he",
+    "reason": "Женский урок «Важность распространения» с Михаэлем Лайтманом (08.05.2021). Название прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Женский</em> <em>урок</em>, 8 мая 2021 года\nВажность распространения\n\nЧтец: Тема «Важность распространения».\nМ."
+     },
+     {
+      "field": "content.language",
+      "text": "Мы каждый день объединяемся: утром – подготовка к <em>уроку</em>, собираемся на <em>уроках</em>, читаем статьи РАБАШа,"
+     },
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em> \"Важность распространения\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wJaxz5y2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок. Семинар ",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2020-11-07",
+    "original_language": "he",
+    "reason": "«Женский урок. Семинар»: женский формат занятия, но в виде семинара, а не обычного урока.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em>. Семинар"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Xroib57g",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок. Семинар  ",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-10-31",
+    "original_language": "he",
+    "reason": "«Женский урок. Семинар»: женский формат занятия, но в виде семинара, а не обычного урока.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em>. Семинар"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "s4kIpN49",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Женский урок. Семинар",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-09-05",
+    "original_language": "he",
+    "reason": "Материал «Женский урок. Семинар» (05.09.2020). Соответствует запросу по названию, но формат указан как семинар, а не обычный урок.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> <em>урок</em>. Семинар"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cyqhnq9J",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Женский конгресс 2016 август",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2016-08-28",
+    "reason": "Женский конгресс (август 2016): мероприятие для женщин-студенток, но не сам урок.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> конгресс 2016 август"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "aXpTpUWD",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Женский конгресс 2016 июль",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2016-07-17",
+    "reason": "Женский конгресс (июль 2016): мероприятие для женщин-студенток, но не сам урок.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Женский</em> конгресс 2016 июль"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lru20",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "женский урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Women",
+  "weight": 67.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/women",
+    "result_type": "landing_pages",
+    "uid": "women_lessons",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:39:08"
+}

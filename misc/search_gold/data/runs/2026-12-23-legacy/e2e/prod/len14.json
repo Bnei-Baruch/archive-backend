@@ -1,0 +1,267 @@
+{
+ "session_id": "dfa493182506a419caa5cc619caf90d4",
+ "seconds": 304.8,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "dfa493182506a419caa5cc619caf90d4",
+  "cache_hit": false,
+  "query": "tree of life",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 46863,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "HujVytxA",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Ari > Etz Chaim (Tree of Life)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Direct source match: Ari's 'Etz Chaim (Tree of Life)', the canonical text the query refers to.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Ari &gt; Etz Chaim (<em>Tree</em> <em>of</em> <em>Life</em>)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SqBA6XOl",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Tree of Life , with the Panim Meirot uMasbirot Commentary",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Direct source match: 'Tree of Life' with the Panim Meirot commentary, attributed to Baal HaSulam in the archive.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Tree</em> <em>of</em> <em>Life</em> , with the Panim Meirot uMasbirot Commentary"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wK0nOfUg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Tree of Life",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Spiritual States",
+    "date": "2022-06-14",
+    "original_language": "ru",
+    "reason": "Unit titled 'Tree of Life' by Michael Laitman (2022), likely a lesson on the topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Tree</em> <em>of</em> <em>Life</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "O10AG1W8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Tree of Life",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "The World with Kabbalist Dr. Michael Laitman",
+    "date": "2022-04-26",
+    "original_language": "he",
+    "reason": "Program episode 'The Tree of Life' with Michael Laitman and Norma Livne, an accessible introduction to the topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Michael Laitman and Norma Livne discuss the <em>Tree</em> <em>of</em> <em>Life</em> in this episode <em>of</em> The World."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UncaTFGA",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Ari > The Tree of Life - a Poem",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Source by the Ari titled 'The Tree of Life', presented as a poem; matches the query's topic from the primary text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "The <em>Tree</em> <em>of</em> <em>Life</em> – a Poem\nBehold that before the emanations were emanated and the creatures were created"
+     },
+     {
+      "field": "content",
+      "text": "His deeds, His names, His appellations,\nWhich was the cause <em>of</em> the creation <em>of</em> the worlds,\nThen the"
+     },
+     {
+      "field": "content",
+      "text": "Then from the Light <em>of</em> Ein Sof, a single line hung down from Above, lowered into that space."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2DgydMsJ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Lest He Took from the Tree of Life",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's Shamati entry 'Lest He Took from the Tree of Life', a source discussion of the term.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Lest He Took from the <em>Tree</em> <em>of</em> <em>Life</em>\nI heard on Shevat 15\n“Lest he took from the <em>tree</em> <em>of</em> <em>life</em>, and ate,"
+     },
+     {
+      "field": "content",
+      "text": "It follows that the <em>tree</em> <em>of</em> <em>life</em> is called “from the Chazeh upward,” where there are covered Hassadim"
+     },
+     {
+      "field": "content",
+      "text": "This is because in that, there is complete sufficiency, and by that the sin <em>of</em> the <em>tree</em> <em>of</em> knowledge,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kvwJoxe0",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 7 > Naso > The Tree of Life and the Tree of Knowledge",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All source section 'The Tree of Life and the Tree of Knowledge', directly addressing the concept from the Zohar.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "When the <em>tree</em> <em>of</em> <em>life</em> governs, the <em>tree</em> <em>of</em> good and evil surrenders, and the nations <em>of</em> the earth will"
+     },
+     {
+      "field": "content",
+      "text": "Armed means from the side <em>of</em> the <em>tree</em> <em>of</em> <em>life</em>, ZA, the fifty years <em>of</em> the Yovel [fiftieth year anniversary"
+     },
+     {
+      "field": "content",
+      "text": "days <em>of</em> the Messiah, since they do not taste from the <em>tree</em> <em>of</em> <em>life</em> when the days <em>of</em> the Messiah are"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qO7BHtX2",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Foreword to the Book “The Tree of Life” (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's foreword to 'The Tree of Life' (modified by Dr. Michael Laitman), an article-level treatment of the topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries <em>of</em> articles and letters <em>of</em> Baal HaSulam &gt; Baal HaSulam. Foreword to the Book “The <em>Tree</em> <em>of</em> <em>Life</em>” (modified)"
+     },
+     {
+      "field": "content",
+      "text": "Since Adam fell into egoistical properties (committed the sin <em>of</em> the <em>Tree</em> <em>of</em> Knowledge), the upper light"
+     },
+     {
+      "field": "content",
+      "text": "However, after the attached desires received the light (upon tasting the fruit <em>of</em> the <em>Tree</em> <em>of</em> Knowledge"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "B2uHYQcz",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Bereshit > The Garden of Eden, the Tree of Life, and the Tree of Knowledge",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar for All source section on the Garden of Eden, the Tree of Life, and the Tree of Knowledge, relevant to the concept.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "those two brothers who are gripping one another, which are the <em>tree</em> <em>of</em> <em>life</em> and the <em>tree</em> <em>of</em> knowledge"
+     },
+     {
+      "field": "content",
+      "text": "One, the <em>tree</em> <em>of</em> <em>life</em>, accepts guests and shows <em>life</em>. One who eats at his table lives forever."
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; Zohar for All &gt; Vol. 9 &gt; New Zohar, Bereshit &gt; The Garden <em>of</em> Eden, the <em>Tree</em> <em>of</em> <em>Life</em>, and the <em>Tree</em> <em>of</em> Knowledge"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len14",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tree of life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ספר קבלה",
+  "weight": 212.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/HujVytxA",
+    "result_type": "sources",
+    "uid": "HujVytxA",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=ar_HujVytxA",
+    "result_type": "sources",
+    "uid": "HujVytxA",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/2DgydMsJ",
+    "result_type": "sources",
+    "uid": "2DgydMsJ",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/qO7BHtX2",
+    "result_type": "sources",
+    "uid": "qO7BHtX2",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:09:36"
+}

@@ -1,0 +1,286 @@
+{
+ "session_id": "7b32a2ff65ed9a8ab0467532f29520f4",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "7b32a2ff65ed9a8ab0467532f29520f4",
+  "cache_hit": false,
+  "query": "новая жизнь здоровье",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 52789,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "hUlJXwMJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 93 - Душевное здоровье",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-10-28",
+    "original_language": "he",
+    "reason": "Выпуск программы «Новая жизнь» 93 «Душевное здоровье» напрямую посвящён теме здоровья в понимании каббалы.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "\"Новая <em>жизнь</em>\"\nБеседа N93\nОрэн: Сегодня мы поговорим о душевном <em>здоровье</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Лайтман: Просто изменяют критерий оценки <em>здоровья</em>. И все вдруг… <em>здоровы</em>."
+     },
+     {
+      "field": "content",
+      "text": "И первый вопрос: что такое душа вообще и что такое душевное <em>здоровье</em>?\nМ."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "a5r9uBeN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 95 - Здоровый образ жизни и профилактическая медицина",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-10-30",
+    "original_language": "he",
+    "reason": "Выпуск «Новая жизнь» 95 «Здоровый образ жизни и профилактическая медицина» прямо раскрывает тему здоровья.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Люди тратят огромные деньги, чтобы вести <em>здоровый</em> образ жизни, выглядеть красивыми и <em>здоровыми</em>…\n\nМ."
+     },
+     {
+      "field": "title",
+      "text": "Новая <em>жизнь</em> 95 - Здоровый образ жизни и профилактическая медицина"
+     },
+     {
+      "field": "content",
+      "text": "\"Новая <em>жизнь</em>\"\nБеседа N95\nОрэн: Сегодня мы посвятим нашу беседу здоровому образу жизни и профилактической"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9r7UcN34",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Здоровье сердца",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-10-10",
+    "original_language": "he",
+    "reason": "Выпуск «Здоровье сердца» из серии «Беседы о здоровье» программы «Новая жизнь» посвящён здоровью в контексте каббалы.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ТВ программа \"Новая <em>жизнь</em>\"\nПередача №80\n\nБеседы о <em>здоровье</em>. Сердце\n\n10 октября 2012 г."
+     },
+     {
+      "field": "description.language",
+      "text": "С функционированием сердца связано много проблем, потому что его работа и, следовательно, уровень <em>здоровья</em>"
+     },
+     {
+      "field": "content",
+      "text": "Надеюсь, в недалеком будущем мы обнаружим это: <em>жизнь</em> человека зависит от его связи и готовности к взаимодействию"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "i73CjUCd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "От болезни к здоровью",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2012-10-04",
+    "original_language": "he",
+    "reason": "Выпуск «От болезни к здоровью» из серии бесед о здоровье в программе «Новая жизнь» рассматривает определение здоровья с точки зрения каббалы.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "И такое состояние называется идеальным, совершенным <em>здоровьем</em>: от духовного <em>здоровья</em> – к душевному <em>здоровью</em>"
+     },
+     {
+      "field": "description.language",
+      "text": "С точки зрения ВОЗ под <em>здоровьем</em> понимается \"состояние полного физического, душевного и социального благополучия"
+     },
+     {
+      "field": "content.language",
+      "text": ", к <em>здоровью</em> нервной, кровеносной, лимфатической и др. систем организма  - до <em>здоровья</em> \"мозга, костей"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "f5kE3N9t",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Забота о здоровье работников",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2021-09-19",
+    "original_language": "he",
+    "reason": "Выпуск «Забота о здоровье работников» из программы «Новая жизнь» рассматривает здоровье в контексте взаимоотношений и организаций.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Проект продвигает <em>здоровый</em> образ жизни работников, поднимает важность <em>здоровья</em> сотрудников предприятий"
+     },
+     {
+      "field": "content",
+      "text": "Потому как организация сосредоточилась на <em>здоровье</em> сотрудников. Как это повлияет на их <em>здоровье</em>?\nМ."
+     },
+     {
+      "field": "content",
+      "text": "Леви: Как это влияет на наше <em>здоровье</em>?\nМ. Лайтман: Нас не интересует наше <em>здоровье</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "K9GZHZc8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Здоровый образ жизни",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2019-08-15",
+    "original_language": "he",
+    "reason": "Урок «Здоровый образ жизни» прямо посвящён теме здорового образа жизни с точки зрения каббалы.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Считается, что <em>здоровый</em> образ жизни – это сочетание нескольких основных элементов: рациональное питание"
+     },
+     {
+      "field": "description.language",
+      "text": "Тема <em>здорового</em> образа жизни сегодня популярна во всем мире."
+     },
+     {
+      "field": "description.language",
+      "text": "Что такое <em>здоровый</em> образ жизни согласно науке каббала?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hH4iAvC7",
+    "origin": "original",
+    "result_type": "units",
+    "title": " Эпоха посткоронавируса. Социальная интеллигентность. Передача 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2020-05-25",
+    "original_language": "he",
+    "reason": "Передача «Эпоха посткоронавируса» (2020) с М. Лайтманом, где в интервью с Леви обсуждается, как беречь здоровье друг друга и общества. Тема совпадает с запросом о здоровье, но в метаданных нет явной связи с программой «Новая жизнь».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Прежде всего, тому, что мы должны беречь <em>здоровье</em> друг друга, что каждый отвечает за <em>здоровье</em> ближайших"
+     },
+     {
+      "field": "content.language",
+      "text": "Научил нас тому, что мы должны, прежде всего, беречь <em>здоровье</em> друг друга, каждый отвечает за <em>здоровье</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Леви: Есть ли правило, которое мы должны соблюдать ради общего <em>здоровья</em> – нашего <em>здоровья</em>, как общества"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "P7kNErCy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 231 - Счастье и здоровье",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2013-09-29",
+    "original_language": "he",
+    "reason": "Выпуск «Новая жизнь» 231 «Счастье и здоровье» затрагивает тему здоровья, в том числе душевного, в сочетании со счастьем.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Мое счастье и <em>здоровье</em> зависит от счастья и <em>здоровья</em> всех."
+     },
+     {
+      "field": "content.language",
+      "text": "Это зависит от того, что мы считаем <em>здоровьем</em>.\nМужчину-мачо мы считаем <em>здоровым</em>."
+     },
+     {
+      "field": "content",
+      "text": "И здесь уже речь идет не телесном, физическом <em>здоровье</em>, а о <em>здоровье</em> душевном."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JKxOabqa",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Клип из ТВ передачи \"Новая жизнь № 231\": Здоровые люди несчастливы",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2013-09-29",
+    "original_language": "he",
+    "reason": "Клип из программы «Новая жизнь» 231 «Здоровые люди несчастливы» по теме здоровья и счастья.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Клип из ТВ передачи \"<em>Новая</em> <em>жизнь</em> № 231\": Здоровые люди несчастливы"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru24",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "новая жизнь здоровье",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "New Life + Topic",
+  "weight": 45.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/zf4lLwyI?topic=VUpFlBnu_jwqdSTx0_AdZ2fZcv",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:44:13"
+}

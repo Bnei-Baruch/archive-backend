@@ -1,0 +1,152 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "9gyhmpjt",
+    "title": "הפצת חכמת הקבלה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "PGWxQW0w",
+    "title": "הפצה לנשים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "1NxJ60lo",
+    "title": "שונות > מתחברים אל המקור > חשיבות הפצת חכמת הקבלה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "חשיבות הפצת חכמת הקבלה\n1."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "8NCoFu0Q",
+    "title": "מפגש הפצה ארצי: המקובלים - דוגמה והשראה להפצת חכמת הקבלה",
+    "content_type": "CONGRESS",
+    "date": "2022-08-18",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "FTflQfDk",
+    "title": "כנס הפצה: טקס פרסי ״הדור האחרון״ להפצת חכמת הקבלה",
+    "content_type": "CONGRESS",
+    "date": "2022-01-27",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "hmDBXsF4",
+    "title": "כרטיס לרוחניות. כנס הפצה",
+    "content_type": "CONGRESS",
+    "date": "2022-06-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "4r9IYtE2",
+    "title": "כנס הפצה וירטואלי \"הדור האחרון\"",
+    "content_type": "CONGRESS",
+    "date": "2021-03-14",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "9qyIVuKw",
+    "title": "כנס הפצה: ״להפיץ או לא להפיץ? זאת השאלה!״",
+    "content_type": "CONGRESS",
+    "date": "2021-08-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "ZyMLp9Pb",
+    "title": "מחלקות הפצה",
+    "content_type": "CLIPS",
+    "date": "2022-08-27",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "quEpDLnL",
+    "title": "אירוע חיבור והפצה \"מפיצים למחר טוב יותר\"",
+    "content_type": "CONGRESS",
+    "date": "2023-03-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "DbBOKUOd",
+    "title": "הפצת חכמת הקבלה",
+    "content_type": "LESSON_PART",
+    "date": "2025-01-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "ZNZCqldj",
+    "title": "ערב איחוד \"מאיחוד להפצה\"",
+    "content_type": "UNITY_DAY",
+    "date": "2017-06-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.47,
+ "tool": "search",
+ "arguments": {
+  "query": "הפצה",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

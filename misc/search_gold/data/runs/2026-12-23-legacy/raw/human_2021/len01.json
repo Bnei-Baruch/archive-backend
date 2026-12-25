@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "len01",
+  "kind": "legacy",
+  "language": "en",
+  "query": "new life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "zf4lLwyI",
+   "score": 0,
+   "title": "New Life with Kabbalist Dr. Michael Laitman",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "New Life is a series of talks with Kabbalist Dr. Michael Laitman that aims to create a foundation upon which every person, organization, society and nation can advance in better understanding our reality and how to achieve a harmonious life."
+  }
+ ]
+}

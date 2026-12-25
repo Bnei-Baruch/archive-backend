@@ -1,0 +1,567 @@
+{
+ "session_id": "d451e0b1327406abcf6d46b6092674d2",
+ "seconds": 304.8,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d451e0b1327406abcf6d46b6092674d2",
+  "cache_hit": false,
+  "query": "письмо",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 50534,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "b8SHlrfH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Письма",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Корневой раздел «Рабаш > Письма» — прямой источник с письмами Рабаша, точно соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Рабаш &gt; <em>Письма</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KECYkhGn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письма 50, 51",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-28",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по письмам 50 и 51 Рабаша из «Трудов РАБАША».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Непростое <em>письмо</em>. Да, пятьдесят первое <em>письмо</em>.\nЧтец: Переходим к пятьдесят первому <em>письму</em> РАБАШа."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 50, 51.\nЧтец: Урок основан на статьях из книги «Труды РАБАШа», второй том, <em>письма</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 50-е, 1510-я страница в книге.\n <em>Письмо</em> 50\nМир и всех благ моему другу..."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "G4liEb0z",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письма 45, 47",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-20",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по письмам 45 и 47 Рабаша с чтением текста.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 45, 47\nЧтец: Мы читаем «Труды РАБАШа», второй том, 1505-я страница, 45-е <em>письмо</em> РАБАШа."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 45\nМир и благословение дорогому другу...\nНастоящим отвечаю на <em>письмо</em> от третьего дня..."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 47]\nМ. Лайтман: Это <em>письмо</em>, оно, конечно, непростое."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "NnwOOCV3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письма 41, 42",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-12",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по письмам 41 и 42 Рабаша с чтением текста.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 41\n Мир и всех благ навечно моему другу…\nСегодня получил твое <em>письмо</em> вместе с 18, да будет на"
+     },
+     {
+      "field": "content.language",
+      "text": "Написал тебе перед Песахом <em>письмо</em>, но поскольку адрес был неправильный, то <em>письмо</em> вернулось."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 41 и 42\n\nЧтец: Мы читаем «Труды РАБАШа», второй том, страница 1500-я, 41-е <em>письмо</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bIgXPp8b",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письма 23, 25",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-09",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по письмам 23 и 25 Рабаша с чтением текста и вопросами учеников.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 23 и 25\nЧтец: Мы читаем книгу «Труды РАБАШа», второй том, страница 1461-я, 23-е <em>письмо</em>."
+     },
+     {
+      "field": "content",
+      "text": "Вопрос (Ж Интернет):  Что имеется в виду в конце <em>письма</em>, что я желаю вам хорошей записи и подписи, что"
+     },
+     {
+      "field": "content",
+      "text": "Вопрос (Петах-Тиква-Центр):  Может быть, это личное мое, но я не способен воспринимать <em>письма</em>, то есть"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FcRKHF0A",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письма 15, 17",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-03",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по письмам 15 и 17 Рабаша с чтением текста.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "С этим <em>письмом</em> закончили.\nЧтец: Да, и есть еще у нас <em>письмо</em>.\nМ. Лайтман: Да, еще одно <em>письмо</em>, 17-е."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 15\nЧтец: Мы читаем «Труды РАБАШа», второй том, 1445-я страница, <em>письмо</em> номер 15."
+     },
+     {
+      "field": "content.language",
+      "text": "Чтец: Мы читаем «Труды РАБАШа», второй том, 1448-я страница, 17-е <em>письмо</em>.\n <em>Письмо</em> 17."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bdEiKl9e",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письма 13, 14",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-01",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по письмам 13 и 14 Рабаша с чтением текста.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 13 и <em>Письмо</em> 14\nЧтец: Мы читаем книгу «Труды РАБАШа», второй том, 1443-я страница, 13-е <em>письмо</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 13\nДорогим ученикам, да пребудет над ними Творец\n <em>Письмо</em> р. … я получил, и на все вопросы, включая"
+     },
+     {
+      "field": "content.language",
+      "text": "Продолжаем, читаем 14-е <em>письмо</em>. 14-е <em>письмо</em> находится на странице 1444 во втором томе «Трудов РАБАШа»"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZMZR57FM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письма 5 – 7",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-05-25",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по письмам 5–7 Рабаша с чтением и обсуждением текста.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "И продолжим обмен <em>письмами</em>.\nБарух Шалом Алеви Ашлаг [РАБАШ. <em>Письмо</em> 5]\nМ."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 5-7\nЧтец: Мы читаем книгу «Труды РАБАШа», второй том, 1426-я страница, пятое <em>письмо</em>."
+     },
+     {
+      "field": "content",
+      "text": "удовольствие от того, что ты находишь своим долгом раскрывать состояния, проходящие в течение времени, от <em>письма</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "iHlJfUau",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Письма 1 – 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-05-23",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по письмам 1–3 Рабаша из «Трудов РАБАША»; подходит для знакомства с текстом писем.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Вы видите, что <em>письма</em> возбуждают много вопросов.\nДалее. Второе <em>письмо</em>.\nЧтец:  Второе <em>письмо</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 1-3\nЧтец: Мы читаем «Труды РАБАШа», второй том, страница 1423-я, <em>письмо</em> 1.\n<em>Письмо</em> 1."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 3]\nМ. Лайтман: Прекрасное <em>письмо</em>. Разные впечатления у каждого. Есть что спросить? Нет."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9ZIJ9CkI",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Письма > Письмо 1 ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо из раздела «Письма» Бааль Сулама. Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VUcyhrcS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Письма > Письмо 1",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 1 из раздела «Письма» Рабаша. Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Барух Шалом Алеви Ашлаг (Рабаш)\n<em>Письмо</em> 1\n«И поговори со всеми мудрыми сердцем, которых Я наполнил духом"
+     },
+     {
+      "field": "content.language",
+      "text": "(нет окончания <em>письма</em>)..."
+     },
+     {
+      "field": "title",
+      "text": "Рабаш &gt; Письма &gt; <em>Письмо</em> 1"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "po2GCQfE",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Письма > Письмо 52",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 52 Бааль Сулама (Лондон, 1927) из раздела «Письма». Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "каждом движении в работе Творца есть две противоположности в одном, как писал я подробно в предыдущих <em>письмах</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам)\n<em>Письмо</em> 52\nЛондон, 1927\nМоему учителю и раву ***, пусть светит свеча"
+     },
+     {
+      "field": "content.language",
+      "text": "его\nТвое <em>письмо</em> и записки я получил в целости: и вот ***, пусть светит свеча его, объяснил мне стих:"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ew63ydqt",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Письма > Письмо 53",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 53 Бааль Сулама (Лондон, 1927) из раздела «Письма». Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам)\n<em>Письмо</em> 53 \nЛондон, 1927\nДушевному другу, учителю и раву ***, пусть"
+     },
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Письма &gt; <em>Письмо</em> 53"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "u0Exuxtx",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Письма > Письмо 43",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 43 Бааль Сулама (Лондон, 1927) из раздела «Письма». Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам)\n<em>Письмо</em> 43\n1927, Лондон\nУважаемому ребу *** пусть светит свеча его"
+     },
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Письма &gt; <em>Письмо</em> 43"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "L6Cj1vk1",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Письма > Письмо 46",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 46 Бааль Сулама (Лондон, 1927) из раздела «Письма». Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам)\n<em>Письмо</em> 46\nЛондон, 1927\nВидному мужу, хасиду и аскету, сокровищнице"
+     },
+     {
+      "field": "content.language",
+      "text": "и знания\nс пожеланием вечного здравия нашему учителю, раву *** да живет он много добрых дней, амен\n<em>Письмо</em>"
+     },
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Письма &gt; <em>Письмо</em> 46"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cJ8ohcBP",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Письма > Письмо 73",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 73 Рабаша (14 декабря 1965 г.) из раздела «Письма». Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Барух Шалом Алеви Ашлаг (Рабаш)\n<em>Письмо</em> 73\n14 декабря 1965 г."
+     },
+     {
+      "field": "title",
+      "text": "Рабаш &gt; Письма &gt; <em>Письмо</em> 73"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cT6IAU0f",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Письма > Письмо 50",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 50 Рабаша (Бней-Брак, 1959) из раздела «Письма». Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 50\n22 декабря, 1959, Бней Брак\nМир и всех благ моему другу..."
+     },
+     {
+      "field": "title",
+      "text": "Рабаш &gt; Письма &gt; <em>Письмо</em> 50"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "emi7jolp",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Письма > Письмо 45",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 45 Бааль Сулама (Лондон, 1927) из раздела «Письма». Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Кроме того, почти каждую неделю я веду для него работу пальцев моих, как войну, – длинное и подробное <em>письмо</em>"
+     },
+     {
+      "field": "content",
+      "text": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам)\n<em>Письмо</em> 45\n25 июля, 1927 г., Лондон\nДорогим ученикам, да будут живы"
+     },
+     {
+      "field": "content.language",
+      "text": "А вы напишите мне в ясном виде, сколько вы понимаете из этого длинного <em>письма</em> и сколько не понимаете."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6y8qHNDJ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Письма > Письмо 25",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Письмо 25 Рабаша (Манчестер, 1956) из раздела «Письма». Прямо соответствует запросу «письмо».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Барух Шалом Алеви Ашлаг (Рабаш)\n<em>Письмо</em> 25\n23 ноября 1956 г., Манчестер\nДорогим друзьям, да будут они"
+     },
+     {
+      "field": "title",
+      "text": "Рабаш &gt; Письма &gt; <em>Письмо</em> 25"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DVSS0xAR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Письма",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Бааль Сулам > Письма» — источник с письмами Бааль Сулама, соответствует запросу, но не относится к письмам Рабаша.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2VeaMtY7",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Письма > Письмо 72",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямой источник: Рабаш, письмо 72 (1965 г.).",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Письмо</em> 72\n26 апреля 1965 года\nМир и всех благ навечно моему другу…\nЯ прошу тебя, согласись, будь добр"
+     },
+     {
+      "field": "title",
+      "text": "Рабаш &gt; Письма &gt; <em>Письмо</em> 72"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "BXU65SE6",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Письма > Письмо 71",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямой источник: Рабаш, письмо 71 (1965 г.).",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Барух Шалом Алеви Ашлаг (Рабаш)\n<em>Письмо</em> 71\n22 января 1965 г."
+     },
+     {
+      "field": "title",
+      "text": "Рабаш &gt; Письма &gt; <em>Письмо</em> 71"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru28",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "письмо",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Letters",
+  "weight": 38.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/9ZIJ9CkI",
+    "result_type": "sources",
+    "uid": "9ZIJ9CkI",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/VUcyhrcS",
+    "result_type": "sources",
+    "uid": "VUcyhrcS",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:49:18"
+}

@@ -1,0 +1,495 @@
+{
+ "session_id": "237cd6fd118c49a287fbd6a0d54593a4",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "237cd6fd118c49a287fbd6a0d54593a4",
+  "cache_hit": false,
+  "query": "pticha",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 74340,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "rtC5MW7D",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Preface to the Wisdom of Kabbalah (31.05.2001)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-07-15",
+    "original_language": "he",
+    "reason": "Daily morning lesson with a Part 2 study of Baal HaSulam's Preface to the Wisdom of Kabbalah, the Pticha lesson series.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "As we enter this stage of the <em>Pticha</em>, The <em>Preface</em> <em>lessons</em>, it's especially relevant to us, because thus"
+     },
+     {
+      "field": "content",
+      "text": "We will talk about this stage more, we have another <em>lesson</em>, if we need, we'll take another <em>lesson</em>."
+     },
+     {
+      "field": "content",
+      "text": "We heard an amazing <em>lesson</em> now, we heard that the Rav is explaining to a friend that if you invest your"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QeK4am4z",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Preface to the Wisdom of Kabbalah (19.04.2001)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-07-01",
+    "original_language": "he",
+    "reason": "Daily morning lesson whose second part is the Pticha lesson on Baal HaSulam's Preface to the Wisdom of Kabbalah.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "We're organized, so now, we're moving to The <em>Preface</em> <em>lesson</em>, to the <em>Pticha</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "During this <em>lesson</em>, in this part, the Rav is actually taking everything that he spoke about beforehand"
+     },
+     {
+      "field": "content.language",
+      "text": "We're in the fifth and last part of the <em>lesson</em> about the shattering of the vessels."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sS5l1Ekt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Preface to the Wisdom of Kabbalah, item 58, 59 (03.07.2006)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-07-18",
+    "original_language": "he",
+    "reason": "Pticha lesson on the Preface to the Wisdom of Kabbalah, items 58 and 59, from Baal HaSulam's text.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Reader: So, we will continue to draw the light with the next <em>lesson</em>, Item 59 from Baal HaSulam, <em>Preface</em>"
+     },
+     {
+      "field": "content",
+      "text": "Reader: Yes, friends, today the Shamati <em>lesson</em> shorter so we have more time for the <em>PTICHA</em> <em>lesson</em>."
+     },
+     {
+      "field": "content",
+      "text": "Daily <em>Lesson</em> July 18, 2025.\n\n\nPart 2: Recorded <em>lesson</em> - July 03 and 04, 2006. Baal HaSulam."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pmFbHDiL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Preface to the Wisdom of Kabbalah (19.04.2001)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-29",
+    "original_language": "he",
+    "reason": "Daily morning lesson covering the Preface to the Wisdom of Kabbalah (Pticha) in an advanced lesson of the series.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "of <em>lessons</em> that Rav gave, and we are in and advanced <em>lesson</em>,  <em>lesson</em> 6, the third part."
+     },
+     {
+      "field": "content.language",
+      "text": "Reader: Yes, friends, we are in an advanced stage in the \"<em>Preface</em> to the Wisdom of Kabbalah,” the series"
+     },
+     {
+      "field": "content.language",
+      "text": "Hence, we will dive right into the <em>lesson</em>, and then we'll have time for questions, and to scrutinize"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "H3sORFTY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Preface to the Wisdom of Kabbalah (15.03.2001)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-10",
+    "original_language": "he",
+    "reason": "Lesson on the Pticha, the Preface to the Wisdom of Kabbalah, from the beginning of the third lesson in the series.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Now, we are moving on to the <em>lesson</em> on <em>Pticha</em>, the beginning of the third <em>lesson</em> in the series."
+     },
+     {
+      "field": "content.language",
+      "text": "So, we can begin our <em>lesson</em>, our <em>lesson</em> is the third, <em>lesson</em> three, and we're going to study today the"
+     },
+     {
+      "field": "content.language",
+      "text": "We'll come to this, there will be more exercises that we will do, more articles in addition to <em>Pticha</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qXZyMjQl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Preface to the Wisdom of Kabbalah, item 101, 102 (15.08.2006)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-08-26",
+    "original_language": "he",
+    "reason": "Pticha lesson on the Preface to the Wisdom of Kabbalah, items 101 and 102, including a discussion of why the Preface is studied.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Hence, when we study <em>Pticha</em>, the <em>Preface</em>, we can see a process and its end."
+     },
+     {
+      "field": "title",
+      "text": "Baal HaSulam. <em>Preface</em> to the Wisdom of Kabbalah, item 101, 102 (15.08.2006)"
+     },
+     {
+      "field": "content.language",
+      "text": "Question (Petah Tikva Center):  Why are we learning <em>Pticha</em>, <em>Preface</em> to the Wisdom of Kabbalah? \nM."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kB3eD83I",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Prefaces > Preface to the Wisdom of Kabbalah",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "The Preface to the Wisdom of Kabbalah by Baal HaSulam, the primary source text behind the Pticha lessons.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>the</em> <em>preface</em> [“<em>Preface</em> <em>to</em> <em>the</em> <em>Wisdom</em> <em>of</em> <em>Kabbalah</em>”] <em>to</em> this ‎point, we have thoroughly explained <em>the</em> first"
+     },
+     {
+      "field": "content",
+      "text": "<em>to</em> <em>the</em> vessel <em>of</em> Tifferet, <em>the</em> light <em>of</em> Neshama <em>to</em> <em>the</em> vessel <em>of</em> Bina, <em>the</em> light <em>of</em> Haya <em>to</em> <em>the</em> vessel"
+     },
+     {
+      "field": "content",
+      "text": "<em>Preface</em> <em>to</em> <em>the</em> <em>Wisdom</em> <em>of</em> <em>Kabbalah</em>\n1) Rabbi Hanania Ben Akashia says, “<em>The</em> Creator wished <em>to</em> refine Israel"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-297073",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Experience Feelings Behind the Mechanics",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-12-26",
+    "original_language": "en",
+    "reason": "Blog post with a Q&A about studying Pticha and the feelings involved, linked to a Rabash lesson and the related \"Why Study Pticha\" material.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Kabbalah Lesson 12/13/23, Writings of Rabash “Greeks Have Gathered Around Me”\n\nRelated Material:\nWhy Study <em>Pticha</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "headshots_100-300/laitman_209.jpg ) Question:* In our group, everyone is very involved in the study of <em>Pticha</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "*Answer:* Slowly return to <em>Pticha</em> and you will see that one day it will capture you and begin to reveal"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-327672",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Kabbalah Is the Language of Feelings",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-05-14",
+    "original_language": "en",
+    "reason": "Blog post answering how to deal with reluctance to study The Preface to the Wisdom of Kabbalah (Pticha), a direct topical match.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Question:* How should we deal with a reluctance to study “ The Preface to the Wisdom of Kabbalah ” (“ <em>Pticha</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-197057",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Why Study Pticha?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-07-26",
+    "original_language": "en",
+    "reason": "Blog post titled \"Why Study Pticha?\" that directly addresses the Preface to the Wisdom of Kabbalah. It is a Q&A-style article, not the source text itself.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Why Study <em>Pticha</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "*laitman_962.3 ( https://laitman.com/wp-content/gallery/informal-900/laitman_962.3.jpg ) Why study <em>Pticha</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-1727",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Preface to the Science of Kabbalah (“Pticha”) &#8211; Item 1",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-11-05",
+    "original_language": "en",
+    "reason": "Article titled \"Preface to the Science of Kabbalah (Pticha) – Item 1\" that is directly about the preface, with a related PDF download of Pticha.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Preface to the Science of Kabbalah (“ <em>Pticha</em> ”) ( http://www.kabbalahbooks.info/product_info.php?"
+     },
+     {
+      "field": "title",
+      "text": "Preface to the Science of Kabbalah (“<em>Pticha</em>”) – Item 1"
+     },
+     {
+      "field": "content.language",
+      "text": "Related Material:\nDownload PDF version of <em>Pticha</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Brd8BJqq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Shamati, 53. The Matter of Limitation (08.11.2021)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-08-26",
+    "original_language": "he",
+    "reason": "Daily lesson on Shamati 53 that includes a Pticha (Preface to the Wisdom of Kabbalah) segment.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Reader: We'll go to the next part of the <em>lesson</em>, <em>Pticha</em>, <em>Preface</em> to the Wisdom of Kabbalah."
+     },
+     {
+      "field": "content.language",
+      "text": "In the first part of the <em>lesson</em>, we are going to be studying from a recorded <em>lesson</em> from November 8th"
+     },
+     {
+      "field": "content.language",
+      "text": "Daily Morning <em>Lesson</em>: August 26, 2025 \n\nPart 1: \nRecorded <em>lesson</em> - Nov 8, 2021\nBaal HaSulam."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ig61Qifz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Shamati, 47. In the Place Where You Find His Greatness (04.11.2021)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-08-21",
+    "original_language": "he",
+    "reason": "Daily lesson on Shamati 47 that includes a Pticha (Preface to the Wisdom of Kabbalah) segment.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Reader: In the next part of the <em>lesson</em>, we're going to learn <em>Pticha</em>, the “<em>Preface</em> to the Wisdom of Kabbalah"
+     },
+     {
+      "field": "content.language",
+      "text": "In the Place Where You Find His Greatness\nReader: Hello friends, in the first part of the <em>lesson</em> we will"
+     },
+     {
+      "field": "content.language",
+      "text": "watch a recorded <em>lesson</em> from the 4th of November, 2021 on Shamati 47, “In the Place Where You Find His"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5JBUHZoo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Concealment and Disclosure of the Face of the Creator - 1 (13.05.2004)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-10-18",
+    "original_language": "he",
+    "reason": "Daily lesson on Baal HaSulam's Concealment and Disclosure of the Face of the Creator, which refers to the Preface and the Pticha.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "That is, all the worlds, as he writes in the “Introduction to the <em>Pticha</em>,” the <em>Preface</em>, are within the"
+     },
+     {
+      "field": "content.language",
+      "text": "The <em>lesson</em> is based on the article \"Concealment and Disclosure of the Face of the Creator, Part 1.\""
+     },
+     {
+      "field": "content.language",
+      "text": "In the first part of the <em>lesson</em>, we will watch a recorded <em>lesson</em> from the 13th of May, 2004."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wrVzFDQN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Shamati, 134. Wine that Causes Drunkenness (24.12.2021)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-15",
+    "original_language": "he",
+    "reason": "Daily lesson on Shamati 134 whose context includes the Pticha and the Preface series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Laitman: Yes, let's say maybe 20 series of <em>lessons</em> covering the <em>preface</em>, and also the TES a few times"
+     },
+     {
+      "field": "content",
+      "text": "I give the general <em>lesson</em> for the whole world, and in this <em>lesson</em>, what we never did before, by the way"
+     },
+     {
+      "field": "content",
+      "text": "finish Shamati, we will go forward and still try to divide our lessons to a state where we have more <em>Pticha</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "coFOcACU",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Letters > Letter 32",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's letter 32 mentions the distribution of copies of Pticha. It is an authoritative source item connected to the work, though it does not explain its content.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "London\nTo the honorable students, may the Lord be upon them:\nYesterday I received the 200 copies of <em>Pticha</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ldgel5zV",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Letters > Letter 40",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's letter 40 discusses his own words in the Pticha preface, making it an authoritative source connected to the text's content.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "And what he imagines to be my words in the <em>Pticha</em> [preface], that “The light and all the abundance are"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len06",
+  "kind": "legacy",
+  "language": "en",
+  "query": "pticha",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מאמר בקבלה",
+  "weight": 536.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons?source=bs_L2jMWyce_kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/XZoflItG",
+    "result_type": "collections",
+    "uid": "XZoflItG",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/Y4ybN1qM",
+    "result_type": "collections",
+    "uid": "Y4ybN1qM",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/yoLixtE4",
+    "result_type": "collections",
+    "uid": "yoLixtE4",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:59:27"
+}

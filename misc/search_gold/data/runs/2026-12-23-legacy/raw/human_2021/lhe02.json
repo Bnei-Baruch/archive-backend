@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lhe02",
+  "kind": "legacy",
+  "language": "he",
+  "query": "חיים חדשים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "zf4lLwyI",
+   "score": 0,
+   "title": "חיים חדשים",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "סדרת שיחות עם הרב ד\"ר מיכאל לייטמן, שמטרתן ליצור תשתית לקידום כל אדם, ארגון, חברה או מדינה, להבין טוב יותר את מציאות חיינו ולהגיע לחיים טובים"
+  }
+ ]
+}

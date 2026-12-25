@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "lru10",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "вебинар",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Webinar",
+  "weight": 226.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/virtual",
+    "result_type": "landing_pages",
+    "uid": "virtual_lessons",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.37,
+ "total": 423,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "virtual_lessons",
+   "score": 3000,
+   "title": "landing page: virtual_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "VwCQ0OBq",
+   "score": 679.225,
+   "title": "Вебинар с каббалистом, д-ром  Михаэлем Лайтманом",
+   "date": "2020-05-24",
+   "group": null,
+   "passage": "Вебинары с каббалистом, д-ром Михаэлем Лайтманом – это простой и действенный путь к духовному развитию … Вебинар с каббалистом, д-ром Михаэлем Лайтманом"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "YtNlfVys",
+   "score": 389.289,
+   "title": "Вебинар с д-ром Михаэлем Лайтманом",
+   "date": "2020-06-07",
+   "group": null,
+   "passage": "Вебинар с д-ром Михаэлем Лайтманом"
+  },
+  {
+   "rank": 4,
+   "result_type": "posts",
+   "uid": "1-179123",
+   "score": 324.492,
+   "title": "Приглашаю на вебинар!",
+   "date": "2016-03-13",
+   "group": null,
+   "passage": "*Сегодня* *в 17:00* (по израильскому времени) провожу *вебинар в прямом эфире* *на тему \"Почему евреи … Приглашаю на вебинар!"
+  },
+  {
+   "rank": 5,
+   "result_type": "posts",
+   "uid": "1-199607",
+   "score": 324.275,
+   "title": "Вебинар \"Итоги года\"",
+   "date": "2016-12-26",
+   "group": null,
+   "passage": "*Вебинар на тему \"Итоги года\"* *Видео (рус.)* : Открыть | Скачать *Аудио (рус.)* : Открыть | Скачать … Вебинар \"Итоги года\""
+  },
+  {
+   "rank": 6,
+   "result_type": "posts",
+   "uid": "1-168242",
+   "score": 321.637,
+   "title": "Приглашаю на вебинар!",
+   "date": "2015-10-22",
+   "group": null,
+   "passage": "*25 октября в 16:00 по московскому времени* я провожу вебинар на тему “Смысл жизни: как найти свое предназначение … Приглашаю всех присоединиться к этим еженедельным воскресным вебинарам, на которых вы получите стройную … Зарегистрироваться на вебинары >>"
+  },
+  {
+   "rank": 7,
+   "result_type": "posts",
+   "uid": "1-204788",
+   "score": 320.078,
+   "title": "Вебинар на русском языке, 02.04.17",
+   "date": "2017-04-02",
+   "group": null,
+   "passage": "*Вебинар на тему \"Как обезвредить бомбу антисемитизма в Америке\"* *Видео (рус.)* : Открыть | Скачать … Вебинар на русском языке, 02.04.17"
+  },
+  {
+   "rank": 8,
+   "result_type": "posts",
+   "uid": "1-188224",
+   "score": 319.747,
+   "title": "Вебинар как группа (клип)",
+   "date": "2016-06-18",
+   "group": null,
+   "passage": "Вебинар как группа … Вебинар как группа (клип)"
+  },
+  {
+   "rank": 9,
+   "result_type": "posts",
+   "uid": "1-178838",
+   "score": 317.019,
+   "title": "Вебинар на zahav.ru, 10.02.16",
+   "date": "2016-02-10",
+   "group": null,
+   "passage": "Вебинар на zahav.ru, 10.02.16"
+  },
+  {
+   "rank": 10,
+   "result_type": "posts",
+   "uid": "1-179885",
+   "score": 306.113,
+   "title": "Вебинар на zahav.ru: Подходящий возраст (клип)",
+   "date": "2016-05-14",
+   "group": null,
+   "passage": "Вебинар на zahav.ru: Подходящий возраст (клип)"
+  },
+  {
+   "rank": 11,
+   "result_type": "posts",
+   "uid": "1-182941",
+   "score": 305.989,
+   "title": "Вебинар \"Безопасность еврейского народа. Что будет дальше?\"",
+   "date": "2016-05-08",
+   "group": null,
+   "passage": "Сегодня в 19:30 по израильскому времени я буду проводить вебинар на тему \"\"Безопасность еврейского народа … Вебинар \"Безопасность еврейского народа. Что будет дальше?\""
+  },
+  {
+   "rank": 12,
+   "result_type": "posts",
+   "uid": "1-179897",
+   "score": 305.784,
+   "title": "Вебинар на zahav.ru: Как приходят в каббалу? (клип)",
+   "date": "2016-04-28",
+   "group": null,
+   "passage": "Вебинар на zahav.ru: Как приходят в каббалу? (клип)"
+  },
+  {
+   "rank": 13,
+   "result_type": "posts",
+   "uid": "1-179296",
+   "score": 305.681,
+   "title": "Вебинар на zahav.ru: Переизбыток ресурсов (клип)",
+   "date": "2016-04-23",
+   "group": null,
+   "passage": "Вебинар на zahav.ru: Переизбыток ресурсов (клип)"
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "1-179306",
+   "score": 305.397,
+   "title": "Вебинар на zahav.ru: Отношение к Израилю (клип)",
+   "date": "2016-04-09",
+   "group": null,
+   "passage": "Вебинар на zahav.ru: Отношение к Израилю (клип)"
+  },
+  {
+   "rank": 15,
+   "result_type": "posts",
+   "uid": "1-179883",
+   "score": 305.397,
+   "title": "Вебинар на zahav.ru: Предсказания в каббале (клип)",
+   "date": "2016-04-09",
+   "group": null,
+   "passage": "Вебинар на zahav.ru: Предсказания в каббале (клип)"
+  }
+ ]
+}

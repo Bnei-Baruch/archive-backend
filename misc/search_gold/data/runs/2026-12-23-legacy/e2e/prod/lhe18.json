@@ -1,0 +1,278 @@
+{
+ "session_id": "261c5dec273ce5f2c4e3677b5713a00e",
+ "seconds": 304.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "261c5dec273ce5f2c4e3677b5713a00e",
+  "cache_hit": false,
+  "query": "ישיבת חברים",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 37742,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "kmpsYdi8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-03-08",
+    "original_language": "he",
+    "reason": "פריט בשם 'ישיבת החברים' שתואם במדויק לביטוי שחיפשת, עם תאריך 8.3.2026.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pB4211Av",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-02-17",
+    "original_language": "he",
+    "reason": "פריט בשם 'ישיבת החברים' שתואם במדויק לביטוי שחיפשת, עם תאריך 17.2.2026.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vMcdZ1OR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > סדר ישיבת החברים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר בנושא: \"סדר ישיבת החברים\" במאמר של הרב\"ש, והקטעים שנמצאו מתארים את שלבי הישיבה והמטרה שלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שונות &gt; מתחברים אל המקור &gt; סדר <em>ישיבת</em> החברים"
+     },
+     {
+      "field": "content.language",
+      "text": "סדר <em>ישיבת החברים</em>\n1."
+     },
+     {
+      "field": "content.language",
+      "text": "צריך תמיד להשגיח, כשבא <em>לישיבת</em> <em>החברים</em>, אם יש <em>לחברים</em> את המטרה, שהוא משתוקק אליה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5XeRMoSF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-11-29",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Fiq1qWbc",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-10-25",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FW0xhkrg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-10-15",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5rbgztvw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-09-06",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xBtNvHmt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-07-26",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jIySpYOx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-05-21",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Pub0K8cd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-05-15",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "seI9L1Xc",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-05-10",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "he7dDCH4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-03-15",
+    "original_language": "he",
+    "reason": "פריט בשם \"ישיבת החברים\" שנמצא בארכיון, ככל הנראה הקלטה או תיעוד של מפגש ישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe18",
+  "kind": "legacy",
+  "language": "he",
+  "query": "ישיבת חברים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "ישיבת חברים",
+  "weight": 52.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:58:30"
+}

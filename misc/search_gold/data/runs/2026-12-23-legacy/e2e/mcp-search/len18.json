@@ -1,0 +1,15 @@
+{
+ "result": {
+  "results": []
+ },
+ "seconds": 0.32,
+ "tool": "search",
+ "arguments": {
+  "query": "aguda-ahat",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

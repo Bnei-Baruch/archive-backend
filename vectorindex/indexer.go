@@ -14,11 +14,14 @@ import (
 	"time"
 
 	log "github.com/Sirupsen/logrus"
+
+	"github.com/Bnei-Baruch/archive-backend/consts"
 )
 
-// TextSource is doc2text (integration.AssetsService).
+// TextSource is archive-unzip's doc2text and pdf2text (integration.DefaultAssetsService).
 type TextSource interface {
 	Doc2Text(ctx context.Context, uid string) (string, error)
+	PDF2Text(ctx context.Context, uid string) (string, error)
 }
 
 // Options of one indexing run.
@@ -32,6 +35,8 @@ type Options struct {
 	EmbedBatch     int
 	DryRun         bool   // cut and count, no embeddings and no writes
 	Dump           string // with DryRun: the chunks as JSON lines
+	DumpDocs       bool   // with Dump: the documents uncut instead (paragraphs, archive-stt segments at their largest), for chunking probes
+	NoHeader       bool   // embed the chunk alone, without the unit and chapter titles above it (see embedInput)
 	Progress       string // done docs, "doc_id\tversion"; a doc whose version did not change is skipped
 }
 
@@ -162,7 +167,10 @@ type draft struct {
 }
 
 func (ix *Indexer) doc(ctx context.Context, d Doc) error {
-	if !ix.bySegments(d) { // known without fetching the text
+	if ix.Opt.DumpDocs {
+		return ix.dumpDoc(ctx, d)
+	}
+	if !ix.bySegments(d) && d.Text == "" { // known without fetching the text
 		ix.mu.Lock()
 		seen := ix.done[d.FileUID] == "paragraphs"
 		ix.mu.Unlock()
@@ -275,20 +283,142 @@ func (ix *Indexer) cut(ctx context.Context, d Doc) ([]draft, string, string, err
 			return nil, "", "", nil
 		}
 	}
-	text, err := ix.Assets.Doc2Text(ctx, d.FileUID)
-	if err != nil {
-		return nil, "", "", fmt.Errorf("doc2text: %w", err)
+	text, version := d.Text, "paragraphs"
+	switch {
+	case text != "":
+		// blog posts and tweets: their text is in MDB and can be edited; a new version is indexed again
+		sum := md5.Sum([]byte(text))
+		version = fmt.Sprintf("text@%x", sum[:4])
+	case d.Format == "pdf":
+		var err error
+		if text, err = ix.Assets.PDF2Text(ctx, d.FileUID); err != nil {
+			return nil, "", "", fmt.Errorf("pdf2text: %w", err)
+		}
+		text = squeezeSpaces(text)
+	default:
+		var err error
+		if text, err = ix.Assets.Doc2Text(ctx, d.FileUID); err != nil {
+			return nil, "", "", fmt.Errorf("doc2text: %w", err)
+		}
 	}
 	var out []draft
 	for _, c := range ParagraphChunks(Paragraphs(text), ix.Opt.TargetWords, ix.Opt.MaxWords) {
 		out = append(out, draft{c, basePayload(d, d.FileUID, "paragraphs")})
 	}
-	return out, "paragraphs", d.FileUID, nil
+	return out, version, d.FileUID, nil
+}
+
+// bidiMarks are the direction marks pdftotext and OCR put around Hebrew runs: invisible, noise for embeddings.
+var bidiMarks = strings.NewReplacer("\u200e", "", "\u200f", "", "\u202a", "", "\u202b", "", "\u202c", "", "\u202d", "", "\u202e", "", "\ufffd", "")
+
+// Largest segments archive-stt cuts (its limits): for probes that cut or join segments themselves.
+const (
+	dumpSegmentTarget = 1000
+	dumpSegmentMax    = 2000
+)
+
+// dumpDoc writes one document uncut: its payload, its text's paragraphs (not for lessons heard only) and its
+// archive-stt segments when it has markup on this very text.
+func (ix *Indexer) dumpDoc(ctx context.Context, d Doc) error {
+	out := map[string]interface{}{}
+	docID := d.FileUID
+	if ix.bySegments(d) {
+		seg, err := ix.STT.Segments(ctx, d.UnitUID, d.Language, dumpSegmentTarget, dumpSegmentMax)
+		if err != nil {
+			return err
+		}
+		if seg != nil && (d.Untranscribed || seg.Source == "transcript" && seg.Transcript != nil && seg.Transcript.FileUID == d.FileUID) {
+			if d.Untranscribed {
+				docID = seg.Media.FileUID
+			}
+			out["segments"], out["segments_rev"], out["segments_source"] = seg.Segments, seg.Rev, seg.Source
+		}
+	}
+	if docID == "" {
+		ix.count(func(s *Stats) { s.Empty++ })
+		return nil
+	}
+	if !d.Untranscribed {
+		text := d.Text
+		var err error
+		switch {
+		case text != "":
+		case d.Format == "pdf":
+			if text, err = ix.Assets.PDF2Text(ctx, d.FileUID); err != nil {
+				return fmt.Errorf("pdf2text: %w", err)
+			}
+			text = squeezeSpaces(text)
+		default:
+			if text, err = ix.Assets.Doc2Text(ctx, d.FileUID); err != nil {
+				return fmt.Errorf("doc2text: %w", err)
+			}
+		}
+		out["paragraphs"] = Paragraphs(text)
+	}
+	out["doc_id"], out["payload"] = docID, basePayload(d, docID, "")
+	ix.mu.Lock()
+	defer ix.mu.Unlock()
+	ix.stats.Docs++
+	if _, ok := out["segments"]; ok {
+		ix.stats.BySegments++
+	} else {
+		ix.stats.ByParagraphs++
+	}
+	return ix.dump.Encode(out)
+}
+
+// Words of a chapter's context (the question asked, the passage read) put above its chunks for the embedding.
+const headerContextWords = 60
+
+// embedInput is what is embedded for a chunk: the unit's title, the chapter's title and its context above the text,
+// as a reader sees them (misc/embedding_probes, variant header: nDCG@10 0.658 against 0.624 for the text alone).
+// The stored text stays the chunk alone. Blog posts (their text starts with the title) and tweets are embedded as is.
+func (ix *Indexer) embedInput(dr draft) string {
+	p := dr.payload
+	if ix.Opt.NoHeader || p["content_type"] == consts.CT_BLOG_POST || p["content_type"] == consts.SCT_TWEET {
+		return dr.chunk.Text
+	}
+	var lines []string
+	for _, k := range []string{"title", "segment_title"} {
+		if s, _ := p[k].(string); strings.TrimSpace(s) != "" {
+			lines = append(lines, strings.TrimSpace(s))
+		}
+	}
+	ctx := ""
+	switch c := p["context"].(type) {
+	case *string:
+		if c != nil {
+			ctx = *c
+		}
+	case string:
+		ctx = c
+	}
+	if ws := strings.Fields(ctx); len(ws) > headerContextWords {
+		lines = append(lines, strings.Join(ws[:headerContextWords], " ")+" …")
+	} else if len(ws) > 0 {
+		lines = append(lines, strings.Join(ws, " "))
+	}
+	if len(lines) == 0 {
+		return dr.chunk.Text
+	}
+	p["embed_header"] = true
+	return strings.Join(lines, "\n") + "\n\n" + dr.chunk.Text
+}
+
+// squeezeSpaces folds the runs of spaces pdftotext -layout puts between columns and words, without direction marks.
+func squeezeSpaces(text string) string {
+	lines := strings.Split(bidiMarks.Replace(text), "\n")
+	for i, l := range lines {
+		lines[i] = strings.Join(strings.Fields(l), " ")
+	}
+	return strings.Join(lines, "\n")
 }
 
 // bySegments: archive-stt may have the doc cut by meaning.
+// bySegments: archive-stt may have markup for this doc (a lesson transcript or a lesson heard only in its
+// languages); PDFs, blog posts and tweets have none.
 func (ix *Indexer) bySegments(d Doc) bool {
-	return ix.STT != nil && contains(ix.Opt.STTLanguages, d.Language)
+	return ix.STT != nil && d.Format == "" && d.Text == "" && contains(ix.Opt.STTLanguages, d.Language)
 }
 
 func basePayload(d Doc, docID, chunking string) map[string]interface{} {
@@ -300,10 +430,17 @@ func basePayload(d Doc, docID, chunking string) map[string]interface{} {
 	if cols == nil {
 		cols = []string{}
 	}
-	return map[string]interface{}{
+	p := map[string]interface{}{
 		"doc_id": docID, "unit_uid": d.UnitUID, "file_uid": docID, "language": d.Language,
 		"content_type": d.ContentType, "date": date, "title": d.Title, "collection_uids": cols, "chunking": chunking,
 	}
+	if d.Format != "" {
+		p["format"] = d.Format
+	}
+	for k, v := range d.Extra {
+		p[k] = v
+	}
+	return p
 }
 
 func (ix *Indexer) segmentDrafts(d Doc, seg *Segments, docID string) []draft {
@@ -370,7 +507,7 @@ func (ix *Indexer) embedAll(ctx context.Context, drafts []draft) ([]draft, [][]f
 		}
 		texts := make([]string, e-s)
 		for i := range texts {
-			texts[i] = drafts[s+i].chunk.Text
+			texts[i] = ix.embedInput(drafts[s+i])
 		}
 		vs, model, err := ix.Embed.Embed(ctx, texts)
 		if tl, ok := err.(*TooLongError); ok && tl.Index < len(texts) {

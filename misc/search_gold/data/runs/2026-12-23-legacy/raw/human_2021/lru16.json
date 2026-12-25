@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru16",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "супружество",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tags",
+   "uid": "BdfLfqsa",
+   "score": 0,
+   "title": "Каббала в нашем мире > Супружество > Брак",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

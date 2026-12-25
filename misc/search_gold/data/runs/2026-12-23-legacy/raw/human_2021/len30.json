@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "len30",
+  "kind": "legacy",
+  "language": "en",
+  "query": "lesson",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "lessons",
+   "score": 0,
+   "title": "landing page: lessons",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

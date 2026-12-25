@@ -459,7 +459,7 @@ func (e *ESEngine) searchResultsToIntents(ctx context.Context, query *Query, lan
 			common := hasCommonFilter(query.Filters, filters)
 			if !common {
 				// No matching filter found, should not trigger intent.
-				log.Infof("No common filters for intent [%s]: %+v vs %+v", rule.Intent, query.Filters, filters)
+				log.Debugf("No common filters for intent [%s]: %+v vs %+v", rule.Intent, query.Filters, filters)
 				continue
 			}
 		}
@@ -1211,10 +1211,10 @@ func (e *ESEngine) selectFilterIntents(intents []Intent) ([]Intent, error) {
 		return nil, errors.New("Non grammar intents sent to selectFilterIntent.")
 	}
 	// Print optional intents for debug info
-	log.Info("Optional Intents:")
+	log.Debug("Optional Intents:")
 	for i, intentIs := range grammarIntents {
 		intent := intentIs.(Intent)
-		log.Infof("#%d\nType: '%s',\nScore:%v,\nFilterValues: [%+v].", i+1, intent.Type, intent.Value.(GrammarIntent).Score, intent.Value.(GrammarIntent).FilterValues)
+		log.Debugf("#%d\nType: '%s',\nScore:%v,\nFilterValues: [%+v].", i+1, intent.Type, intent.Value.(GrammarIntent).Score, intent.Value.(GrammarIntent).FilterValues)
 	}
 	intentsWithoutTerm, intentsWithTerm := utils.Filter(grammarIntents, func(v interface{}) bool {
 		return v.(Intent).Type == consts.GRAMMAR_TYPE_FILTER_WITHOUT_TERM
@@ -1265,9 +1265,9 @@ func (e *ESEngine) selectFilterIntents(intents []Intent) ([]Intent, error) {
 				selected = interfaceSliceToIntentSlice(intentsWithTerm)
 			}
 		}
-		log.Info("SELECTED Intents:")
+		log.Debug("SELECTED Intents:")
 		for i, intent := range selected {
-			log.Infof("#%d\nType: '%s',\nScore:%v,\nFilterValues: [%+v].", i+1, intent.Type, intent.Value.(GrammarIntent).Score, intent.Value.(GrammarIntent).FilterValues)
+			log.Debugf("#%d\nType: '%s',\nScore:%v,\nFilterValues: [%+v].", i+1, intent.Type, intent.Value.(GrammarIntent).Score, intent.Value.(GrammarIntent).FilterValues)
 		}
 	}
 	if len(selected) > consts.MAX_GRAMMAR_INTENTS_FOR_FILTER_SEARCH {

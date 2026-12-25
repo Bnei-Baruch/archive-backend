@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "lru05",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "нет никого кроме него",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Topic in Kabbalah",
+  "weight": 426.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=bs_qMUUn22b_hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.58,
+ "total": 7407,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "hFeGidcS",
+   "score": 711.11,
+   "title": "Бааль Сулам > Шамати > 1. Нет никого, кроме Него",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "zuwiS72C",
+   "score": 606.954,
+   "title": "Наука Каббала - Духовная работа - Нет никого кроме Него",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "zuwiS72C",
+   "score": 606.954,
+   "title": "Наука Каббала - Духовная работа - Нет никого кроме Него",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "oRGw05DI",
+   "score": 584.524,
+   "title": "Нет никого кроме Него",
+   "date": "2025-05-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "hFeGidcS",
+   "score": 533.332,
+   "title": "Бааль Сулам > Шамати > 1. Нет никого, кроме Него",
+   "date": null,
+   "group": null,
+   "passage": "Нет никого, кроме Него Услышано 6 февраля, 1944 г. … Сказано: «Нет никого, кроме Него», что означает, что нет никакой другой силы в мире, у которой была бы … То есть даже в «ло лишма» [то есть ради себя] у него нет сил исполнять Тору и заповеди."
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "oDKmefGv",
+   "score": 533.332,
+   "title": "Различные > Соединяемся с Источником > Нет никого кроме Него",
+   "date": null,
+   "group": null,
+   "passage": "Различные > Соединяемся с Источником > Нет никого кроме Него"
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "Jpihr0M5",
+   "score": 502.459,
+   "title": "Урок 1: Нет никого, кроме Него",
+   "date": "2025-05-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "td1BnZpy",
+   "score": 447.292,
+   "title": "Нет никого кроме Него",
+   "date": "2018-02-21",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "9XUxjb6o",
+   "score": 440.538,
+   "title": "Урок 4: Нет никого, кроме Него в десятке",
+   "date": "2025-05-28",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "h8nZ0zsS",
+   "score": 413.403,
+   "title": "Укрепляемся в \"нет никого кроме Него 2/2023",
+   "date": "2023-02-15",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "74gtVzYR",
+   "score": 357.803,
+   "title": "Жизнь в реальности \"Нет никого, кроме Него\"",
+   "date": "2018-01-09",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "3pKtJJWs",
+   "score": 321.534,
+   "title": "Нет никого, кроме Него",
+   "date": "2025-06-03",
+   "group": null,
+   "passage": "Нет никого, кроме Него"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "wglqlUOu",
+   "score": 321.488,
+   "title": "Нет никого кроме Него",
+   "date": "2025-05-31",
+   "group": null,
+   "passage": "Нет никого кроме Него"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "veacxnDh",
+   "score": 321.488,
+   "title": "Нет никого, кроме Него",
+   "date": "2025-05-31",
+   "group": null,
+   "passage": "Нет никого, кроме Него"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "ww2ElihI",
+   "score": 321.288,
+   "title": "Нет никого кроме Него",
+   "date": "2025-05-18",
+   "group": null,
+   "passage": "Нет никого кроме Него"
+  }
+ ]
+}

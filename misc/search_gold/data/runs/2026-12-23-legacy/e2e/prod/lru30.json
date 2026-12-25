@@ -1,0 +1,355 @@
+{
+ "session_id": "32c437779eb0df51828262e476c2a86c",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "32c437779eb0df51828262e476c2a86c",
+  "cache_hit": false,
+  "query": "псалмы",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 60237,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "7yJnHToT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Псалмы – пища для души",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы в Пути",
+    "date": "2024-11-12",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана «Псалмы – пища для души» (2024) раскрывает тему чтения Псалмов в доступной форме.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Псалмы</em> – пища для души\nВопрос: Рав, когда вы читаете <em>Псалмы</em> и есть слова, которые вы не понимаете, скажем"
+     },
+     {
+      "field": "description.language",
+      "text": "Почему чтение <em>Псалмов</em>, даже без полного понимания языка, приносит пользу для души?"
+     },
+     {
+      "field": "content.language",
+      "text": "Вопрос: А какая разница, когда десятка читает <em>Псалмы</em> или отдельный человек читает?\nОтвет: Сгула."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pay6i9Ts",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 172 - Теилим (Псалмы царя Давида) ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2013-04-23",
+    "original_language": "he",
+    "reason": "Урок «Новая жизнь 172» из программы «Новая жизнь» с Михаэлем Лайтманом посвящён Теилим (Псалмам царя Давида). Это доступное введение в тему для широкой аудитории.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Новая жизнь 172 - <em>Теилим</em> (Псалмы царя Давида)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "NlESBGzL",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Различные > Теилим - Псалмы",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямой источник — текст «Теилим – Псалмы» в разделе «Различные»; точно соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Различные &gt; Теилим - <em>Псалмы</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZUAiL2wT",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Различные > Теилим - Псалмы > ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямой источник: текст Теилим, глава 1, из раздела «Разное > Теилим». Соответствует запросу о псалмах.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-319918",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Перед тем, как читать Псалмы",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-10-29",
+    "original_language": "ru",
+    "reason": "Статья «Перед тем, как читать Псалмы» — объясняет намерение и подготовку к чтению Псалмов.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Какое намерение надо выстроить перед тем, как читать <em>Псалмы</em>? Как подготовиться к этому?"
+     },
+     {
+      "field": "content.language",
+      "text": "*Ответ:* Перед тем, как читать <em>Псалмы</em>, мы стремимся только лишь сблизиться между собой."
+     },
+     {
+      "field": "content",
+      "text": "\"Вести войну, как царь Давид\", 28.10.2023\n\nПредыдущие сообщения на эту тему:\n\nОсобая сила Псалмов\n\n<em>Псалмы</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-323893",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Псалмы – связь с Бесконечностью",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-01-17",
+    "original_language": "ru",
+    "reason": "Статья «Псалмы – связь с Бесконечностью» — о духовном восприятии Псалмов Давида.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Когда читаешь <em>псалмы</em> Давида, то возникает такая сильная связь, что чувствуешь смысл каждого"
+     },
+     {
+      "field": "content.language",
+      "text": "Все <em>псалмы</em> от начала до конца можно читать в любом состоянии. Они очень-очень чувственные."
+     },
+     {
+      "field": "title",
+      "text": "<em>Псалмы</em> – связь с Бесконечностью"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-316403",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Особая сила Псалмов",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-08-09",
+    "original_language": "ru",
+    "reason": "Статья «Особая сила Псалмов» — вопросы и ответы о значении и силе чтения Псалмов.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Псалмы</em> – это большая сила, в них очень много энергии. Я желаю каждому это почувствовать."
+     },
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* У нас есть разногласия по поводу чтения <em>Псалмов</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Не стоит читать сразу несколько <em>псалмов</em>, максимум – один."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-329104",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Псалмы царя Давида – не просто психология",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-05-12",
+    "original_language": "ru",
+    "reason": "Статья «Псалмы царя Давида – не просто психология» — вопросы о роли Псалмов и их значении.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Псалмы</em> царя Давида – не просто психология"
+     },
+     {
+      "field": "content.language",
+      "text": "Все-таки записано в генетике народа, что когда мне тревожно, когда мне плохо, я должен обратиться к <em>Псалмам</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "входит в пятерку самых популярных слов в последнее время, особенно сейчас, в Израиле, – это Теилим, <em>Псалмы</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-113395",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Псалмы (Теилим) царя Давида",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-07-30",
+    "original_language": "ru",
+    "reason": "Статья «Псалмы (Теилим) царя Давида» с рекомендацией, какие псалмы читать на русском языке. Доступное введение в тему.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "На русском языке я советую читать <em>Теилим</em> (Псалмы), приводящиеся в прилагаемом разделе."
+     },
+     {
+      "field": "title",
+      "text": "Псалмы (<em>Теилим</em>) царя Давида"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mVOa4vZh",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Теилим - Псалмы - в сокращении",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник «Теилим – Псалмы» в сокращении от Михаэля Лайтмана; удобный вариант текста по той же теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Теилим - <em>Псалмы</em> - в сокращении"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PW905OyJ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Объяснение псалма \"Победителю над розами\"",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Выдержка из «Шамати» Бааль HaSulam (урок 101) — объяснение псалма «Победителю над розами», авторитетный первоисточник.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Объяснение <em>псалма</em> «Победителю над розами» \nУслышано 28 февраля 1943 г."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4J0HCOhJ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Неизвестные псалмы",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2010-04-28",
+    "reason": "Коллекция «Неизвестные псалмы» — подборка материалов, связанных с Псалмами.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Неизвестные <em>псалмы</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "XmZdDMdS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Теилим - в сокращении",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Конспект Бааль Сулама о Теилим (в сокращении) в разделе конспектов статей и писем Бааль Сулама. Даёт авторское кабалистическое толкование псалмов.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Конспекты статей и писем Бааль Сулама &gt; <em>Теилим</em> - в сокращении"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uspRWF11",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Теилим - сокращенные для Твиттера",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Краткий конспект Теилим (сокращённый для Твиттера) из конспектов Бааль Сулама. Удобен для быстрого знакомства с темой.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Конспекты статей и писем Бааль Сулама &gt; <em>Теилим</em> - сокращенные для Твиттера"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru30",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "псалмы",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Psalms",
+  "weight": 37.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/XmZdDMdS",
+    "result_type": "sources",
+    "uid": "XmZdDMdS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/uspRWF11",
+    "result_type": "sources",
+    "uid": "uspRWF11",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/4J0HCOhJ",
+    "result_type": "collections",
+    "uid": "4J0HCOhJ",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:49:18"
+}

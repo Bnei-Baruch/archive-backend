@@ -1,0 +1,219 @@
+{
+ "session_id": "d6edb9ad461596dbe8c2cdf9a0816bef",
+ "seconds": 1122.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d6edb9ad461596dbe8c2cdf9a0816bef",
+  "cache_hit": false,
+  "query": "webinar",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 32230,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "VwCQ0OBq",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Webinar with Dr. Michael Laitman",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2020-05-24",
+    "reason": "Collection titled 'Webinar with Dr. Michael Laitman' that groups the webinar recordings together.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Webinar</em> with Dr. Michael Laitman"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "YtNlfVys",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Webinar with Dr. Michael Laitman",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2020-06-07",
+    "original_language": "ru",
+    "reason": "Unit titled 'Webinar with Dr. Michael Laitman' from June 2020, a direct match for the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Webinar</em> with Dr. Michael Laitman"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lI0D8oyB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Webinar with Dr. Michael Laitman",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2020-05-31",
+    "original_language": "ru",
+    "reason": "Unit titled 'Webinar with Dr. Michael Laitman' from May 2020, a direct match for the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Webinar</em> with Dr. Michael Laitman"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VsAlgKia",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. The Teaching of the Kabbalah and Its Essence.  Part 2",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2018-03-18",
+    "original_language": "ru",
+    "reason": "Webinar by Michael Laitman continuing the study of Baal HaSulam's article 'The Teaching of the Kabbalah and Its Essence', Part 2.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "In this <em>webinar</em> we continue to study Baal HaSulam’s article The Teaching of The Kabbalah And Its Essence"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vTdU2mgn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Personal Management of The Creator, Part 2",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2019-03-24",
+    "original_language": "ru",
+    "reason": "Webinar by Michael Laitman on 'The Personal Management of The Creator, Part 2', with the recording available.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Throughout the <em>webinar</em>, Michael Laitman explains every point. You can listen to the recording."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-147699",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Give Your Pillow To Your Slave",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-07-11",
+    "original_language": "en",
+    "reason": "Blog post with an excerpt taken from a webinar, which may be useful for webinar-based content.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "they had to take care of their slaves and were forbidden to cause them any harm.\n[188114]\nFrom the <em>Webinar</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-147942",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Jews&#8217; Mission",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-07-17",
+    "original_language": "en",
+    "reason": "Blog post with an excerpt taken from a webinar, which may be useful for webinar-based content.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "how to implement it in this terrible world that has nothing to save us but unity.\n[188534]\nFrom the <em>Webinar</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-146570",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Unification For Everyone",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-06-23",
+    "original_language": "en",
+    "reason": "Blog post with an excerpt taken from a webinar, which may be useful for webinar-based content.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "invites everyone, without distinction, to join in studying it and implementing it.\n[187737]\nFrom the <em>Webinar</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GeWmYlKf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Year’s best questions",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2017-12-31",
+    "original_language": "ru",
+    "reason": "Unit that refers to webinars in the context of questions sent before the nearest webinar.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "time was not an exception, as soon as the first letters with questions and requests for the nearest <em>webinar</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len15",
+  "kind": "legacy",
+  "language": "en",
+  "query": "webinar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור קבלה כללי",
+  "weight": 211.7,
+  "comment": "After first result of all webinars, it should be chronological ordering of all webinars from most recent to oldest. Also, webinars should include main topic/keyword/title",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons/virtual",
+    "result_type": "landing_pages",
+    "uid": "virtual_lessons",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:28:18"
+}

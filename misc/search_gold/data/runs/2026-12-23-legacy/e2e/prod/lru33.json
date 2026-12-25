@@ -1,0 +1,269 @@
+{
+ "session_id": "2116261e3f3911d609dfa1160865e678",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "2116261e3f3911d609dfa1160865e678",
+  "cache_hit": false,
+  "query": "сочи",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 52878,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "a5Dn9gPK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Конгресс в Сочи. Урок 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-25",
+    "original_language": "ru",
+    "reason": "Урок 2 конгресса в Сочи, Михаэль Лайтман (август 2014). Прямо относится к запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em>. Урок 2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Qty4cy5x",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Конгресс в Сочи. Урок 4",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-25",
+    "original_language": "ru",
+    "reason": "Урок 4 конгресса в Сочи, Михаэль Лайтман (август 2014). Прямо относится к запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em>. Урок 4"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9EybNmN8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Конгресс в Сочи. Урок 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-25",
+    "original_language": "ru",
+    "reason": "Урок 3 конгресса в Сочи, Михаэль Лайтман (август 2014). Прямо относится к запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em>. Урок 3"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dunByMxn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Конгресс в Сочи. Урок 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-24",
+    "original_language": "ru",
+    "reason": "Урок 1 конгресса в Сочи, Михаэль Лайтман (август 2014). Прямо относится к запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em>. Урок 1"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CG8SBL8A",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Конгресс в Сочи. Беседа по итогам работы в Сочи",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-06-09",
+    "original_language": "en",
+    "reason": "Беседа Михаэля Лайтмана по итогам работы конгресса в Сочи (июнь 2014). Прямо относится к запросу о Сочи.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em>. Беседа по итогам работы в <em>Сочи</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "O9CPmVOW",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Конгресс в Сочи. Урок 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-06-10",
+    "original_language": "en",
+    "reason": "Урок с Михаэлем Лайтманом с конгресса в Сочи (2014). Название прямо содержит запрос.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em>. Урок 3"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Pipzji7Y",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Конгресс в Сочи. Беседа с Равом",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-06-10",
+    "original_language": "en",
+    "reason": "Беседа с Равом с конгресса в Сочи (2014). Название прямо содержит запрос.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Конгресс</em> в <em>Сочи</em>. Беседа с Равом"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Awad7tR0",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Конгресс в Сочи 2014 август",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2014-08-25",
+    "reason": "Подборка материалов конгресса в Сочи, август 2014 года. Группирующий результат, открывает доступ ко всем записям этого мероприятия.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em> 2014 август"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "ebVfipJT",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Конгресс в Сочи 2014 июль",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2014-07-14",
+    "reason": "Подборка материалов конгресса в Сочи, июль 2014 года. Группирующий результат с записями этого мероприятия.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em> 2014 июль"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "AzdRGW6L",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Конгресс в Сочи 2014 июнь",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2014-06-10",
+    "reason": "Подборка материалов конгресса в Сочи, июнь 2014 года. Группирующий результат с записями этого мероприятия.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em> 2014 июнь"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "GXZmv0in",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Трапеза: Объединение,которое было в Сочи.",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2014-08-29",
+    "original_language": "en",
+    "reason": "Трапеза Михаэля Лайтмана об объединении, которое было в Сочи (август 2014). Связана с местом проведения и тематикой запроса.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Трапеза: Объединение,которое было в <em>Сочи</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YBLRUA3V",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Конгресс в Сочи. Урок 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-06-10",
+    "original_language": "en",
+    "reason": "Урок 2 конгресса в Сочи, Михаэль Лайтман (июнь 2014). Относится к запросу, но из другого конгресса того же года.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Конгресс в <em>Сочи</em>. Урок 2"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru33",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "сочи",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Group from world KLI",
+  "weight": 23.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events?location=Russia%7CSochi",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "filters": "location=Russia%7CSochi",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:59:22"
+}

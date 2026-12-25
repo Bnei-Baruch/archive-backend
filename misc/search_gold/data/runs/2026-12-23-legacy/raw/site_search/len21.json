@@ -1,0 +1,85 @@
+{
+ "query": {
+  "id": "len21",
+  "kind": "legacy",
+  "language": "en",
+  "query": "seuda",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "סעודות",
+  "weight": 61.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/events/meals",
+    "result_type": "landing_pages",
+    "uid": "meals",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.25,
+ "total": 6,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "meals",
+   "score": 3000,
+   "title": "landing page: meals",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "posts",
+   "uid": "2-10175",
+   "score": 47.341,
+   "title": "The Words Of The Zohar Can Purify The Soul",
+   "date": "2010-02-27",
+   "group": null,
+   "passage": ". – Ohr Tzadikim veDerech Seuda, Volume 1, Chapter 15 Study in a book of Kabbalah, and even if you do"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "vBaDQlUY",
+   "score": 15.441,
+   "title": "Rabash. Why Is the Torah Called “Middle Line” in the Work? - 1. 12 (1990) (05.03.2002)",
+   "date": "2026-06-06",
+   "group": null,
+   "passage": "Sometimes I have uplifted spirits, I'm in a good mood, I'm really willing to throw a big… to eat a big Seuda"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "JfIMOhbu",
+   "score": 14.272,
+   "title": "Baal HaSulam. Shamati 83. Concerning the Right Vav, the Left Vav",
+   "date": "2006-10-17",
+   "group": null,
+   "passage": "It’s called Seuda Leviatan (meal of the whale) with all the wisdom received in the will to receive."
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "KTGy5q2c",
+   "score": 12.7,
+   "title": "Rabash. Letter 36 (30.09.2020)",
+   "date": "2025-10-08",
+   "group": null,
+   "passage": "All those lights, the fulfillment you receive, and so, the Seuda, the meal, especially as a Ten that"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "18BhrX3l",
+   "score": 7.249,
+   "title": "Lesson on the topic of \"Connecting into One Ten\"",
+   "date": "2021-04-12",
+   "group": null,
+   "passage": "It was a serious international team that worked on this meal, Seuda, and we felt that we were all together"
+  }
+ ]
+}

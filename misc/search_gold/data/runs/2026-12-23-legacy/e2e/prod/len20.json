@@ -1,0 +1,321 @@
+{
+ "session_id": "84610cc633828d5ba38146d89b39180a",
+ "seconds": 1104.9,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "84610cc633828d5ba38146d89b39180a",
+  "cache_hit": false,
+  "query": "wondrous wisdom",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 44364,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "CeULdtUD",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Articles > The Teaching of the Kabbalah and Its Essence",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's source article \"The Teaching of the Kabbalah and Its Essence\" contains the exact phrase \"wondrous wisdom\" in its highlighted passages.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "in the world, the degrees and the conduct of their actions, unite to create a <em>wondrous</em> <em>wisdom</em> far more"
+     },
+     {
+      "field": "content.language",
+      "text": "world and the conduct of their existence are a <em>wondrous</em> <em>wisdom</em>, the appearance of the Godly abundance"
+     },
+     {
+      "field": "content.language",
+      "text": "see and understand the great pleasure of the Operator, whose operation evolves until he acquires that <em>wondrous</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2TtUVozR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Articles > The Prophecy of Baal HaSulam",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's article \"The Prophecy of Baal HaSulam\" uses the phrase \"wondrous wisdom\" directly in its text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "And I was filled with <em>wondrous</em> <em>wisdom</em>, and atop them all, the <em>wisdom</em> of His absolute private Providence"
+     },
+     {
+      "field": "content",
+      "text": "And I thought—the Lord has promised me such <em>wisdom</em> and knowledge as to become a paragon among the sages"
+     },
+     {
+      "field": "content",
+      "text": "And before I called, the Creator came over me and said, “But behold, your <em>wisdom</em> and attainment are far"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-13193",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Kabbalists On The Essence Of The Wisdom Of Kabbalah, Part 7",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2010-07-27",
+    "original_language": "en",
+    "reason": "Blog post \"Kabbalists On The Essence Of The Wisdom Of Kabbalah, Part 7\" quotes the passage containing \"wondrous wisdom\" from Baal HaSulam's teaching.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "emergence of the living species in this world and the conduct of their lives are a <em>wondrous</em> <em>wisdom</em>, the"
+     },
+     {
+      "field": "title",
+      "text": "Kabbalists On The Essence Of The <em>Wisdom</em> Of Kabbalah, Part 7"
+     },
+     {
+      "field": "content.language",
+      "text": "of the Divine Abundance in the world, the degrees and the conduct of their actions unite to create a <em>wondrous</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2HY9oEXJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. The Teaching of the Kabbalah and Its Essence. Part 1",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2018-03-11",
+    "original_language": "ru",
+    "reason": "Michael Laitman's lesson on Baal HaSulam's \"The Teaching of the Kabbalah and Its Essence, Part 1\" discusses the phrase \"wondrous wisdom\" from that text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "As the emergence of the living species in this world and the conduct of their lives are a <em>wondrous</em> <em>wisdom</em>"
+     },
+     {
+      "field": "description",
+      "text": "of the Divine Abundance in the world, the degrees and the conduct of their actions unite to create a <em>wondrous</em>"
+     },
+     {
+      "field": "description",
+      "text": "It is unique to its subject, and no other <em>wisdom</em> is included in it.”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9ZIJ9CkI",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Letters > Letter 1 ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's Letter 1 uses the phrase \"wondrous wisdom\" in its text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The king knew that in the second war he would display <em>wondrous</em> <em>wisdom</em> and merit standing at the head"
+     },
+     {
+      "field": "content.language",
+      "text": "In truth, all the wars in that exile are a <em>wondrous</em> sight, and everyone knows in their kind interior"
+     },
+     {
+      "field": "content.language",
+      "text": "Yet, in the meantime, the servant inherited “<em>wisdom</em>” from after-knowledge, and “love” from foreknowledge"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-204556",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Africa Congress",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-01-20",
+    "original_language": "en",
+    "reason": "Blog post about the Africa Congress uses the phrase \"wondrous wisdom of Kabbalah\" in its text.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "from remote areas across the vast continent—was a living testimony of how the time has come for the <em>wondrous</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>wisdom</em> of Kabbalah to be revealed to humanity."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-10708",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "New Book: The Point In The Heart",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2010-03-15",
+    "original_language": "en",
+    "reason": "Blog post about the book \"The Point in the Heart\" links to the \"Wondrous Wisdom\" series, which shares the query's phrase.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "That Reveals A New Life\nLaitman.com Post: The Home Of Our Soul\n<em>Wondrous</em> <em>Wisdom</em> :  “A Point in the Heart"
+     },
+     {
+      "field": "content.language",
+      "text": "wp-content/uploads/2010/03/PointInTheHeartBook1.jpg )*\n\nRelated Material :\nLaitman.com Post: Encountering A <em>Wisdom</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-3064",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "What’s The Difference Between The Souls?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-03-05",
+    "original_language": "en",
+    "reason": "Blog post links to the \"Wondrous Wisdom: Lesson 5\" series item, which shares the query's phrase.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Talk: “Perceiving the Desires”\n<em>Wondrous</em> <em>Wisdom</em>: “Lesson 5”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-3393",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Internet Pop-up Ads Fail To Understand Human Egoism",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-03-19",
+    "original_language": "en",
+    "reason": "Blog post contains a related-material link to the \"Wondrous Wisdom\" series, which shares the query's phrase.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Related Material:\nLaitman.com Post: “Good” Actions Cannot Save Us From Our Egos\n<em>Wondrous</em> <em>Wisdom</em>: “Desire"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-3920",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "All the Light Is Already Inside Us",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-04-16",
+    "original_language": "en",
+    "reason": "Blog post contains a related-material link to the \"Wondrous Wisdom\" series, which shares the query's phrase.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "The Technique of Entering the Upper World\nLaitman.com Post: We Were Created Perfect by the Creator\n<em>Wondrous</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>Wisdom</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-3677",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Can We Stop Desiring?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-04-02",
+    "original_language": "en",
+    "reason": "Blog post contains a related-material link to the \"Wondrous Wisdom\" series, which shares the query's phrase.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The Condition of Entering the Upper World Is Mutual Guarantee\nKabbalah Revealed: “Handling Desires”\n<em>Wondrous</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Wisdom</em>: “Intention – Our Work”\nThe Path of Kabbalah: “About the Study”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-5982",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Study Which Is Of The Highest Importance",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-09-15",
+    "original_language": "en",
+    "reason": "Blog post contains a related-material link to the \"Wondrous Wisdom\" series, which shares the query's phrase.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Education Should Be Perfection and Equivalence to Nature\nKabbalah Today Article: Nature’s Students\n<em>Wondrous</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Wisdom</em> : “The Research Materials of Kabbalah”\nVideo: What is Kabbalah?"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len20",
+  "kind": "legacy",
+  "language": "en",
+  "query": "wondrous wisdom",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ספר הפצה",
+  "weight": 65.3,
+  "comment": "",
+  "expected": []
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:04:22"
+}

@@ -1,0 +1,11 @@
+{
+ "query": {
+  "id": "lhe22",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הפצה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": []
+}

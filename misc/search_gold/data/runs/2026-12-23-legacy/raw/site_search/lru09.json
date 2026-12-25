@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "lru09",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "ТЭС",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Talmud Eser Sphirot",
+  "weight": 243.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/9xNFLSSp",
+    "result_type": "sources",
+    "uid": "9xNFLSSp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.28,
+ "total": 5219,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 3000,
+   "title": "Бааль Сулам > Учение десяти сфирот (ТЭС)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 2940,
+   "title": "Бааль Сулам > Учение десяти сфирот (ТЭС)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "J8U7Woot",
+   "score": 609.249,
+   "title": "Учение десяти сфирот (ТЭС)",
+   "date": "2023-02-12",
+   "group": null,
+   "passage": "Учение десяти сфирот (ТЭС)"
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "OqZMFGHu",
+   "score": 583.697,
+   "title": "Бааль Сулам > Предисловия > Предисловие к Учению десяти сфирот (ТЭС)",
+   "date": null,
+   "group": null,
+   "passage": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам) Предисловие к Учению десяти сфирот (ТЭС) 1. … И это эта книга – «Учение Десяти Сфирот Ари», в которой я собрал из книг Ари, в особенности его книги … Бааль Сулам > Предисловия > Предисловие к Учению десяти сфирот (ТЭС)"
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "c361HVQj",
+   "score": 581.493,
+   "title": "Учение десяти сфирот (ТЭС), часть 4",
+   "date": "2022-09-07",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "sPVGAuFW",
+   "score": 581.352,
+   "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Предисловие к Учению Десяти Сфирот",
+   "date": null,
+   "group": null,
+   "passage": "Предисловие к Учению Десяти Сфирот адаптированный, литературно обработанный текст для ознакомления"
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "nzFCihBt",
+   "score": 579.723,
+   "title": "Предисловие к Учению десяти сфирот (ТЭС)",
+   "date": "2022-03-27",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "hZI89HhA",
+   "score": 576.02,
+   "title": "Учение десяти сфирот (ТЭС), часть 2",
+   "date": "2022-06-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "eqy4c2gM",
+   "score": 573.793,
+   "title": "Учение десяти сфирот (ТЭС), часть 1",
+   "date": "2022-05-08",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "xAXHuXuD",
+   "score": 550.365,
+   "title": "Намерение перед изучением \"Учение десяти сфирот (ТЭС)\"",
+   "date": "2021-05-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "2rUR7FA2",
+   "score": 522.128,
+   "title": "Бааль Сулам. Учение десяти сфирот (ТЭС). Том 2. Часть 6",
+   "date": "2026-09-06",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "hLTzk7OQ",
+   "score": 521.388,
+   "title": "Бааль Сулам. Учение десяти сфирот (ТЭС). Том 2. Часть 5",
+   "date": "2026-05-25",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "1YBSU5V0",
+   "score": 520.829,
+   "title": "Бааль Сулам. Учение десяти сфирот (ТЭС). Том 6. Часть 15",
+   "date": "2026-04-02",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "B8A1XKDj",
+   "score": 517.537,
+   "title": "Бааль Сулам. Учение десяти сфирот (ТЭС). Том 3. Часть 10",
+   "date": "2025-09-09",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "qCsQvFef",
+   "score": 516.624,
+   "title": "Бааль Сулам. Учение десяти сфирот (ТЭС). Том 3. Часть 9",
+   "date": "2025-07-28",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

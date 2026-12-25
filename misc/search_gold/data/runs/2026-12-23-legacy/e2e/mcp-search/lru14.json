@@ -1,0 +1,15 @@
+{
+ "result": {
+  "results": []
+ },
+ "seconds": 0.64,
+ "tool": "search",
+ "arguments": {
+  "query": "Радио-версия блога Михаэля Лайтмана",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

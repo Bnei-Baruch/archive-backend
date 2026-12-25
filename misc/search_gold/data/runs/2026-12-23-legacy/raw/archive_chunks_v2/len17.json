@@ -1,0 +1,236 @@
+{
+ "query": {
+  "id": "len17",
+  "kind": "legacy",
+  "language": "en",
+  "query": "purim",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "חגים",
+  "weight": 170.7,
+  "comment": "After reference page, then sources, lessons on Purim from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/bb/purim-meaning/",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/events/c/9rlfiGE6?language=en",
+    "result_type": "collections",
+    "uid": "9rlfiGE6",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?topic=g3ml0jum_1nyptSIo_ZjqGWdYE",
+    "result_type": "tags",
+    "uid": "ZjqGWdYE",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/events/holidays?holidays=ZjqGWdYE",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=ZjqGWdYE",
+    "missing": false
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.02,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "09RdoKwN",
+   "score": 0.617,
+   "title": "Baal HaSulam. Shamati, 37. An Article for Purim",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-03-24",
+   "chunking": "paragraphs",
+   "words": 272,
+   "passage": "Student: I'm trying to understand what is Purim? M. Laitman: Purim is called that you come after all the corrections, and from having no limitations, where you can receive both the light of Hassadim and the light of Hochma in order to bestow, your entire vessel opens up. Student: When we feel that we are receiving light from the Creator, how do I know if it's the light of Hassadim or the light of Hochma? M. Laitman: The light of Hassadim expands in the vessels according to the condition that a receiver does not receive and the light of Hochma expands in vessels where the creature does receive,"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "b2NaUMSe",
+   "score": 0.6079,
+   "title": "Sukkot 2003. Lesson Part 10 (15.10.2003)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2026-10-01",
+   "chunking": "paragraphs",
+   "words": 291,
+   "passage": "Oh, Purim, yes, let them come for Purim! The Purim that you're planning on doing tonight, right, then I better tell you about Purim. By the way, I was asked about Sabbath, observing the Sabbath: is it a ritual convention like the Mikvah? Yes. Generally speaking, all the other customs, I believe I've spoken about this enough, so I'm not ashamed nor afraid to say it. Everything that happens below the Machsom, meaning without a screen, it has no impact on the upper world, it's a simple principle. What you perform, what you're going to perform, your spiritual actions with your hands and feet – no,"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "qup2Y256",
+   "score": 0.6054,
+   "title": "Baal HaSulam. Shamati, 229. Haman Pockets",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2025-03-15",
+   "chunking": "paragraphs",
+   "words": 292,
+   "passage": "M. Laitman: Yes. Student: If so, when Mordechai was so humble, how come suddenly he sees that there is this mess with Haman and all the troubles? M. Laitman: Specifically from his height, he saw how much there is more to correct. Student: What's the difference between abstaining and the restriction that he doesn't want to receive? M. Laitman: Because he sees that this is the only way to achieve correction. Student: Why not through positive actions? M. Laitman: I can't say, but to me it seems that then, if you exist in such a way in the system of correction, then you see that this is not possib"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "tVPGAwQ0",
+   "score": 0.5982,
+   "title": "Lesson on the topic of \"Connecting into One Ten\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2023-02-28",
+   "chunking": "paragraphs",
+   "words": 277,
+   "passage": "Moderator (01:18:11) Dear friends, Purim, which symbolizes the end of Correction in spirituality we have a great announcement: The Purim party is this coming Saturday for the women it's March 4th, Gathering is 7:30pm here in the building and content will be between 8:00 to 9:30. Purim meal for men is this coming Sunday March 5th between 6:30 and 7:30pm. Registration for the meal will be sent today, and another small addition to the men's meal, we asked every ten to prepare a gift, it can be a song, it can be an excerpt, it can be a clip or some sketch, anything, be creative. The idea is to rea"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "UWZrDdXl",
+   "score": 0.5884,
+   "title": "Lesson 2 \"The End of Correction\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-03-23",
+   "chunking": "paragraphs",
+   "words": 257,
+   "passage": "Student: (01:34:12) A technical question, we're sitting here, some of us are dozing off, some of us are not concentrating and all of a sudden the whole situation changes. A person becomes alert and extremely concentrated, everything has changed. To what can we attribute it? M. Laitman: I guess there is a Manager from above who is playing with us like this. Student: It's really felt very strongly. M. Laitman: Yes. Student: (01:35:10) What is the difference on Purim? If I understand correctly from the excerpt, that we are working in a very orderly way until now. We distinguish between Mordechai "
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "oY02uAEB",
+   "score": 0.5825,
+   "title": "Rabash. What Does It Mean that We Read the Portion, Zachor [Remember], Before Purim, in the Work?. 21 (1991) (16.03.2003)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2026-03-04",
+   "chunking": "paragraphs",
+   "words": 214,
+   "passage": "Reader: : Let us enter a lesson with the Rav from March 2003. M. Laitman: Yes, I started with Purim in the Rungs of the Ladder, Volume 4, page 85. What is that we read the Portion (Remember) Zachor before Purim, in the Work? Why specifically the portion, \"Remember,\" Zachor, before Purim? Purim means the general correction that you do with the will to receive. We have two types of vessels: vessels of bestowal and vessels of reception. Vessels of bestowal meaning the will to receive that you work with only with the intention to bestow in order to bestow. It's small, it does not enjoy reception, "
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "vTVjcUeQ",
+   "score": 0.5811,
+   "title": "Rabash. Purim, and the Commandment: Until He until He Does Not Know. 11 (1987)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-03-25",
+   "chunking": "paragraphs",
+   "words": 166,
+   "passage": "Question: (Woman Heb 1) (02:24:20) In Purim we learn that we need to get drunk until you can discern between a man and Mordechai and all the internality is just erased. We also went through a very strong convention and it feels that we have to start something from the beginning so how can we depict the path and the goal? M. Laitman: The goal is connection until you cannot differentiate. Student: What does that mean? M Laitman: It means that besides the connection between us which becomes an empty vessel for the revelation of the Creator, for the revelation of the whole spiritual ladder. I do n"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "TBd24gTb",
+   "score": 0.5778,
+   "title": "Lesson on the topic of \"Purim\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-03-16",
+   "chunking": "paragraphs",
+   "words": 241,
+   "passage": "Morning Lesson March 16, 2022 Transcription Transcription is made from simultaneous translation which leaves a possibility for differences in the audio Purim - Selected Excerpts from the Sources 1.Rav’s Introduction: Among all the days throughout the year that go through each and every day there is a special day called the holiday of Purim from the word Pur which relates to a lot, luck, just like in a lottery, just like someone wins it and he succeeds and it is just like us. On the one hand we have to hope for it and prepare for it, prepare ourselves for it. On the other hand it depends on wha"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "pzt54xiW",
+   "score": 0.5772,
+   "title": "שיעור בנושא \"חג פורים\", חלק א",
+   "content_type": "LESSON_PART",
+   "language": "de",
+   "date": "2017-03-04",
+   "chunking": "paragraphs",
+   "words": 274,
+   "passage": "Dieses Transkript wurde mithilfe KI aus dem hebräischen Original übersetzt und nicht redaktionell bearbeitet. — Unterricht vom 03.03.2017 – Rav Dr. Michael Laitman – nach Bearbeitung Unterricht zum Thema: Purim – 1 Vorleser: Schriften von Baal HaSulam, Seite 553, Shamati, „37, Artikel zu Purim\". Ich habe eure Vorbereitung gesehen, ich denke, ich habe nichts zu sagen, ihr seid anscheinend bereit. Purim ist das andere Ende unserer Entwicklung. Der Schöpfer oder die Natur – in der Gematria ELoHIM – erschafft den Willen zu empfangen, gibt dem Willen zu empfangen die Möglichkeit, sich auf instinkti"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "bgl9dcxS",
+   "score": 0.5768,
+   "title": "הרב\"ש. מהו שקוראים פרשת זכור לפני פורים בעבודה. 21 (1991)",
+   "content_type": "LESSON_PART",
+   "language": "de",
+   "date": "2003-03-16",
+   "chunking": "paragraphs",
+   "words": 211,
+   "passage": "Dieses Transkript wurde mithilfe KI aus dem hebräischen Original übersetzt und nicht redaktionell bearbeitet. — Rohtranskript ohne abschließende Korrektur. Fehler sind möglich. Morgenunterricht 16.03.2003 Buch „Schriften des Rabash\", Teil „Stufen der Leiter\" (Shlavei HaSulam), Band 2, Artikel „Was bedeutet es, dass man die Parashat Sachor vor Purim liest, in der Arbeit\" Rav: … das zu Purim gehört, aus „Stufen der Leiter\", Band 4, Seite 85, „Was bedeutet es, dass man die Parashat Sachor vor Purim liest, in der Arbeit\". Warum gerade die Parashat Sachor vor Purim? Purim, das nennt man die allgeme"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "swxWLYvw",
+   "score": 0.5719,
+   "title": "שיעור בנושא \"חג פורים\", שיעור 2",
+   "content_type": "LESSON_PART",
+   "language": "de",
+   "date": "2018-03-02",
+   "chunking": "paragraphs",
+   "words": 259,
+   "passage": "Dieses Transkript wurde mithilfe KI aus dem hebräischen Original übersetzt und nicht redaktionell bearbeitet. — Morgenunterricht, 02.03.2018 – Rav Dr. Michael Laitman – nach Bearbeitung Ausgewählte Auszüge aus den Quellen zum Thema: Purim Es ist gut, Purim zu lernen, denn dieser Feiertag umfasst im Grunde unseren gesamten Weg und er eröffnet, enthüllt das gesamte System der Weisheit der Kabbala. Sein Thema ist die Offenbarung des Schöpfers gegenüber dem Geschöpf in dieser Welt, als System der Kabbala. Das Mittel zur Erreichung des Schöpfers ist die richtige Arbeit mit den zwei Kräften der Schö"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "vCbYXseJ",
+   "score": 0.5701,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "es",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 265,
+   "passage": "En consecuencia, podemos entender por qué se lee la porción de Zajor (recordar) antes de Purim. Primero debemos entender qué es Purim en el trabajo. La importancia de Purim se explica en las palabras del Arí (El Estudio de las Diez Sefirot, Parte 15, Punto 220): «Este es el significado de lo que está escrito: “Su memoria no se desvanecerá de sus descendientes”. Esa iluminación está en los días de Purim cada año. Por lo tanto, en el futuro todas las festividades serán canceladas excepto el rollo de Esther. La razón es que nunca ha habido un milagro tan grande, ni en los Shabat ni en los días bu"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "S536REX9",
+   "score": 0.5673,
+   "title": "The Spiritual Perspective on the Jewish Holidays",
+   "content_type": "ARTICLE",
+   "language": "en",
+   "date": "2023-04-11",
+   "chunking": "paragraphs",
+   "words": 127,
+   "passage": "Purim: We transform all the evil within us into good. We change our destiny from bad to good. This is humanity's final correction. The cycle of the Jewish holidays, viewed through this spiritual lens, is not merely a sequence of commemorations of historical events. It is a map of inner human development, a progressive journey from separation to connection, from egoism to love, and from darkness to light. Each holiday marks another step in the process of correcting human nature until the ultimate state of unity is achieved, fulfilling the purpose of creation and bringing all humanity into harmo"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "hMNFVvJi",
+   "score": 0.5668,
+   "title": "Lesson 1 \"Increasing Joy\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-03-23",
+   "chunking": "paragraphs",
+   "words": 264,
+   "passage": "M. Laitman: We have to make Purim. Yes, yes. Student: Give me something more so we can work with it, Rav, please, something more. I'll tell you why, soon Pesach will come, and Pesach is a holiday that is easier, at least for me, I know for other friends because it's seemingly very important, it's very big, it's closer to the concepts that we're learning. Purim, just say to me, do Purim, I don't know what to do with that so much, in truth. I know how to go back to my Ten and work on connection, that, yes, but where is Purim? M. Laitman: All right, all right, we will clarify. Okay. We will do it"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "BxrtEMVV",
+   "score": 0.5663,
+   "title": "Baal HaSulam. The Peace",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-03-11",
+   "chunking": "paragraphs",
+   "words": 204,
+   "passage": "22. S. (47:38) The preparation for the meal we want to remind you that we are on the entrance of the Purim, a holiday. In the coming Sunday we are preparing a global meal with all the friends together with Rav, and the topic is “ The Final Correction of the Last Generation”. We want to ask a question. The meal is dedicated to Purim, it is a meal of joy about the final correction. With all these political events if the friends will now look at it with smiley faces with the costumes will it not be ill received? R. I think that, nonetheless, we can do this. Maybe this celebration should be a bit "
+  }
+ ]
+}

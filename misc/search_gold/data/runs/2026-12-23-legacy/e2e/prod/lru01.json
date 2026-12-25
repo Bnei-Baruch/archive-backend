@@ -1,0 +1,659 @@
+{
+ "session_id": "d2854210a9f3a001625c7fe71e5b84f4",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d2854210a9f3a001625c7fe71e5b84f4",
+  "cache_hit": false,
+  "query": "введение в науку каббала",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 62543,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "Dt8vW1sI",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок 1. Введение в науку каббала, пп. 1-4",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Введение в науку каббала",
+    "date": "2023-05-14",
+    "original_language": "ru",
+    "reason": "Урок 1 Михаэля Лайтмана по «Введению в науку каббала», пп. 1-4. Это вводный урок по самому тексту, подходит широкой аудитории.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "(Бааль Сулам, \"<em>Введение</em> <em>в</em> науку каббала\")\nВопрос: Как понять, что все объекты – это желание получать?"
+     },
+     {
+      "field": "content",
+      "text": "Материализация желаний\nРеплика: <em>В</em> статье \"<em>Введение</em> <em>в</em> науку каббала\" Бааль Сулам пишет, что все желания"
+     },
+     {
+      "field": "content",
+      "text": "(Бааль Сулам, \"<em>Введение</em> <em>в</em> науку каббала\")\nВопрос: Получается, что изначально Творец создал нас так, что"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lHiJiMFM",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Введение в науку каббала",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "reason": "Коллекция уроков с точным названием «Введение в науку каббала», подходящая для знакомства с темой широкой аудитории.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "0xDZZlpT",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Бааль Сулам. Введение в науку Каббала (Птиха)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-12-18",
+    "reason": "Коллекция уроков Бааль Сулама «Введение в науку Каббала» (Птиха), прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам. <em>Введение</em> <em>в</em> <em>науку</em> <em>Каббала</em> (Птиха)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "XQYf1a0Q",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Бааль Сулам. Введение в науку Каббала (Птиха)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-09-18",
+    "reason": "Коллекция уроков Бааль Сулама «Введение в науку Каббала» (Птиха), прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам. <em>Введение</em> <em>в</em> <em>науку</em> <em>Каббала</em> (Птиха)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "itqMesbA",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Бааль Сулам. Введение в науку Каббала (Птиха)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-07-21",
+    "reason": "Коллекция уроков Бааль Сулама «Введение в науку Каббала» (Птиха), прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам. <em>Введение</em> <em>в</em> <em>науку</em> <em>Каббала</em> (Птиха)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "f4Hftg5p",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Бааль Сулам. Введение в науку Каббала (Птиха)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-09-12",
+    "reason": "Коллекция уроков Бааль Сулама «Введение в науку Каббала» (Птиха), прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам. <em>Введение</em> <em>в</em> <em>науку</em> <em>Каббала</em> (Птиха)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "CHh4L9tj",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Бааль Сулам. Введение в науку каббала (Птиха)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2023-08-20",
+    "reason": "Коллекция уроков Бааль Сулама «Введение в науку каббала» (Птиха), прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам. <em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em> (Птиха)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "A0sLwiXO",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Введение в науку каббала (Птиха)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-02-23",
+    "reason": "Коллекция уроков по «Введению в науку каббала» (Птиха), прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em> (Птиха)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "g93Ze9Al",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Введение в науку каббала (Птиха)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-02-23",
+    "reason": "Коллекция уроков по «Введению в науку каббала» (Птиха), дублирующая серия с тем же названием.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em> (Птиха)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "WZK0YvVx",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Бааль Сулам. Введение в науку каббала (Птиха)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2020-05-20",
+    "reason": "Коллекция уроков Бааль Сулама «Введение в науку каббала» (Птиха), прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам. <em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em> (Птиха)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "kB3eD83I",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Предисловия > Введение в науку Каббала (Птиха)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямое совпадение с запросом: это первоисточник Бааль Сулама «Введение в науку Каббала» (Птиха).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "И вот хорошо выяснилось, c начала Птихи [<em>Введения</em> в <em>науку</em> <em>каббала</em>] и до сих пор, [что представляют собой"
+     },
+     {
+      "field": "content",
+      "text": "Итак, до сих пор были выяснены три первые основополагающие понятия <em>в</em> науке [<em>каббала</em>]: \nПервое − это понятие"
+     },
+     {
+      "field": "content",
+      "text": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам) \n<em>Введение</em> <em>в</em> <em>науку</em> <em>Каббала</em> (Птиха)\n1."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-320442",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Введение в науку каббала. Передача 8",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-11-08",
+    "original_language": "ru",
+    "reason": "Блог-запись из серии «Введение в науку каббала», передача 8. Вводный материал по теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em>. Передача 8"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-318947",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Введение в науку каббала. Передача 7",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-10-11",
+    "original_language": "ru",
+    "reason": "Блог-запись из серии «Введение в науку каббала», передача 7. Вводный материал по теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em>. Передача 7"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-318360",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Введение в науку каббала. Передача 6",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-09-27",
+    "original_language": "ru",
+    "reason": "Блог-запись из серии «Введение в науку каббала», передача 6. Вводный материал по теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em>. Передача 6"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-317187",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Введение в науку каббала. Передача 5",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-08-28",
+    "original_language": "ru",
+    "reason": "Блог-запись из серии «Введение в науку каббала», передача 5. Вводный материал по теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em>. Передача 5"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-316607",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Введение в науку каббала. Передача 4",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-08-14",
+    "original_language": "ru",
+    "reason": "Блог-запись из серии «Введение в науку каббала», передача 4. Вводный материал по теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em>. Передача 4"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-313376",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Глубочайшие вещи",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-06-01",
+    "original_language": "ru",
+    "reason": "Статья-разбор из ТВ-программы «Введение в науку каббала» с вопросами и ответами по тексту Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "(Бааль Сулам, \"<em>Введение</em> <em>в</em> науку каббала\")*\n\nВкушение, проба света <em>в</em> желании необходима для того, чтобы"
+     },
+     {
+      "field": "content",
+      "text": "*Вопрос:* Почему Бааль Сулам написал \"<em>Введение</em> <em>в</em> науку каббала\" как одно из предисловий к изучению Книги"
+     },
+     {
+      "field": "content",
+      "text": "Из ТВ программы \"<em>Введение</em> <em>в</em> науку каббала\", 14.05.2023"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-320538",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Через аллегорическое повествование",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-11-10",
+    "original_language": "ru",
+    "reason": "Статья по ТВ-программе «Введение в науку каббала», разбирает, почему Бааль Сулам изложил материал аллегорически.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*Вопрос* *:* Сейчас мы рассматриваем \"<em>Введение</em> <em>в</em> науку каббала\", написанное Бааль Суламом каббалистическим"
+     },
+     {
+      "field": "content",
+      "text": "Из ТВ программы \"<em>Введение</em> <em>в</em> науку каббала\", 10.10.2023"
+     },
+     {
+      "field": "content",
+      "text": "Мы все читали эти рассказы, <em>в</em> которых речь на самом деле идет о разбиении сосудов."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-313115",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Материализация желаний",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-05-25",
+    "original_language": "ru",
+    "reason": "Пост из ТВ-программы «Введение в науку каббала» (14.05.2023), в котором цитируется статья Бааль Сулама о материализации всех желаний получать. Тема напрямую связана с введением в науку каббала.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*Реплика:* <em>В</em> статье \"<em>Введение</em> <em>в</em> науку каббала\" Бааль Сулам пишет, что все желания получать материализуются"
+     },
+     {
+      "field": "content",
+      "text": "Из ТВ программы \"<em>Введение</em> <em>в</em> науку каббала\", 14.05.2023"
+     },
+     {
+      "field": "content",
+      "text": "человека\" (на иврите \"гуф\"), а \"изобилие\" (\"шефа\"), получаемое им, называется мерой жизни, содержащейся <em>в</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-320574",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "В абсолютном скрытии",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-11-11",
+    "original_language": "ru",
+    "reason": "Пост из ТВ-программы «Введение в науку каббала» (10.10.2023), который ссылается на «Введение в науку каббала» Бааль Сулама о состоянии после разбиения общей системы. Связь с запросом есть, но тема более узкая.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Вопрос* *:* В \"<em>Введении</em> в науку каббала\" Бааль Сулам пишет, что после разбиения общей системы образовались"
+     },
+     {
+      "field": "content",
+      "text": "Из ТВ программы \"<em>Введение</em> <em>в</em> науку каббала\", 10.10.2023"
+     },
+     {
+      "field": "content",
+      "text": "Единственное, что мы можем – убедиться <em>в</em> том, что мир, <em>в</em> котором мы существуем – это зло."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-316366",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Функция экрана",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-08-08",
+    "original_language": "ru",
+    "reason": "Пост из ТВ-программы «Введение в науку каббала» (30.07.2023), где разбирается пункт 14 статьи Бааль Сулама и понятие «экран» (масах). Прямо связан с запросом, но это не исходный текст и не программа целиком.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* В пункте 14 \"<em>Введения</em> в науку каббала\" Бааль Сулам вводит новый термин \"экран\" или \"масах\"."
+     },
+     {
+      "field": "content",
+      "text": "Из ТВ программы \"<em>Введение</em> <em>в</em> науку каббала\", 30.07.2023"
+     },
+     {
+      "field": "content",
+      "text": "*Ответ:* Экран – это условие, что я притягиваю высший свет и наполняюсь им только <em>в</em> той мере, <em>в</em> которой"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-312947",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Материал творения",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-05-21",
+    "original_language": "ru",
+    "reason": "Материал из ТВ-программы «Введение в науку каббала» (14.05.2023) о том, что все объекты творения являются желанием получать, со ссылкой на статью Бааль Сулама. Относится к содержанию введения в науку каббала.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*(Бааль Сулам, \"<em>Введение</em> <em>в</em> науку каббала\")*\n\n*Вопрос:* Как понять, что все объекты – это желание получать"
+     },
+     {
+      "field": "content",
+      "text": "Из ТВ программы \"<em>Введение</em> <em>в</em> науку каббала\", 14.05.2023"
+     },
+     {
+      "field": "content",
+      "text": "*Ответ:* Я могу ощутить все, что существует, только лишь <em>в</em> моем желании получать."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Na9MmPeQ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Введение в науку каббала (клипы)",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2023-08-27",
+    "reason": "Коллекция коротких клипов «Введение в науку каббала», удобная для первого знакомства с темой.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em> (клипы)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "ReQUUOtN",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Введение в науку каббала (Птиха) 2019",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2019-08-08",
+    "reason": "Коллекция уроков «Введение в науку каббала (Птиха)» за 2019 год, относится к запросу, но это отдельный год серии.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em> (Птиха) 2019"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "XZoflItG",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Введение в науку каббала 2017",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2017-11-16",
+    "reason": "Коллекция уроков «Введение в науку каббала» за 2017 год, относится к запросу, но это отдельный год серии.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em> 2017"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "a4YEjB0B",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Введение в науку каббала 2013",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2013-08-02",
+    "reason": "Коллекция уроков «Введение в науку каббала» за 2013 год, относится к запросу, но это отдельный год серии.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Введение</em> <em>в</em> <em>науку</em> <em>каббала</em> 2013"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "6tr0R6F5",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Бааль Сулам. Введение в \"Введение в науку Каббала\" - конспект",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Конспект Михаэля Лайтмана о «Введении в науку Каббала» Бааль Сулама. Это разбор текста, а не сам первоисточник.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Конспекты статей и писем Бааль Сулама &gt; Бааль Сулам. <em>Введение</em> <em>в</em> \"<em>Введение</em> <em>в</em> <em>науку</em> <em>Каббала</em>\" - конспект"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "h3FdlLJY",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Предисловия > Предисловие к Введению в науку каббала (к Птихе)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Предисловие Бааль Сулама к «Введению в науку Каббала» (Птихе). Это первоисточник, связанный с запрошенным текстом, но не сам «Введение».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам)\nПредисловие к <em>Введению</em> в <em>науку</em> <em>каббала</em> (к Птихе)\n1) Сказано в книге"
+     },
+     {
+      "field": "content",
+      "text": "2) И чтобы объяснить это до конца, я должен был бы представить здесь перед нами всю <em>науку</em> <em>каббала</em>."
+     },
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Предисловия &gt; Предисловие к Введению <em>в</em> <em>науку</em> <em>каббала</em> (к Птихе)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "95X6qQwz",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Записки > По поводу подъема малхут в бину",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Запись Рабаша (Записки, 508) с прямой ссылкой на «Введение в науку каббала» (Птиху). Это авторитетный источник, но тема шире самого введения.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "По поводу подъема малхут в бину\nВо «<em>Введении</em> в науку каббала» (Птихе) выясняется, что если бы человек"
+     },
+     {
+      "field": "content",
+      "text": "А поскольку таких сил <em>в</em> его теле нет, прежде чем человек удостоился веры, он обязан работать <em>в</em> «ло лишма"
+     },
+     {
+      "field": "content",
+      "text": "И это проявляется у человека <em>в</em> виде смешения малхут с биной, как сказано выше."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru01",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "введение в науку каббала",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah Article",
+  "weight": 593.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=bs_L2jMWyce_kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:18:47"
+}

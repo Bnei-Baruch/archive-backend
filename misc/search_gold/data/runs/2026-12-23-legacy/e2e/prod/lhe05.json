@@ -1,0 +1,653 @@
+{
+ "session_id": "b727e42512a097169d9783c4f79ed24a",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "b727e42512a097169d9783c4f79ed24a",
+  "cache_hit": false,
+  "query": "מקובלים כותבים",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 74483,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "N5MfaUtQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": " איך המקובלים כתבו את הספרים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2012-11-20",
+    "original_language": "he",
+    "reason": "שיעור שכותרתו 'איך המקובלים כתבו את הספרים', ומתאים בדיוק לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "איך <em>המקובלים</em> <em>כתבו</em> את הספרים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YDOkGVaX",
+    "origin": "original",
+    "result_type": "units",
+    "title": " כתבי מקובלים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים (קטעים נבחרים)",
+    "date": "2015-10-28",
+    "original_language": "en",
+    "reason": "שיעור של מיכאל לייטמן שכותרתו 'כתבי מקובלים', ישירות בנושא החיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כתבי</em> מקובלים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-170970",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מתגלה האדם ולא הטקסט של הספר",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-07-24",
+    "original_language": "he",
+    "reason": "מאמר שאלות ותשובות שעוסק ישירות בשאלה האם המקובלים כתבו טקסטים בקודים ובהסתרת סודות, ומסביר כיצד יש להבין את כתביהם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>כתבו</em> טקסטים בקודים, הסתירו סודות מאחורי אותיות,  מילים או שצריך להבין את הטקסט כפי שכתוב?"
+     },
+     {
+      "field": "content",
+      "text": "----------------------------------------------------------------------------\n*שאלה* *:* האם מקובלים <em>כתבו</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "------------------------------------------------------------------------------------\n*שאלה* *:* האם <em>מקובלים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "byQXsdXP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. אגרת  א', שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-08-22",
+    "original_language": "he",
+    "reason": "שיעור יומי של מיכאל לייטמן על אגרת א' של בעל הסולם, ועוסק ישירות בשאלה מדוע המקובלים כתבו משלים, כלומר בכתיבת המקובלים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "מדוע <em>המקובלים</em> <em>כתבו</em> עבורנו משלים?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LJx5XRtd",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > המקובלים וכתבי הקבלה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר בנושא 'המקובלים וכתבי הקבלה', ומתאים לחיפוש על כתיבת המקובלים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שונות &gt; מתחברים אל המקור &gt; <em>המקובלים</em> וכתבי הקבלה"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>המקובלים</em> <em>וכתבי</em> הקבלה\n1."
+     },
+     {
+      "field": "content.language",
+      "text": "ולפיכך, אמרו <em>המקובלים</em>, וכן איתא בסידור הגר\"א, אשר סדר השגת התורה, מתחילה בסוד, ומסיימת בפשט."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fLWpcUjQ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "מקובלים כותבים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2016-08-17",
+    "reason": "זו התוכנית עצמה, \"מקובלים כותבים\", והיא מתאימה ישירות לשאילתה. מדובר בקולקציה שמרכזת את כל הפרקים של התוכנית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "description.language",
+      "text": "בכתבי הקבלה טמון כוח מיוחד – השגותיהם הרוחניות של <em>המקובלים</em>, שאותן הם רוצים להעביר לקוראיהם."
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "kjrr0kPD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס ניו ג'רזי - שיעור הכנה - כתבי מקובלים",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-08",
+    "original_language": "en",
+    "reason": "שיעור הכנה לכנס בנושא 'כתבי מקובלים', הדן באופן ההתייחסות להבנת כתביהם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "אילו <em>כתבי</em> <em>מקובלים</em> נכתבו לאורך ההיסטוריה, איך נכון להתייחס ולהבין אותם וכיצד נוכל להשתמש בהם נכון כדי"
+     },
+     {
+      "field": "content",
+      "text": "הייתי מדען קטן מתחיל, אבל כמו שנהוג במדע, באותה גישה המשכתי למחקר בחכמת הקבלה, זאת אומרת, חקרתי מיהם <em>המקובלים</em>"
+     },
+     {
+      "field": "title",
+      "text": "כנס ניו ג'רזי - שיעור הכנה - <em>כתבי</em> מקובלים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-92441",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; שבוע ספר",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-06-06",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא שבוע הספר, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "– חג השבועות\nמכובלים <em>כותבים</em> – יום ירושלים\n<em>מקובלים</em> <em>כותבים</em> – הרמח\"ל, הרב משה חיים לוצאטו"
+     },
+     {
+      "field": "content.language",
+      "text": "לצפייה/האזנה: | MP3 אודיו | MP4 וידאו |\n\nלהורדה: | MP3 אודיו | MP4 וידאו |\n\nתוכניות קודמות:\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – שבוע ספר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-90567",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; חג השבועות",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-05-18",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא חג השבועות, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "– יום ירושלים\n<em>מקובלים</em> <em>כותבים</em> – הרמח\"ל, הרב משה חיים לוצאטו\n<em>מקובלים</em> <em>כותבים</em> על ל\"ג בעומר"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – חג השבועות"
+     },
+     {
+      "field": "content.language",
+      "text": "--------------------------------------------\n\nשיחה בנושא \" *חג השבועות* \" במסגרת תוכנית הטלוויזיה \" <em>מקובלים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-90188",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; יום ירושלים",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-05-13",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא יום ירושלים, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "– הרמח\"ל, הרב משה חיים לוצאטו\n<em>מקובלים</em> <em>כותבים</em> על ל\"ג בעומר\n<em>מקובלים</em> <em>כותבים</em> – יום העצמאות"
+     },
+     {
+      "field": "content.language",
+      "text": "לצפייה/האזנה: | MP3 אודיו | MP4 וידאו |\n\nלהורדה: | MP3 אודיו | MP4 וידאו |\n\nתוכניות קודמות:\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – יום ירושלים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-157436",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; יום המשפחה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-02-15",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא יום המשפחה, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לצפייה/האזנה: | MP3 אודיו | MP4 וידאו |\n\nלהורדה: | MP3 אודיו | MP4 וידאו |\n\nתוכניות קודמות:\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "– ט\"ו בשבט\n<em>מקובלים</em> <em>כותבים</em>, שיחות על חג חנוכה\nשיחה על סדרת הספרים \"פרשת השבוע\""
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – יום המשפחה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-136510",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים על ל&quot;ג בעומר",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-05-01",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" על ל\"ג בעומר, והוא כולל סדרת שיחות על המועד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "תוכניות קודמות על חגים ומועדים:\n<em>מקובלים</em> <em>כותבים</em> – יום העצמאות\n<em>מקובלים</em> <em>כותבים</em> – יום השואה\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> על ל\"ג בעומר"
+     },
+     {
+      "field": "content",
+      "text": "---------------------------\n\nסדרת השיחות על ל\"ג בעומר עם הרב מיכאל לייטמן במסגרת תוכנית הטלוויזיה \" <em>מקובלים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-165533",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; יום האישה הבינלאומי",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-03-07",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא יום האישה הבינלאומי, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": ", שיחות על חודש אדר וחג פורים\n<em>מקובלים</em> <em>כותבים</em>, שיחות על כנס קבלה\n<em>מקובלים</em> <em>כותבים</em> – יום המשפחה"
+     },
+     {
+      "field": "content.language",
+      "text": "לצפייה/האזנה: | MP3 אודיו | MP4 וידאו |\n\nלהורדה: | MP3 אודיו | MP4 וידאו |\n\nתוכניות קודמות:\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – יום האישה הבינלאומי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-133498",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; ט&quot;ו בשבט",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-01-29",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא ט\"ו בשבט, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לצפייה/האזנה: | MP3 אודיו | MP4 וידאו |\n\nלהורדה: | MP3 אודיו | MP4 וידאו |\n\nתוכניות קודמות:\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – ט\"ו בשבט"
+     },
+     {
+      "field": "content.language",
+      "text": "---------------------------------------------------\n\nשיחה על *חג ט\"ו בשבט* במסגרת תוכנית טלוויזיה \" <em>מקובלים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "w8mkrXls",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כל האמת על חכמת הקבלה",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2021-10-29",
+    "original_language": "he",
+    "reason": "שיעור מבוא נגיש של אורן לוי על חכמת הקבלה, הכולל התייחסות לכך שהמקובלים כתבו ספרים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "בנוסף, <em>המקובלים</em> <em>כתבו</em> ספרים שמתארים את מה שהם גילו בחקר העולם העליון."
+     },
+     {
+      "field": "content",
+      "text": "באלפיים השנים האחרונות החכמה הוסתרה מהציבור, ורק כשזיהו <em>המקובלים</em> מישהו שנמשך במיוחד לגלות את סוד החיים"
+     },
+     {
+      "field": "content",
+      "text": "<em>המקובלים</em> חזו מראש ששלב ההתפתחות הזה יגיע בסוף המאה עשרים, וכך אכן נראה מצב העולם המקושר שמתמלא במשברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rKmoBMM1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "לפתוח את השיבר לעולם",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2021-05-02",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן שמציין שכל המקובלים כתבו על התפקיד הייעודי של האנושות, ולכן הוא קשור לנושא כתיבת המקובלים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כל <em>המקובלים</em> <em>כתבו</em> על התפקיד הייעודי שלנו כלפי האנושות, שבגללו אנחנו סובלים ובזכותו אנחנו משגשגים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-157527",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; חג פורים",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-03-02",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא חג הפורים, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לצפייה/האזנה: | MP3 אודיו | MP4 וידאו |\n\nלהורדה: | MP3 אודיו | MP4 וידאו |\n\nתוכניות קודמות:\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "– תענית אסתר\n<em>מקובלים</em> <em>כותבים</em> – חודש אדר\n<em>מקובלים</em> <em>כותבים</em> – יום המשפחה"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – חג פורים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-157505",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; תענית אסתר",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-03-01",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא תענית אסתר, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לצפייה/האזנה: | MP3 אודיו | MP4 וידאו |\n\nלהורדה: | MP3 אודיו | MP4 וידאו |\n\nתוכניות קודמות:\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "– חודש אדר\n<em>מקובלים</em> <em>כותבים</em> – יום המשפחה\n<em>מקובלים</em> <em>כותבים</em> – כנס כמפגש מדעי"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – תענית אסתר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-157480",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; חודש אדר",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-02-28",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא חודש אדר, עם קישורים לתוכניות קודמות בסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לצפייה/האזנה: | MP3 אודיו | MP4 וידאו |\n\nלהורדה: | MP3 אודיו | MP4 וידאו |\n\nתוכניות קודמות:\n<em>מקובלים</em> <em>כותבים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "– יום המשפחה\n<em>מקובלים</em> <em>כותבים</em> – כנס כמפגש מדעי\n<em>מקובלים</em> <em>כותבים</em> – לפתוח לב בכנס"
+     },
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – חודש אדר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-95452",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מקובלים כותבים &#8211; לוח השנה העברי",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-09-14",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"מקובלים כותבים\" בנושא לוח השנה העברי, עם התייחסות לתוכנית הטלוויזיה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>מקובלים</em> <em>כותבים</em> – לוח השנה העברי"
+     },
+     {
+      "field": "content.language",
+      "text": "----------------------------------------\n\nשיחה בנושא \" *לוח השנה העברי* \" במסגרת תוכנית הטלוויזיה \" <em>מקובלים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>כותבים</em> \"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-104395",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "אודות כתבי המקובלים",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-12-08",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שכותרתו 'אודות כתבי המקובלים', ומתייחס לכתיבתם ולכתביהם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "אודות <em>כתבי</em> <em>המקובלים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "בתקופה הזאת למדתי את <em>כתבי</em> הרמ\"ק, הרמח\"ל, הגר\"א, ושאר <em>מקובלים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "*שאלה:* שמעתי שאתה לא לומד את כתביהם של <em>מקובלים</em> אחרים, כמו למשל הרמח\"ל."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7k1euZYF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. חלק ט\"ו, אות ד'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-07-22",
+    "original_language": "he",
+    "reason": "שיעור על תלמוד עשר הספירות של בעל הסולם שדן במטרת כתיבת המקובלים את ספריהם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "בעל הסולם ורב\"ש, <em>שכתבו</em> לאלה שלא בהשגה רוחנית, כל שאר <em>המקובלים</em> <em>כתבו</em> את כתביהם רק עבור בעלי השגה."
+     },
+     {
+      "field": "content.language",
+      "text": "חוץ <em>מהמקובלים</em> האלה האחרונים, בעל הסולם ורב\"ש, שהם <em>כתבו</em> מיוחד לאנשים שנמצאים למטה מהמחסום, זאת אומרת,"
+     },
+     {
+      "field": "description",
+      "text": "החיסרון שלה לאמא עילאה • חוץ מהמקובלים האחרונים בעל הסולם ורב\"ש, שכתבו לאלה שלא בהשגה רוחנית, כל שאר <em>המקובלים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-143177",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "הסיבה למיתוסים סביב חכמת הקבלה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2015-12-02",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שמסביר מדוע המקובלים כתבו בצורה מטעה ומבלבלת, ולמי הם כתבו, ומתייחס לכתיבת המקובלים בהקשר המיתוסים סביב חכמת הקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן במשך אלפי שנים הופיעו סביב חכמת הקבלה המון מיתוסים, ואילו <em>המקובלים</em> <em>כתבו</em> בצורה מטעה ומבלבלת, לא רק"
+     },
+     {
+      "field": "content.language",
+      "text": "ה <em>מקובלים</em> <em>כתבו</em> עבור אותם אנשים שירצו ללמוד את חכמת הקבלה ולעלות לעולם העליון, לא הייתה להם ברירה אחרת"
+     },
+     {
+      "field": "content.language",
+      "text": "אבל למעשה, בתוכה טמונה משמעות באמת סודית, אותה יודעים רק <em>המקובלים</em>, מה גם שאי אפשר לגלות את זה לאחֵרים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "D94AnHso",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > שפת המקובלים היא שפה של ענפים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור העוסק בשפת המקובלים ובאופן כתיבתם, ולכן קשור לנושא החיפוש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "לשון <em>המקובלים</em> היא שפה ממש, במלוא מובן המילה, דייקנית מאוד, הן בעניין שורש וענף, והן בעניין קודם ונמשך"
+     },
+     {
+      "field": "content",
+      "text": "דהיינו, טרם שהדבר מתבהר לעיניים בהחלט הגמור, כמו שהיה תפוס בידיים, אין <em>המקובלים</em> מכנים אותו בשם \"השגה\""
+     },
+     {
+      "field": "title",
+      "text": "שונות &gt; מתחברים אל המקור &gt; שפת <em>המקובלים</em> היא שפה של ענפים"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe05",
+  "kind": "legacy",
+  "language": "he",
+  "query": "מקובלים כותבים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תכנית טלוויזיה",
+  "weight": 333.2,
+  "comment": "results unsorted inside program",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/fLWpcUjQ",
+    "result_type": "collections",
+    "uid": "fLWpcUjQ",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:38:13"
+}

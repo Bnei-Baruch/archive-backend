@@ -1,0 +1,154 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "collections",
+    "mdb_uid": "sfIs6mxE",
+    "title": "Практическая Каббала",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-04-11",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Серия передач на основе работ великого каббалиста XX века РАБАШа."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "NreYiGEg",
+    "title": "Рабаш (Барух Шалом а-Леви Ашлаг)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "z8wvL3MA",
+    "title": "День памяти Рабаша",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "h4yZttSo",
+    "title": "Рабаш. Статьи о работе в группе",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "9B6Wf7fE",
+    "title": "Обрести внутренний свет от РАБАШа",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2025-04-12",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Почему РАБАШ начал писать статьи?"
+     },
+     {
+      "text": "Знал ли РАБАШ, что в будущем у него будет так много учеников по всему миру?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "AdzyiTYZ",
+    "title": "Трудно без РАБАШа",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-09-22",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Трудно без РАБАШа\nМ. Лайтман: Трудно без РАБАШа."
+     },
+     {
+      "text": "Вопрос: А что вы чувствуете, почему трудно без РАБАШа?\nМ. Лайтман: Это стена."
+     },
+     {
+      "text": "Как постоянно находиться в связи с РАБАШем?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "3uU0yTwk",
+    "title": "Рабаш сказал: \"Давайте помолчим\"",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-06-23",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Рабаш сказал: \"Давайте помолчим\"\nРеплика: Был семинар во время трапезы."
+     },
+     {
+      "text": "Вопрос: Что Рабаш с нами делает, когда мы читаем полную статью все вместе?"
+     },
+     {
+      "text": "Что Рабаш делает мировому кли, не только какому-то отдельному человеку?\nМ. Лайтман: Светит."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "g4nRi7Ua",
+    "title": "О критике",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2025-04-05",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Критиковал ли РАБАШ? Как отличить стремление к истине от желания высказаться?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "0ggzZW8B",
+    "title": "Молитва – это вся жизнь",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2025-07-05",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Для кого РАБАШ написал свои статьи? Есть ли наслаждение в молитве?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.59,
+ "tool": "search",
+ "arguments": {
+  "query": "Рабаш",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

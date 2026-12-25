@@ -1,0 +1,370 @@
+{
+ "session_id": "a998304b4ad6d4338c8a76286855b236",
+ "seconds": 304.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "a998304b4ad6d4338c8a76286855b236",
+  "cache_hit": false,
+  "query": "Тайны вечной книги Ноах",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 69788,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "1-7416",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Тайны вечной книги\". Ноах, ч.7",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-28",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о главе «Ноах», часть 7 (дублирующая запись с другой датой).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Ноах</em>, ч.6\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.5\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.4"
+     },
+     {
+      "field": "content.language",
+      "text": "программы:\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.7"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-7320",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Тайны вечной книги\". Ноах, ч.7",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-25",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о главе «Ноах», часть 7. Соответствует запросу по программе и главе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Ноах</em>, ч.6\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.5\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.4"
+     },
+     {
+      "field": "content.language",
+      "text": "программы:*\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.7"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-7187",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Тайны вечной книги\". Ноах, ч.6",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-22",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о главе «Ноах», часть 6. Соответствует запросу по программе и главе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Ноах</em>, ч.5\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.4\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.3"
+     },
+     {
+      "field": "content.language",
+      "text": "программы:*\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.6"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-7076",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Тайны вечной книги\". Ноах, ч.5",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-21",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о главе «Ноах», часть 5. Соответствует запросу по программе и главе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Ноах</em>, ч.4\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.3\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.2"
+     },
+     {
+      "field": "content.language",
+      "text": "программы:*\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.5"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-6720",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Тайны вечной книги\". Ноах, ч.4",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-15",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о главе «Ноах», часть 4. Соответствует запросу по программе и главе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Ноах</em>, ч.3\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.2\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.1"
+     },
+     {
+      "field": "content",
+      "text": "выпуски программы:*\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.4"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-6642",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Тайны вечной книги\". Ноах, ч.3",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-14",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о главе «Ноах», часть 3. Соответствует запросу по программе и главе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Ноах</em>, ч.2\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.1\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". Берешит, ч.6"
+     },
+     {
+      "field": "content",
+      "text": "выпуски программы:*\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.3"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-6486",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Тайны вечной книги\". Ноах, ч.2",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-11",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о главе «Ноах», часть 2. Соответствует запросу по программе и главе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Ноах</em>, ч.1\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". Берешит, ч.6\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". Берешит, ч.5"
+     },
+     {
+      "field": "content.language",
+      "text": "выпуски программы:*\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-5911",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Тайны вечной книги\". Ноах, ч.1",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-01",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о главе «Ноах», часть 1. Соответствует запросу по программе и главе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Берешит, ч.4\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". Берешит, ч.3\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". Берешит, ч.2"
+     },
+     {
+      "field": "content.language",
+      "text": "программы:*\n\n\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "\"<em>Тайны</em> <em>вечной</em> <em>книги</em>\". <em>Ноах</em>, ч.1"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-217944",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Кто такой Ной (Ноах)? (клип)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-03-03",
+    "original_language": "ru",
+    "reason": "Клип из серии «Тайны Вечной Книги» под названием «Кто такой Ной (Ноах)?». Тематически близок к запросу, но является коротким клипом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Тайны</em> <em>Вечной</em> <em>Книги</em>. Кто такой <em>Ной</em> (<em>Ноах</em>)?"
+     },
+     {
+      "field": "title",
+      "text": "Кто такой Ной (<em>Ноах</em>)? (клип)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZUc66E35",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Берешит: Ноах",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Тора, Недельная глава",
+    "date": "2011-10-25",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по недельной главе «Берешит: Ноах», напрямую связанный с темой Ноаха.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-287882",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "ТВ программа \"Тайны вечной книги\"4",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-09-28",
+    "original_language": "ru",
+    "reason": "Запись блога с названием «ТВ программа \"Тайны вечной книги\" 4» точно совпадает с названием программы из запроса. Однако по метаданным не видно, посвящена ли именно эта часть теме Ноаха, поэтому это подходящий, но не самый сильный результат.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "ТВ программа \"<em>Тайны</em> <em>вечной</em> <em>книги</em>\"4"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3hBwF2Gh",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Тора. Тайны вечной книги",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2016-09-04",
+    "original_language": "ru",
+    "reason": "Выпуск программы «Тайны вечной книги» о Торе. Он относится к теме запроса, но по метаданным не подтверждено, что в нём разбирается именно Ноах.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Тайны</em> <em>вечной</em> <em>книги</em>\n\nОткуда появилась Тора?\nВопрос: Как и откуда появилась Тора?"
+     },
+     {
+      "field": "content.language",
+      "text": "Великий Комментарий и Тора\nВопрос: В передаче \"<em>Тайны</em> <em>вечной</em> <em>Книги</em>\" очень часто цитируются отрывки из"
+     },
+     {
+      "field": "content",
+      "text": "Это очень важно для нас, чтобы сохранить аутентичность настоящей <em>книги</em>, которая является основной книгой"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rF9s8T2V",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Тайны вечной книги (полные передачи)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2021-09-27",
+    "reason": "Коллекция полных передач «Тайны вечной книги», в которой, вероятно, есть выпуск о Ноахе. Конкретный выпуск по метаданным не виден.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Тайны</em> <em>вечной</em> <em>книги</em> (полные передачи)"
+     },
+     {
+      "field": "description",
+      "text": "– ловил себя на мысли каждый, участвовавший в сьемках передач \"<em>Тайны</em> <em>Вечной</em> <em>Книги</em>\"."
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lru03",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Тайны вечной книги Ноах",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "The secrets of the eternal book",
+  "weight": 514.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs?program=educational_rF9s8T2V&dates=2009-04-08_2009-06-24",
+    "result_type": "landing_pages",
+    "uid": "programs",
+    "filters": "program=educational_rF9s8T2V&dates=2009-04-08_2009-06-24",
+    "missing": false
+   },
+   {
+    "raw": "http://www.kabbalah.info/rus/content/view/frame/63327?/rus/content/view/full/63327&main",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:18:49"
+}

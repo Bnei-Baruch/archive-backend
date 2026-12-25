@@ -1,0 +1,605 @@
+{
+ "session_id": "7f7a504c11e725a0e57122c74b111397",
+ "seconds": 20.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "7f7a504c11e725a0e57122c74b111397",
+  "cache_hit": false,
+  "query": "האם המקובל מרגיש כאב",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"האם המקובל מרגיש כאב, הכאב של המקובל על הזולת והעולם\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"המקובל מרגיש כאב\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"כאב המקובל\",\"size\":12,\"filters\":{\"content_type\":[\"LESSON_PART\",\"LECTURE\",\"LESSONS_SERIES\",\"VIDEO_PROGRAM_CHAPTER\",\"ARTICLE\",\"SOURCE\"]}}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13584,
+     "input_tokens": 12840,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 744,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5570
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 29655,
+     "input_tokens": 29441,
+     "cached_input_tokens": 12836,
+     "uncached_input_tokens": 2,
+     "output_tokens": 214,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1850
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 75694,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "semantic_search",
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "gupWVNMK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, טז. מהו יום ה' וליל ה', בעבודה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-10-09",
+    "original_language": "he",
+    "reason": "שיעור בעל הסולם, שמאטי 16, דן ישירות בשאלה איזה סבל יש למקובל והאם הוא סובל, וכולל התייחסות לצער המקובל על העולם, ולכן הוא עונה ישירות על השאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: איזה סוג של סבל יש למקובל, האם מקובל אף פעם לא סובל?\nמקובל סובל כמו שכל האנשים סובלים. בנוסף לזה הוא סובל מזה שהוא לא יכול לסבול רק בצורה הרוחנית, כי הרצון לקבל שלו כל פעם מביא לו גם ייסורים גשמיים, והוא צריך גם לפענח ולהעלות אותם לדרגה הרוחנית. אם יש לו תלמידים אז יש לו צער גידול בנים, זה ברור. אבל העיקר אצל מקובל שהוא סובל עבור זה שהוא רוצה לדחוף את כול באי עולם לתיקון, והוא לא מרגיש שזה הולך לו, שהוא מצליח בזה, הבורא מצפה לזה והוא לא מצל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Hfk9PUNu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות קכ\"ב",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-11-07",
+    "original_language": "he",
+    "reason": "שיעור יומי בבעל הסולם, בהקדמה לתלמוד עשר הספירות, שבו נדון אופן הרגשת המקובל את הכאב והצער, וההבדל בין כאב פיזי לכאב רוחני, וזה ממש מענה לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: מה אני צריך לקבל בצער של הציבור כדי שיהפוך לפעולה רוחנית ולא סתם שאני משתתף בצער, <em>בכאב</em> של מישהו"
+     },
+     {
+      "field": "content.language",
+      "text": "איך להרגיש, איך <em>מקובל</em> <em>מרגיש</em> את <em>הכאב</em> הזה?\nנכון, זה קשה."
+     },
+     {
+      "field": "content",
+      "text": "זאת אומרת, אמנם <em>המקובל</em> בגילוי פנים, וגם במדרגה מאוד גבוהה, מצד אחר, יש בו אהבה לאלה שכרגע נמצאים במצב"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-174127",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "האם הטבע מרגיש את הכאב שלנו?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-06-09",
+    "original_language": "he",
+    "reason": "הבלוג עונה ישירות על השאלה האם הטבע מרגיש את הכאב שלנו, וכולל התייחסות לשאלה האם מקובל תופס את הטבע כבעל תבונה ומרגיש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "---------------------------------------------------------\n*שאלה:* <em>האם</em> <em>מקובל</em> \"תופס\" את הטבע כבעל תבונה"
+     },
+     {
+      "field": "content.language",
+      "text": "*שאלה:* <em>האם</em> הטבע <em>מרגיש</em> את <em>הכאב</em> שלנו?"
+     },
+     {
+      "field": "content.language",
+      "text": "אתה פשוט לא <em>מרגיש</em> זאת, הרי גם את <em>הכאב</em> של אדם אחר אינך <em>מרגיש</em>.\n\nמתוך שיעור בשפה הרוסית, 12.04.2020"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PqZfvEH5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"הרווח ביציאה לעשירייה העולמית - התכווצות והתפשטות\" (הכנה לכנס בבולגריה 2019)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-10-30",
+    "original_language": "he",
+    "reason": "השיעור כולל שאלה ישירה על כאבו של המקובל מצרות הזולת והעולם, ומציג את תשובת הרב שהכאב של המקובל הוא צער השכינה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "רא זה כואב למקובל. שוב אני אומר לך, זה לא מפני שרע לי או שיש לי אינטרס, או צער פרטי שלי, זה בגלל שאני הכול מעביר דרך הבורא. ואז עד כמה שזה צער בעיניי השכינה, זה נקרא \"צער השכינה\", אז המקובל מזה מצטער.\nקריין: קטע מס' 8 מתוך רב\"ש ג', \"ברח דודי\".\n\"אין יכולים לקבל שום דבר בלתי השתוות, אלא תמיד צריך להיות בחינת השואה. לכן כשהוא מעורר רחמים על עצמו, נמצא שעוסק אז בחינת קבלה לעצמו. וכל כמה שהוא מרבה בתפילה, לא די שלא מכין"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EReJq6eF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"התכללות\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-16",
+    "original_language": "he",
+    "reason": "שיעור שבו נשאלת השאלה כיצד המקובל מרגיש את צרות הכלל ומצטער עם הציבור, וניתנת עליה תשובה ישירה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: לגבי להרגיש את צרות הכלל כצרה פרטית של עצמו ולהצטער עם הציבור.\nשמעתי פעם שהרב סיפר שבזמן מלחמת לבנון הרב\"ש היה שומע חדשות, אפילו מפסיק באמצע שיעור. אמרו לו - איך אתה יכול להפסיק שיעור בשביל לשמוע חדשות? אמר - אם הילדים שלך היו שם גם אתה היית שומע.\nכן.\nתלמיד: איך המקובל מרגיש את הצרות של הכלל, איך הוא מצטער עם הציבור מבחינה רגשית, מה הקשר שלו?\nהוא מרגיש. מרגיש שאותו כוח שעובר בכל הציבור, נגיד בכל המדינה, כוח הדין, כוח החרדה, הדאגה, אותו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PEV87rDj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות פ\"ב, שיעור 20",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-05-02",
+    "original_language": "he",
+    "reason": "שיעור בהקדמה לתלמוד עשר הספירות שבו נאמר במפורש שהמקובל מרגיש כאב רוחני, וכי לא מדובר בכאב פיזי, וזה עונה ישירות על השאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, מתי אדם <em>מרגיש</em> הסתר? הוא <em>מרגיש</em> הסתר ממשהו שהיה מזהה קודם, ועכשיו הוא <em>מרגיש</em> שזה נסתר ממנו."
+     },
+     {
+      "field": "content.language",
+      "text": "לא מדובר על <em>כאב</em> פיזי, כל <em>מקובל</em> שתדקור אותו ירגיש <em>כאב</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "כאשר מאיר לאדם קצת, הוא <em>מרגיש</em> את עצמו טוב, <em>ומרגיש</em> שהוא באמת מתקדם למשהו, לאור."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kVVMBjTi",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"במה שהבורא מכה הוא מרפא\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-02-12",
+    "original_language": "he",
+    "reason": "שיעור שבו נשאלת שאלה על רגישות המקובלים לסבלם ולסבל החברים ועל חשיבות הכאב בתיקון, ולכן הוא קשור לנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אנחנו מבקשים שהוא ייקח מהם את הייסורים.\nשאלה: נוצר הרושם שהמקובלים עד כדי כך לא רגישים לסבל של עצמם, שהאפשרות היחידה שנשארה לבורא כדי שהם יפנו אליו לעזרה ובתפילה, היא לתת מכות לקרובים שלהם. איך אנחנו לא כאילו מרמים את החברות, ולא מעמידות אותם במצב כזה? כי רק כשהחברות הקרובות חוטפות מכה, אז זה צובט בלב.\nאני לא מסכים אתכן, בואו נשאיר את השאלה הזאת בצד, נחיה עוד קצת, נצבור רשמים שונים, ואז נשאל את אותה שאלה. תרשמי את השאלה, ועוד עשרה שיעורים תשאלי א"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PR0OoeeO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן על מאמר הרב\"ש \"תפלת רבים\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות",
+    "date": "2024-09-21",
+    "original_language": "he",
+    "reason": "שיחה עם ד\"ר מיכאל לייטמן שבה נדונה השאלה אם המקובל סובל ומרגיש מועקה, ואיך הוא מאזן זאת עם שמחה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "המקובל מרגיש את זה כפספוס שלו.\nמושי: כן, אז כל הזמן הוא הולך עם המועקה הזאת, זה כמו דיכאון מתמיד. מה מאזן את זה? כי אי אפשר לחיות ככה כל הזמן. מה בכל זאת נותן לו שמחה, כי כשאתה מסתכל על העולם אתה רואה שכולם סובלים או רובם ואתה צריך להיות שמח בכל זאת. אחרת איך מתקדמים, הרי מתקדמים רק משמחה, אז ממה המקובל שמח?\nהמקובל שמח על כך שהוא משתתף בבריאה. מזה יש לו שמחה.\nמושי: אבל הרגע אמרת שהוא גם סובל.\nזה משהו אחר. גם סובל וגם שמח.\nמושי: זה קורה בו זמנית"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3k58foYV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. השלום, שיעור 8",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2008-06-26",
+    "original_language": "he",
+    "reason": "שיעור מתוך \"השלום\" של בעל הסולם שבו מוזכר שהמקובל הגדול סובל ככל שהוא אחראי על המערכת הכללית, ולכן הוא מתייחס ישירות לסבל המקובל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ערכת אחת. ועד גמר התיקון, המקובל הגדול ביותר, גם הענק, הקדוש ביותר, שייך למערכת הכללית וסובל. וכמה שהוא יותר אחראי על כל המערכת, יותר סובל. לא בגשמיות, אלא ברוחניות, כל אחד איכשהו סובל. כפי שמובא במקורות, \"הגדול מחברו, יצרו גדול ממנו\". ככל שהמקובל כולל בתוכו יותר נשמות, יותר סובל עבורם.\nבעל הסולם מספר שראה את האומללים האלה, הקטנים האלה, איך שהם מבלים את חייהם, באילו צרות ובאילו בעיות, והוא לא יכול היה לסבול, ולא יכול היה להיות לידם. הרגי…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ekB8CPRt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. מבוא לספר הזוהר, שיעור 20",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-06-01",
+    "original_language": "he",
+    "reason": "שיעור מתוך הקדמת ספר הזוהר של בעל הסולם שבו נשאלת שאלה על סבל המקובל ותפקידו, ולכן יש לו נגיעה ישירה לנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ד. קודם כל מה שהוא עבר כל הדרך, את זה אני לא יודע, זה לא עלי, אתה מדבר על דברים גבוהים.\nשאלה: מה שאני עובר, אני לא מקובל, אבל אני עובר כביכול סבל?\nעל המקובל יש מטרה, כמה שיותר מהר להוציא את כל העולם, אני מדבר על זמנינו לא מה שהיה קודם, להוציא כל באי העולם לדרגה הרוחנית. זאת אומרת, לעורר אותם, להוציא אותם מכל השכבה הזאת שאין לה חיים, אלא רק הם מדמים לעצמם שהם חיים, אבל זה ממש חלום. זה כמו שאתה נמצא בחוסר הכרה ויש לך איזה מין דמיונות כאלה או משהו מ"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-96855",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שאלות ותשובות, 30.06.2013",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-08-15",
+    "original_language": "he",
+    "reason": "המאמר דן בכאב שמרגיש מקובל ובשימוש בכאב כתיקון, ולכן הוא רלוונטי לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*תשובה:* השימוש <em>בכאב</em> כתיקון מסתיים בכך, <em>שהכאב</em> הזה מוחלף (או ליתר דיוק שמים עליו \"מסך\") <em>בכאב</em> אחר."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>הכאב</em> האמיתי <em>שמרגיש</em> <em>מקובל</em> נובע מתוך הכיוון שלו בחיים ונקרא \"ייסורי אהבה\"."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>ואם</em> <em>הכאב</em> הפיסי דוחף <em>לכאב</em> הנחוץ, אז הוא משתבץ בתוך שורת האמצעים להתפתחות הרוחנית."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Vh7o4Pjs",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן - ערבים זה לזה במחשבה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2025-01-29",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן שבה נשאלת השאלה האם מקובל מרגיש, והתשובה שהרב נותן דנה בהרגשה של האדם ובקשר לבורא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "האם <em>מקובל</em> כן <em>מרגיש</em>?\nלא, אני לא יודע מה להגיד לך בנוגע <em>למקובל</em>, אבל בסופו של דבר אדם <em>מרגיש</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "\"סוד שמותיו ית'\", \"ישועה וצדקה\")\n\n\nמושי: <em>המקובל</em> <em>מרגיש</em> שהבורא שולח לו את המחשבה?"
+     },
+     {
+      "field": "content.language",
+      "text": "נגיד אני <em>מרגיש</em>, זה נותן לי הנאה לעומת אדם שלא <em>מרגיש</em>?\nזה נותן לך מקום עבודה.\n\nמושי: איזו עבודה?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "renkETjp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו שע\"י תורה זוכה האדם לצדקה ולשלום. 3 (1986)  (מוקלט מתאריך 13.01.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-09",
+    "original_language": "he",
+    "reason": "שיעור של הרב",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "הוא <em>מרגיש</em> רוחניות, הם מרגישים את הטבע, הם מרגישים כוחות כאלה עדינים בטבע שאתה לא <em>מרגיש</em>, כי הם עביות שורש"
+     },
+     {
+      "field": "content.language",
+      "text": "אפילו שאתה <em>מרגיש</em> <em>כאב</em>, <em>הכאב</em> <em>מקובל</em> <em>ככאב</em> מטרתי."
+     },
+     {
+      "field": "content.language",
+      "text": "אז אתה מתחיל לשפוט את המצב שלך, וכשאתה מתחיל לשפוט את המצב שלך לפי נוכחות ה' בך, כשאתה <em>מרגיש</em> קשר איתו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DQl9slNL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רשומה 232. ענין נתינת שוחד לסטרא אחרא",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-07-21",
+    "original_language": "he",
+    "reason": "השיעור כולל שאלה ישירה האם המקובל מרגיש כאב כאשר הוא נותן לסטרא אחרא, ולכן הוא מתייחס לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: <em>האם</em> <em>המקובל</em> ממשיך להרגיש תענוג כשהוא נותן לסטרא אחרא, או שהוא <em>מרגיש</em> <em>כאב</em> <em>אם</em> הוא לא משפיע לבורא?"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה <em>האם</em> מותר לי לדעת <em>אם</em> חברים שלי בעשירייה משלמים מעשר, או <em>האם</em> אני צריך באמונה למעלה מהדעת, להיות בטוח"
+     },
+     {
+      "field": "content.language",
+      "text": "זה תלוי איך האדם <em>מרגיש</em> את זה, עד כמה הוא עומד מול הפיתיון, הדרישות של הסטרא אחרא, ועד כמה יכול להתמודד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HiGANnDz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות, חלק א', הסתכלות פנימית",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2005-05-02",
+    "original_language": "he",
+    "reason": "שיעור מתוך תע\"ס של בעל הסולם שעוסק בתפיסת המקובל ובהבדל בינו לבין אדם רגיל, ונוגע לנושא הרגשת המקובל, אך לא בהכרח לכאב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ההבדל בין חתול לאדם בעולמנו. החתול והאדם נמצאים באותו עולם, רק אחד נמצא בדרגת חי והשני נמצא בדרגת מדבר. אבל מקובל ואדם רגיל נמצאים בשני עולמות. ההבדל הוא עצום. לא מדובר באדם שרואה רק קצת יותר רחוק, אלא בתפיסה שמשתנה, כי יש לו כלים אחרים.\nלאדם ולחתול יש אותם כלים רק אצל האדם הם יותר מפותחים. אבל בין אדם רגיל למקובל התוספת היא שונה לגמרי איכותית ולא כמותית, זה תפיסה שונה, מימד שונה, שאין בו זמן, תנועה, מקום. המקובל רואה את המציאות שפועלת מעל ההגבל…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CQ4cRk5e",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ט\"ו באב: יום האהבה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-18",
+    "original_language": "he",
+    "reason": "השיעור כולל שאלה על מה מקובל מרגיש, והתייחסות לתחושות ולכוחות הפנימיים של המקובל, אך אינו עוסק ישירות בכאב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>האם</em> אתה יכול לספר לנו מה <em>מקובל</em> <em>מרגיש</em> בט\"ו <em>באב</em> מבחינת כוחות פנימיים שיש בתוכו, <em>האם</em> אפשר לספר על זה?"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: לפעמים אתה <em>מרגיש</em> שהחבר ממש עושה נזק לחברה, אבל אתה יודע שהוא עושה את זה כי הוא מאמין שזה נכון"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: הקטעים האלה מספרים לנו מבחינה חיצונית מה האדם <em>מרגיש</em> כלפי החברים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MmqT8Z2v",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 2 - החברה היא מקור העוצמה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-12",
+    "original_language": "he",
+    "reason": "השיעור כולל שאלה על מקובל שמרגיש כאב של אחרים, ולכן הוא קרוב לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אני מבינה <em>שאם</em> הייתי מקובלת ומפותחת הייתי מרגישה אותו <em>כאב</em> כמוה, אבל אני לא שם, אז אני תוהה <em>אם</em> ניתן לקיים"
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 30 \"מה לדרוש מאסיפת חברים\" 1988) \nזאת אומרת, <em>אם</em> אדם ממש מבטל את עצמו, שהוא <em>מרגיש</em> שבשבילו לא כדאי"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אם</em> אתה מתחבר איתם, <em>אם</em> אתה <em>מרגיש</em> את הרצונות שלהם, את הדרך שלהם, את המטרה שלהם, ורוצה להיות איתם בזה, אז"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 43239,
+    "input_tokens": 42281,
+    "cached_input_tokens": 25586,
+    "cache_write_tokens": 16689,
+    "uncached_input_tokens": 6,
+    "output_tokens": 958,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00025586,
+    "estimated_cache_write_cost_usd": 0.002086125,
+    "estimated_output_cost_usd": 0.000479,
+    "estimated_cost_usd": 0.002821585
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 32455,
+    "input_tokens": 29179,
+    "cached_input_tokens": 10098,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 19081,
+    "output_tokens": 3276,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0019081,
+    "estimated_cached_input_cost_usd": 0.00010098000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.001638,
+    "estimated_cost_usd": 0.0036470800000000005
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11068,
+     "input_tokens": 9980,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 6614,
+     "output_tokens": 1088,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0006614000000000001,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000544,
+     "estimated_cost_usd": 0.0012390600000000002
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 14197,
+     "input_tokens": 12564,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 9198,
+     "output_tokens": 1633,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0009198,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0008165,
+     "estimated_cost_usd": 0.0017699600000000001
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 7190,
+     "input_tokens": 6635,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 3269,
+     "output_tokens": 555,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00032690000000000003,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0002775,
+     "estimated_cost_usd": 0.0006380600000000001
+    }
+   ],
+   "rapid_gather_latency_ms": 7421,
+   "rapid_gathered_candidate_count": 40,
+   "rapid_classifier_result_count": 17,
+   "rapid_finalizer_result_count": 17,
+   "total_tokens": 75694,
+   "input_tokens": 71460,
+   "cached_input_tokens": 35684,
+   "cache_write_tokens": 16689,
+   "uncached_input_tokens": 19087,
+   "output_tokens": 4234,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0019087,
+   "estimated_cached_input_cost_usd": 0.00035684000000000003,
+   "estimated_cache_write_cost_usd": 0.002086125,
+   "estimated_output_cost_usd": 0.002117,
+   "estimated_cost_usd": 0.006468665
+  }
+ },
+ "query": {
+  "id": "che06",
+  "kind": "idea",
+  "language": "he",
+  "query": "האם המקובל מרגיש כאב",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:14:03"
+}

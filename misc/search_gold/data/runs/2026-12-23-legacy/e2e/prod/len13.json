@@ -1,0 +1,390 @@
+{
+ "session_id": "65a41047d6b6fb79c1654e971687b76b",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "65a41047d6b6fb79c1654e971687b76b",
+  "cache_hit": false,
+  "query": "sefirot",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 66673,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "J8U7Woot",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Study of the Ten Sefirot",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-02-12",
+    "reason": "Collection dedicated to the Study of the Ten Sefirot, the core text for the query term 'sefirot'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Study of the <em>Ten</em> <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "kMuGAINU",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Baal HaSulam. Study of the Ten Sefirot",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2021-05-12",
+    "reason": "Baal HaSulam's Study of the Ten Sefirot collection, an authoritative source on the Sefirot.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Study of the <em>Ten</em> <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "N3b0rcUv",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > A Sage’s Fruit - Talks (heb) > Sefirot",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam talks section titled \"Sefirot\", a direct, authoritative source on the requested canonical term.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fxX7hsRq",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Connect to the Ten Sefirot",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-07-18",
+    "reason": "Collection on connecting to the Ten Sefirot, directly related to the query term.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Connect to the <em>Ten</em> <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "Nzyr5aKR",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Baal HaSulam. Introduction to The Study of the Ten Sefirot",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-12-20",
+    "reason": "Baal HaSulam's Introduction to The Study of the Ten Sefirot, an authoritative source introduction.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Introduction to The Study of the <em>Ten</em> <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "LIItrqtv",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Baal HaSulam. Introduction to The Study of the Ten Sefirot",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-12-11",
+    "reason": "Baal HaSulam's Introduction to The Study of the Ten Sefirot, an authoritative source introduction.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Introduction to The Study of the <em>Ten</em> <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "2NdYlVgr",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Baal HaSulam. Introduction to The Study of the Ten Sefirot",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2024-11-25",
+    "reason": "Baal HaSulam's Introduction to The Study of the Ten Sefirot, an authoritative source introduction.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Introduction to The Study of the <em>Ten</em> <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "c361HVQj",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Study of the Ten Sefirot, Part 4",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-09-07",
+    "reason": "Study of the Ten Sefirot, Part 4, a lesson series on the Sefirot.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Study of the <em>Ten</em> <em>Sefirot</em>, Part 4"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "hZI89HhA",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Study of the Ten Sefirot, Part 2",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-06-12",
+    "reason": "Study of the Ten Sefirot, Part 2, a lesson series on the Sefirot.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Study of the <em>Ten</em> <em>Sefirot</em>, Part 2"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "eqy4c2gM",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Study of the Ten Sefirot, Part 1",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-05-08",
+    "reason": "Study of the Ten Sefirot, Part 1, a lesson series on the Sefirot.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Study of the <em>Ten</em> <em>Sefirot</em>, Part 1"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "nzFCihBt",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Introduction to The Study of the Ten Sefirot",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-03-27",
+    "reason": "Introduction to The Study of the Ten Sefirot, a more accessible entry point to the topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Introduction to The Study of the <em>Ten</em> <em>Sefirot</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "1kDKQxJb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 1 > Part 4",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Study of the Ten Sefirot (Baal HaSulam), Vol. 1, Part 4, on the Eser Sefirot of Akudim and the Sefirot of the Rosh, directly addresses the Sefirot structure.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "What are Potential Eser <em>Sefirot</em>\nThe <em>Sefirot</em> do not manifest in the Eser <em>Sefirot</em> of the Rosh, but are"
+     },
+     {
+      "field": "content",
+      "text": "TALMUD ESER <em>SEFIROT</em>\n(The Study of the Ten <em>Sefirot</em>)\nPART FOUR\nThe Eser <em>Sefirot</em> of Akudim, containing six"
+     },
+     {
+      "field": "content",
+      "text": "Orot de Akudim have Eser inner <em>Sefirot</em> and Eser surrounding <em>Sefirot</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Pscnn3pP",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 3 > Part 8",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Study of the Ten Sefirot (Baal HaSulam), Vol. 3, Part 8, on the Eser Sefirot of Olam ha Atzilut, is a direct source discussion of the Sefirot.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The Eser <em>Sefirot</em> that the Reshimot laid called Eser <em>Sefirot</em> de Igulim.\nEser <em>Sefirot</em> called Igulim."
+     },
+     {
+      "field": "content.language",
+      "text": "TALMUD ESER <em>SEFIROT</em>\n(The Study of the Ten <em>Sefirot</em>)\nPART EIGHT\nThe Eser <em>Sefirot</em> of Olam ha Atzilut"
+     },
+     {
+      "field": "content.language",
+      "text": "This is because all Eser <em>Sefirot</em> of the new MA are an upshot of the Eser <em>Sefirot</em> de Nekudim, since they"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eNwJXy4s",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 2 > Part 6",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Study of the Ten Sefirot (Baal HaSulam), Vol. 2, Part 6, on the Eser Sefirot of Olam ha Nekudim, covers the Sefirot system in depth.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "TALMUD ESER <em>SEFIROT</em>\n(The Study of the Ten <em>Sefirot</em>)\nPART SIX\nThe Eser <em>Sefirot</em> of Olam ha Nekudim\n*AK contains"
+     },
+     {
+      "field": "content.language",
+      "text": "The Eser <em>Sefirot</em> de Sium that expand by the Masach de Tabur, called Eser <em>Sefirot</em> de NHY, or Eser <em>Sefirot</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "It refers to its lower nine <em>Sefirot</em> because all lower nine <em>Sefirot</em> are called Nekudot here, for they"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "o5lXptLo",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 2 > Part 5",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Study of the Ten Sefirot (Baal HaSulam), Vol. 2, Part 5, on the Eser Sefirot de Akudim and the Guf Sefirot, is a direct source discussion of the Sefirot.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "TALMUD ESER <em>SEFIROT</em>\n(The Study of the Ten <em>Sefirot</em>)\nPART FIVE\nEser <em>Sefirot</em> de Akudim in the second Hitpashtut"
+     },
+     {
+      "field": "content.language",
+      "text": "That is why her Eser <em>Sefirot</em> are called Shorashim to the <em>Sefirot</em> of the Guf."
+     },
+     {
+      "field": "content.language",
+      "text": "These Eser <em>Sefirot</em> are called Guf or the seven lower <em>Sefirot</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EgYCDrzH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 1 > Part 2 > Chapter 1",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's Study of the Ten Sefirot, Vol. 1, Part 2, Chapter 1, explains the ten Sefirot of direct light and of Keter, which is central to the term.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "These ten <em>Sefirot</em> of Keter of the circles surround only the first three <em>Sefirot</em> of the ten <em>Sefirot</em> of"
+     },
+     {
+      "field": "content.language",
+      "text": "ten <em>Sefirot</em> of the upper light, called “ten <em>Sefirot</em> of direct light.”"
+     },
+     {
+      "field": "content.language",
+      "text": "This is discerned both in the ten <em>Sefirot</em> of circles, and in the ten <em>Sefirot</em> of straightness."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len13",
+  "kind": "legacy",
+  "language": "en",
+  "query": "sefirot",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מושג בקבלה",
+  "weight": 242.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_L2jMWyce_OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:09:37"
+}

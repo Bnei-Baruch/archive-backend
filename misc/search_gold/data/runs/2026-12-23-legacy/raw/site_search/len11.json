@@ -1,0 +1,24 @@
+{
+ "query": {
+  "id": "len11",
+  "kind": "legacy",
+  "language": "en",
+  "query": "integral-education_opening-doors",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נושא חינוך אינטגראלי",
+  "weight": 275.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/programs/cu/nh24Cn1H?language=en",
+    "result_type": "units",
+    "uid": "nh24Cn1H",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.34,
+ "total": 0,
+ "hits": []
+}

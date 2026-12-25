@@ -1,0 +1,243 @@
+{
+ "query": {
+  "id": "len13",
+  "kind": "legacy",
+  "language": "en",
+  "query": "sefirot",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מושג בקבלה",
+  "weight": 242.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_L2jMWyce_OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.02,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "nbXRIizB",
+   "score": 0.5665,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "es",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 215,
+   "passage": "¿Y por qué las cinco Sefirot incluidas en cada una de las KJB no se cuentan en el número de las Sefirot, y sólo se cuentan los elementos de Tiféret? Eso es así porque la integración de las Sefirot una en la otra no se agrega al número de las cinco Sefirot primarias, haciéndolo digno de una mención particular. Pero con la integración de las cinco Sefirot en Tiféret, las cinco Sefirot se convirtieron en nuevas Bejinot en Tiféret - cinco Jasadim – por lo tanto, son mencionadas como cinco Bejinot particulares en las Sefirot y están incluidas en la cuenta de las Sefirot. Por consiguiente, la razón "
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "4xzJ0C8y",
+   "score": 0.5632,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "fr",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 255,
+   "passage": "Sept Sefirot se divisent en sept abîmes, chacun frappant dans son abîme. ZA est appelé par le nom « sept » ou « sept inférieures [ZAT] » : HGT NHYM, c’est parce que même en Gadlout, quand il obtient HBD, ce ne sont pas les vraies GAR, mais ses HGT sont devenues HBD. Il s’avère qu’en Gadlout, il a dix Sefirot bien qu’il ait toujours en lui sept Sefirot HGT NHYM, mais HGT sont devenues HBD et NHY HGT et de nouveaux NHY lui sont venues, et cela fait dix Sefirot. Nous savons également que la conduite de la sortie de chaque degré est que la lumière supérieure, comprenant neuf Sefirot, frappe l’écra"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "nZicYkes",
+   "score": 0.5606,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 137,
+   "passage": "Inner Light 2. The ten Sefirot called Rosh, arms, and Guf: They are names for the ten Sefirot of the Partzuf: Rosh is the Sefira Keter in it; the arms are HG: The Sefira Hesed is the right arm, and the Sefira Gevura is the left arm. The Guf is the Sefira Tifferet, and from Tabur downward they are four Sefirot NHY and Malchut. There are ten vessels in the Guf, which are ten Sefirot in the boundary and measure that exist in Atzilut, which is Bina. 4. Let us return to the matter of the Guf (3). That phase is ten Sefirot, ten measures, since they contain a boundary and a measure, as it is written "
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "xFO2Tk3C",
+   "score": 0.5605,
+   "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 2. Сhapter 1, item 5 (14.11.2007)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2026-09-09",
+   "chunking": "paragraphs",
+   "words": 239,
+   "passage": "Reading: Baal HaSulam. \"Study of the Ten Sefirot\" (TES). Vol. 1. Part Two. Chapter One. Inner Light #80 This matter of this extension is that in each and every Sefira, there are ten Sefirot. This is discerned both in the ten Sefirot of circles, and in the ten Sefirot of straightness. When the ten Sefirot of the Sefira Keter first emerged, the line emerged only with its first three Sefirot, which are called the “Rosh [head] of Keter of straightness,” and their illumination expanded to the Sefira of Keter of circles, which contains ten Sefirot, as well. These ten Sefirot of Keter of the circles "
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "GyywwMAB",
+   "score": 0.5587,
+   "title": "בעל הסולם. תלמוד עשר הספירות, חלק ב', אות ע'",
+   "content_type": "LESSON_PART",
+   "language": "de",
+   "date": "2007-11-14",
+   "chunking": "paragraphs",
+   "words": 253,
+   "passage": "Vorleser: Wir sind auf Seite 41, Spalte 2, „Der Begriff „Heranziehen“ bedeutet\". „Der Begriff „Heranziehen“ bedeutet, dass es in jeder Sefira zehn Sefirot gibt, und das betrifft sowohl eine Sefira aus den zehn Sefirot der Igulim, als auch eine Sefira aus den zehn Sefirot von Yosher. Und als die zehn Sefort der Sefira Keter austraten, trat zuerst ein Kav in der Form ihrer drei ersten Sefirot aus, was Rosh der Sefira Keter de Yosher genannt wird. Und dieses Leuchten breitete sich auf die Sefira Keter de Igulim aus, die ihrerseits ebenfalls die zehn Sefirot beinhaltet, wie oben erwähnt. Und diese"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "F4OmLKdG",
+   "score": 0.5541,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "fr",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 281,
+   "passage": "Préface au commentaire du Soulam Dix Sefirot 1) Tout d’abord, nous devons connaître les noms des dix Sefirot : KHB, HGT, NHYM. Ce sont les acronymes de Keter, Hokhma, Bina, Hessed, Guevoura, Tifferet, Netsakh, Hod, Yessod, Malkhout. Ce sont aussi les dix couvertures de Sa lumière, établies afin que les inférieurs puissent recevoir Sa lumière. C’est comme la lumière du soleil, qui est impossible à regarder sauf à travers des verres fumés qui diminuent sa lumière et l’adaptent pour que les yeux puissent voir. De même, si Sa lumière n’avait pas été couverte de ces dix couvertures, appelées « dix "
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "EgYCDrzH",
+   "score": 0.5531,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "tr",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 297,
+   "passage": "Dairelerin Keter’inin bu on Sefirot’u, çizginin Keter’inin on Sefirot’unun sadece ilk üç Sefirot'unu çevreler. Bundan sonra yani dairelerin Sefirot'u tamamen tamamlandıktan sonra, çizgi biraz uzadı ve aşağıya doğru genişledi yani Keter'i, doğrusal on Sefirot ile tamamlamak için yedi alt Sefirot'unu üretti. Böylece, çizginin Keter'inin bu yedi alt Sefirot'u aşağı doğru uzandı yani dairelerin Keter'inin on Sefirot'undan daha fazla bayağı oldu. Bu daha aşağıdaki yedi Sefirot etrafında dairelerin Sefirot'unun bulunmamasının nedeni, dairelerin onlardan daha yüksek yani daha saf olmasıdır ve siz dah"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "XlukqLH8",
+   "score": 0.5531,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "tr",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 297,
+   "passage": "Dairelerin Keter’inin bu on Sefirot’u, çizginin Keter’inin on Sefirot’unun sadece ilk üç Sefirot'unu çevreler. Bundan sonra yani dairelerin Sefirot'u tamamen tamamlandıktan sonra, çizgi biraz uzadı ve aşağıya doğru genişledi yani Keter'i, doğrusal on Sefirot ile tamamlamak için yedi alt Sefirot'unu üretti. Böylece, çizginin Keter'inin bu yedi alt Sefirot'u aşağı doğru uzandı yani dairelerin Keter'inin on Sefirot'undan daha fazla bayağı oldu. Bu daha aşağıdaki yedi Sefirot etrafında dairelerin Sefirot'unun bulunmamasının nedeni, dairelerin onlardan daha yüksek yani daha saf olmasıdır ve siz dah"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "h3FdlLJY",
+   "score": 0.551,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "it",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 269,
+   "passage": "Allo stesso modo, prendiamo come esempio le dieci Sefirot che chiamiamo Keter, Hochma, Bina, Hesed, Gevura, Tifferet, Netzah, Hod, Yesod, Malchut. Queste sono solo dieci rivestimenti con cui Ein Sof è coperto e nascosto. Le anime che sono destinate a ricevere da esso saranno costrette a ricevere da quelle misure che le dieci Sefirot assegnano loro. Perciò, i riceventi sono influenzati da questo numero di dieci Sefirot, e non dalla Sua Luce, che è una, unica ed immutabile. Coloro che ricevono si dividono in dieci gradi, proprio secondo le qualità di questi nomi. Inoltre, anche questi rivestimen"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "kB3eD83I",
+   "score": 0.551,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "fr",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 270,
+   "passage": "Par conséquent, à partir de maintenant, nous appelons les dix Sefirot par les noms KHBD ZON. Mais dans les Partsoufim de AK, avant le monde des Nikoudim, avant l’élévation de MAN, il n’y avait pas de Sefira Daat. Vous devez aussi savoir que la Sefira Daat est toujours appelée « cinq Hassadim et cinq Guevourot », car ZA qui y reste est considéré comme cinq Hassadim et Noukva qui y reste est considérée comme cinq Guevourot. 100) Nous pouvons nous poser la question à propos de ce qui est écrit dans le Livre de la Création, que les dix Sefirot sont « dix et non neuf, dix et non onze ». Il a été di"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "IE2sFFPH",
+   "score": 0.5509,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "es",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 219,
+   "passage": "Las primeras diez Sefirot que se extienden desde Ein Sof se llaman Adam Kadmón. Y son raíces de las vasijas de Rosh, por eso las diez Sefirot reciben el nombre de vasija de Rosh: Galgalta (cráneo), Eynaim (ojos), Oznaim (orejas) son KaJaB de las diez Sefirot de AK, y Jótem (nariz) y Pé (boca) son ZA y Maljut de las diez Sefirot de AK. Además, se sabe que las diez Sefirot están incluidas unas en otras, como está escrito en Panim. Por lo tanto, cada uno de los mencionados Galgalta, Eynaim y AJaP, se expanden en diez Sefirot. Está prohibido hablar de las diez Sefirot que se expandieron en Galgalt"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "PtDrdt9v",
+   "score": 0.5489,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "tr",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 266,
+   "passage": "102/a. Malhut Sefira’sı, yeni ışığın kaynağıdır ve her kaynak, Keter olarak kabul edilir. Bu nedenle, Malhut, o yeni ışığın Keter Sefira’sı olarak kabul edilir. Ondan önceki Sefira yani Yesod, yeni ışığın Hohma'sı olarak kabul edilir ve ondan önceki yani Hod, Bina olarak kabul edilir. Son olarak, üst Keter şimdi bu yeni ışıktan alan anlamına gelen Malhut olarak kabul edilir. Direkt ışığın on Sefirot'u yukarıdan aşağıya doğru genişler. 102/b. On Sefirot'un her derecesinde, Eyn Sof'dan uzanan iki on Sefirot'un yolunu ayırt etmemiz gerektiğini öğrendik. Birincisi, Eyn Sof'tan, yukarıdan aşağıya, "
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "Tfb0191I",
+   "score": 0.5464,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "fr",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 213,
+   "passage": "Le nombre 125 000 oiseaux est pour le niveau du Zivoug qu’ils étendent par la force de MAN qu’ils ont élevé. Le Zivoug s’étend des trois lignes, et il y a NRNHY complet dans les deux lignes – droite et gauche- qui se revêtent dans les cinq Sefirot KHB TM. Cependant, ici leur ligne médiane est NR qui est revêtue dans les deux Sefirot KH. Et comme ils sont de ZA, dont chaque Sefirot consiste de dix, ils ont donc cinquante Sefirot de la ligne droite, et cinquante Sefirot de la ligne gauche, KHB TM, dont chacune comprend dix. Ils ont vingt des deux Sefirot KH dans la ligne médiane, soit cent vingt"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "syEajXsr",
+   "score": 0.5461,
+   "title": "בעל הסולם. תלמוד עשר הספירות, חלק ב', אות ה'",
+   "content_type": "LESSON_PART",
+   "language": "de",
+   "date": "2007-11-15",
+   "chunking": "paragraphs",
+   "words": 295,
+   "passage": "„3. „Die Eigenschaft, die alle Igulim miteinander verbindet“ Erläuterung. In den zehn Sefirot de Igulim gibt es bekanntlich eine Unterbrechung und eine leere Stelle von einer Sefira zur nächsten, die das Ausmaß von sieben Sefirot des Leuchtens von Yosher der entsprechenden Sefira einnimmt (s. Punkt 100). Andererseits gibt es in den zehn Sefirot des Kav keine Unterbrechung - sie beginnen nämlich aus dem Or Ejn Sof und breiten sich bis zum zentralen Punkt aus, beziehungsweise bis zur Bchina Dalet, die auch Malchut genannt wird, wo es keine weitere noch niedrigere Sefira mehr gibt. Das bedeutet, "
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "s2RqFs0H",
+   "score": 0.5461,
+   "title": "Baal HaSulam. TES. Band 1.Teil 2. Kapitel 1, punkt 5 (15.11.2007)",
+   "content_type": "LESSON_PART",
+   "language": "de",
+   "date": "2026-09-10",
+   "chunking": "paragraphs",
+   "words": 295,
+   "passage": "„3. „Die Eigenschaft, die alle Igulim miteinander verbindet“ Erläuterung. In den zehn Sefirot de Igulim gibt es bekanntlich eine Unterbrechung und eine leere Stelle von einer Sefira zur nächsten, die das Ausmaß von sieben Sefirot des Leuchtens von Yosher der entsprechenden Sefira einnimmt (s. Punkt 100). Andererseits gibt es in den zehn Sefirot des Kav keine Unterbrechung - sie beginnen nämlich aus dem Or Ejn Sof und breiten sich bis zum zentralen Punkt aus, beziehungsweise bis zur Bchina Dalet, die auch Malchut genannt wird, wo es keine weitere noch niedrigere Sefira mehr gibt. Das bedeutet, "
+  }
+ ]
+}

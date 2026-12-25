@@ -1,0 +1,173 @@
+{
+ "query": {
+  "id": "len10",
+  "kind": "legacy",
+  "language": "en",
+  "query": "sviva-tova",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "אתר",
+  "weight": 294.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://www.kabbalahgroup.info",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.32,
+ "total": 291,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "6Mlx17rk",
+   "score": 274.824,
+   "title": "Sviva tova team",
+   "date": "2021-06-06",
+   "group": null,
+   "passage": "Sviva tova team"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "CPw10tjK",
+   "score": 64.191,
+   "title": "Ari. Gate of Intentions - for Pesach",
+   "date": "2024-04-20",
+   "group": null,
+   "passage": "The study material is in Sviva Tova and in the Arvut system."
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "gYZwM2ZB",
+   "score": 55.517,
+   "title": "Baal HaSulam. Letter 7, 12",
+   "date": "2024-07-22",
+   "group": null,
+   "passage": "Again, you can find the study materials in the Sviva Tova and Arvut websites."
+  },
+  {
+   "rank": 4,
+   "result_type": "posts",
+   "uid": "2-18031",
+   "score": 55.235,
+   "title": "Everything Requires A Skill",
+   "date": "2011-01-27",
+   "group": null,
+   "passage": "addition, if it is possible, open my blog and read it daily; as much as the time allows, enter the Sviva … Tova (Good Environment—the worldwide Internet connection) site and answer the questions."
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "OzZ3bdtj",
+   "score": 52.982,
+   "title": "Baal HaSulam. The Arvut (Mutual Guarantee), item 25",
+   "date": "2025-01-28",
+   "group": null,
+   "passage": "You can find it in the writings of Baal HaSulam and also in Sviva Tova and the Arvut system. … We are in item 25 in the article “The Arvut”, from Baal HaSulam, and in Sviva Tova, you can find it on … the Arvut system and Sviva Tova."
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "m0K5q4Qh",
+   "score": 52.592,
+   "title": "Rabash. Record 647. A Prayer Requires a Deficiency",
+   "date": "2024-08-02",
+   "group": null,
+   "passage": "You can find the learning material on Sviva Tova and our Arvut system."
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "q7HnUOmR",
+   "score": 42.974,
+   "title": "Baal HaSulam. This Is for Judah",
+   "date": "2024-04-10",
+   "group": null,
+   "passage": "Baal HaSulam, This Is For Judah, and you can find it in the writings of Baal HaSulam and on our sites, Sviva … Tova and the Arvut System."
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "YcbGylsK",
+   "score": 41.727,
+   "title": "Lesson on the topic of \"Sukkot\"",
+   "date": "2024-10-19",
+   "group": null,
+   "passage": "You can find the study materials on Sviva Tova and the Arvut system, and you can also ask questions there"
+  },
+  {
+   "rank": 9,
+   "result_type": "posts",
+   "uid": "2-84523",
+   "score": 41.367,
+   "title": "More About The Work In Groups Of Ten, For Women And Not Only…",
+   "date": "2013-06-30",
+   "group": null,
+   "passage": "And when she has spare time she can be in connection with us through our Sviva Tova website, through"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "AS2LbKGX",
+   "score": 38.196,
+   "title": "Rabash. Record 44. Ruin by Elders—Construction; Construction by Youths—Ruin",
+   "date": "2024-07-01",
+   "group": null,
+   "passage": "You can find study material on the Sviva Tova system and through the Arvut system, and send live questions"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "BsOFatDQ",
+   "score": 38.113,
+   "title": "Baal HaSulam. Matan Torah [The Giving of the Torah] , item 9",
+   "date": "2024-06-01",
+   "group": null,
+   "passage": "The study materials are on Sviva Tova and the Arvut system."
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "IzqiCA66",
+   "score": 35.489,
+   "title": "Lesson on the topic of \"The Ten as an Environment for Spiritual Development for Everyone\"",
+   "date": "2024-07-20",
+   "group": null,
+   "passage": "The study material is on Sviva Tova in the Arvut system."
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "gmJOYKSd",
+   "score": 34.482,
+   "title": "Baal HaSulam. Letter 3",
+   "date": "2024-07-18",
+   "group": null,
+   "passage": "letters section, we're in letter number three from Baal HaSulam, you can find the study material on, Sviva … Tova and the Arvut, you can also send live questions through there. … just say that yesterday, before our Ten meeting when we read the article, this letter, there was in Sviva"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "tWyg2Faa",
+   "score": 33.274,
+   "title": "Lesson on the topic of \"Rosh HaShana\"",
+   "date": "2024-10-05",
+   "group": null,
+   "passage": "The study material is on Sviva Tova and the Arvut system, you can send questions through the sites as"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "trzOa5bm",
+   "score": 33.219,
+   "title": "The Ten as an Environment for Spiritual Development for Everyone ",
+   "date": "2024-09-10",
+   "group": null,
+   "passage": "The study material is on the Arvut site and in Sviva Tova."
+  }
+ ]
+}

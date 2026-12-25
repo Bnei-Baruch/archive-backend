@@ -1,0 +1,357 @@
+{
+ "session_id": "71916d3f6e6bfa95b6c3808f149c8823",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "71916d3f6e6bfa95b6c3808f149c8823",
+  "cache_hit": false,
+  "query": "women",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43107,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "mlDsrPjp",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Women's Congress: The Women's Role In Correcting The World to Lishma",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-11-13",
+    "reason": "A women's congress collection focused on the women's role in correcting the world to Lishma. It matches the broad query and the women's student framework.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "X8hYIDlM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Women Lesson \"Women Role\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-09-26",
+    "original_language": "he",
+    "reason": "Women lesson titled \"Women Role\", a direct match for a query about women in the Kabbalah context.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Women</em> Lesson \"<em>Women</em> Role\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ub9ocMA1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Women Lesson \"Women Role\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-04-07",
+    "original_language": "he",
+    "reason": "Women lesson titled \"Women Role\" by Michael Laitman, directly addressing women's role in the study.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Women</em> Lesson \"<em>Women</em> Role\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OEuvFQhi",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Women Lesson",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-11-21",
+    "original_language": "he",
+    "reason": "Women lesson from Michael Laitman that discusses the women's convention and the women's kli, closely matching the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "I asked then for the <em>women</em> kli of <em>women</em>, I received a very simple answer that if we have time, we are"
+     },
+     {
+      "field": "content.language",
+      "text": "And this is what we spoke about with those <em>women</em> that arrange the <em>women</em> convention."
+     },
+     {
+      "field": "content.language",
+      "text": "How can we disseminate to <em>women</em>, to explain that on the top of all this, the <em>women</em> will make the world"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "e2kN9ggm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Assorted Notes > Concerning Women",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A Rabash assorted-notes article dedicated to the topic 'Concerning Women,' which addresses the subject directly from an authoritative source.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "It follows that <em>women</em>, those who are Lo Lishma, because they watch over the men, and a man means bestowing"
+     },
+     {
+      "field": "content.language",
+      "text": "Concerning <em>Women</em>\n“<em>Women</em>, how do they become worthy? … by watching over the men” (Berachot 17a)."
+     },
+     {
+      "field": "content.language",
+      "text": "“<em>Women</em>” is the will to receive, which is regarded as Lo Lishma [not for Her sake]."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "K23yncva",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "An Event on Honor of International Women's Day - \"Women Change Reality\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-03-09",
+    "reason": "An event collection for International Women's Day titled 'Women Change Reality,' directly about women and accessible to a general audience.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "An Event on Honor of International Women's Day - \"<em>Women</em> Change Reality\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "z9GNvMVm",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Virtual Women's Congress \"Good Environment\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2019-01-13",
+    "reason": "Collection for the Virtual Women's Congress, a women-focused event in the archive.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "lEHHgqDn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Women Lesson",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-03-28",
+    "original_language": "he",
+    "reason": "Women lesson from Michael Laitman on women-focused study.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Women</em> Lesson"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ngMdQq6m",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Women Lesson",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-03-27",
+    "original_language": "he",
+    "reason": "Women lesson from Michael Laitman on women-focused study.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Women</em> Lesson"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bquOQYVR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Women Lesson ",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-05-16",
+    "original_language": "he",
+    "reason": "Women lesson on women-focused study.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Women</em> Lesson"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Eyz4Wf9f",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Women Lesson",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-04-11",
+    "original_language": "he",
+    "reason": "Women lesson from Michael Laitman on women-focused study.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Women</em> Lesson"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4SThUQPD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Women Lesson \"Connecting Women Around Europe\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2019-10-31",
+    "original_language": "he",
+    "reason": "Women lesson from Michael Laitman on connecting women across Europe, relevant to the women's kli.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Women</em> Lesson \"Connecting <em>Women</em> Around Europe\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uVsbzE6k",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 6 > VaYikra > Women Rule the World",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A Zohar source section titled 'Women Rule the World,' a direct authoritative source on the topic of women.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "written, “And he shall rule over you,” henceforth, whenever men are guilty before the Creator, the <em>women</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "of harsh Din will rule over them, as it is written, “As for My people, a babe is their master, and <em>women</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "rule over them.”\n326) And those <em>women</em> are called, “The flaming sword that turns every way.”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0sgf5Bx4",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 7 > Shlach Lecha > Women Are Light-Minded",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A Zohar source section titled 'Women Are Light-Minded,' a direct authoritative source on women's nature in Kabbalah.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The reason that <em>women</em> are light-minded is that there is only a light judgment in them, of the key, since"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Women</em> are light-minded since in Daat [reason/mind] of the Nukva, there is no illumination of the lock"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Women</em>, what is the reason that they are light-minded?”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mqOX65Wm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Midrash Ruth > There Are More Sorcerers among Women",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar source text (New Zohar, Midrash Ruth) discussing women, useful as an authoritative source, though its focus is on sorcery.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "There are no <em>women</em> in the world who deal with sorcery and spells like the Moabites [<em>women</em>], as it is"
+     },
+     {
+      "field": "content",
+      "text": "What is the reason that there are more sorcerers among <em>women</em> than among men, as it is written, “You shall"
+     },
+     {
+      "field": "content.language",
+      "text": "How do we know that Isael served the Baal of Peor because of the <em>women’s</em> spell?"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len08",
+  "kind": "legacy",
+  "language": "en",
+  "query": "women",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נשים",
+  "weight": 343.0,
+  "comment": "After sources, should have all women's lessons and conversations organized from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons/women",
+    "result_type": "landing_pages",
+    "uid": "women_lessons",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/e2kN9ggm",
+    "result_type": "sources",
+    "uid": "e2kN9ggm",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:09:31"
+}

@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lru20",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "женский урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Women",
+  "weight": 67.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/women",
+    "result_type": "landing_pages",
+    "uid": "women_lessons",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.41,
+ "total": 844,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "women_lessons",
+   "score": 3000,
+   "title": "landing page: women_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "lEHHgqDn",
+   "score": 332.245,
+   "title": "Женский урок",
+   "date": "2021-03-28",
+   "group": null,
+   "passage": "Женский урок"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "ngMdQq6m",
+   "score": 332.229,
+   "title": "Женский урок",
+   "date": "2021-03-27",
+   "group": null,
+   "passage": "Женский урок"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "ycTdKt8n",
+   "score": 312.385,
+   "title": "Женский урок \"Ибур (Зарождение)\"",
+   "date": "2021-08-07",
+   "group": null,
+   "passage": "Женский урок \"Ибур (Зарождение)\""
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "TG0bQYDT",
+   "score": 311.185,
+   "title": "Женский урок \"Важность распространения\"",
+   "date": "2021-05-08",
+   "group": null,
+   "passage": "Женский урок, 8 мая 2021 года Важность распространения Чтец: Тема «Важность распространения». М. … Чтец: Есть избранные отрывки, которые сделала особая команда, есть женские вопросы. … невероятной глубины и квинтэссенцией этих уроков стала тема Шхины."
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "j92aMEXY",
+   "score": 311.093,
+   "title": "Женский урок \"Важность распространения\"",
+   "date": "2021-05-01",
+   "group": null,
+   "passage": "Женский урок \"Важность распространения\""
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "Vh6qasYs",
+   "score": 159.778,
+   "title": "Рашби > Зоар > Том 6 > Ахарей мот > Два женских духа",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "tags",
+   "uid": "fLEYfzq0",
+   "score": 132.879,
+   "title": "Каббала в нашем мире - Международные праздники и даты - Международный женский день",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "OEuvFQhi",
+   "score": 130.259,
+   "title": "Женский урок",
+   "date": "2020-11-21",
+   "group": null,
+   "passage": "Женский урок"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "cyqhnq9J",
+   "score": 123.24,
+   "title": "Женский конгресс 2016 август",
+   "date": "2016-08-28",
+   "group": null,
+   "passage": "Женский конгресс 2016 август"
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "aXpTpUWD",
+   "score": 122.87,
+   "title": "Женский конгресс 2016 июль",
+   "date": "2016-07-17",
+   "group": null,
+   "passage": "Женский конгресс 2016 июль"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "Joa9TzuF",
+   "score": 119.97,
+   "title": "Женский урок \"Молитва\"",
+   "date": "2021-02-20",
+   "group": null,
+   "passage": "Женский урок \"Молитва\""
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "wJaxz5y2",
+   "score": 118.477,
+   "title": "Женский урок. Семинар ",
+   "date": "2020-11-07",
+   "group": null,
+   "passage": "Женский урок. Семинар"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "Xroib57g",
+   "score": 118.378,
+   "title": "Женский урок. Семинар  ",
+   "date": "2020-10-31",
+   "group": null,
+   "passage": "Женский урок. Семинар"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "s4kIpN49",
+   "score": 117.591,
+   "title": "Женский урок. Семинар",
+   "date": "2020-09-05",
+   "group": null,
+   "passage": "Женский урок. Семинар"
+  }
+ ]
+}

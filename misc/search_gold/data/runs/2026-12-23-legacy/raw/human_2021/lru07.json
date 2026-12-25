@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru07",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Зоар ла АМ",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "yUcfylRm",
+   "score": 0,
+   "title": "Рашби > Зоар > Том 1 > Предисловие книги Зоар > Роза",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

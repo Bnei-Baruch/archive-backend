@@ -1,0 +1,587 @@
+{
+ "session_id": "e48f4d02d95296d6a4e8172d1999d213",
+ "seconds": 18.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "e48f4d02d95296d6a4e8172d1999d213",
+  "cache_hit": false,
+  "query": "מהו כריתת ברית בעבודה",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"כריתת ברית בעבודה\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"כריתת ברית\",\"size\":12,\"exact_phrase\":true,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"covenant work Kabbalah brit\",\"size\":12,\"language\":\"en\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11858,
+     "input_tokens": 11399,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 459,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 4662
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 34383,
+     "input_tokens": 34292,
+     "cached_input_tokens": 11395,
+     "uncached_input_tokens": 2,
+     "output_tokens": 91,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1103
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 67766,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "EVjUoAdy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 6 - ברית בעשירייה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-05-31",
+    "original_language": "he",
+    "reason": "שיעור 6 העוסק ישירות ב\"כריתת ברית בעבודה\" ומבאר מה משמעותה ומה תפקידה בעבודה הרוחנית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מהו <em>כריתת</em> <em>ברית</em> <em>בעבודה</em>\n\"הכתוב אומר \"לעברך <em>בברית</em> ה' אלקיך, אשר ה' אלקיך כורת עמך היום\"."
+     },
+     {
+      "field": "content.language",
+      "text": "מהו ענין \"<em>כריתת</em> <em>ברית\"</em> <em>בעבודה</em>. כלומר, מה זה נותן לנו את הכריתת <em>ברית</em>, שע\"י זה יהיה לנו תיקון <em>בעבודה</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "ובזה יש לפרש על דרך <em>העבודה</em>, שענין \"<em>כריתת</em> <em>ברית\"</em> יהיה הפירוש, כשהאדם מקבל על עצמו <em>העבודה</em>, אפילו בשלא לשמה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1aBPtTNx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הכנה לכנס בקייב 2017, שיעור בנושא \"ברית\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-03-23",
+    "original_language": "en",
+    "reason": "שיעור מלא בנושא \"ברית\" שבו נקרא המאמר \"מהו כריתת ברית בעבודה\" של רב\"ש ומוסבר תוכנו, ולכן הוא התאמה ישירה לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אנחנו נקרא מכתבי רב\"ש כרך א' עמוד 574 את המאמר \"מהו <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "מהו <em>כריתת</em> <em>ברית</em> <em>בעבודה</em>\n\"הכתוב אומר \"לעברך <em>בברית</em> ה' אלקיך, אשר ה' אלקיך כורת עמך היום\"."
+     },
+     {
+      "field": "content.language",
+      "text": "מהו ענין \"<em>כריתת</em> <em>ברית\"</em> <em>בעבודה</em>. כלומר, מה זה נותן לנו את הכריתת <em>ברית</em>, שע\"י זה יהיה לנו תיקון <em>בעבודה</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cQYbzWhd",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > מהו כריתת ברית בעבודה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "המאמר עצמו של הרב\"ש בשם \"מהו כריתת ברית בעבודה\", והוא המקור הישיר לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "BHxzK4NB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כריתת ברית עם הבורא וכריתת ברית עם החברים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2025-01-03",
+    "original_language": "he",
+    "reason": "שיעור על כריתת ברית עם הבורא ועם החברים, מתייחס לממד העבודה של הברית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כריתת</em> <em>ברית</em> עם הבורא וכריתת <em>ברית</em> עם החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "komsrDw9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כריתת ברית עם הבורא וכריתת ברית בעשירייה ",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2023-07-03",
+    "original_language": "he",
+    "reason": "שיעור על כריתת ברית עם הבורא ובעשירייה, מתייחס לממד העבודה של הברית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כריתת</em> <em>ברית</em> עם הבורא וכריתת <em>ברית</em> בעשירייה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Fu1dvJaG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "חשיבות כריתת הברית דווקא בתחילת העבודה",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2025-01-03",
+    "original_language": "he",
+    "reason": "שיעור על חשיבות כריתת הברית דווקא בתחילת העבודה, קשור ישירות לשאלה על הברית בעבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "חשיבות <em>כריתת</em> הברית דווקא בתחילת העבודה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DD8kIAmt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "לבטל את המחיצות",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2023-06-09",
+    "original_language": "he",
+    "reason": "שיעור שמדבר על הכריתת ברית שעושים עם הקב\"ה כחלק מהעבודה, בהתאם לרעיון המאמר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "והכל הוא מכח שעשו את <em>הברית</em>.\n<em>ובעבודה</em> יהיה הפירוש, שהאדם מחויב לכרות <em>ברית</em> עם הקב\"ה."
+     },
+     {
+      "field": "content.language",
+      "text": "אלא שיזכרו לעצמם את הכריתת <em>ברית</em> שעשו. ובזה תהיה האפשרות, <em>שהברית</em> לא תופר. ועוברים בינתים."
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 31 \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em> 1987)\n\n7."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "c8Ufpra7",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כריתת ברית בעשירייה",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2026-01-16",
+    "original_language": "he",
+    "reason": "ליקוטי מקובלים על כריתת ברית בעשירייה, מסביר את הרעיון בהקשר של קבוצת העבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ליקוטי מקובלים בנושא: <em>כריתת</em> <em>ברית</em> בעשירייה\n\n1."
+     },
+     {
+      "field": "content.language",
+      "text": "ענין <em>ברית</em> הוא כנגד השכל. כי בזמן שהאחד לוקח דברים טובים מחברו, הם צריכים לעשות <em>כריתת</em> <em>ברית</em>."
+     },
+     {
+      "field": "content",
+      "text": "ענין <em>כריתת</em> <em>ברית</em> צריכים דווקא בעת שכל אחד ואחד יש לו טענות ותביעות על השני, ויכול אז להיות בחינת רוגז"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fIKpTpOp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ערבות בדרך ללשמה",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2022-11-11",
+    "original_language": "he",
+    "reason": "שיעור שמלמד את המאמר \"מהו כריתת ברית בעבודה\" ומסביר את הרעיון של כריתת ברית בעבודה אפילו שלא לשמה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וזה נקרא \"<em>כריתת</em> <em>ברית\"</em>. \n(הרב\"ש. מאמר 31 \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em> 1987)\n\n7."
+     },
+     {
+      "field": "content.language",
+      "text": "ענין \"<em>כריתת</em> <em>ברית\"</em> יהיה הפירוש, כשהאדם מקבל על עצמו <em>העבודה</em>, אפילו בשלא לשמה, הוא צריך לכרות <em>ברית</em> עם הקב\"ה"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>וכריתת</em> <em>ברית</em> הוא, בזמן שהתחיל ללכת <em>בעבודה</em> אפילו של שלא לשמה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5AjQJhWd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 6 - כריתת ברית בעשירייה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-02-21",
+    "original_language": "he",
+    "reason": "שיעור 6 בנושא כריתת ברית בעשירייה, מתאים להבנת הרעיון בהקשר העבודה בקבוצה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור 6 - <em>כריתת</em> <em>ברית</em> בעשירייה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Xmqv4zw2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"כריתת ברית\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-07-27",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן בנושא כריתת ברית, מציג את הרעיון והמשמעות שלו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שענין <em>כריתת</em> <em>ברית</em>, פירוש אאמו\"ר זצ\"ל, שבזמן ששני אנשים רואים, שהם אוהבים זה את זה, אז הם כורתים <em>ברית</em> ביניהם"
+     },
+     {
+      "field": "content.language",
+      "text": "אז הוא זוכה <em>לכריתת</em> <em>ברית</em>, כנ\"ל. זאת אומרת, שהקשר נשאר לתמידות, משום שה' כרת <em>ברית</em> עמו לנצחיות.\"."
+     },
+     {
+      "field": "content",
+      "text": "זאת אומרת, מה הם מרויחים בזה שעשו ענין של <em>כריתת</em> <em>ברית</em>. אם זה סתם טקס או שזה לאיזו תועלת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-67163",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שיעור על כתבי הרב&quot;ש, 27.07.12",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-07-29",
+    "original_language": "he",
+    "reason": "שיעור על כתבי הרב\"ש שמתייחס למאמר ל\"א \"מהו כריתת ברית בעבודה\" משלבי הסולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*כתבי הרב\"ש* , כרך א' (עמ' 574), \" *שלבי הסולם\"* , שנת 1987 (תשמ\"ז), מאמר ל\"א \" *<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-131464",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שיעורים על כתבי הרב&quot;ש 12.12.14",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-12-18",
+    "original_language": "he",
+    "reason": "שיעורים על כתבי הרב\"ש הכוללים את המאמר \"מהו כריתת ברית בעבודה\" משלבי הסולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>כריתת</em> <em>ברית</em> <em>בעבודה</em>* \"\n\nלצפייה/האזנה: WMV וידאו | MP3 אודיו | MP4 וידאו להורדה: WMV וידאו | MP3 אודיו"
+     },
+     {
+      "field": "content.language",
+      "text": "MP4 וידאו \" *כתבי הרב\"ש* \", *כרך א'* (עמ' 574), מאמרי \" *שלבי הסולם* \", שנת 1987 (תשמ\"ז), מאמר ל\"א \" *<em>מהו</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "וידאו\n\n\" *כתבי הרב\"ש* \", *כרך ב'* (עמ' 1013), מאמרי \" *שלבי הסולם* \", שנת 1990 (תש\"ן), מאמר י\"א \" *<em>מהו</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "r74bLFNj",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > ברית",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "דף מקורות בנושא ברית, הכולל ציטוטים מהמאמר \"מהו כריתת ברית בעבודה\" ומקורות נוספים הקשורים אליו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וזה נקרא \"<em>כריתת</em> <em>ברית\"</em>. (הרב\"ש, מאמר 31, \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em>, 1987)\n\n13."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 31, \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em>, 1987)\n\n7. כתוב \"כיתרון האור מתוך החושך\"."
+     },
+     {
+      "field": "content.language",
+      "text": "ובזה יש לפרש על דרך <em>העבודה</em>, שעניין \"<em>כריתת</em> <em>ברית\"</em> יהיה הפירוש, כשהאדם מקבל על עצמו <em>העבודה</em>, אפילו בשלא לשמה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MgRU4h23",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > ברית מלח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מכתב של רב\"ש \"ברית מלח\" שמסביר את ענין הברית כנגד השכל ואת כריתת הברית בין החברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שזה כלל, שבכל עת שיעלה על מי שהוא רצון וחשק לפגוע בשני, אז יש להם עצה להזכיר את <em>כריתת</em> <em>הברית</em> שעשו ביניהם"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>ברית</em> מלח\nל' שבט תשי\"ט בסעודת גמר כריכת חלק שישי, טבריה\n\"על כל קרבנך תקריב מלח\", שהוא ענין <em>ברית</em> מלח, שענין"
+     },
+     {
+      "field": "content.language",
+      "text": "ענין <em>כריתת</em> <em>ברית</em> צריכים דווקא בעת שכל אחד ואחד יש לו טענות ותביעות על השני, ויכול אז להיות בחינת רוגז"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8SncGPLY",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > אתם נצבים היום כולכם",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש \"אתם נצבים היום כולכם\" שמדבר על ענין כריתת הברית בין החברים ועל תועלתה, קשור היטב לנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שענין <em>כריתת</em> <em>ברית</em>, פירוש אאמו\"ר זצ\"ל, שבזמן ששני אנשים רואים, שהם אוהבים זה את זה, אז הם כורתים <em>ברית</em> ביניהם"
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, מה הם מרויחים בזה שעשו ענין של <em>כריתת</em> <em>ברית</em>. אם זה סתם טקס או שזה לאיזו תועלת."
+     },
+     {
+      "field": "content.language",
+      "text": "אז הוא זוכה <em>לכריתת</em> <em>ברית</em>, כנ\"ל. זאת אומרת, שהקשר נשאר לתמידות, משום שה' כרת <em>ברית</em> עמו לנצחיות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cVnwhXZS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי > על כל קרבנך תקריב מלח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "שיעור של בעל הסולם על \"ברית מלח\" ועל כריתת הברית כעבודה, מקור סמכותי לנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"על כל קרבנך תקריב מלח\", שפירושו \"<em>ברית</em> מלח\". שענין <em>ברית</em> הוא כנגד השכל."
+     },
+     {
+      "field": "content",
+      "text": "העולם הוא, כי כששני אנשים עושים טובות אחד להשני, בטח בזמן שאהבה פועלת בין שניהם, לא צריכים אז לכריתת <em>ברית</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "אבל יחד אנו רואים, שדוקא בזמן שהאהבה פועלת, אז מדרך העולם הוא לעשות <em>כריתת</em> <em>ברית</em>."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 46241,
+    "input_tokens": 45691,
+    "cached_input_tokens": 22703,
+    "cache_write_tokens": 22982,
+    "uncached_input_tokens": 6,
+    "output_tokens": 550,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00022703,
+    "estimated_cache_write_cost_usd": 0.00287275,
+    "estimated_output_cost_usd": 0.000275,
+    "estimated_cost_usd": 0.00337538
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 21525,
+    "input_tokens": 18086,
+    "cached_input_tokens": 5710,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 12376,
+    "output_tokens": 3439,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0012376000000000002,
+    "estimated_cached_input_cost_usd": 5.71e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0017195,
+    "estimated_cost_usd": 0.0030142
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11191,
+     "input_tokens": 9589,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 6734,
+     "output_tokens": 1602,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0006734000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000801,
+     "estimated_cost_usd": 0.00150295
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10334,
+     "input_tokens": 8497,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5642,
+     "output_tokens": 1837,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005642,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0009185,
+     "estimated_cost_usd": 0.00151125
+    }
+   ],
+   "rapid_gather_latency_ms": 5766,
+   "rapid_gathered_candidate_count": 24,
+   "rapid_classifier_result_count": 17,
+   "rapid_finalizer_result_count": 17,
+   "total_tokens": 67766,
+   "input_tokens": 63777,
+   "cached_input_tokens": 28413,
+   "cache_write_tokens": 22982,
+   "uncached_input_tokens": 12382,
+   "output_tokens": 3989,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0012382,
+   "estimated_cached_input_cost_usd": 0.00028413,
+   "estimated_cache_write_cost_usd": 0.00287275,
+   "estimated_output_cost_usd": 0.0019945,
+   "estimated_cost_usd": 0.00638958
+  }
+ },
+ "query": {
+  "id": "ct01",
+  "kind": "exact",
+  "language": "he",
+  "query": "מהו כריתת ברית בעבודה",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T16:41:14"
+}

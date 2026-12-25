@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lhe18",
+  "kind": "legacy",
+  "language": "he",
+  "query": "ישיבת חברים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "ישיבת חברים",
+  "weight": 52.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.41,
+ "total": 2904,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "friends_gatherings",
+   "score": 3000,
+   "title": "landing page: friends_gatherings",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "YbqyR00v",
+   "score": 374.481,
+   "title": "חכמת הקבלה - עבודה רוחנית - ישיבת חברים",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "vMcdZ1OR",
+   "score": 274.439,
+   "title": "שונות > מתחברים אל המקור > סדר ישיבת החברים",
+   "date": null,
+   "group": null,
+   "passage": "סדר ישיבת החברים 1. … (הרב\"ש, מאמר 17, \"סדר ישיבת התוועדות\", 1986) 3. … (הרב\"ש, מאמר 17, \"סדר ישיבת התוועדות\", 1986) 4."
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "5XeRMoSF",
+   "score": 170.674,
+   "title": "ישיבת החברים",
+   "date": "2026-11-29",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "Fiq1qWbc",
+   "score": 170.653,
+   "title": "ישיבת החברים",
+   "date": "2026-10-25",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "FW0xhkrg",
+   "score": 170.644,
+   "title": "ישיבת החברים",
+   "date": "2026-10-15",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "5rbgztvw",
+   "score": 170.593,
+   "title": "ישיבת החברים",
+   "date": "2026-09-06",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "xBtNvHmt",
+   "score": 170.515,
+   "title": "ישיבת החברים",
+   "date": "2026-07-26",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "jIySpYOx",
+   "score": 170.339,
+   "title": "ישיבת החברים",
+   "date": "2026-05-21",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "Pub0K8cd",
+   "score": 170.32,
+   "title": "ישיבת החברים",
+   "date": "2026-05-15",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "seI9L1Xc",
+   "score": 170.304,
+   "title": "ישיבת החברים",
+   "date": "2026-05-10",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "he7dDCH4",
+   "score": 170.098,
+   "title": "ישיבת החברים",
+   "date": "2026-03-15",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "kmpsYdi8",
+   "score": 170.069,
+   "title": "ישיבת החברים",
+   "date": "2026-03-08",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "pB4211Av",
+   "score": 169.987,
+   "title": "ישיבת החברים",
+   "date": "2026-02-17",
+   "group": null,
+   "passage": "ישיבת החברים"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "WPjzbeZz",
+   "score": 169.983,
+   "title": "ישיבת החברים",
+   "date": "2026-02-16",
+   "group": null,
+   "passage": "ישיבת החברים"
+  }
+ ]
+}

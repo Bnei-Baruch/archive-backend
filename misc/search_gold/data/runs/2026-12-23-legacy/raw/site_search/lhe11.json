@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lhe11",
+  "kind": "legacy",
+  "language": "he",
+  "query": "כנס",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "כנס",
+  "weight": 161.8,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.49,
+ "total": 14376,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 3000,
+   "title": "landing page: conventions",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "JkMUT06L",
+   "score": 1425.794,
+   "title": "חכמת הקבלה - מהי קבלה - כנס קבלה",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "JkMUT06L",
+   "score": 1425.794,
+   "title": "חכמת הקבלה - מהי קבלה - כנס קבלה",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 1286.981,
+   "title": "landing page: conventions",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 1274.111,
+   "title": "landing page: conventions",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "tags",
+   "uid": "dYoiyjCM",
+   "score": 1144.453,
+   "title": "חלקי שיעור מיוחדים - סיכום כנס",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "tags",
+   "uid": "dYoiyjCM",
+   "score": 1144.453,
+   "title": "חלקי שיעור מיוחדים - סיכום כנס",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "euc0KZ7A",
+   "score": 785.485,
+   "title": "כנס \"קבלה לעם\" האזורי - \"מעוררים מלמטה\"",
+   "date": "2026-11-03",
+   "group": null,
+   "passage": "כנס \"קבלה לעם\" האזורי - \"מעוררים מלמטה\""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "kjJg1okl",
+   "score": 776.464,
+   "title": "כנס \"קבלה לעם\" העולמי - מתכנסים בעשירייה  ",
+   "date": "2026-06-01",
+   "group": null,
+   "passage": "כנס \"קבלה לעם\" העולמי - מתכנסים בעשירייה"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "nDiIdEiW",
+   "score": 771.598,
+   "title": "כנס \"קבלה לעם\" העולמי - בתפילה אחת",
+   "date": "2025-10-12",
+   "group": null,
+   "passage": "כנס \"קבלה לעם\" העולמי - בתפילה אחת"
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "7DPMcz0z",
+   "score": 755.949,
+   "title": "כנס \"קבלה לעם\" העולמי - מתחזקים בעשירייה",
+   "date": "2024-09-13",
+   "group": null,
+   "passage": "כנס \"קבלה לעם\" העולמי - מתחזקים בעשירייה"
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "HtdM6foA",
+   "score": 751.592,
+   "title": "כנס \"קבלה לעם\" העולמי -\"מתחברים בעשירייה - נדבקים בבורא\"",
+   "date": "2026-02-26",
+   "group": null,
+   "passage": "כנס \"קבלה לעם\" העולמי -\"מתחברים בעשירייה - נדבקים בבורא\""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "q0QxJBHV",
+   "score": 743.172,
+   "title": "כנס \"קבלה לעם\" העולמי - חיים בעשירייה",
+   "date": "2024-01-28",
+   "group": null,
+   "passage": "כנס \"קבלה לעם\" העולמי - חיים בעשירייה"
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "yAJIBlTJ",
+   "score": 729.815,
+   "title": "כנס \"קבלה לעם\" העולמי - עולים למעלה מהדעת",
+   "date": "2024-05-19",
+   "group": null,
+   "passage": "כנס \"קבלה לעם\" העולמי - עולים למעלה מהדעת"
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "vl8vUIjG",
+   "score": 719.253,
+   "title": "כנס \"קבלה לעם\" העולמי - ערבה 2023\t",
+   "date": "2023-02-06",
+   "group": null,
+   "passage": "כנס \"קבלה לעם\" העולמי - ערבה 2023"
+  }
+ ]
+}

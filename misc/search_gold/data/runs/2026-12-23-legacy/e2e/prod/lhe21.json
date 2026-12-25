@@ -1,0 +1,304 @@
+{
+ "session_id": "2add2e28c37f8dacae8c61ce5c9469ef",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "2add2e28c37f8dacae8c61ce5c9469ef",
+  "cache_hit": false,
+  "query": "סעודה",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 39126,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "PXXPBhZS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > אין אדם טורח בסעודה ומפסידה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מכתביו של רב\"ש (הרשומות) שבו מופיע הביטוי \"אין אדם טורח בסעודה ומפסידה\". המקור עוסק במושג הסעודה ברוחניות, ולכן הוא תוכן מדויק ומסמכותי למילה שחיפש המשתמש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אין אדם טורח <em>בסעודה</em> ומפסידה\n\"חזקה, אין אדם טורח <em>בסעודה</em> ומפסידה\" (כתובות י')."
+     },
+     {
+      "field": "content.language",
+      "text": "שנותן כל ימי חייו עבור תורה ועבודה מי יקח את זה, הלא לזה אין מקום בעולם האמת, ויש כלל שאין אדם טורח <em>בסעודה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "ויש כלל, אין אדם טורח <em>בסעודה</em> ומפסידה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dR8LlklG",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ו' > אמור > סעודה שלישית של שבת שבערב יו\"ט",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך \"זוהר לעם\" (רשב\"י) העוסק בסעודה שלישית של שבת. המקור עוסק במושג הסעודה ישירות, אך מדובר בדיון ספציפי על הלכה וסדר סעודות ולא בהסבר כללי על המושג.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רשב\"י &gt; זוהר לעם &gt; כרך ו' &gt; אמור &gt; <em>סעודה</em> שלישית של שבת שבערב יו\"ט"
+     },
+     {
+      "field": "content.language",
+      "text": "ואם אין אוכלים <em>סעודה</em> שלישית, נמצא פגם בסעודות המלך, כי המלך, השבת, חסרה לו <em>סעודה</em> אחת.\n\n120."
+     },
+     {
+      "field": "content.language",
+      "text": "אם אוכלים <em>סעודה</em> שלישית, נמצא שהאורח, סעודת ליל יו\"ט שני, נדחה משולחן המלך, כי מחמת <em>הסעודה</em> השלישית אינו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ls2VI8IF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-19",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OQmUqjdS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-19",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MAc7zclR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-18",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "j8XtWGrT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-18",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fjiLphKU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-12",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Uz5Ms6U6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-12",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IK5zKjJ6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-11",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vaIghha6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-11",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "m1bveVpK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-05",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סעודה\" שנמצאת בארכיון. לא ניתן לזהות את סוג התוכן או את ההקשר מתוך המטא-דאטה, אך השם תואם לחיפוש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "H87NjRGe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-05",
+    "original_language": "he",
+    "reason": "יחידה שכותרתה זהה למילת החיפוש 'סעודה', אך אין במטא-דאטה סוג תוכן או הקשר נוסף, ולכן ההתאמה לכוונת המשתמש אפשרית בלבד.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ip16nuoC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2026-12-04",
+    "original_language": "he",
+    "reason": "יחידה שכותרתה זהה למילת החיפוש 'סעודה', אך אין במטא-דאטה סוג תוכן או הקשר נוסף, ולכן ההתאמה לכוונת המשתמש אפשרית בלבד.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סעודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe21",
+  "kind": "legacy",
+  "language": "he",
+  "query": "סעודה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "סעודות",
+  "weight": 49.2,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/meals",
+    "result_type": "landing_pages",
+    "uid": "meals",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:58:31"
+}

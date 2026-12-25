@@ -1,0 +1,270 @@
+{
+ "session_id": "de9dc0e751a6e16fba749b4d0f345fee",
+ "seconds": 2.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "de9dc0e751a6e16fba749b4d0f345fee",
+  "cache_hit": true,
+  "query": "экран",
+  "summary": null,
+  "reasoning_summary": null,
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 0,
+  "reasoning_iterations": 0,
+  "used_tools": [],
+  "results": [
+   {
+    "mdb_uid": "pjNckGH1",
+    "result_type": "units",
+    "title": "  Экран (Масах)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Основные понятия в науке Kаббала",
+    "date": "2022-06-19",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана «Экран (Масах)» вводит понятие экрана в доступной форме и напрямую соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Ведущий: Если у меня будет <em>экран</em>, допустим, скажем, что у меня будет <em>экран</em>, в тот момент, когда я его"
+     },
+     {
+      "field": "content",
+      "text": "Ведущий: Так что значит, что я должен установить <em>экран</em>? Где я ставлю этот <em>экран</em>?"
+     },
+     {
+      "field": "content",
+      "text": "И сегодняшнее наше понятие – это <em>экран</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hgiUBUTX",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Очищение экрана",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Первоисточник Бааль Сулама (Шамати, статья 200 «Очищение экрана») напрямую раскрывает понятие экрана.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Очищение <em>экрана</em>\nУслышано в Тверии, 1 кислева, в субботу\n\nПо поводу очищения <em>экрана</em>, которое происходит"
+     },
+     {
+      "field": "content.language",
+      "text": "А причина этого в том, что после сокращения свет принимается только в кли <em>экрана</em>, который является отталкивающей"
+     },
+     {
+      "field": "content",
+      "text": "А нужно смотреть, чтобы тогда он усиливал кли веры, т.е. <em>экран</em> на знание, и тогда высшее благо не прекратится"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-336714",
+    "result_type": "posts",
+    "title": "Экран десятки",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-11-06",
+    "original_language": "ru",
+    "reason": "Статья «Экран десятки» объясняет, что такое экран десятки, и относится к понятию экрана в контексте группы.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Ответ:* <em>Экран</em> десятки – это тот орган, который каббалисты желают создать между собой, чтобы почувствовать"
+     },
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Что такое <em>экран</em> десятки и как его увеличить?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-286991",
+    "result_type": "posts",
+    "title": "\"Экран\" = \"покрытие\"",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-09-04",
+    "original_language": "ru",
+    "reason": "Статья «Экран» = «покрытие» объясняет значение термина «экран» и его связь с понятием покрытия эгоизма.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*Ответ:* Да, такая связь существует, потому что <em>экран</em> – это и есть особое покрытие эгоизма, которое позволяет"
+     },
+     {
+      "field": "content",
+      "text": "*Вопрос:* Есть ли связь между термином \"масах\" (<em>экран</em>) и \"кисуфа, кесэф\", что в переводе означает \"покрытие"
+     },
+     {
+      "field": "content",
+      "text": "Таким образом, \"<em>экран</em>\" и \"покрытие\" означает одно и то же."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6lgtUwEm",
+    "result_type": "sources",
+    "title": "Рабаш > Записки > Нет экрана в кетере",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник Рабаша (Записки, 445) «Нет экрана в кетере» раскрывает понятие экрана в конкретном аспекте сфирот, но не является общим введением.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Нет <em>экрана</em> в кетере\nНаши мудрецы в нескольких местах говорят о том, что в свойстве кетера нет никакого"
+     },
+     {
+      "field": "content.language",
+      "text": "В таком случае, как же он [то есть Бааль Сулам] написал, что в парцуфе «новый МА» есть <em>экран</em> бхины хэй"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>экрана</em>, который позволял бы совершать зивуг."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-325146",
+    "result_type": "posts",
+    "title": "Ощутить экран",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-02-12",
+    "original_language": "ru",
+    "reason": "Статья «Ощутить экран» касается признаков наличия экрана и уровня его развития; полезна как дополнительный материал.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Как узнать наш уровень <em>экрана</em>, сколько мы можем получать?"
+     },
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Каковы признаки того, что у нас есть <em>экран</em>?"
+     },
+     {
+      "field": "title",
+      "text": "Ощутить <em>экран</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-337997",
+    "result_type": "posts",
+    "title": "Обрести духовный экран",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-12-07",
+    "original_language": "ru",
+    "reason": "Статья «Обрести духовный экран» затрагивает приобретение экрана и его смысл; полезна как дополнительный материал.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* А что значит, что у нас есть <em>экран</em>?\n\n*Ответ:* Это значит, что мы можем отдавать."
+     },
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Что значит, что мы приобретаем <em>экран</em>?"
+     },
+     {
+      "field": "title",
+      "text": "Обрести духовный <em>экран</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-349487",
+    "result_type": "posts",
+    "title": "От чего утончается экран?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-10-28",
+    "original_language": "ru",
+    "reason": "Статья «От чего утончается экран?» рассматривает изменение экрана при подъеме; тема более узкая, но связана с запросом.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Но, в общем, можно сказать, что <em>экран</em> увеличивается, утолщается, а не утончается, ведь насколько больше"
+     },
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* От чего утончается <em>экран</em> во время подъема?"
+     },
+     {
+      "field": "content.language",
+      "text": "*Ответ:* <em>Экран</em> утончается, только если есть на это причина."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-317025",
+    "result_type": "posts",
+    "title": "Ослабление экрана",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-08-24",
+    "original_language": "ru",
+    "reason": "Статья «Ослабление экрана» описывает взаимодействие экрана и желания и процесс его ослабления; тема узкая, но связана с запросом.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Но вы сказали, что все равно происходит процесс ослабления или исчезновения <em>экрана</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Поэтому происходит постепенное утоньшение (ослабление) <em>экрана</em> и уменьшение величины парцуфа, то есть"
+     },
+     {
+      "field": "content.language",
+      "text": "Речь идет о том, что когда <em>экран</em> (антиэгоистическая сила) начинает работать в эгоистическом желании,"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru11",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "экран",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah concept",
+  "weight": 170.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons/daily?topic=0db5BBS3_SWTHcWg3_9ACenxnl",
+    "result_type": "tags",
+    "uid": "9ACenxnl",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:23:55"
+}

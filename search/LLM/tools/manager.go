@@ -78,3 +78,49 @@ func NewAppScopedManager(deps AppScopedManagerDeps) (*llm.ReasoningToolManager, 
 	}
 	return llm.NewReasoningToolManager(tools...)
 }
+
+// PublicArchiveToolsDeps are the dependencies of the public archive tools served to external agents (MCP).
+type PublicArchiveToolsDeps struct {
+	DB                  *sql.DB
+	NewSearchEngine     ArchiveSearchEngineFactory
+	TimeoutForHighlight time.Duration
+	// SiteURL is the base of object page links; empty means DefaultSiteURL.
+	SiteURL string
+	// SemanticSearch is optional: nil ([vector] disabled) leaves semantic_search out.
+	SemanticSearch *llm.SemanticSearchConfig
+	// Embeddings is the embeddings client for SemanticSearch; built from its config when nil.
+	Embeddings *integration.EmbeddingClient
+	// Documents serves texts (doc2html) for the reading tools; nil leaves them out.
+	Documents ArchiveDocuments
+	// LessonMarkup is archive-stt for chapters, speakers, times and annotations; nil reads texts without them.
+	LessonMarkup ArchiveLessonMarkup
+}
+
+// NewPublicArchiveTools builds the read-only tools for external agents. They need no LLM: no paid reader model.
+func NewPublicArchiveTools(deps PublicArchiveToolsDeps) ([]llm.ReasoningTool, error) {
+	if deps.DB == nil {
+		return nil, fmt.Errorf("public archive tools: db is nil")
+	}
+	if deps.NewSearchEngine == nil {
+		return nil, fmt.Errorf("public archive tools: search engine factory is nil")
+	}
+	links := SiteLinks{BaseURL: deps.SiteURL}
+	tools := []llm.ReasoningTool{
+		NewArchiveSearchTool(deps.DB, deps.NewSearchEngine, deps.TimeoutForHighlight, links),
+	}
+	search := tools[0]
+	var semantic llm.ReasoningTool
+	var embedder llm.TextEmbedder
+	if deps.SemanticSearch != nil {
+		tool := newPublicSemanticSearch(deps.SemanticSearch, deps.Embeddings, deps.DB, links)
+		semantic, embedder = tool, tool.core.embedder
+		tools = append(tools, tool)
+	}
+	// gather merges search and semantic_search; listed first, as the start of research.
+	tools = append([]llm.ReasoningTool{NewArchiveGatherTool(deps.DB, search, semantic, embedder)}, tools...)
+	tools = append(tools, NewArchiveUnitsTool(deps.DB, links))
+	if deps.Documents != nil {
+		tools = append(tools, ArchiveReadingTools(deps.DB, deps.Documents, deps.LessonMarkup, links)...)
+	}
+	return tools, nil
+}

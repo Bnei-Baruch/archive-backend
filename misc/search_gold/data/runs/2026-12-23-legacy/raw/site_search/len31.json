@@ -1,0 +1,48 @@
+{
+ "query": {
+  "id": "len31",
+  "kind": "legacy",
+  "language": "en",
+  "query": "zenita komad",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "סופר לא מקובל",
+  "weight": 13.0,
+  "comment": "",
+  "expected": []
+ },
+ "source": "site_search",
+ "seconds": 0.32,
+ "total": 3,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "posts",
+   "uid": "2-129599",
+   "score": 122.862,
+   "title": "Kunst Und Kirche Interview",
+   "date": "2015-07-10",
+   "group": null,
+   "passage": "periodical, Kunst und Kirche , published an article based on an interview I gave to the Austrian artist Zenita … Komad."
+  },
+  {
+   "rank": 2,
+   "result_type": "posts",
+   "uid": "2-225803",
+   "score": 104.125,
+   "title": "“How Can We Bridge The Political Divide In America?” (Quora)",
+   "date": "2020-11-16",
+   "group": null,
+   "passage": "Watch the video here [1:31:48] Image: “One Goal” by Zenita Komad."
+  },
+  {
+   "rank": 3,
+   "result_type": "posts",
+   "uid": "2-215686",
+   "score": 102.415,
+   "title": "“What Are The Most Lucrative Future Careers Or Professions?” (Quora)",
+   "date": "2020-06-30",
+   "group": null,
+   "passage": "Above image: “One Goal” by Zenita Komad, 2015, taken from “Interdependence: How You Depend on Everyone"
+  }
+ ]
+}

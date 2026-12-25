@@ -1,0 +1,162 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "rw4zkyI3",
+    "title": "זוגיות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "BMeF4yJe",
+    "title": "אהבה בזוגיות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "8f0WjIv5",
+    "title": "גירושין",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "mgz4wkdD",
+    "title": "רווקות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "GimZtdHR",
+    "title": "מיניות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "BdfLfqsa",
+    "title": "נישואים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "MQbTb4pe",
+    "title": "זוגיות מתפתחת",
+    "content_type": "ARTICLE",
+    "date": "2022-10-24",
+    "description": "",
+    "highlights": [
+     {
+      "text": "זוגיות מפתחת\nהאהבה הראשונה הייתה כמו קסם, התאהבות נקייה."
+     },
+     {
+      "text": "זוגיות כזו היא אמצעי להרחבת התפיסה. בעזרתה בני זוג מכירים לעומק את עצמם ואת הסביבה."
+     },
+     {
+      "text": "אחרי שהגדרה כזו לזוגיות נמצאת מול עיניהם של אנשים, היא משפיעה על היחס שלהם לחיפוש בני זוג."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ZJ6Bs14F",
+    "title": "זוגיות שהיא מתנה",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "description": "",
+    "highlights": [
+     {
+      "text": "זוגיות שהיא מתנה\nמה זה אומר לאהוב? איך בונים שטח פנימי משותף עם אדם אחר?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "slYroeY5",
+    "title": "התאמה זוגיות מלאה",
+    "content_type": "ARTICLE",
+    "date": "2023-08-24",
+    "description": "",
+    "highlights": [
+     {
+      "text": "כיצד אמורה להיראות זוגיות שיש בה התאמה מלאה? מבט עומק, לחידוד התפיסה.\nפעם היינו חלק מעולם החי."
+     },
+     {
+      "text": "אחר כך חינוך לקשר נכון בין המינים, בניית זוגיות והשלמה הדדית."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "wrHFTlNs",
+    "title": "נפגשים עם קבלה",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2022-02-16",
+    "description": "",
+    "highlights": [
+     {
+      "text": "ומומחים מרקעים שונים משוחחים עם הרב ד\"ר מיכאל לייטמן על מגוון נושאים מרתקים כגון אושר, מהות החיים, זוגיות"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "KdAfTBYA",
+    "title": "התאמה, זוגיות ואהבה",
+    "content_type": "ARTICLE",
+    "date": "2022-10-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.57,
+ "tool": "search",
+ "arguments": {
+  "query": "זוגיות",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

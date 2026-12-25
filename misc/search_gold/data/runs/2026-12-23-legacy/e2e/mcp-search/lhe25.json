@@ -1,0 +1,15 @@
+{
+ "result": {
+  "results": []
+ },
+ "seconds": 0.35,
+ "tool": "search",
+ "arguments": {
+  "query": "01/09/2015",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

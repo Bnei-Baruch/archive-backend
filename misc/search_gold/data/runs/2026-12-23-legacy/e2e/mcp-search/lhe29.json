@@ -1,0 +1,168 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "XTb1SL0a",
+    "title": "בזכות נשים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "nm2qPMDk",
+    "title": "נשים צדקניות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "Uf4wMks7",
+    "title": "נשים וקריירה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "N8sNVBuE",
+    "title": "חיבור בין נשים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "LGZCVGnC",
+    "title": "נשים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "PGWxQW0w",
+    "title": "הפצה לנשים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "e2kN9ggm",
+    "title": "רב\"ש > רשומות > 216. ענין נשים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "ענין נשים\n\"נשים במאי קא זכין... דנטרי לגבריא\" (ברכות י\"ז ע\"א)."
+     },
+     {
+      "text": "ענין נשים היינו הרצון לקבל, שהוא בחינת שלא לשמה. ואיזו זכות יש להאדם אם עובד שלא לשמה."
+     },
+     {
+      "text": "נמצא שנשים, היינו אלו שהן בחינת שלא לשמה, משום \"דמנטרי לגבריא\". גבר הוא בחינת משפיע."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "k771G29J",
+    "title": "לשון הרע",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "iWPWpSNy",
+    "title": "שיחה עם נשים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "gFxI4orx",
+    "title": "טבע ותפקיד האישה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "doBIQQNE",
+    "title": "תפילה של אישה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "0sgf5Bx4",
+    "title": "רשב\"י > זוהר לעם > כרך ז' > שלח לך > נשים דעתן קלה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "נשים דעתן קלה\n[נשין דעתייהו קלה]\n\n241."
+     },
+     {
+      "text": "נשים, מהו הטעם שדעתן קלה?\nשאל על האישה העליונה, המלכות."
+     },
+     {
+      "text": "נשים דעתן קלה, כי בדעת של הנוקבא אין מציאות הארת המנעולא כלל, כמו בדעת דז\"א, אלא ממלכות דמפתחא לבדה."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.45,
+ "tool": "search",
+ "arguments": {
+  "query": "נשים",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

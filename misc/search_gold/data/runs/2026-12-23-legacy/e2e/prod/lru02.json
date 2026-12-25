@@ -1,0 +1,502 @@
+{
+ "session_id": "5e3683b826d0958e089b284685e7e937",
+ "seconds": 304.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "5e3683b826d0958e089b284685e7e937",
+  "cache_hit": false,
+  "query": "шамати нет никого кроме него",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 60119,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "hFeGidcS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Нет никого, кроме Него",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямой источник: статья Бааль Сулама «Шамати», №1 «Нет никого, кроме Него». Совпадает с запросом по названию и содержанию.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Сказано: «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>», что означает, что <em>нет</em> никакой другой силы в мире, у которой была бы"
+     },
+     {
+      "field": "content",
+      "text": "И тогда он приходит к решению, что <em>нет</em> <em>никого</em>, кто мог бы помочь ему, <em>кроме</em> самого Творца."
+     },
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; <em>Шамати</em> &gt; 1. <em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "udjDlN06",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > О страхе и боязни, которые иногда посещают человека",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник «Шамати», статья 138. Текст прямо содержит фразу «нет никого кроме Него» в контексте страха и преодоления.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Когда у человека возникает состояние страха, он должен знать, что «<em>нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>» – так сказано"
+     },
+     {
+      "field": "content",
+      "text": "Очевидно, это для того, чтобы он мог преодолеть и сказать: «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»."
+     },
+     {
+      "field": "content",
+      "text": "перед небесами, которого он [хочет] удостоиться, должен быть в таком же виде страха, который есть у <em>него</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JMcmIr1P",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Что такое \"иные боги\" в работе ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник «Шамати», статья 15 («Что такое иные боги в работе»). Фраза «нет никого, кроме Него» раскрывается в тексте статьи.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "И если человек верит в то, что написано: «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>», но все посторонние мысли послал Творец"
+     },
+     {
+      "field": "content",
+      "text": "Ибо «<em>нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»."
+     },
+     {
+      "field": "content",
+      "text": "Поэтому, когда человек приучил себя идти путями отдачи, у <em>него</em>, автоматически, <em>нет</em> получающих келим."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-256630",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Единственность силы, управляющей нами, ч.1",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-12-03",
+    "original_language": "ru",
+    "reason": "Материал по статье «Шамати» «Нет никого кроме Него» с цитатами из текста, часть 1 серии о единственности силы, управляющей миром.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*Сила, определяющая весь мир*\n\n*Бааль Сулам, \"<em>Шамати</em>\", \"<em>Нет</em> <em>Никого</em> <em>кроме</em> <em>Него</em>\": Сказано: \"<em>Нет</em> <em>никого</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>кроме</em> <em>Него</em>\", что означает, что <em>нет</em> никакой другой силы в мире, у которой была бы возможность что-то сделать"
+     },
+     {
+      "field": "content",
+      "text": "против Творца.* Или проще сказать, <em>нет</em> в мире <em>никого</em> и ничего <em>кроме</em> Творца."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-256659",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Единственность силы, управляющей нами, ч.5",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-12-07",
+    "original_language": "ru",
+    "reason": "Материал по статье «Шамати» «Нет никого кроме Него», часть 5 той же серии, с прямыми цитатами из текста.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "** *Долгий путь к Творцу*\n\n*Бааль Сулам, \"<em>Шамати</em>\", \"* <em>Нет</em> <em>Никого</em> <em>кроме</em> <em>Него</em> *\": И только если на самом"
+     },
+     {
+      "field": "content",
+      "text": "*И все для того, чтобы он увидел, что <em>нет</em> у <em>него</em>* правильного, *полного единения с Творцом.*\n\nТо есть"
+     },
+     {
+      "field": "content",
+      "text": "Они, конечно, хотели бы найти Творца в своей жизни, но если Его <em>нет</em>, то можно заняться и чем-то другим"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-256633",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Единственность силы, управляющей нами, ч.2",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-12-04",
+    "original_language": "ru",
+    "reason": "Материал по статье «Шамати» «Нет никого кроме Него», часть 2 той же серии, с цитатами из текста Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*Театр Творца*\n\n*Бааль Сулам, \"<em>Шамати</em>\", \"<em>Нет</em> <em>Никого</em> <em>кроме</em> <em>Него</em>\": И это метод исправления, называемый"
+     },
+     {
+      "field": "content",
+      "text": "На самом деле я должен четко определить, что нахожусь только лишь в поле Творца, и <em>нет</em> <em>никого</em> другого"
+     },
+     {
+      "field": "content",
+      "text": "от устремления к Творцу, отбросить его от мысли, что лишь одна сила, лишь один Творец действует на <em>него</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-268667",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Коронавирус учит взаимному поручительству",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-08-02",
+    "original_language": "ru",
+    "reason": "Урок по статье «Шамати» «Нет никого кроме Него» (01.08.2020), где эта тема раскрывается в современном контексте.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Из урока по статье \"<em>Шамати</em>\", \"<em>Нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>\", 01.08.2020"
+     },
+     {
+      "field": "content",
+      "text": "Мы видим в вирусе работу той самой высшей силы, <em>кроме</em> которой ничего <em>нет</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "находится в нас в духовной форме, и так продвинемся в сторону Творца, к Его пониманию, к тому, что \"Нет <em>никого</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-55343",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Беглые мысли по \"Шамати\" - Нет никого кроме Него",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-09-22",
+    "original_language": "ru",
+    "reason": "Статья-размышление по «Шамати» с тем же названием «Нет никого кроме Него», основанная на уроке конгресса в Торонто.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Беглые мысли по \"<em>Шамати</em>\" - <em>Нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "6-го урока конгресса в Торонто, 18.09.2011\n\nПредыдущие сообщения на эту тему:\n\nМир, в котором \"Нет <em>никого</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>никого</em> <em>кроме</em> <em>Него</em>\"\n\nРука, разбивающая идолов\n\nЗа лицами людей скрывается Творец…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-34357",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Через полосу препятствий",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-02-03",
+    "original_language": "ru",
+    "reason": "Урок на конгрессе в Берлине-2011 по статье «Шамати» «Нет никого, кроме Него». Разбирает тот же текст в формате лекции.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "**\n\n** *Конгресс Берлин-2011, урок 4:*\n\n** *Бааль Сулам, \"<em>Шамати</em>\", \"<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>\": И только"
+     },
+     {
+      "field": "content",
+      "text": "Это то, чем занимается Творец : Он постоянно показывает человеку огромную черную пустоту внутри <em>него</em>,"
+     },
+     {
+      "field": "content",
+      "text": "Ничего другого в нас <em>нет</em>, <em>кроме</em> ощущения, и осознаем мы только то, что ощущаем."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EjV75Rxl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Шамати, 15. Что такое \"иные боги\" в работе ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-04-21",
+    "original_language": "he",
+    "reason": "Урок Бааль Сулам «Шамати», статья 15, с Михаэлем Лайтманом. Фраза о «нет никого, кроме Него» обсуждается в вопросах и ответах.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Как укрепиться в «<em>нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»?\nМ. Лайтман: Не разделяемся."
+     },
+     {
+      "field": "content",
+      "text": "Как удерживать все время «<em>нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»?\nМ."
+     },
+     {
+      "field": "content",
+      "text": "Когда он пишет: «Вера в «<em>нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»»."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Bjt7OhuQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Шамати, 217. Если не я себе, то кто мне",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-02-02",
+    "original_language": "he",
+    "reason": "Урок по «Шамати», статья 217. Обсуждается работа с принципом «нет никого, кроме Него».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "и «<em>нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>». Как правильно мы с этим работаем?\nМ."
+     },
+     {
+      "field": "content",
+      "text": "Но как здесь работает, это «<em>нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»?\nМ."
+     },
+     {
+      "field": "content",
+      "text": ", и в конце говорим: «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>». Понятно, что все приходит от <em>Него</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GpU14TMw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Шамати, 15. Что такое \"иные боги\" в работе  (в записи от 08.10.21)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-06-23",
+    "original_language": "he",
+    "reason": "Урок по «Шамати», статья 15 (запись 2021 года). Разбирается фраза «нет никого, кроме Него».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "То есть «вне Творца» постепенно исчезает, и остается только «<em>нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>». И это цель."
+     },
+     {
+      "field": "content",
+      "text": "Всё приходит от Творца, «<em>нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>»."
+     },
+     {
+      "field": "content.language",
+      "text": "И если человек верит в то, что написано: «Нет <em>никого</em> <em>кроме</em> Него», но все посторонние мысли послал Творец"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "M8c8yVL1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Шамати, 238. Счастлив муж, который не забывает Тебя, и человек, который вкладывает силы в Тебя",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-01-29",
+    "original_language": "he",
+    "reason": "Урок по «Шамати», статья 238, где Лайтман читает статью Бааль Сулам «Нет никого, кроме Него».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Чтец:  Бааль Сулам «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»\nСказано: «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>», что означает, что <em>нет</em>"
+     },
+     {
+      "field": "content",
+      "text": "Это была эта статья «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»."
+     },
+     {
+      "field": "content",
+      "text": ", тема этого урока «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YZnasFQb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Шамати, 138. О страхе и боязни, которые иногда посещают человека | Шамати, 221. Власть всех",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-06-28",
+    "original_language": "he",
+    "reason": "Урок по «Шамати», статьи 138 и 221. Разбирается фраза «нет никого, кроме Него» в контексте страха и власти Творца.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "На самом деле <em>нет</em> внутреннего или внешнего – <em>нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "Вопрос (Ж Интернет): Что значит преодолеть страх и сказать, что нет <em>никого</em> <em>кроме</em> Него?"
+     },
+     {
+      "field": "content.language",
+      "text": "А «равновесием» называется, когда я чувствую внутри себя, что нет <em>никого</em> <em>кроме</em> Него."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0mkq7ck1",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Мысль есть свойство питания",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник «Шамати», статья 247. В тексте упоминается «нет никого, кроме Него» в связи с управлением мыслями.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "То есть чтобы мысли его всегда были во власти Единого, ведь сказано: «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>», и [только"
+     },
+     {
+      "field": "content",
+      "text": "] «Он совершает и будет совершать все действия», и <em>нет</em> ни одного творения в мире, которое могло бы отделить"
+     },
+     {
+      "field": "content",
+      "text": "А, поскольку он не думает об этих двух телах, они умрут, ведь у них <em>нет</em> питания, и им нечем поддерживать"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OPndqRM0",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Мудрец входит в город",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник «Шамати», статья 126. Фраза «нет никого, кроме Него» используется в тексте как образ преодоления страха.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Тогда ему говорят: «<em>Нет</em> льва на дороге», т.е. как сказано: «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>»."
+     },
+     {
+      "field": "content",
+      "text": "Ибо <em>нет</em> никакой другой силы, <em>кроме</em> <em>Него</em>, как сказано: «И Творец сделал так, чтобы боялись Его»."
+     },
+     {
+      "field": "content",
+      "text": "А откуда у <em>него</em> будет знание, что он работает в святости? Тогда ему говорят: «Мудрец дома», т.е."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sqCAWyUT",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Что такое три тела в человеке ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник «Шамати», статья 36. Фраза «нет никого, кроме Него» встречается в контексте работы с мыслями.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Другими словами, чтобы мысль его всегда была во власти Единого, то есть, как сказано, «<em>нет</em> <em>никого</em>, <em>кроме</em>"
+     },
+     {
+      "field": "content",
+      "text": "И чтобы человек спасся от [этих] двух тел, и они не мешали святости, и у <em>него</em> была бы способность пользоваться"
+     },
+     {
+      "field": "content",
+      "text": "И поэтому человек должен стараться и прилагать усилия, чтобы у <em>него</em> не возникало мыслей о том, что касается"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru02",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "шамати нет никого кроме него",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Shamati",
+  "weight": 536.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=bs_qMUUn22b_hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:13:47"
+}

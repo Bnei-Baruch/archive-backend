@@ -1,0 +1,374 @@
+{
+ "session_id": "db6dfed18a580ae7d20e5351be4ea6d7",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "db6dfed18a580ae7d20e5351be4ea6d7",
+  "cache_hit": false,
+  "query": "ТЭС",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43209,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "53WMbmJ5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "О важности изучения ТЭС",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы в Пути",
+    "date": "2025-04-01",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана «О важности изучения ТЭС» в доступной форме объясняет, что такое ТЭС и зачем его изучать.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Я не помню ни одного урока, чтобы не было изучения <em>ТЭС</em>, хотя бы полчаса."
+     },
+     {
+      "field": "description.language",
+      "text": "Что изменилось в восприятии <em>ТЭС</em> за последние поколения? Нужно ли изучать <em>ТЭС</em>, даже если не хочется?"
+     },
+     {
+      "field": "content",
+      "text": "Беседы в пути\n\nО важности изучения <em>ТЭС</em>\n\nВопрос: По поводу <em>ТЭС</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xtKmrbb9",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Учение десяти сфирот (ТЭС)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Основной источник «Учение десяти сфирот» (ТЭС) Бааль Сулама, прямо соответствующий запросу.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Jdik7F3F",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок 11. Учение Десяти Сфирот. Том 1.  Часть 1.  Внутреннее созерцание,  пп.33-35",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Учение десяти сфирот (ТЭС)",
+    "date": "2023-02-12",
+    "original_language": "ru",
+    "reason": "Ежедневный урок Михаэля Лайтмана по «Учению десяти сфирот», том 1, часть 1, пункты 33–35. Это урок о тексте ТЭС, а не сам текст.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gSJAY6dL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок 10. Учение Десяти Сфирот. Том 1. Часть 1. Внутреннее созерцание, пп. 29-31",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Учение десяти сфирот (ТЭС)",
+    "date": "2023-01-15",
+    "original_language": "ru",
+    "reason": "Урок Михаэля Лайтмана по ТЭС, том 1, часть 1, пункты 29–31 («Внутреннее созерцание»).",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "O0wr6ax7",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок 9. Учение Десяти Сфирот. Том 1. Часть 1. Внутреннее созерцание, пп. 24- 27",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Учение десяти сфирот (ТЭС)",
+    "date": "2023-01-01",
+    "original_language": "ru",
+    "reason": "Урок Михаэля Лайтмана по ТЭС, том 1, часть 1, пункты 24–27 («Внутреннее созерцание»).",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7uLuVRCu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок 8. Учение Десяти Сфирот. Том 1. Часть 1. Внутреннее созерцание, пп. 21 - 22 ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Учение десяти сфирот (ТЭС)",
+    "date": "2022-12-18",
+    "original_language": "ru",
+    "reason": "Урок Михаэля Лайтмана по ТЭС, том 1, часть 1, пункты 21–22 («Внутреннее созерцание»).",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IUe9hTJN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок 7.  Учение Десяти Сфирот. Том 1. Часть 1. Внутреннее созерцание, пп. 18 - 20",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Учение десяти сфирот (ТЭС)",
+    "date": "2022-12-04",
+    "original_language": "ru",
+    "reason": "Урок Михаэля Лайтмана по ТЭС, том 1, часть 1, пункты 18–20 («Внутреннее созерцание»).",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gx4bylGv",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок 6. Учение Десяти Сфирот. Том 1. Часть 1.  Внутреннее созерцание,  пп.14-17",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Учение десяти сфирот (ТЭС)",
+    "date": "2022-11-20",
+    "original_language": "ru",
+    "reason": "Урок Михаэля Лайтмана по ТЭС, том 1, часть 1, пункты 14–17 («Внутреннее созерцание»).",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ESGSjcdU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Изучение ТЭС – без чертежей ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы в Пути",
+    "date": "2025-08-18",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана «Изучение ТЭС – без чертежей» о методике изучения ТЭС.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Изучение <em>ТЭС</em> – без чертежей"
+     },
+     {
+      "field": "description",
+      "text": "Стоит ли чертить схемы, чертежи при изучении <em>ТЭС</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "J8U7Woot",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Учение десяти сфирот (ТЭС)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-02-12",
+    "reason": "Коллекция, объединяющая материалы по «Учению десяти сфирот» (ТЭС).",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Учение десяти сфирот (<em>ТЭС</em>)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "OqZMFGHu",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Предисловия > Предисловие к Учению десяти сфирот (ТЭС)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Предисловие Бааль Сулама к «Учению десяти сфирот» (ТЭС), авторитетный первоисточник по теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Йегуда Лейб Алеви Ашлаг (Бааль Сулам)\nПредисловие к <em>Учению десяти сфирот</em> (<em>ТЭС</em>)\n1."
+     },
+     {
+      "field": "content.language",
+      "text": "И это эта книга – «<em>Учение Десяти Сфирот</em> Ари», в которой я собрал из книг Ари, в особенности его книги"
+     },
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Предисловия &gt; Предисловие к Учению десяти сфирот (<em>ТЭС</em>)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sPVGAuFW",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Предисловие к Учению Десяти Сфирот",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Адаптированная литературная обработка предисловия к «Учению десяти сфирот» из сборника трудов Бааль Сулама (МАК).",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Предисловие к <em>Учению Десяти Сфирот</em>\nадаптированный, литературно обработанный текст для ознакомления"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QryM4tO1",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Учение десяти сфирот (ТЭС) > Том 6",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Том 6 основного текста «Учение десяти сфирот» (ТЭС) Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Учение десяти сфирот (<em>ТЭС</em>) &gt; Том 6"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lwWdDYpb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Учение десяти сфирот (ТЭС) > Том 5",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Том 5 основного текста «Учение десяти сфирот» (ТЭС) Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Учение десяти сфирот (<em>ТЭС</em>) &gt; Том 5"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vFzrs05u",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Учение десяти сфирот (ТЭС) > Том 4",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Том 4 основного текста «Учение десяти сфирот» (ТЭС) Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Учение десяти сфирот (<em>ТЭС</em>) &gt; Том 4"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "e2jgBKLL",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Учение десяти сфирот (ТЭС) > Том 1",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Том 1 основного текста «Учение десяти сфирот» (ТЭС) Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Учение десяти сфирот (<em>ТЭС</em>) &gt; Том 1"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cJfmz0It",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Учение десяти сфирот (ТЭС) > Том 3",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Том 3 основного текста «Учение десяти сфирот» (ТЭС) Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Учение десяти сфирот (<em>ТЭС</em>) &gt; Том 3"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SoWJRPDf",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Учение десяти сфирот (ТЭС) > Том 2",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямой первоисточник: Бааль Сулам, «Учение десяти сфирот» (ТЭС), том 2. Это часть основного текста, а не корневой элемент библиотеки.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Учение десяти сфирот (<em>ТЭС</em>) &gt; Том 2"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru09",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "ТЭС",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Talmud Eser Sphirot",
+  "weight": 243.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/9xNFLSSp",
+    "result_type": "sources",
+    "uid": "9xNFLSSp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:28:56"
+}

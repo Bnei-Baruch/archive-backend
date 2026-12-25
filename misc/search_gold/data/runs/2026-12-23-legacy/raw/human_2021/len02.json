@@ -1,0 +1,42 @@
+{
+ "query": {
+  "id": "len02",
+  "kind": "legacy",
+  "language": "en",
+  "query": "zohar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "yUcfylRm",
+   "score": 0,
+   "title": "Rashbi > Zohar for All > Vol. 1 > Introduction of The Book of Zohar > The Rose",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "m3u0BC6T",
+   "score": 0,
+   "title": "The Wisdom of Kabbalah > What Is Kabbalah? > The Zohar",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "AwGBQX2L",
+   "score": 0,
+   "title": "Rashbi > Zohar for All",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

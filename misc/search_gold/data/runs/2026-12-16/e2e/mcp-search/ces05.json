@@ -1,0 +1,15 @@
+{
+ "result": {
+  "results": []
+ },
+ "seconds": 0.16,
+ "tool": "search",
+ "arguments": {
+  "query": "cómo se llama la luz que sale de azmuto",
+  "language": "es",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

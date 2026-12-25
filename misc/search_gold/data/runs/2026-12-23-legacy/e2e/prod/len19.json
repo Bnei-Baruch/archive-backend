@@ -1,0 +1,252 @@
+{
+ "session_id": "e3d6252573d7ad72802e0f111fd09740",
+ "seconds": 1059.0,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "e3d6252573d7ad72802e0f111fd09740",
+  "cache_hit": false,
+  "query": "yeshivat haverim",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 33810,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "HJOKDnLA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-09-22",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Kr1yMVlL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-09-01",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WORVvPRF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-30",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vsLz7LdD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-25",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "awy0PrfE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-18",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jf4kfI8x",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-17",
+    "original_language": "ru",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uxgnv7um",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-28",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UdS8RLIe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-21",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim' with Michael Laitman listed as lecturer, a direct match for the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DILPql7I",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-07",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "l2LJoRc9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-05",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QIQXAjBY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Global Yeshivat Haverim",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-06-30",
+    "original_language": "he",
+    "reason": "Unit titled 'Global Yeshivat Haverim', a direct match for the query's social gathering event.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Global <em>Yeshivat</em> <em>Haverim</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len19",
+  "kind": "legacy",
+  "language": "en",
+  "query": "yeshivat haverim",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ישיבת חברים",
+  "weight": 97.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/events/friends-gatherings",
+    "result_type": "landing_pages",
+    "uid": "friends_gatherings",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:45:57"
+}

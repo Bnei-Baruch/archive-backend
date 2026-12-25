@@ -1,0 +1,229 @@
+{
+ "session_id": "c588c9df84291c0d68e318bd1379f4a0",
+ "seconds": 304.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "c588c9df84291c0d68e318bd1379f4a0",
+  "cache_hit": false,
+  "query": "פתיחה",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 49124,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "lHiJiMFM",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "פתיחה לחכמת הקבלה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "reason": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על המאמר \"פתיחה לחכמת הקבלה\". היא נגישה לקהל רחב ומתאימה למי שמחפש מבוא לנושא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על המאמר \"<em>פתיחה</em> לחכמת הקבלה\" של בעל הסולם."
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "kB3eD83I",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > הקדמות > פתיחה לחכמת הקבלה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "זהו המאמר \"פתיחה לחכמת הקבלה\" של בעל הסולם, מקור מרכזי שמתאים במדויק לחיפוש \"פתיחה\" בהקשר של מבוא לחכמת הקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "עולם התיקון ומ\"ה החדש שיצא מהמצח דא\"ק\nקיב) והנה נתבאר היטב, מתחילת <em>הפתיחה</em> [<em>פתיחה</em> לחכמת הקבלה] עד כאן,"
+     },
+     {
+      "field": "content",
+      "text": "<em>פתיחה</em> לחכמת הקבלה\n\n\n\nא) רבי חנניא בן עקשיא אומר: רצה הקב\"ה לזכות את ישראל לפיכך הרבה להם תורה ומצות שנאמר"
+     },
+     {
+      "field": "title",
+      "text": "בעל הסולם &gt; הקדמות &gt; <em>פתיחה</em> לחכמת הקבלה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Na9MmPeQ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "פתיחה לחכמת הקבלה (קליפ)",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2023-08-27",
+    "reason": "קליפ בשם “פתיחה לחכמת הקבלה”, ומתאים לכותרת השאילתה. מדובר בקבוצת פריטים ולא במקור עצמו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>פתיחה</em> <em>לחכמת</em> <em>הקבלה</em> (קליפ)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "IE2sFFPH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > הקדמות > פתיחה כוללת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "\"פתיחה כוללת\" של בעל הסולם הוא מאמר מבוא כללי לחכמת הקבלה, ולכן מתאים לחיפוש של \"פתיחה\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וכאן אבוא בקצרה, כי חפצי <em>בפתיחה</em> כוללת הזו, ליתן לפני המעיין מושג כללי ונאמן, בהקפת רוב החכמה הארוכה הזו"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>פתיחה</em> כוללת\nלהבקיאים בע\"ח, וגם שוה לכל נפש, ע\"ד מתחילה למגמר והדר למיסבר:\n\n(אות א') אמרו ז\"ל, אין לך"
+     },
+     {
+      "field": "title",
+      "text": "בעל הסולם &gt; הקדמות &gt; <em>פתיחה</em> כוללת"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Q8331iRZ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > ביאור לפתיחה לחכמת הקבלה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "זהו ביאור של הרב\"ש למאמר \"פתיחה לחכמת הקבלה\", ומתאים למי שמחפש הסבר מעמיק על המבוא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ביאור למאמר \"<em>פתיחה</em> לחכמת הקבלה\"\n\nד' בחינות דאור ישר\nתחילת הלימוד היא אודות הבחינה שנקראת: \"הקשר שיש בין"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SOibuJuk",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. פתיחה כוללת - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "זהו קיצור של \"בעל הסולם. פתיחה כוללת\" מאת מיכאל לייטמן, והוא מציג את המבוא הכללי בצורה מקוצרת ונגישה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. <em>פתיחה</em> כוללת - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QH14QIWF",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. הקדמה לפתיחה לחכמת הקבלה - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של הקדמה לספר “פתיחה לחכמת הקבלה” של בעל הסולם, ומתאים לשם השאילתה. זהו קיצור ולא הטקסט המלא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. הקדמה לפתיחה <em>לחכמת</em> <em>הקבלה</em> - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6tr0R6F5",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. מבוא לפתיחה לחכמת הקבלה - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של מבוא ל“פתיחה לחכמת הקבלה” של בעל הסולם, ומתאים לשם השאילתה. זהו קיצור ולא הטקסט המלא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מבוא <em>ל\"פתיחה</em> <em>לחכמת</em> <em>הקבלה\"</em>\nהקדמה <em>לפתיחה</em> <em>לחכמת</em> <em>הקבלה</em>\nא) כל העולמות, העליונים והתחתונים, נמצאים בפנימיות"
+     },
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. מבוא לפתיחה <em>לחכמת</em> <em>הקבלה</em> - קיצור"
+     },
+     {
+      "field": "content.language",
+      "text": "אמנם יש בזה דבר גדול וראוי לפרסמו: כי יש סגולה נפלאה לאין ערוך לעוסקים <em>בחכמת</em> <em>הקבלה</em>."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe03",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פתיחה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מאמר בקבלה",
+  "weight": 474.2,
+  "comment": "If date older then week, article goes first.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/XZoflItG",
+    "result_type": "collections",
+    "uid": "XZoflItG",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/Y4ybN1qM",
+    "result_type": "collections",
+    "uid": "Y4ybN1qM",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/series/c/yoLixtE4",
+    "result_type": "collections",
+    "uid": "yoLixtE4",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:38:13"
+}

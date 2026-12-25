@@ -1,0 +1,338 @@
+{
+ "session_id": "58bf2983a835825a905c164128e04410",
+ "seconds": 1059.0,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "58bf2983a835825a905c164128e04410",
+  "cache_hit": false,
+  "query": "tora",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 58879,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "2bscFWf4",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Articles > Matan Torah [The Giving of the Torah] ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's article 'Matan Torah [The Giving of the Torah]' is an authoritative source directly on the Torah concept.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Through the natural remedy of engagement in <em>Torah</em> and Mitzvot Lishma, which the Giver of the <em>Torah</em> knows"
+     },
+     {
+      "field": "content.language",
+      "text": "Matan <em>Torah</em> [The Giving of the <em>Torah</em>]\n“Love your friend as yourself” (Leviticus 19:18)\nRabbi Akiva says"
+     },
+     {
+      "field": "content.language",
+      "text": ", “This is a great Klal [collective/rule] in the <em>Torah</em>” (Beresheet Rabbah, Chapter 24).\n1) This statement"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Odf7GUTo",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 6 > Shmini > Written Torah and Oral Torah",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Zohar source passage 'Written Torah and Oral Torah' directly addresses the core concept of Torah in Kabbalah.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The law is the written <em>Torah</em>, which is ZA, and the commandment is the oral <em>Torah</em>, Malchut."
+     },
+     {
+      "field": "content.language",
+      "text": "It is called “oral <em>Torah</em>,” and it stands and exists on that mouth, called, “written <em>Torah</em>,” which is"
+     },
+     {
+      "field": "content.language",
+      "text": "Written <em>Torah</em> and Oral <em>Torah</em>\n93) “Now the Lord said to Moses, ‘Come up to Me on the mountain and remain"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Y4TA9hLP",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Weekly Torah Portion",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2025-11-26",
+    "reason": "'Weekly Torah Portion' program is an accessible, broad-audience series on Torah content.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Weekly <em>Torah</em> Portion"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "HiOIXeF7",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Baal HaSulam. Matan Torah [The Giving of the Torah] ",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-06-28",
+    "reason": "Lesson series on Baal HaSulam's 'Matan Torah [The Giving of the Torah]' offers an introduction to the topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Matan <em>Torah</em> [The Giving of the <em>Torah</em>]"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "Ub260QTj",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Baal HaSulam. Matan Torah [The Giving of the Torah] ",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-05-02",
+    "reason": "Lesson series on Baal HaSulam's 'Matan Torah [The Giving of the Torah]' offers an introduction to the topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Matan <em>Torah</em> [The Giving of the <em>Torah</em>]"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "CTR9FjCC",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Baal HaSulam. Matan Torah [The Giving of the Torah] ",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-01-19",
+    "reason": "Lesson series on Baal HaSulam's 'Matan Torah [The Giving of the Torah]' offers an introduction to the topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Matan <em>Torah</em> [The Giving of the <em>Torah</em>]"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "w7sBBakI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Baal HaSulam. Matan Torah [The Giving of the Torah] ",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2024-06-09",
+    "reason": "Lesson series on Baal HaSulam's 'Matan Torah [The Giving of the Torah]' offers an introduction to the topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam. Matan <em>Torah</em> [The Giving of the <em>Torah</em>]"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "FCtTF3xV",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Unity Day Shavuot Matan Tora",
+    "description": "",
+    "content_type": "UNITY_DAY",
+    "date": "2022-05-29",
+    "reason": "Collection grouping for the Unity Day Shavuot event on Matan Torah (the giving of the Torah), which addresses the core topic of Torah.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity Day Shavuot Matan <em>Tora</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "RjWrC3lD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity Day Shavuot Matan Tora",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2022-05-29",
+    "original_language": "he",
+    "reason": "Unit from the Unity Day Shavuot event on Matan Torah, taught by Michael Laitman, directly about the giving of the Torah.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity Day Shavuot Matan <em>Tora</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "P9qPHGnN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Unity Day Shavuot Matan Tora. Event Part",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-05-29",
+    "original_language": "he",
+    "reason": "Event part of the Unity Day Shavuot Matan Torah program, covering the Torah-giving theme.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Unity Day Shavuot Matan <em>Tora</em>. Event Part"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vhvEpoyw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Simhat Tora\", lesson 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-10-10",
+    "original_language": "he",
+    "reason": "Michael Laitman lesson on Simhat Torah (lesson 2) whose search excerpt asks what is special about Torah, so it engages the Torah concept directly.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "We always study Rabash and Baal Hasulam so what is so special about <em>Tora</em>?\nR."
+     },
+     {
+      "field": "title",
+      "text": "Lesson on the topic of \"Simhat <em>Tora</em>\", lesson 2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0MJfORma",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Assorted Notes > Oral Torah",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash's note 'Oral Torah' addresses the meaning of the oral Torah and its transmission.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "believed in the Lord and in His servant, Moses,” meaning that they believed that Moses received the <em>Torah</em>"
+     },
+     {
+      "field": "content",
+      "text": "This is called “oral <em>Torah</em>,” and every teacher gives to the public what he had received from his teacher"
+     },
+     {
+      "field": "content",
+      "text": "Oral <em>Torah</em>\n“Moses His servant” is called “faith in the sages.”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KxcMnarm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Torah Lishma",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's Shamati article 'Torah Lishma' explains the concept of studying Torah for its own sake.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Torah</em> Lishma\nI heard on Shevat 9, February 6, 1941\n<em>Torah</em> is called Lishma [for Her sake] primarily when"
+     },
+     {
+      "field": "content.language",
+      "text": "studies for this purpose, to understand that there is judgment and there is a judge, this is called <em>Torah</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "states, we see that there is judgment and there is a judge, since while we do not follow the laws of the <em>Torah</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len16",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tora",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תנך",
+  "weight": 185.0,
+  "comment": "Chronological order from most recent to oldest within each result",
+  "expected": [
+   {
+    "raw": "http://www.kabbalahblog.info/category/torah-portion/",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/FMekSMpp",
+    "result_type": "collections",
+    "uid": "FMekSMpp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?source=mr_bvA8ZB1w",
+    "result_type": "sources",
+    "uid": "bvA8ZB1w",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/X6NjpGB0",
+    "result_type": "collections",
+    "uid": "X6NjpGB0",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/mmnCkYgm",
+    "result_type": "sources",
+    "uid": "mmnCkYgm",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:45:57"
+}

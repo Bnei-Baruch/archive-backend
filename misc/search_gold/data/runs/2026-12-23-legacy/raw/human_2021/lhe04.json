@@ -1,0 +1,42 @@
+{
+ "query": {
+  "id": "lhe04",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אין עוד מלבדו",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "hFeGidcS",
+   "score": 0,
+   "title": "בעל הסולם > שמעתי > אין עוד מלבדו",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "zuwiS72C",
+   "score": 0,
+   "title": "חכמת הקבלה > עבודה רוחנית > אין עוד מלבדו",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "zuwiS72C",
+   "score": 0,
+   "title": "חכמת הקבלה > עבודה רוחנית > אין עוד מלבדו",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

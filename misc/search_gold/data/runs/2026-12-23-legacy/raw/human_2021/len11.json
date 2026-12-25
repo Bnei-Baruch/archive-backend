@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "len11",
+  "kind": "legacy",
+  "language": "en",
+  "query": "integral-education_opening-doors",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "nh24Cn1H",
+   "score": 0,
+   "title": "TV Program \"The Wisdom of Connection\": Opening Doors",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2014-03-02",
+   "passage": null
+  }
+ ]
+}

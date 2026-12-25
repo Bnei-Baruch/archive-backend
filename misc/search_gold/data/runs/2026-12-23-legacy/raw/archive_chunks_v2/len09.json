@@ -1,0 +1,229 @@
+{
+ "query": {
+  "id": "len09",
+  "kind": "legacy",
+  "language": "en",
+  "query": "arvut",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נושא בקבלה",
+  "weight": 328.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/itcVAcFn",
+    "result_type": "sources",
+    "uid": "itcVAcFn",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_qMeV5M3Y_itcVAcFn",
+    "result_type": "sources",
+    "uid": "itcVAcFn",
+    "missing": false
+   },
+   {
+    "raw": "Excerpts on topic: Arvut",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.03,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "zxFnwegW",
+   "score": 0.4873,
+   "title": "Lesson on the topic of \"The Mutual Guarantee\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2021-03-04",
+   "chunking": "paragraphs",
+   "words": 277,
+   "passage": "16. S. (47:29) Rav, it’s still not quite clear. Arvut in an action in a vessel that is not corrected or is it for the correction of the vessel? R. Arvut is the correct and complete form of connection between us, which we have to try to observe, and try to keep more and more from 0% to 100%. It's like having a person who is, God-forbid, unconscious, and he gradually regains consciousness. He opens his eyes and starts to realize that he exists, and in what a terrible way he exists. He was barely conscious, and then he checks himself. If he feels where his hands are, his legs, where he is, what's"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "dVmzzHe3",
+   "score": 0.4784,
+   "title": "Бааль Сулам. Шамати 40. Какова должна быть мера веры в учителя ",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2003-10-19",
+   "chunking": "paragraphs",
+   "words": 259,
+   "passage": "У группы всегда есть возможность идти выше разума. А у человека – не всегда, если он не включается в группу. Вопрос: Что это за работа, которая противостоит добавке авиюта? Что нужно делать, чтобы как можно быстрее прийти к следующему состоянию? М. Лайтман: Работа против добавки авиюта – это и есть вся эта работа, в вере выше разума! Я нахожусь на некой ступени. Я ее, если можно так сказать, закончил. Сделал все, что нужно сделать, довел ее до совершенства. И нахожусь теперь в этаком состоянии – \"Закончил! Что дальше?\" Дальше раскрывается мне новое решимо. Или можно сказать иначе – раскрываетс"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "WplihQSr",
+   "score": 0.4755,
+   "title": "ערבות",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "pt",
+   "date": "2022-07-17",
+   "chunking": "paragraphs",
+   "words": 155,
+   "passage": "Oren: Isso é lindo, Rav Laitman! Eu nunca pensei que no conceito de “Arvut” - “Responsabilidade Mútua” existisse toda essa realidade! Pergunto: O que o senhor deseja que pessoalmente eu alcance, relativo ao conceito da “Arvut”? Dr.Laitman: Tente descobrir que é responsável por todas as pessoas na nossa sociedade, pelo menos na sociedade em que está estudando e que eles estejam dispostos a fazer o mesmo por você. Busque descobrir a conexão, a “Arvut” entre vocês, mesmo que seja na dezena em que se encontra nas nossas classes, de acordo com o que escreve Baal HaSulam. Aí então, já sentirá a plen"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "R4pkaTFl",
+   "score": 0.4744,
+   "title": "שיעור בנושא \"תיקון השבירה\" (הכנה לכנס  אירופה)",
+   "content_type": "LESSON_PART",
+   "language": "he",
+   "date": "2019-09-14",
+   "chunking": "paragraphs",
+   "words": 294,
+   "passage": "תלמיד: כן, להוסיף. המצב הזה הוא כללי, אני מכיר היטב את מה שקורה בפתח תקווה מבחינת התהליכים האלה, זה בדיוק אותו הדבר. זאת אומרת, המערכת היא משומנת היטב לגבי הפצת חכמת הקבלה, קמפוסים, נקודות שבלב וכאן זה נעצר, משם והלאה זה עובר לטיפול חברתי, מפסיק הטיפול המפעלי ועובר לטיפול חברתי. אז יכול להיות, שזה גם צריך להיות שם, אני לא יודע, אבל יש מחלקה שככה היא נקראת? תלמיד: בטיפול החברתי? \"מחלקה אנגלית\". תלמיד: בטח שיש. אז אני פונה אליה. אלא למי עוד יש לי לפנות? תלמיד: זה בסדר גמור, אבל עד היום היתה הפרדה מאוד ברורה במערכות. את זה אני לא יודע, אצלם זה הכול יחד. תלמיד: לא, יש באמריקה מערכת שנקראת arvut te"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "656JjeLY",
+   "score": 0.4742,
+   "title": "Бааль Сулам. Предисловие к книге Зоар, пункт 34",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2023-01-11",
+   "chunking": "paragraphs",
+   "words": 196,
+   "passage": "ИНФО: (01:01:54) Здравствуйте Рав, здравствуйте друзья, дорогие подруги. Мы здесь маленькая часть рабочей группы, которая готовит по всему миру Вечер Объединения, его контент, его проведение. Мы напоминаем, что через несколько дней это начнется, мы напоминаем о физической записи, если кто-то еще не записался и хочет приехать физически, он должен в соответствии с этим, записаться. 15 января в воскресенье, в 6 вечера по Израилю, мы начнем физически собираться здесь в здании. А для тех, кто находится виртуально, в системе Арвут... это будет также с 6 вечера. Виртуальные товарищи будут сидеть в сл"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "099Z474C",
+   "score": 0.4722,
+   "title": "Lesson on the topic of \"Arvut on the Way to Lishma\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-11-11",
+   "chunking": "paragraphs",
+   "words": 220,
+   "passage": "S. I noticed that I am not thinking all day long about Arvut, I am thinking about connection and working with the friends so what is Arvut, is it a goal? Is it an action? R. Arvut is the incorporation of everyone in everyone so much so that it is impossible to perform any action, even the smallest one, not go over everyone and it depends on everyone and is realized in everyone. This is called Arvut. How else can I say this? Through discrete actions we reach actions that are integral or continuous. Yes, that is the Arvut. S. Meaning actually the Arvut is a sort of goal. It is kind of like a lig"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "qvv6Urwj",
+   "score": 0.4705,
+   "title": "פרויקט \"הארץ\"",
+   "content_type": "ARTICLE",
+   "language": "fr",
+   "date": "2017-01-12",
+   "chunking": "paragraphs",
+   "words": 177,
+   "passage": "Une attitude déterminée La seule manière pour Israël et le peuple juif d’affronter les défis qui se présentent à eux et de triompher, est de réintroduire l’unité entre les juifs. L’une des nombreuses techniques disponibles sont les cercles de connexion du mouvement Arvout, où des gens de toutes les origines et points de vue s’assoient ensemble et atteignent un niveau d’unité dont ils n’auraient pas osé rêver. Cependant, ce qui compte réellement, est de nous souvenir que nos ego n’existent pas seulement pour nous inciter à nous battre l’un contre l’autre. Ils existent pour nous servir d’assises"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "Ico9cAQK",
+   "score": 0.4653,
+   "title": "Бааль Сулам. Введение в науку Каббала (Птиха), пункт 45 (в записи от 25.06.2006)",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2025-07-09",
+   "chunking": "paragraphs",
+   "words": 273,
+   "passage": "Вопрос (Петах-Тиква-Центр): Авиют приводит к зивугу, дает силу зивугу, а в самом решимо итлабшут нет силы для зивуга. Он так пишет. М. Лайтман: Решимо дэ-авиют – это полное решимо. Там есть свой итлабшут и авиют. Итлабшут далет, потом решимо гимель, в котором есть итлабшут и авиют. Поэтому это называется полным решимо, полноценным. Так на полное решимо он делает зивуг дэ-акаа. Из итлабшут он знает, что есть перед ним. От авиюта он знает, как надо оттолкнуть, как сделать расчет, и как получить внутрь. Это говорится о парцуфе АБ. Все выстроено замечательно. А у решимо итлабшут нет авиюта, оно ра"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "k0kXsGQI",
+   "score": 0.4603,
+   "title": "Бааль Сулам. Учение Десяти Сфирот. Том 1. Часть 3. Внутреннее созерцание. Глава 12, пункт 2",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2022-07-27",
+   "chunking": "paragraphs",
+   "words": 299,
+   "passage": "Вопрос (Казахстан-Киргизстан): (12:21) Как каббалист используют авиют в экране, ведь это две противоположные вещи – авиют и экран? М. Лайтман: А как может быть экран, как ты говоришь, без авиюта? Экран означает, что я очень хочу, у меня есть большое желание получать, и несмотря на мое желание получать, у меня есть экран. Но если у меня нет авиюта, так не может быть экрана. Ученик: Но вот я пытаюсь сейчас, мы в десятке, я пытаюсь сейчас это сделать. Что у меня есть желание, чтобы получить свет. И куда я его должен направить-то? М. Лайтман: Направь на товарищей, а потом на Творца. Но не напрямую"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "Xaompzvx",
+   "score": 0.4603,
+   "title": "Baal HaSulam. Matan Torah [The Giving of the Torah] ",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2023-05-22",
+   "chunking": "paragraphs",
+   "words": 298,
+   "passage": "S. When I started the article I had a question, where do we have the conference to engage in this? I heard you say that it's through the Arvut and the Arvut is the power that we get from above. This power, this force, how do we demand it from our connection because without this force it's impossible to realize the love between us. R. You can't without Arvut, without Mutual Guarantee, you cannot come to any correct decision. S. How do we demand Arvut? R. By connecting between us as much as we can and demanding that the connection will be complete and whole and this is the way you advance from o"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "ZuGSYPAw",
+   "score": 0.4582,
+   "title": "Рабаш. Письмо 2",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2003-06-02",
+   "chunking": "paragraphs",
+   "words": 298,
+   "passage": "Конечно, я забочусь об общности. Ведь без общности что я буду делать? Я являюсь ее частью – с тем, чтобы получать силы для приближения к Творцу. Не знаю, как здесь провести границу. С одной стороны, человек обязан быть в общности; а с другой стороны, в общности не должно быть ситуации типа: «Да кто я вообще такой?» Тогда человек не будет требовать от себя ничего и не будет видеть себя, как часть, которая обязана достичь слияния с Творцом. Тогда ты не работаешь со своим авиютом, а сводишь его к нулю. Тебе нужно, чтобы авиют постоянно рос, ты не только упраздняешь его. Да, ты упраздняешь его, чт"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "LnuvooYr",
+   "score": 0.4581,
+   "title": "ערבות בתוך העשירייה",
+   "content_type": "LIKUTIM",
+   "language": "fr",
+   "date": "2021-06-04",
+   "chunking": "paragraphs",
+   "words": 290,
+   "passage": "Congrès Virtuel Mondial La Kabbale pour Tous “De la Dizaine à Un “ (4-6 Juin 2021) Leçon 2 : “L'Arvout (Solidarité) dans la dizaine” 1.Likutei Halachot, Hoshen Mishpat, Hilchot Arev C'est précisément par l'Arvout, lorsque tous sont considérés comme un seul être, qu'ils peuvent observer la Torah, puisque l'essence de l'amour et de l'unité est dans le désir, lorsque chacun est satisfait de son ami, il n'y a pas de disparité de désir entre eux, et ils sont tous inclus dans un seul désir. Par cela, ils sont incorporés dans le désir supérieur, qui est le but final de l'unité. 2. Baal HaSoulam, \"L'A"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "Tl8V3EL2",
+   "score": 0.458,
+   "title": "Lesson on the topic of \"Working in Mutual Responsibility\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-01-02",
+   "chunking": "paragraphs",
+   "words": 200,
+   "passage": "S. So from your perspective the best request for the friends. What is it? R. I want all of them to reach the end of correction and I'm willing to dedicate my entire life to it. S. Including the fact that the reward for my work will go to them? R. Of course, otherwise you enter a Klipot, a shell. I am helping them in order to profit off of them, so it's better if you don't even start. 36. S. (01:08:19) Is Arvut a means to reach adhesion with the Creator or is it the goal itself? Meaning Arvut and adhesion with the Creator, is that the same? R. No, Arvut, it’s the vessel and with this vessel tha"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "cJ54Ykhm",
+   "score": 0.4575,
+   "title": "Baal HaSulam. The Arvut (Mutual Guarantee)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2023-10-02",
+   "chunking": "paragraphs",
+   "words": 297,
+   "passage": "R. You need to connect everyone together between everyone and for one goal. That's it. That's why it's called Arvut. 36. S. (01:28:50) How can we relate correctly to one another in a virtual environment and in an equal effort? R. Yes, he is right. S. How to do it in a virtual environment? That's how we are studying, how to relate correctly? R. You are a virtual generation, I cannot say that about myself because I barely use it. Try to be connected between you in such a way that the connection between you will be just as you enter one room. All those who sign up for the Arvut system need to see"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "wi5nkZIk",
+   "score": 0.4573,
+   "title": "Baal HaSulam. The Arvut (Mutual Guarantee), lesson 3",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2021-08-09",
+   "chunking": "paragraphs",
+   "words": 296,
+   "passage": "29. S. (52:40) Arvut seems like something so big that comes from the Creator, what actions in the 10 when we talk with them, summarizing something trying to implement it, does this bring us closer to Arvut? R. It is written about this in many places in the articles that the internal incorporation of desires and intentions between us are called Arvut. By this we all build this internal system, this network between us, the network of relationships in which we have the importance of the Creator, the importance of us being together and how we come to the Creator, how we demand from Him, how we giv"
+  }
+ ]
+}

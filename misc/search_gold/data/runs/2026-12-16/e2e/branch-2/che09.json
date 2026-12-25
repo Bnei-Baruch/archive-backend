@@ -1,0 +1,613 @@
+{
+ "session_id": "2d258b7b9eb94a04efbe52f364d0d613",
+ "seconds": 20.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "2d258b7b9eb94a04efbe52f364d0d613",
+  "cache_hit": false,
+  "query": "איך להתייחס אל העבר",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"איך להתייחס אל העבר\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"איך להתייחס אל העבר\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"להתייחס לעבר\",\"size\":12}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"how to relate to the past\",\"size\":12}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13605,
+     "input_tokens": 12838,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 767,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 6299
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 33752,
+     "input_tokens": 33652,
+     "cached_input_tokens": 12834,
+     "uncached_input_tokens": 2,
+     "output_tokens": 100,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1079
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 79792,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "semantic_search",
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "5NprpuAe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "איך להתייחס לעבר?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2021-07-11",
+    "original_language": "he",
+    "reason": "מאמר בהשראת \"New Life\" העונה ישירות על השאלה כיצד להתייחס לעבר, ומסביר שהלימוד מהעבר נועד לעתיד בלבד.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "איך להתייחס לעבר?\nמה כדאי ללמוד ממה שעבר עלינו בחיים? איך נכון להתייחס לעבר? מהו הריפוי הטוב ביותר למי שחווה חיים קשים?\nבאופן כללי, מה שחשוב ללמוד מהעבר הוא איך לעשות פחות טעויות ולכוון את עצמנו מרגע זה והלאה למטרה הכי נעלה שנוכל להשיג בחיים. שקיעה בעבר שלא לצורך הפקת לקחים ומוסר השכל לעתיד, זו בעיה גדולה מאוד. הרי רגע שעבר, כבר לא חוזר. אז בשביל מה להחיות אותו? הוא התרחש רק כדי שאני אלמד ממנו משהו, ואמשיך הלאה בצורה נכונה. רק לצורך העתיד. כל עוד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KiltOkBJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "איך להתייחס לעבר?",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2018-01-07",
+    "original_language": "he",
+    "reason": "תוכנית New Life 942 שכותרתה \"איך להתייחס אל העבר\" ונושאה זהה לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Вопрос: Как противостоять неприятным событиям, произошедшим в прошлом?\nОтвет: Я не борюсь с прошлым, а меняю его на будущее. Нужно заниматься достижением будущего, а не зарываться в своем прошлом. Это неправильный подход.\nЯ стираю все свое прошлое, а если это не получается легко, то насильно перечеркиваю его. Когда мгновение прошло, оно уже в прошлом, его уже не вернешь, так зачем к нему возвращаться? Оно уже умерло, и зачем воскрешать мертвых?\nВ"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "41XO3keQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סוכות 2003, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2003-10-10",
+    "original_language": "ru",
+    "reason": "אותו שיעור סוכות 2003 מציג את הנושא של היחס אל העבר: לא לחזור על העבר אלא לגשת אליו מחדש בנסיבות חדשות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בדיוק כמו שניגשתם <em>אל</em> <em>העבר</em>, משם תלמדו <em>איך</em> לגשת, אבל <em>אל</em> תחזרו על <em>העבר</em> אלא בתנאים חדשים, בנסיבות חדשות."
+     },
+     {
+      "field": "content.language",
+      "text": "אף פעם <em>אל</em> תצטערו על <em>העבר</em>, תמיד תנסו לא לחזור אליו, אלא מחדש, במצבים שלכם, תנסו לחפש משהו חדש."
+     },
+     {
+      "field": "content.language",
+      "text": "אז אנחנו מדברים האחד עם השני רק על הקבוצה, רק על <em>איך</em> <em>להתייחס</em> <em>אל</em> הקבוצה, <em>איך</em> <em>להתייחס</em> <em>אל</em> החבר, או על הלימוד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bbC2q0C2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. כו. העתיד של האדם תלוי וקשור בהודאה על העבר",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-12-16",
+    "original_language": "he",
+    "reason": "שיעור על שמעתי מאמר כ\"ו העוסק ישירות בהודאה על העבר ובקשר שבין העתיד לעבר, והשאלה כיצד להתייחס אליו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "תתאר לעצמך את המצב שהוא כך, כי באמת זה כך. אנחנו כך צריכים לחשוב.\nשאלה: יוצא מהמאמר שאנחנו צריכים לשמוח על מה שהשגנו, להודות על זה, ושמהנקודה הזאת גם לעתיד, ואני רוצה לדבר על הגישה שכל היום אדם צריך להתחיל מחדש את עבודתו. אני מדבר על חברים, אני מנסה לעורר אותם, \"איזה חיבור השגנו בכנס\", \"לא היה כזה דבר\" אבל תגובתם אלי מה אתה מדבר, זה עבר, צריך לשכוח מזה, זה קרה ואנחנו צריכים להמשיך קדימה, ומה שהיה היה?\nמי אומר כך? דבר כזה אסור לשמו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pUheUflN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סוכות 2003. שיעור 2 (מוקלט מתאריך 10.10.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-23",
+    "original_language": "ru",
+    "reason": "שיעור של מיכאל לייטמן שבו מודגש שאין להצטער על העבר ולא לחזור אליו, אלא לחפש חדש בתנאים חדשים, וגם איך להתייחס נכון.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "בדיוק כמו שניגשתם <em>אל</em> <em>העבר</em>, משם תלמדו <em>איך</em> לגשת, אבל <em>אל</em> תחזרו על <em>העבר</em> אלא בתנאים חדשים, בנסיבות חדשות."
+     },
+     {
+      "field": "content",
+      "text": "אף פעם <em>אל</em> תצטערו על <em>העבר</em>, תמיד תנסו לא לחזור אליו, אלא מחדש, במצבים שלכם, תנסו לחפש משהו חדש."
+     },
+     {
+      "field": "content",
+      "text": "אז אנחנו מדברים האחד עם השני רק על הקבוצה, רק על <em>איך</em> <em>להתייחס</em> <em>אל</em> הקבוצה, <em>איך</em> <em>להתייחס</em> <em>אל</em> החבר, או על הלימוד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "M15ZNy5e",
+    "origin": "original",
+    "result_type": "units",
+    "title": "",
+    "description": "",
+    "content_type": "RESEARCH_MATERIAL",
+    "date": "",
+    "reason": "מאמר מחקר העוסק ביחס הנכון לעבר, להתנתקות ממנו ולנוסטלגיה, ולכן רלוונטי לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "וסטלגית שמייפה ומתרפקת על העבר. האם העבר הוא משהו שצריך להתרפק עליו? מדוע העבר משפיע כל כך על האדם?\nהתנתקות מהעבר\nמה קורה כשאדם מתכחש לעברו? איך זה משפיע על האדם? האם הוא מפסיד או מרוויח?\nהאם אפשר להחליט למחוק את העבר? אדם מחליט להיות אדם חדש בלי זכרונות ובלי חרטות, וכך להתחיל לחיות מחדש. האם זה רעיון טוב?\nהיחס הנכון לעבר\nמה צריך להיות היחס שלנו למאורעות החיים? לזכרונות?\nבאיזו גישה כדאי לאדם לחיות? להסתכל על העתיד או להיות מוזן מהעבר?\nמה כל כך ח…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ckbyIPVH",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Where’s the Magic that Makes Life Good",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-01-17",
+    "original_language": "en",
+    "reason": "מאמר באנגלית המסביר את היחס הנכון לעבר כהכרה שכך היה צריך לקרות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "The correct way to relate to our past is to acknowledge that this is how it had to happen, and that there are such stories in every nation. We should not dwell on them; it is nonsense.\nThe problem is that we don’t know how to relate to anything correctly, not to religion, not to magic, and not to charms. We are so confused that we don’t even know what we don’t know about ourselves. We don’t know why things happen, where they come from, and who or"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "avEmDzuG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. מתן תורה, אות ז'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-10-23",
+    "original_language": "he",
+    "reason": "שיעור של בעל הסולם בנושא מתן תורה שבו נדון היחס לעבר: הודאה לבורא על מה שהושג ללא התעסקות בעבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: אז כן להסתכל על סיכום של העבר.\nודאי, האדם צריך להסתכל על מה שהוא השיג. כן, אבל מה הוא צריך לעשות? להודות לבורא שעשה לו את זה, ושלא הוא עשה את זה, \"לא אני ועוצם ידי עשה החיל הזה\" אלא הקב\"ה שחשב מראש עלי בכבודו ובעצמו וכן הלאה.\nזאת אומרת, אין לי מה לחשוב על העבר, אני משייך אותו לבורא. ואין לי עתיד, אלא לחשוב על הבורא במידה שאני עכשיו בהווה מברר את הפעולה החופשית שלי.\nשאלה : אנחנו צריכים להביט על העבר, שהכול נעשה על ידי הבורא, כאיל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7dJlgX2V",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"הדור האחרון\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-11-14",
+    "original_language": "he",
+    "reason": "שיעור העוסק בשאלה מה פירוש לא להסתכל על העבר ואיך להפיק ממנו נתונים לעתיד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: מה העניין עם לתקן לפי העבר? אנחנו לומדים לא להסתכל על העבר. למה הוא מתכוון?\nלא להסתכל על העבר, זאת אומרת לא ללכת שוב לעבר. אבל אם אתה לא לוקח מהעבר נתונים כדי להתקדם לעתיד, איך אחרת אתה תתקדם לעתיד? איך תדע את המגמה אם אין לך עבר, הווה, עתיד? אתה חייב שיהיו לך כל הנקודות הללו, אחרת איפה אתה תימצא? בחלל.\nתלמיד: אני הבנתי שאנחנו עובדים רק עם הפנים קדימה. יש לנו מדריכים, מורים, מקובלים שהם מציירים לנו תמונה עתידית.\nאבל איך אתה מעמיד את עצמך קד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cOtl7WEY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "פרסום  The Secret to Freeing Yourself ",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2018-10-14",
+    "original_language": "en",
+    "reason": "מאמר באנגלית על בחינת העבר ללא חרטה או האשמה עצמית, בהקשר של השתחררות מכבלי הזמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "What Exactly Should You Examine in Your Past?\nWhen you look into the past you should have no regrets or self-blame. The way you are is how nature created you, with a desire to enjoy that controls you at every moment. If you, for instance, harmed someone in the past, it was because you were unaware that harming them meant harming yourself, since you did not feel your oneness with them.\nHowever, the world is one complete whole. All of nature is con"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YEVOlxjN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס חרקוב \"מתחברים בכדי להתעלות\". יום ג', סדנה מס' 7",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-08-17",
+    "original_language": "he",
+    "reason": "סדנה בכנס חרקוב המצטטת את שמעתי מאמר כ\"ו ודנה בהתייחסות נכונה לעבר כהכנה לעתיד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "יש ב\"שמעתי\" מאמר כ\"ו שאומר כך, \"העתיד של האדם תלוי וקשור בהודאה על העבר\". לא ניתַן להתייחס נכון לעתיד, אם אתה לא מצדיק את המצב שלך בעבר, את כל המצבים. בזה שאתה מקבל שהכל קורה מ\"אין עוד מלבדו\", אם זה קרה, כך היה צריך לקרות עד הרגע הנוכחי, ובשום צורה אין להצטער על מה שהיה. רק מהרגע הזה והלאה, כשסיימנו את החשבונות עם העבר, האדם יכול להתחיל להודות על העתיד מראש, להיות במצב של השפעה חופשית כזאת, בתנועה חופשית כלפי הבורא, כש"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aBybWjvt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו מעשים טובים של צדיקים הם התולדות, בעבודה. 5 (1991)  (מוקלט מתאריך 02.11.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-03-16",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש ובו שאלה על ההתייחסות לעבר והדרישה להמשיך קדימה, עם הסבר של ד\"ר לייטמן שלא להתעסק בעבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "M. Laitman: Maybe it's worthwhile to do less, I don't know. What are you saying? How do I, how do I make scrutinies?\nStudent: Yes, you say to keep moving forward, not to engage with the past, not to engage with anything, only accept.\nM. Laitman: Don't deal with the past, God forbid. If you deal with the past, you're eating yourself up, and you're living, either good or bad, an illusion. The past does not belong to you, just li"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vlGoYsdW",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"פסח - הרועה הנאמן\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-04-07",
+    "original_language": "he",
+    "reason": "שיעור שבו נשאלת השאלה על הגישה הנכונה לעבר, נוסטלגיה מול התמקדות בהווה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "עים חברים וחברות מעוררים את העבר, שואלים ואומרים \"לחיים\" על אירועים מההיסטוריה של \"בני ברוך\". מהי הגישה הנכונה, האם לחזור לעבר ולעורר נוסטלגיה או להתעמק ברגע של כאן ועכשיו?\nאם עכשיו הגעתי מהמדינה בה אני גר למסגרת הזאת שנקראת \"בני ברוך\", אז האם יתחילו לספר לי עכשיו על ההיסטוריה של הארגון?\nתלמיד: כן, איך פעם עשינו פסח, איך פעם התחברנו בסיטרין, המון נוסטלגיה רומנטית. איך אני צריך להתייחס לזה כחבר?\nאנחנו צריכים להסביר להם בצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2SPIZLle",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. מאמר החירות",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-06-15",
+    "original_language": "he",
+    "reason": "שיעור של בעל הסולם שבו מוסבר מדוע אין להתייחס לעבר אלא לעתיד ולהווה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "S. You answered a friend earlier not to look at the past but only on the present and future, why do we not relate to the past, also nice feelings we have?\nR. Because the past is the past, what can you do for me? I need to know how from this point from today I can reach tomorrow and in the most advanced way because tomorrow doesn't yet have a form, rather it's the way I build it today and this is what I need to be in and to look at yesterd"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-176977",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מבט פנימי: המגיפה חוזרת? מה יהיה האסון ההבא? עם הפנים קדימה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-06-09",
+    "original_language": "he",
+    "reason": "מאמר העוסק באיך להתייחס נכון לצרות שכבר עברו ולשאלה כיצד לשים את העבר מאחור ולהתקדם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כישראלים, יש לנו מין כפתור DELETE שגורם לנו להיות תמיד עם הפנים קדימה, לשים מאחור את מה שכבר <em>עבר</em>, ולהתקדם"
+     },
+     {
+      "field": "content.language",
+      "text": "באופן כללי, <em>איך</em> <em>להתייחס</em> נכון לצרות שכבר עברו?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>איך</em> יכול להיות שאפילו צרות כמו מלחמה ומגפה <em>מהעבר</em> הקרוב, הופכות להיות החדשות של אתמול, ונעלמות במהירות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jffBGGkY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. ג' זמנים בעבודה. 24 (1985) (מוקלט מתאריך 27.04.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-01-31",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש ובו שאלה על משמעות העבר בהווה וכיצד הוא משפיע על המצב הנוכחי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Вопрос (Петах-Тиква-Центр):  Вопрос о прошлом – зачем нужно, чтобы прошлое светило внутри настоящего? Каково значение прошлого в настоящем человека?\nМ. Лайтман: Значение прошлого по отношению к настоящему состоянию может быть двояким. Или прошлое лучше настоящего состояния, или прошлое хуже настоящего состояния. Больше этого быть не может, два случая. Если прошлое хуже настоящего состояния, тогда это приводит тебя к благодарности. Если прошлое лу"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gsqoiu6R",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו מי שהיה בדרך רחוקה, הוא נדחה לפסח שני, בעבודה. 30 (1991)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-04-29",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש ובו שאלה על ההתייחסות הנכונה לחזרה על מצבי נפילה ועליה לגבי העבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Student: How to relate, correctly, there's like that thing about looking back. There's like a cycle that you reach a state that you make efforts and work and suddenly you feel good. Then another fall comes, according to what I understand from this means that you're in impurity, again. Then you start yearning for the good again and it keeps repeating itself all the time, this returning, it's frustrating. How to relate to it correct"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JhM3JKMz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בונים משפחה לתפארת",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2017-09-07",
+    "original_language": "en",
+    "reason": "שיעור העוסק בנכון להתייחס למה שעבר על בן המשפחה ובאיזון בין רגש ושכל, וזה קשור ליחס אל העבר בהקשר משפחתי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "נכון <em>להתייחס</em> למה <em>שעבר</em> עליה, <em>איך</em> לאזן בין רגש ושכל, <em>איך</em> לראות דברים מזווית רחבה."
+     },
+     {
+      "field": "content.language",
+      "text": "כל בן משפחה בתורו משתף את האחרים בחוויה מסוימת <em>שעבר</em> השבוע, ועליה הוא מבקש לשמוע את דעתם."
+     },
+     {
+      "field": "content",
+      "text": "הוא יידע <em>איך</em> \"להתלבש\" באנשים אחרים, לקרוא אותם, להבין מה מניע אותם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "AN25HnDS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הורים, ילדים וחכמת החיים",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2013-06-30",
+    "original_language": "he",
+    "reason": "שיעור של אורן לוי על הורים וילדים, הכולל התייחסות למה שעבר על אדם ואיך לראות דברים מזווית רחבה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "נכון <em>להתייחס</em> למה <em>שעבר</em> עליה, <em>איך</em> לאזן בין רגש ושכל, <em>איך</em> לראות דברים מזווית רחבה."
+     },
+     {
+      "field": "content.language",
+      "text": "בכל מקום שאליו יגיעו, הם ידעו <em>איך</em> ליצור \"קשר משפחתי\" עם אחרים, <em>איך</em> להשמיע את דעתם <em>ואיך</em> להישמע, <em>איך</em> להיכלל"
+     },
+     {
+      "field": "content.language",
+      "text": "כשהם יצאו מחיק המשפחה <em>אל</em> העולם הרחב, יהיה בידם כלי לבניית חיבור ויחסים טובים."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 47357,
+    "input_tokens": 46490,
+    "cached_input_tokens": 25584,
+    "cache_write_tokens": 20900,
+    "uncached_input_tokens": 6,
+    "output_tokens": 867,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00025584,
+    "estimated_cache_write_cost_usd": 0.0026125000000000002,
+    "estimated_output_cost_usd": 0.0004335,
+    "estimated_cost_usd": 0.0033024400000000002
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 32435,
+    "input_tokens": 29330,
+    "cached_input_tokens": 10098,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 19232,
+    "output_tokens": 3105,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0019232000000000001,
+    "estimated_cached_input_cost_usd": 0.00010098000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0015525,
+    "estimated_cost_usd": 0.00357668
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10146,
+     "input_tokens": 9134,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5768,
+     "output_tokens": 1012,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005768,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000506,
+     "estimated_cost_usd": 0.0011164600000000001
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 16487,
+     "input_tokens": 14728,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 11362,
+     "output_tokens": 1759,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0011362,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0008795,
+     "estimated_cost_usd": 0.00204936
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 5802,
+     "input_tokens": 5468,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 2102,
+     "output_tokens": 334,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00021020000000000001,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000167,
+     "estimated_cost_usd": 0.00041086
+    }
+   ],
+   "rapid_gather_latency_ms": 7378,
+   "rapid_gathered_candidate_count": 42,
+   "rapid_classifier_result_count": 19,
+   "rapid_finalizer_result_count": 19,
+   "total_tokens": 79792,
+   "input_tokens": 75820,
+   "cached_input_tokens": 35682,
+   "cache_write_tokens": 20900,
+   "uncached_input_tokens": 19238,
+   "output_tokens": 3972,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0019238,
+   "estimated_cached_input_cost_usd": 0.00035682000000000004,
+   "estimated_cache_write_cost_usd": 0.0026125000000000002,
+   "estimated_output_cost_usd": 0.001986,
+   "estimated_cost_usd": 0.006879120000000001
+  }
+ },
+ "query": {
+  "id": "che09",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך להתייחס אל העבר",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:21:55"
+}

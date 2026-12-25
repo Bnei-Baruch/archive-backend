@@ -1,0 +1,193 @@
+{
+ "query": {
+  "id": "len14",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tree of life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ספר קבלה",
+  "weight": 212.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/HujVytxA",
+    "result_type": "sources",
+    "uid": "HujVytxA",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=ar_HujVytxA",
+    "result_type": "sources",
+    "uid": "HujVytxA",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/2DgydMsJ",
+    "result_type": "sources",
+    "uid": "2DgydMsJ",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/qO7BHtX2",
+    "result_type": "sources",
+    "uid": "qO7BHtX2",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.4,
+ "total": 4591,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "HujVytxA",
+   "score": 262.07,
+   "title": "Ari > Etz Chaim (Tree of Life)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "HujVytxA",
+   "score": 236.186,
+   "title": "Ari > Etz Chaim (Tree of Life)",
+   "date": null,
+   "group": null,
+   "passage": "Ari > Etz Chaim (Tree of Life)"
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "UncaTFGA",
+   "score": 221.886,
+   "title": "Ari > The Tree of Life - a Poem",
+   "date": null,
+   "group": null,
+   "passage": "The Tree of Life – a Poem Behold that before the emanations were emanated and the creatures were created … end, But everything was One, Simple Light, balanced evenly and equally, And it was called “the Light of … His deeds, His names, His appellations, Which was the cause of the creation of the worlds, Then the"
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "SqBA6XOl",
+   "score": 205.173,
+   "title": "Baal HaSulam > Tree of Life , with the Panim Meirot uMasbirot Commentary",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "2DgydMsJ",
+   "score": 197.921,
+   "title": "Baal HaSulam > Shamati > 156. Lest He Took from the Tree of Life",
+   "date": null,
+   "group": null,
+   "passage": "Lest He Took from the Tree of Life I heard on Shevat 15 “Lest he took from the tree of life, and ate, … This is because in that, there is complete sufficiency, and by that the sin of the tree of knowledge, … It follows that the tree of life is called “from the Chazeh upward,” where there are covered Hassadim"
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "SqBA6XOl",
+   "score": 187.78,
+   "title": "Baal HaSulam > Tree of Life , with the Panim Meirot uMasbirot Commentary",
+   "date": null,
+   "group": null,
+   "passage": "Baal HaSulam > Tree of Life , with the Panim Meirot uMasbirot Commentary"
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "kvwJoxe0",
+   "score": 187.78,
+   "title": "Rashbi > Zohar for All > Vol. 7 > Naso > The Tree of Life and the Tree of Knowledge",
+   "date": null,
+   "group": null,
+   "passage": "The Tree of Life and the Tree of Knowledge 91. … no longer rule over Israel, since our nourishment will be only from the side of the tree of life, where … When the tree of life governs, the tree of good and evil surrenders, and the nations of the earth will"
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "qO7BHtX2",
+   "score": 170.326,
+   "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Foreword to the Book “The Tree of Life” (modified)",
+   "date": null,
+   "group": null,
+   "passage": "Foreword to the Book “The Tree of Life” (Modified by Dr. Michael Laitman) 1. … Thus a fragmentation of life into billions of tiny human lives occurs. … life, for reception of pleasure in order to grow and develop."
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "B2uHYQcz",
+   "score": 159.292,
+   "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Bereshit > The Garden of Eden, the Tree of Life, and the Tree of Knowledge",
+   "date": null,
+   "group": null,
+   "passage": "The Garden of Eden, the Tree of Life, and the Tree of Knowledge 245. … These are the tree of life and the tree of knowledge. … One, the tree of life, accepts guests and shows life. One who eats at his table lives forever."
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "wK0nOfUg",
+   "score": 149.415,
+   "title": "Tree of Life",
+   "date": "2022-06-14",
+   "group": null,
+   "passage": "Tree of Life"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "O10AG1W8",
+   "score": 138.369,
+   "title": "The Tree of Life",
+   "date": "2022-04-26",
+   "group": null,
+   "passage": "Michael Laitman and Norma Livne discuss the Tree of Life in this episode of The World. … The Tree of Life"
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "u9I9EnFL",
+   "score": 125.609,
+   "title": "Baal HaSulam. Tree of Life , with the Panim Meirot uMasbirot Commentary. Vol. 1. Branch 1",
+   "date": "2019-04-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "mpwf90JE",
+   "score": 121.359,
+   "title": "Baal HaSulam > Tree of Life , with the Panim Meirot uMasbirot Commentary > Vol. 1",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "2-294321",
+   "score": 117.123,
+   "title": "“According To the Tree of Life”",
+   "date": "2023-11-23",
+   "group": null,
+   "passage": "of life? … *Answer:* The tree of life is our path, which we walk not opposite to the Torah but clearly according … Then it is believed that people are going according to the tree of life. [320283] From the Daily Kabbalah"
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "BuGLRvNX",
+   "score": 112.707,
+   "title": "Baal HaSulam > Shamati > 84. What Is “He Drove the Man Out of the Garden of Eden so He Would Not Take from the Tree of Life”?",
+   "date": null,
+   "group": null,
+   "passage": "What Is “He Drove the Man Out of the Garden of Eden so He Would Not Take from the Tree of Life”? … And the Lord said …lest he stretched out his hand and take also from the tree of life,” etc. … Hence, he drove him out, “lest he stretched out his hand and ate from the tree of life.”"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "AwGBQX2L",
+    "title": "Рашби > Зоар",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "m3u0BC6T",
+    "title": "Зоар",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "43BXTx3C",
+    "title": "Рашби > Зоар > Том 1 > Предисловие книги Зоар",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "kVVhuoxu",
+    "title": "Рашби > Зоар > Том 13 > Тикуней Зоар",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "1ZauIeHo",
+    "title": "Рашби > Зоар > Том 10 > Новый Зоар, Ахарей",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "kQjCACFy",
+    "title": "Рашби > Зоар > Том 10 > Новый Зоар, Беар",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "ALlyoveA",
+    "title": "Бааль Сулам > Предисловия > Предисловие к книге Зоар",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "hMIU3Zqg",
+    "title": "Рашби > Зоар > Том 10 > Новый Зоар, Песнь песней",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "f8zL1Pcv",
+    "title": "Рашби > Зоар > Том 10 > Новый Зоар, Мегилат Эйха",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "K8PGCnrW",
+    "title": "Рашби > Зоар > Том 10 > Новый Зоар, Мидраш Рут",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "TvjI12EN",
+    "title": "Предисловие книги Зоар",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-01-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.45,
+ "tool": "search",
+ "arguments": {
+  "query": "Зоар ла АМ",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

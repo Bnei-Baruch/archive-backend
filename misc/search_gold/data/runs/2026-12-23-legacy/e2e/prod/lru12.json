@@ -1,0 +1,357 @@
+{
+ "session_id": "424d072dd50fa29f5ef569d20aa2bc8a",
+ "seconds": 304.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "424d072dd50fa29f5ef569d20aa2bc8a",
+  "cache_hit": false,
+  "query": "Труды Бааль Сулама",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 51651,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_sources_by_author"
+  ],
+  "results": [
+   {
+    "mdb_uid": "8Y0f8Jg9",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Сборник трудов Бааль Сулама (МАК) — основной источник, объединяющий его работы.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xtKmrbb9",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Учение десяти сфирот (ТЭС)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Основной труд Бааль Сулама «Учение десяти сфирот» (ТЭС), центральное произведение его наследия.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Vii0BWAp",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Свобода воли",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья «Свобода воли» из «Сборника трудов Бааль Сулама» напрямую относится к запросу: это текст самого Бааль Сулама из сборника его трудов.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК &gt; Свобода воли"
+     },
+     {
+      "field": "content.language",
+      "text": "Так например, мы идем на хирургическую операцию и платим за нее большие деньги или готовы много <em>трудиться</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YS00Ah9C",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Труды Бааль Сулама и Рабаша",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-03-10",
+    "original_language": "ru",
+    "reason": "Урок Михаэля Лайтмана о трудах Бааль Сулама и Рабаша; объясняет тексты, а не является самим первоисточником.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Труды</em> <em>Бааль</em> <em>Сулама</em> и Рабаша"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qMeV5M3Y",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Статьи",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Статьи» из трудов Бааль Сулама: собрание его статей.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9CWuSu3J",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Один закон",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Отдельная статья Бааль Сулама «Один закон» из сборника его трудов.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК &gt; Один закон"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qEcXTJ41",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Мир",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Мир» из сборника трудов Бааль Сулама — отдельный текст автора.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Если бы крестьянин и рабочий чувствовали эту цель во время их <em>труда</em> для счастья общества, то, естественно"
+     },
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК &gt; Мир"
+     },
+     {
+      "field": "content.language",
+      "text": "Любой <em>труд</em>, любое усилие и страдания, происходящие в каждом поколении, напоминают нам образ хозяина дома"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VF8871pP",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Мир в мире",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Мир в мире» из сборника трудов Бааль Сулама — отдельный текст автора.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК &gt; Мир в мире"
+     },
+     {
+      "field": "content.language",
+      "text": "С точки зрения категории «правда» принцип «<em>трудиться</em> и помогать ближнему» неверен, поскольку такой подход"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aZRQeeqg",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Время действовать",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Время действовать» из сборника трудов Бааль Сулама — отдельный текст автора.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК &gt; Время действовать"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2CDaeeY0",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Четыре мира",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Четыре мира» из сборника трудов Бааль Сулама — отдельный текст автора.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК &gt; Четыре мира"
+     },
+     {
+      "field": "content.language",
+      "text": "форму материи в мирах Асия и Ецира, потому что мир Брия и общность всех миров воспринимается разумом с <em>трудом</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rwNRf2tI",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Внутреннее созерцание",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Внутреннее созерцание» из сборника трудов Бааль Сулама — отдельный текст автора.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК &gt; Внутреннее созерцание"
+     },
+     {
+      "field": "content.language",
+      "text": "Получаемое вечное наслаждение подобно подарку, а не заработанному <em>трудом</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "z1UFx4Jr",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Михаэль Лайтман > Сборник трудов Бааль Сулама, МАК > Тело и душа",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Тело и душа» из сборника трудов Бааль Сулама — отдельный текст автора.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Михаэль Лайтман &gt; Сборник трудов <em>Бааль</em> <em>Сулама</em>, МАК &gt; Тело и душа"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Бааль</em> Сулам пишет: «Я ощущаю себя твердым и имеющим размеры потому, что мои ощущения так представляют"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TZywesWn",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Плоды Мудрости - Беседы (иврит)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "«Плоды мудрости. Беседы» – произведение Бааль Сулама (на иврите).",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "L7RTwFbP",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Плоды Мудрости о Торе (иврит)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "«Плоды мудрости о Торе» – произведение Бааль Сулама (на иврите).",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "L2jMWyce",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Предисловия",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Предисловия» из трудов Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DVSS0xAR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Письма",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Письма» из трудов Бааль Сулама: собрание его писем.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "t1K8lcXU",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Пасхальная Агада",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "«Пасхальная Агада» с комментариями Бааль Сулама.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "F7qDRCMu",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Стихи Бааль Сулама",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "«Стихи Бааль Сулама» – поэтическое наследие автора.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru12",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Труды Бааль Сулама",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah Book",
+  "weight": 168.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources",
+    "result_type": "landing_pages",
+    "uid": "library",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:28:59"
+}

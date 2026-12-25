@@ -1,0 +1,62 @@
+{
+ "query": {
+  "id": "len05",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tes",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 0,
+   "title": "Baal HaSulam > Study of the Ten Sefirot",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 0,
+   "title": "Baal HaSulam > Study of the Ten Sefirot",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "OqZMFGHu",
+   "score": 0,
+   "title": "Baal HaSulam > Prefaces > Introduction to The Study of the Ten Sefirot",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "OqZMFGHu",
+   "score": 0,
+   "title": "Baal HaSulam > Prefaces > Introduction to The Study of the Ten Sefirot",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "e2jgBKLL",
+   "score": 0,
+   "title": "Baal HaSulam > Study of the Ten Sefirot > Vol. 1",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

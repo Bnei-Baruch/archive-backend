@@ -1,0 +1,347 @@
+{
+ "session_id": "81d428eb138c52f789217dfa5ca65d1f",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "81d428eb138c52f789217dfa5ca65d1f",
+  "cache_hit": false,
+  "query": "פרשת השבוע",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 46938,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "KbahKmYw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שֹׁפְטִים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "פרשת השבוע על פי חכמת הקבלה",
+    "date": "2024-08-29",
+    "original_language": "he",
+    "reason": "פרשת השבוע - פרשת שופטים, שיעור שמפרש את הפרשה דרך חכמת הקבלה והתואם במפורש לביטוי החיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "אנחנו מזמינים אתכם לצלול איתנו לעומק המשמעויות של <em>פרשת שופטים</em>  דרך הזווית של חכמת הקבלה, ולגלות את המסרים"
+     },
+     {
+      "field": "description.language",
+      "text": "התורה מנחה אותנו למנות <em>שופטים</em> ושוטרים בכל שערי הערים,  אך מה מסמלים השופטים והשוטרים לפי חכמת הקבלה?"
+     },
+     {
+      "field": "description.language",
+      "text": "<em>פרשת</em> <em>השבוע</em> - <em>פרשת שופטים</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aOwoZ0KK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הַאֲזִינוּ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "פרשת השבוע על פי חכמת הקבלה",
+    "date": "2024-09-30",
+    "original_language": "he",
+    "reason": "שיעור בנושא פרשת השבוע על פי חכמת הקבלה, המופיע בהדגשות החיפוש כ\"פרשת השבוע\" עם אורן לוי ומעיין פנקס, ומתאים לחיפוש הכללי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "\"<em>פרשת</em> <em>השבוע</em> על פי חכמת הקבלה\", עם אורן לוי ומעיין פנקס."
+     },
+     {
+      "field": "description.language",
+      "text": "\"<em>פרשת האזינו\"</em> - השירה הרוחנית של משה רבנו מכילה בתוכה את כל סודות העולם וכל מה שעתיד להיות."
+     },
+     {
+      "field": "description.language",
+      "text": "\"<em>האזינו</em> השמיים… ותשמע הארץ\", מה השמיים והארץ מרמזים על ההתפתחות הרוחנית שלנו?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Y4TA9hLP",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "פרשת השבוע על פי חכמת הקבלה ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2025-11-26",
+    "reason": "אוסף תוכניות בנושא פרשת השבוע על פי חכמת הקבלה, וזו התשובה הישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>פרשת</em> <em>השבוע</em> על פי חכמת הקבלה"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "FMekSMpp",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "פרשת השבוע",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2013-07-31",
+    "reason": "אוסף תוכניות בשם “פרשת השבוע” עם פירושים על פרשות השבוע וקשרן לחיי האדם, מתאים ישירות לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>פרשת</em> <em>השבוע</em>"
+     },
+     {
+      "field": "description",
+      "text": "פירושים מרתקים על פרשות <em>השבוע</em>, על הקשרן לחיים של כל אחד ואחד ועל השינוי שהלימוד שלהן מחולל באדם."
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "7iKd5Lyr",
+    "origin": "original",
+    "result_type": "units",
+    "title": "נִצָּבִים - וַיֵּלֶךְ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "פרשת השבוע על פי חכמת הקבלה",
+    "date": "2024-09-25",
+    "original_language": "he",
+    "reason": "שיעור על פרשות ניצבים-וילך כפרשת השבוע, שמתחיל בהצגת הפרשה לצופים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "<em>השבוע</em> נדבר על הפרשות <em>ניצבים</em>-<em>וילך</em>. <em>פרשת ניצבים</em> היא לא רק עוד פרשה על ההיסטוריה של עם ישראל."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jZ7VTFHL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "וְזֹאת הַבְּרָכָה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "פרשת השבוע על פי חכמת הקבלה",
+    "date": "2024-10-14",
+    "original_language": "he",
+    "reason": "שיעור על פרשת וזאת הברכה, שמוצגת כפרשת השבוע האחרונה בתורה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "<em>בפרשת</em> <em>השבוע</em> האחרונה בתורה, <em>פרשת \"וזאת הברכה\"</em>, משה מתואר כנביא שדיבר עם אלוהים פנים אל פנים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ll9J8uNf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כִּי תָבוֹא",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "פרשת השבוע על פי חכמת הקבלה",
+    "date": "2024-09-18",
+    "original_language": "he",
+    "reason": "שיעור על פרשת כי תבוא, שמציג את הנושאים של הפרשה כפרשת השבוע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "<em>השבוע</em> נדון על הנושאים המרתקים של <em>פרשת כי תבוא</em>, וננסה להבין מה אנחנו יכולים לקחת לחיים שלנו:  🌍 מהי השליטה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QJCk8XA2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בְּרֵאשִׁית",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "פרשת השבוע על פי חכמת הקבלה",
+    "date": "2024-10-21",
+    "original_language": "he",
+    "reason": "שיעור על פרשת בראשית, שפותח את קריאת התורה מחדש ומתאים לפרשת השבוע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "מתחילים את התורה מחדש עם <em>פרשת בראשית</em> - אבל מה באמת עומד מאחורי סיפור בריאת העולם?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uWvr7Tdd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "פרשת השבוע חיי שרה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-11-23",
+    "original_language": "he",
+    "reason": "שיעור של הרב ד\"ר מיכאל לייטמן על פרשת השבוע חיי שרה, דוגמה ישירה לשיעור על פרשה שבועית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "\"חיי שרה\" – קטעים נבחרים מן המקורות\n\n\nקריין: שיעור בנושא <em>פרשת</em> <em>השבוע</em> \"חיי שרה\" - קטעים נבחרים מן המקורות"
+     },
+     {
+      "field": "content",
+      "text": "שיעור צהריים 23.11.2024 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\n<em>פרשת</em> <em>השבוע</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "(<em>חיי שרה</em>, <em>בראשית</em> כ\"ה, ה'-ו') \nיש כאן הרבה פרטים, אבל מכאן אנחנו צריכים בעצם לראות שלבני הפילגשים הוא"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zW3AjXtc",
+    "origin": "original",
+    "result_type": "units",
+    "title": "פרשת השבוע חיי שרה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-11-22",
+    "original_language": "he",
+    "reason": "שיעור בוקר של הרב ד\"ר מיכאל לייטמן על פרשת השבוע חיי שרה, עם קטעים נבחרים מן המקורות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>פרשת השבוע - חיי שרה</em>\n\n\nקריין: קטעים נבחרים מהמקורות בנושא <em>פרשת השבוע \"חיי שרה\"</em>, קטע מספר 1."
+     },
+     {
+      "field": "content",
+      "text": "שיעור בוקר 22.11.2024 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\nקטעים נבחרים מן המקורות בנושא <em>פרשת</em> <em>השבוע</em>"
+     },
+     {
+      "field": "content",
+      "text": "תלמיד: אתמול קראנו בעשירייה את <em>פרשת</em> <em>השבוע</em>, והיה נראה שיש הרבה מאוד חשיבות לאברהם לקבור דווקא במקום הספציפי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Mr5dS31w",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "פרשת השבוע (קליפ)",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2023-03-15",
+    "reason": "קליפ בנושא פרשת השבוע, מתאים לחיפוש בתצורה קצרה ונגישה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>פרשת</em> <em>השבוע</em> (קליפ)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "yGQYLsbV",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "פרשת השבוע (עם שמואל וילוז'ני)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2015-08-03",
+    "reason": "תוכנית “פרשת השבוע” בהנחיית שמואל וילוז'ני, עם פירושים על פרשות השבוע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>פרשת</em> <em>השבוע</em> (עם שמואל וילוז'ני)"
+     },
+     {
+      "field": "description",
+      "text": "פירושים מרתקים על פרשות <em>השבוע</em>, על הקשרן לחיים של כל אחד ואחד ועל השינוי שהלימוד שלהן מחולל באדם."
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "4D87X3Oo",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "פרשת השבוע (עם גיל קופטש)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2009-01-18",
+    "reason": "תוכנית “פרשת השבוע” בשיחה בין גיל קופטש לרב לייטמן על המשמעות הפנימית של פרשות השבוע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "גיל קופטש משוחח עם הרב לייטמן על <em>פרשת</em> <em>השבוע</em> ומגלה את המשמעות הפנימית המסתתרת מאחורי הסיפורים המוכרים."
+     },
+     {
+      "field": "title",
+      "text": "<em>פרשת</em> <em>השבוע</em> (עם גיל קופטש)"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe09",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פרשת השבוע",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תנך",
+  "weight": 176.4,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/FMekSMpp",
+    "result_type": "collections",
+    "uid": "FMekSMpp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/yGQYLsbV",
+    "result_type": "collections",
+    "uid": "yGQYLsbV",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/4D87X3Oo",
+    "result_type": "collections",
+    "uid": "4D87X3Oo",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:43:18"
+}

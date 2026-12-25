@@ -1,0 +1,11 @@
+{
+ "query": {
+  "id": "lru22",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "свива това",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": []
+}

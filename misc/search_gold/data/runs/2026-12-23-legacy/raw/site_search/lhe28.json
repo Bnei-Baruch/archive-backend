@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lhe28",
+  "kind": "legacy",
+  "language": "he",
+  "query": "קבוצה צעירה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "קבוצה מהכלי",
+  "weight": 29.6,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/dhwDY32y?language=he",
+    "result_type": "units",
+    "uid": "dhwDY32y",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.33,
+ "total": 600,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "MndDj67s",
+   "score": 162.152,
+   "title": "על כנס קבוצה צעירה באיטליה",
+   "date": "2020-01-12",
+   "group": null,
+   "passage": "על כנס קבוצה צעירה באיטליה"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "uARzDpuO",
+   "score": 150.2,
+   "title": "שיעור עם קבוצה צעירה",
+   "date": "2014-12-30",
+   "group": null,
+   "passage": "שיעור עם קבוצה צעירה"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "oWHzVG8J",
+   "score": 143.981,
+   "title": "שיעור עם קבוצה צעירה",
+   "date": "2004-11-30",
+   "group": null,
+   "passage": "שיעור עם קבוצה צעירה"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "QHA1NxAL",
+   "score": 138.692,
+   "title": "מדריכים לקבוצה הצעירה",
+   "date": "2014-07-22",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "posts",
+   "uid": "4-154242",
+   "score": 128.7,
+   "title": "פגישה של קבוצה צעירה, 12.01.2016",
+   "date": "2016-01-12",
+   "group": null,
+   "passage": "----------------------------------------------------------------- תוכנית טלוויזיה \"שיחות\": פגישה של קבוצה … צעירה עם הרב מיכאל לייטמן, 12.01.2016 (לצפיה, האזנה, הורדה). --------------------------------------- … פגישה של קבוצה צעירה, 12.01.2016"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "igUWoCl8",
+   "score": 127.837,
+   "title": "שיחה על הקבוצה הצעירה",
+   "date": "2010-06-11",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "dhwDY32y",
+   "score": 122.771,
+   "title": "פגישה  של קבוצה צעירה עם מיכאל לייטמן",
+   "date": "2016-01-12",
+   "group": null,
+   "passage": "פגישה של קבוצה צעירה עם מיכאל לייטמן"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "ISbDqyyK",
+   "score": 110.789,
+   "title": "שיחה עם הקבוצה הצעירה  05-01-04",
+   "date": "2005-01-04",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "aiR4x4ZP",
+   "score": 108.124,
+   "title": "שיעור עם קבוצה צעירה \"גילוי חכמת הקבלה בימינו\"",
+   "date": "2004-11-16",
+   "group": null,
+   "passage": "שיעור עם קבוצה צעירה \"גילוי חכמת הקבלה בימינו\""
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "PCqnHA75",
+   "score": 105.632,
+   "title": "פנייה לקבוצה צעירה איטליה",
+   "date": "2019-05-12",
+   "group": null,
+   "passage": "פנייה לקבוצה צעירה איטליה"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "C2580rAX",
+   "score": 103.225,
+   "title": "שאלות של תלמידי הקבוצה הצעירה באירופה",
+   "date": "2021-01-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "0w6UjcIw",
+   "score": 93.259,
+   "title": "קליפ\" קבוצה צעירה. קונגרס 2009\".",
+   "date": "2009-02-03",
+   "group": null,
+   "passage": "קליפ\" קבוצה צעירה. קונגרס 2009\"."
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "iFlXAqwU",
+   "score": 58.902,
+   "title": " השתוקקות",
+   "date": "2011-03-25",
+   "group": null,
+   "passage": "שבת אחים, הפעם עם הקבוצה המיוחדת – \"הקבוצה הצעירה\"."
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "N8Zjim4Y",
+   "score": 45.104,
+   "title": "שיעור בנושא \"שאלות ותשובות\"",
+   "date": "2018-12-29",
+   "group": null,
+   "passage": "תלמיד: הכנו מספר שאלות מקבוצה צעירה פתח תקווה, מקבוצה צעירה איטליה, וכן מקבוצה צעירה מוסקבה. … אם איזו עשיריה, או איזו קבוצה נמצאת במצב נפילה, זה ודאי בא מהבורא, גם האחרים צריכים להבין שזה ניתן להם … פתאום מגיעים אנשים, קבוצה מגיעה. שתי דקות עברו, הוא אמר, ''טוב, בסדר, אתם יכולים לחזור'', והם חזרו."
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "zscZhvnz",
+   "score": 44.767,
+   "title": "דברי הרב ד\"ר מיכאל לייטמן בסעודה",
+   "date": "2018-11-23",
+   "group": null,
+   "passage": "תלמיד: אנחנו רוצים להודות לקבוצה הצעירה, לחברים הגדולים שלנו שנרתמו לתמוך באירוע הזה. … ובאמת כל הכבוד לחברים מהקבוצה הצעירה, כוח חזק מאוד. לחיים בני ברוך. לחיים."
+  }
+ ]
+}

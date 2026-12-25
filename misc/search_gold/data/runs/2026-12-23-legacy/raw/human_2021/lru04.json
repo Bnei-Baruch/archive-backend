@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru04",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "спроси каббалиста",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "TXrFZRBE",
+   "score": 0,
+   "title": "Спроси каббалиста (перевод )",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": null
+  }
+ ]
+}

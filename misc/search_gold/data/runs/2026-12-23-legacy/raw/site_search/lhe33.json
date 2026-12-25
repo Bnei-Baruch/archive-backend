@@ -1,0 +1,173 @@
+{
+ "query": {
+  "id": "lhe33",
+  "kind": "legacy",
+  "language": "he",
+  "query": "תיאטרון",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תאטרון",
+  "weight": 13.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "Group theater sections",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.47,
+ "total": 1386,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "LuQQfJVY",
+   "score": 118.573,
+   "title": "תיאטרון",
+   "date": "2009-08-26",
+   "group": null,
+   "passage": "תיאטרון"
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "BXsqsNo7",
+   "score": 110.81,
+   "title": "תיאטרון בני ברוך",
+   "date": "2011-08-03",
+   "group": null,
+   "passage": "תיאטרון בני ברוך"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "vXMNcijP",
+   "score": 96.821,
+   "title": "משחק החיים. עם ישראל (סשה) דמידוב, שחקן תיאטרון וקולנוע",
+   "date": "2022-02-14",
+   "group": null,
+   "passage": "משחק החיים. עם ישראל (סשה) דמידוב, שחקן תיאטרון וקולנוע"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "bpTqDgA9",
+   "score": 95.341,
+   "title": "התיאטרון של החיים",
+   "date": "2022-03-21",
+   "group": null,
+   "passage": "התיאטרון של החיים למה הצגת תיאטרון זו חוויה כל כך סוחפת? … כשאנחנו באים לתיאטרון, אנו מכינים את עצמנו מראש להיות תחת השפעה של סביבה מלאכותית שמציגה לנו מקרה מיוחד … ככלי תרבותי-חינוכי לתיאטרון יכול להיות תפקיד מהותי."
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "tUjcP6Q5",
+   "score": 93.2,
+   "title": "תיאטרון",
+   "date": "2009-11-09",
+   "group": null,
+   "passage": "תיאטרון"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "kS1uefob",
+   "score": 89.544,
+   "title": " תיאטרון רוחני",
+   "date": "2010-06-15",
+   "group": null,
+   "passage": "ישראל (סשה) דמידוב מארח את השחק יגאל רזניק בשיחה על תיאטרון רוחני, מה ומי נחשב למוצלח בעולם שלנו, ועל … תיאטרון רוחני"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "zwPfS0qC",
+   "score": 89.495,
+   "title": " הצגות תיאטרון לחיבור",
+   "date": "2014-08-13",
+   "group": null,
+   "passage": "מדוע הצגות תיאטרון מעוררות בנו התרגשות, למה שימשו בעבר ולמה משמשות היום ואילו הצגות נפתח לילדינו כך שדרכן … הצגות תיאטרון לחיבור"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "YoS9lHaz",
+   "score": 86.531,
+   "title": "תיאטרון בני ברוך",
+   "date": "2009-06-09",
+   "group": null,
+   "passage": "תיאטרון בני ברוך"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "1UiFm7Hy",
+   "score": 86.524,
+   "title": "תיאטרון בני ברוך",
+   "date": "2009-05-21",
+   "group": null,
+   "passage": "תיאטרון בני ברוך"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "946n634E",
+   "score": 86.521,
+   "title": "תיאטרון בני ברוך",
+   "date": "2009-05-12",
+   "group": null,
+   "passage": "תיאטרון בני ברוך"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "EZIiWNda",
+   "score": 86.521,
+   "title": "תיאטרון בני ברוך",
+   "date": "2009-05-12",
+   "group": null,
+   "passage": "תיאטרון בני ברוך"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "GlgJoAN8",
+   "score": 86.476,
+   "title": "תיאטרון בני ברוך",
+   "date": "2008-12-25",
+   "group": null,
+   "passage": "תיאטרון בני ברוך"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "y5RlGLOo",
+   "score": 86.457,
+   "title": "תיאטרון בני ברוך",
+   "date": "2008-10-16",
+   "group": null,
+   "passage": "תיאטרון בני ברוך"
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "4-89297",
+   "score": 86.204,
+   "title": "תיאטרון מחוץ לתיאטרון",
+   "date": "2013-04-25",
+   "group": null,
+   "passage": "אתה יכול לעשות כך, שאנשים יבואו אליך כמו לתיאטרון, שבו הם משחקים בינם לבין עצמם, בכך שיוצרים אווירה של … תיאטרון מחוץ לתיאטרון"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "XxNVsy9K",
+   "score": 84.32,
+   "title": "תיאטרון בחינוך, חלק ב'",
+   "date": "2011-05-18",
+   "group": null,
+   "passage": "תיאטרון בחינוך, חלק ב'"
+  }
+ ]
+}

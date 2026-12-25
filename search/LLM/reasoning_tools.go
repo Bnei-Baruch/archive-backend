@@ -17,6 +17,9 @@ type ReasoningToolDefinition struct {
 	Name        string      `json:"name"`
 	Description string      `json:"description,omitempty"`
 	Parameters  interface{} `json:"parameters,omitempty"`
+	// Title is the human-readable name shown by MCP clients (required for the public tools there). It is not part of
+	// model provider requests.
+	Title string `json:"-"`
 }
 
 type ReasoningTool interface {
@@ -156,29 +159,45 @@ func wrapReasoningToolHandler(name string, handler ToolHandler) ToolHandler {
 	return func(ctx context.Context, arguments json.RawMessage) (string, error) {
 		result, err := handler(ctx, arguments)
 		if err != nil {
-			var recoverable *RecoverableToolError
-			if errors.As(err, &recoverable) {
-				payload := map[string]interface{}{
-					"error":           "wrong_tool_usage",
-					"retry_suggested": true,
-					"message":         recoverable.Message,
-				}
-				if recoverable.Tool != "" {
-					payload["tool"] = recoverable.Tool
-				}
-				if recoverable.Guidance != "" {
-					payload["guidance"] = recoverable.Guidance
-				}
-				recoverableResult, marshalErr := MarshalModelJSON(payload)
-				if marshalErr != nil {
-					return result, err
-				}
-				return string(recoverableResult), nil
+			if recoverableResult, ok := RecoverableToolErrorResult(err); ok {
+				return recoverableResult, nil
 			}
 			return result, err
 		}
 		return sanitizeReasoningToolResult(name, result), nil
 	}
+}
+
+// RecoverableToolErrorResult turns a RecoverableToolError (possibly wrapped) into the JSON the model reads to
+// correct its call. ok is false for any other error.
+func RecoverableToolErrorResult(err error) (string, bool) {
+	var recoverable *RecoverableToolError
+	if !errors.As(err, &recoverable) {
+		return "", false
+	}
+	payload := map[string]interface{}{
+		"error":           "wrong_tool_usage",
+		"retry_suggested": true,
+		"message":         recoverable.Message,
+	}
+	if recoverable.Tool != "" {
+		payload["tool"] = recoverable.Tool
+	}
+	if recoverable.Guidance != "" {
+		payload["guidance"] = recoverable.Guidance
+	}
+	encoded, marshalErr := MarshalModelJSON(payload)
+	if marshalErr != nil {
+		return "", false
+	}
+	return string(encoded), true
+}
+
+// LimitToolResultSize caps a tool output at limit bytes the same way reasoning tool outputs are capped: the last
+// items of the largest JSON list are dropped with a truncation note, or the output is replaced by a retryable
+// tool_output_too_large error.
+func LimitToolResultSize(name string, result string, limit int) string {
+	return limitReasoningToolResultSize(name, result, limit)
 }
 
 const (

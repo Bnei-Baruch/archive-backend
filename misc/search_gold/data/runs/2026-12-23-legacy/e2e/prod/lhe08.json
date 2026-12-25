@@ -1,0 +1,223 @@
+{
+ "session_id": "3e64400dd0ba5b4e5d770e6618951d37",
+ "seconds": 305.0,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "3e64400dd0ba5b4e5d770e6618951d37",
+  "cache_hit": false,
+  "query": "זוהר",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 68350,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "TvjI12EN",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "הקדמת ספר הזוהר",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-01-21",
+    "reason": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על הקדמת ספר הזוהר, המתאימה לקהל רחב שמתחיל להכיר את הנושא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על \"הקדמת <em>ספר הזוהר\"</em>."
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "N2UjoSa1",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "זוהר לעם",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-01-03",
+    "reason": "אוסף 'זוהר לעם' הוא תוכנית מרכזית המציגה את ספר הזוהר בצורה נגישה לקהל רחב, ומתאים לשאילתה הכללית 'זוהר'.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "AwGBQX2L",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "המקור הראשי של ספר הזוהר בספרייה, וזה בדיוק הנושא שהמשתמש חיפש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MjwMkWrb",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "הקדמת ספר הזוהר (קטעים נבחרים) ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-06-04",
+    "reason": "אוסף של קטעים נבחרים מהקדמת ספר הזוהר, מתאים להיכרות ראשונית עם הנושא.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "ih6yIZN1",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "זוהר לעם. הקדמת ספר הזוהר",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-10-25",
+    "reason": "שיעורים בנושא 'הקדמת ספר הזוהר' מספקים מבוא כללי לספר, ומתאימים למי שמחפש את הזוהר בצורה מובנת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "זוהר לעם. הקדמת ספר <em>הזוהר</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "i3z8u1ip",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "זוהר לעם. הקדמת ספר הזוהר",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2024-03-28",
+    "reason": "שיעורים בנושא 'הקדמת ספר הזוהר' מספקים מבוא כללי לספר, ומתאימים למי שמחפש את הזוהר בצורה מובנת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "זוהר לעם. הקדמת ספר <em>הזוהר</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "R25HIPAm",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "זוהר לעם",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-12-29",
+    "reason": "אוסף 'זוהר לעם' נוסף, המציג את ספר הזוהר בצורה נגישה ומתאים לחיפוש כללי על הנושא.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "epJwSoWa",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "מבוא לספר הזוהר",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-05-19",
+    "reason": "'מבוא לספר הזוהר' הוא תוכן מבוא המסביר את הספר בצורה כללית, ומתאים לחיפוש הנושא הרחב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מבוא לספר <em>הזוהר</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "0YoB8sn7",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך יב > ספר הזוהר",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך ספר הזוהר בכרך י\"ב של \"זוהר לעם\", המאפשר לעיין בטקסט הזוהר עצמו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אלו הם המשתדלים <em>בזוהר</em> הזה, הנקרא <em>ספר הזוהר</em>.\n(\"העורב והיונה\", בהעלותך)\n\n<em>ספר הזוהר</em> - תיבת נוח\n\n88."
+     },
+     {
+      "field": "content.language",
+      "text": "וזהו האור של <em>ספר הזוהר</em> הזה. והכול הוא בסיבתך.\n(\"העורב והיונה\", בהעלותך)\n\nהאור של <em>ספר הזוהר</em>\n\n88."
+     },
+     {
+      "field": "content.language",
+      "text": "(\"הסוטָה\", נשוא)\n\nהמשתדלים <em>בספר</em> <em>הזוהר</em>\n\n88. והמשכילים יזהירו <em>כזוהר</em> הרקיע. אלו הם בעלי קבלה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "43BXTx3C",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך א' > הקדמת ספר הזוהר",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "הקדמת ספר הזוהר מתוך מהדורת \"זוהר לעם\", מקור ישיר שמציג את רקע הספר ואת מטרתו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רשב\"י &gt; <em>זוהר</em> לעם &gt; כרך א' &gt; הקדמת ספר הזוהר"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe08",
+  "kind": "legacy",
+  "language": "he",
+  "query": "זוהר",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "זוהר",
+  "weight": 176.4285714,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_fF9Awl9y_m3u0BC6T",
+    "result_type": "tags",
+    "uid": "m3u0BC6T",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=rh_AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:38:16"
+}

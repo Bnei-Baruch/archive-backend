@@ -24,9 +24,9 @@ import (
 
 var vectorIndexCmd = &cobra.Command{
 	Use:   "vector-index",
-	Short: "Index public transcripts and archive-stt lessons into a Qdrant collection for semantic_search",
-	Long: `Cuts public transcripts (paragraph windows) and lessons marked up by archive-stt (segments cut by meaning,
-with their annotations) into passages, embeds them with the ai-trns embedding service and writes them to a
+	Short: "Index public transcripts, archive-stt lessons, blog posts and tweets into a Qdrant collection for semantic_search",
+	Long: `Cuts public transcripts (doc/docx, or PDF where a unit has no doc/docx; paragraph windows), lessons marked
+up by archive-stt (segments cut by meaning, with their annotations), blog posts and tweets into passages, embeds them with the ai-trns embedding service and writes them to a
 Qdrant collection. Resumable: done documents are kept in --progress and skipped unless their markup changed.
 Never writes to the collection the server searches ([vector].collection or the collection its alias points to).
 See docs/vector-index.md.`,
@@ -34,11 +34,12 @@ See docs/vector-index.md.`,
 }
 
 var vi struct {
-	collection, progress, dump, since, uidsFile string
-	languages, contentTypes, sttLanguages       []string
-	target, max, workers, batch, limit          int
-	maxReplay                                   float64
-	dryRun, noTranscripts, noUntranscribed      bool
+	collection, progress, dump, since, uidsFile                string
+	languages, contentTypes, sttLanguages                      []string
+	target, max, workers, batch, limit                         int
+	maxReplay                                                  float64
+	dryRun, dumpDocs, noTranscripts, noUntranscribed, noHeader bool
+	noPDF, noBlogs, noTweets                                   bool
 }
 
 func init() {
@@ -47,6 +48,7 @@ func init() {
 	f.StringVar(&vi.progress, "progress", "vector-index-progress.tsv", "done documents, to resume")
 	f.BoolVar(&vi.dryRun, "dry-run", false, "cut and count only: no embeddings, no writes")
 	f.StringVar(&vi.dump, "dump", "", "with --dry-run: write the chunks as JSON lines to this file")
+	f.BoolVar(&vi.dumpDocs, "dump-docs", false, "with --dry-run --dump: write the documents uncut instead (paragraphs, archive-stt segments at their largest), for chunking probes")
 	f.StringVar(&vi.since, "since", "", "only units or files created since yyyy-mm-dd")
 	f.StringVar(&vi.uidsFile, "uids", "", "only these content units (a file, one uid per line)")
 	f.StringSliceVar(&vi.languages, "languages", nil, "only these languages")
@@ -60,11 +62,18 @@ func init() {
 	f.IntVar(&vi.limit, "limit", 0, "at most this many transcripts (testing)")
 	f.BoolVar(&vi.noTranscripts, "no-transcripts", false, "skip the MDB transcripts")
 	f.BoolVar(&vi.noUntranscribed, "no-untranscribed", false, "skip archive-stt lessons without a transcript")
+	f.BoolVar(&vi.noPDF, "no-pdf", false, "skip PDFs of units without a doc/docx in that language (needs archive-unzip's pdf2text)")
+	f.BoolVar(&vi.noBlogs, "no-blogs", false, "skip blog posts")
+	f.BoolVar(&vi.noTweets, "no-tweets", false, "skip tweets")
+	f.BoolVar(&vi.noHeader, "no-header", false, "embed each chunk alone, without the unit and chapter titles above it (collections before 2026-12-25)")
 	RootCmd.AddCommand(vectorIndexCmd)
 }
 
 func vectorIndexFn(cmd *cobra.Command, args []string) {
 	log.SetFormatter(&log.TextFormatter{FullTimestamp: true})
+	if vi.dumpDocs && (!vi.dryRun || vi.dump == "") {
+		log.Fatal("--dump-docs needs --dry-run and --dump")
+	}
 	if vi.target < 50 || vi.max < vi.target {
 		log.Fatal("--target-words must be at least 50 and --max-words at least --target-words")
 	}
@@ -91,8 +100,8 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 	ix := &vectorindex.Indexer{
 		Opt: vectorindex.Options{Collection: vi.collection, TargetWords: vi.target, MaxWords: vi.max,
 			STTLanguages: vi.sttLanguages, MaxReplayShare: vi.maxReplay, Workers: vi.workers, EmbedBatch: vi.batch,
-			DryRun: vi.dryRun, Dump: vi.dump, Progress: vi.progress},
-		Assets: integration.NewAssetsService(viper.GetString("assets_service.url")),
+			DryRun: vi.dryRun, Dump: vi.dump, DumpDocs: vi.dumpDocs, NoHeader: vi.noHeader, Progress: vi.progress},
+		Assets: integration.NewDefaultAssetsService(viper.GetString("assets_service.url"), 600*time.Second),
 	}
 	if u := viper.GetString("vector-index.archive-stt-url"); u != "" {
 		ix.STT = vectorindex.NewSTT(u, 60*time.Second)
@@ -121,6 +130,17 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 		log.Infof("vector-index: %d transcripts", len(ts))
 		docs = append(docs, ts...)
 	}
+	if !vi.noPDF {
+		ps, err := vectorindex.PDFs(ctx, db, scope)
+		utils.Must(err)
+		log.Infof("vector-index: %d PDFs of units without a doc/docx in their language", len(ps))
+		if len(ps) > 0 { // fail now, not after hours, on an archive-unzip without pdf2text
+			if _, err := ix.Assets.PDF2Text(ctx, ps[0].FileUID); err != nil {
+				log.Fatalf("vector-index: pdf2text %s: %v (an archive-unzip without pdf2text? run with --no-pdf)", ps[0].FileUID, err)
+			}
+		}
+		docs = append(docs, ps...)
+	}
 	if ix.STT != nil && !vi.noUntranscribed {
 		for _, lang := range vi.sttLanguages {
 			if len(vi.languages) > 0 && !containsString(vi.languages, lang) {
@@ -128,11 +148,28 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 			}
 			uids, err := ix.STT.Untranscribed(ctx, lang)
 			utils.Must(err)
+			if len(uids) > 0 { // fail now, not after hours, on an archive-stt without /segments
+				_, err := ix.STT.Segments(ctx, uids[0], lang, vi.target, vi.max)
+				utils.Must(err)
+			}
 			us, err := vectorindex.Units(ctx, db, uids, lang, scope)
 			utils.Must(err)
 			log.Infof("vector-index: %d archive-stt lessons without a transcript in %s (%d public)", len(uids), lang, len(us))
 			docs = append(docs, us...)
 		}
+	}
+
+	if !vi.noBlogs {
+		bs, err := vectorindex.BlogPosts(ctx, db, scope)
+		utils.Must(err)
+		log.Infof("vector-index: %d blog posts", len(bs))
+		docs = append(docs, bs...)
+	}
+	if !vi.noTweets {
+		ts, err := vectorindex.Tweets(ctx, db, scope)
+		utils.Must(err)
+		log.Infof("vector-index: %d tweets", len(ts))
+		docs = append(docs, ts...)
 	}
 
 	start := time.Now()

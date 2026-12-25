@@ -1,0 +1,159 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "collections",
+    "mdb_uid": "Awad7tR0",
+    "title": "Конгресс в Сочи 2014 август",
+    "content_type": "CONGRESS",
+    "date": "2014-08-24",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "ebVfipJT",
+    "title": "Конгресс в Сочи 2014 июль",
+    "content_type": "CONGRESS",
+    "date": "2014-07-13",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "AzdRGW6L",
+    "title": "Конгресс в Сочи 2014 июнь",
+    "content_type": "CONGRESS",
+    "date": "2014-06-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "CG8SBL8A",
+    "title": "Конгресс в Сочи. Беседа по итогам работы в Сочи",
+    "content_type": "LESSON_PART",
+    "date": "2014-06-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "GXZmv0in",
+    "title": "Трапеза: Объединение,которое было в Сочи.",
+    "content_type": "MEAL",
+    "date": "2014-08-29",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Qty4cy5x",
+    "title": "Конгресс в Сочи. Урок 4",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-25",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "a5Dn9gPK",
+    "title": "Конгресс в Сочи. Урок 2",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-25",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "9EybNmN8",
+    "title": "Конгресс в Сочи. Урок 3",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-25",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "dunByMxn",
+    "title": "Конгресс в Сочи. Урок 1",
+    "content_type": "LESSON_PART",
+    "date": "2014-08-24",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "YBLRUA3V",
+    "title": "Конгресс в Сочи. Урок 2",
+    "content_type": "LESSON_PART",
+    "date": "2014-06-10",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "O9CPmVOW",
+    "title": "Конгресс в Сочи. Урок 3",
+    "content_type": "LESSON_PART",
+    "date": "2014-06-10",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "jXnKXbRv",
+    "title": "Конгресс в Сочи. Трапеза 4",
+    "content_type": "MEAL",
+    "date": "2014-06-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "rYOPjPpQ",
+    "title": "Конгресс в Сочи. Трапеза 1",
+    "content_type": "MEAL",
+    "date": "2014-06-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.39,
+ "tool": "search",
+ "arguments": {
+  "query": "сочи",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}
