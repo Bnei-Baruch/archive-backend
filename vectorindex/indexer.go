@@ -14,6 +14,8 @@ import (
 	"time"
 
 	log "github.com/Sirupsen/logrus"
+
+	"github.com/Bnei-Baruch/archive-backend/consts"
 )
 
 // TextSource is archive-unzip's doc2text and pdf2text (integration.DefaultAssetsService).
@@ -34,6 +36,7 @@ type Options struct {
 	DryRun         bool   // cut and count, no embeddings and no writes
 	Dump           string // with DryRun: the chunks as JSON lines
 	DumpDocs       bool   // with Dump: the documents uncut instead (paragraphs, archive-stt segments at their largest), for chunking probes
+	NoHeader       bool   // embed the chunk alone, without the unit and chapter titles above it (see embedInput)
 	Progress       string // done docs, "doc_id\tversion"; a doc whose version did not change is skipped
 }
 
@@ -364,6 +367,44 @@ func (ix *Indexer) dumpDoc(ctx context.Context, d Doc) error {
 	return ix.dump.Encode(out)
 }
 
+// Words of a chapter's context (the question asked, the passage read) put above its chunks for the embedding.
+const headerContextWords = 60
+
+// embedInput is what is embedded for a chunk: the unit's title, the chapter's title and its context above the text,
+// as a reader sees them (misc/embedding_probes, variant header: nDCG@10 0.658 against 0.624 for the text alone).
+// The stored text stays the chunk alone. Blog posts (their text starts with the title) and tweets are embedded as is.
+func (ix *Indexer) embedInput(dr draft) string {
+	p := dr.payload
+	if ix.Opt.NoHeader || p["content_type"] == consts.CT_BLOG_POST || p["content_type"] == consts.SCT_TWEET {
+		return dr.chunk.Text
+	}
+	var lines []string
+	for _, k := range []string{"title", "segment_title"} {
+		if s, _ := p[k].(string); strings.TrimSpace(s) != "" {
+			lines = append(lines, strings.TrimSpace(s))
+		}
+	}
+	ctx := ""
+	switch c := p["context"].(type) {
+	case *string:
+		if c != nil {
+			ctx = *c
+		}
+	case string:
+		ctx = c
+	}
+	if ws := strings.Fields(ctx); len(ws) > headerContextWords {
+		lines = append(lines, strings.Join(ws[:headerContextWords], " ")+" …")
+	} else if len(ws) > 0 {
+		lines = append(lines, strings.Join(ws, " "))
+	}
+	if len(lines) == 0 {
+		return dr.chunk.Text
+	}
+	p["embed_header"] = true
+	return strings.Join(lines, "\n") + "\n\n" + dr.chunk.Text
+}
+
 // squeezeSpaces folds the runs of spaces pdftotext -layout puts between columns and words, without direction marks.
 func squeezeSpaces(text string) string {
 	lines := strings.Split(bidiMarks.Replace(text), "\n")
@@ -466,7 +507,7 @@ func (ix *Indexer) embedAll(ctx context.Context, drafts []draft) ([]draft, [][]f
 		}
 		texts := make([]string, e-s)
 		for i := range texts {
-			texts[i] = drafts[s+i].chunk.Text
+			texts[i] = ix.embedInput(drafts[s+i])
 		}
 		vs, model, err := ix.Embed.Embed(ctx, texts)
 		if tl, ok := err.(*TooLongError); ok && tl.Index < len(texts) {

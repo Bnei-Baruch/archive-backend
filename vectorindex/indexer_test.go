@@ -370,3 +370,25 @@ func TestDumpDocs(t *testing.T) {
 	s := ix.Stats()
 	eq(t, []int{s.Docs, s.BySegments, s.ByParagraphs}, []int{3, 1, 2})
 }
+
+func TestEmbedInput(t *testing.T) {
+	ix := &Indexer{}
+	long := strings.TrimSpace(strings.Repeat("w ", 70))
+	seg := draft{Chunk{Text: "answer"}, map[string]interface{}{"content_type": "LESSON_PART", "title": "Lesson", "segment_title": "Q1", "context": &long}}
+	eq(t, ix.embedInput(seg), "Lesson\nQ1\n"+strings.TrimSpace(strings.Repeat("w ", 60))+" …\n\nanswer")
+	eq(t, seg.payload["embed_header"], true)
+	eq(t, seg.chunk.Text, "answer") // the stored text stays the chunk alone
+
+	var none *string
+	para := draft{Chunk{Text: "text"}, map[string]interface{}{"content_type": "ARTICLE", "title": " Article ", "segment_title": "", "context": none}}
+	eq(t, ix.embedInput(para), "Article\n\ntext")
+	untitled := draft{Chunk{Text: "text"}, map[string]interface{}{"content_type": "SOURCE", "title": ""}}
+	eq(t, ix.embedInput(untitled), "text")
+	eq(t, untitled.payload["embed_header"], nil)
+
+	for _, ct := range []string{"BLOG_POST", "R_TWEET"} {
+		eq(t, ix.embedInput(draft{Chunk{Text: "Title\nbody"}, map[string]interface{}{"content_type": ct, "title": "Title"}}), "Title\nbody")
+	}
+	ix.Opt.NoHeader = true
+	eq(t, ix.embedInput(draft{Chunk{Text: "text"}, map[string]interface{}{"content_type": "ARTICLE", "title": "Article"}}), "text")
+}

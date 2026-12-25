@@ -33,6 +33,13 @@ Code: `vectorindex/` and `cmd/vector_index.go`.
 - A chunk the embedding service rejects as over 1024 tokens is cut in two and sent again.
 - A lesson segment playing an earlier lesson (`replay`) for at least `--max-replay-share` (0.8) of its time is
   skipped: its text is that lesson's.
+- **What is embedded**: the chunk with the unit's title, the chapter's title and its context (the question, the
+  passage read; first 60 words) above it, as a reader sees them. The stored `text` stays the chunk alone; points
+  embedded so carry `embed_header: true`. Blog posts (their text starts with the title) and tweets are embedded as
+  they are. Chosen on the chunking probes (`misc/embedding_probes`): nDCG@10 0.658 against 0.624 for the text alone,
+  best on English and Spanish questions; larger windows, small windows, no overlap and half overlap did not beat
+  the sizes above. `--no-header` embeds the text alone (collections built before 2026-12-25). The progress file
+  does not record this: a collection with the other choice needs a new collection and a new progress file.
 
 ## Payload
 
@@ -45,6 +52,7 @@ v1's fields, so `semantic_search` works unchanged: `unit_uid`, `file_uid`, `lang
 | `format` | | `pdf` for PDFs |
 | `chunking` | keyword | `segments` / `paragraphs` |
 | `words` | | chunk size |
+| `embed_header` | | `true`: embedded with the titles and context above the text (see Chunking) |
 | `chapter_type` | keyword | segments: `reading` / `commentary` / `qa` / `other` |
 | `speakers`, `speaker` | keyword / text | segments: roles (`rav`, `rabash`, `student`, …); `speaker` joined, for the tool |
 | `segment_title`, `titles`, `context` | | the question(s); the reading a commentary or qa follows |

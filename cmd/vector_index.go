@@ -34,12 +34,12 @@ See docs/vector-index.md.`,
 }
 
 var vi struct {
-	collection, progress, dump, since, uidsFile      string
-	languages, contentTypes, sttLanguages            []string
-	target, max, workers, batch, limit               int
-	maxReplay                                        float64
-	dryRun, dumpDocs, noTranscripts, noUntranscribed bool
-	noPDF, noBlogs, noTweets                         bool
+	collection, progress, dump, since, uidsFile                string
+	languages, contentTypes, sttLanguages                      []string
+	target, max, workers, batch, limit                         int
+	maxReplay                                                  float64
+	dryRun, dumpDocs, noTranscripts, noUntranscribed, noHeader bool
+	noPDF, noBlogs, noTweets                                   bool
 }
 
 func init() {
@@ -65,6 +65,7 @@ func init() {
 	f.BoolVar(&vi.noPDF, "no-pdf", false, "skip PDFs of units without a doc/docx in that language (needs archive-unzip's pdf2text)")
 	f.BoolVar(&vi.noBlogs, "no-blogs", false, "skip blog posts")
 	f.BoolVar(&vi.noTweets, "no-tweets", false, "skip tweets")
+	f.BoolVar(&vi.noHeader, "no-header", false, "embed each chunk alone, without the unit and chapter titles above it (collections before 2026-12-25)")
 	RootCmd.AddCommand(vectorIndexCmd)
 }
 
@@ -99,7 +100,7 @@ func vectorIndexFn(cmd *cobra.Command, args []string) {
 	ix := &vectorindex.Indexer{
 		Opt: vectorindex.Options{Collection: vi.collection, TargetWords: vi.target, MaxWords: vi.max,
 			STTLanguages: vi.sttLanguages, MaxReplayShare: vi.maxReplay, Workers: vi.workers, EmbedBatch: vi.batch,
-			DryRun: vi.dryRun, Dump: vi.dump, DumpDocs: vi.dumpDocs, Progress: vi.progress},
+			DryRun: vi.dryRun, Dump: vi.dump, DumpDocs: vi.dumpDocs, NoHeader: vi.noHeader, Progress: vi.progress},
 		Assets: integration.NewDefaultAssetsService(viper.GetString("assets_service.url"), 600*time.Second),
 	}
 	if u := viper.GetString("vector-index.archive-stt-url"); u != "" {
