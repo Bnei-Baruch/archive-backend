@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "lhe10",
+  "kind": "legacy",
+  "language": "he",
+  "query": "תע\"ס",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תע\"ס",
+  "weight": 173.1428571,
+  "comment": "groups Should show by default the last lesson?",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.29,
+ "total": 7333,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 3000,
+   "title": "בעל הסולם > תלמוד עשר הספירות",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 2940,
+   "title": "בעל הסולם > תלמוד עשר הספירות",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "J8U7Woot",
+   "score": 342.782,
+   "title": "תלמוד עשר הספירות",
+   "date": "2023-02-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "2qt4dD4P",
+   "score": 338.404,
+   "title": "מבנה העולמות העליונים - תע״ס",
+   "date": "2026-12-17",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "c361HVQj",
+   "score": 317.149,
+   "title": "תלמוד עשר הספירות, חלק ד'",
+   "date": "2022-09-07",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "hZI89HhA",
+   "score": 314.164,
+   "title": "תלמוד עשר הספירות, חלק ב'",
+   "date": "2022-06-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "eqy4c2gM",
+   "score": 312.949,
+   "title": "תלמוד עשר הספירות, חלק א'",
+   "date": "2022-05-08",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "rwNRf2tI",
+   "score": 296.02,
+   "title": "מיכאל לייטמן > כתבי בעל הסולם, קמפוס (רוסית) > תלמוד עשר הספירות, חלק א', הסתכלות פנימית",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "xAXHuXuD",
+   "score": 291.507,
+   "title": "כוונה לפני לימוד תלמוד עשר הספירות ",
+   "date": "2021-05-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "OqZMFGHu",
+   "score": 248.968,
+   "title": "בעל הסולם > הקדמות > הקדמה לתלמוד עשר הספירות",
+   "date": null,
+   "group": null,
+   "passage": "ס) אמנם את הסתר הפנים הא', שהיה לו לפני זה, לא תיקן כלל, בתשובתו זאת."
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "sPVGAuFW",
+   "score": 248.968,
+   "title": "מיכאל לייטמן > כתבי בעל הסולם, קמפוס (רוסית) > הקדמה לתע\"ס",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "nzFCihBt",
+   "score": 247.273,
+   "title": "הקדמה לתלמוד עשר הספירות",
+   "date": "2022-03-27",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "0i1imBNI",
+   "score": 237.519,
+   "title": "תלמוד עשר הספירות. חלק י'",
+   "date": "2013-06-24",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "0G9OblvI",
+   "score": 232.371,
+   "title": "תלמוד עשר הספירות, חלק ט\"ז",
+   "date": "2005-12-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "2rUR7FA2",
+   "score": 226.894,
+   "title": "בעל הסולם. תלמוד עשר הספירות. כרך ב'. חלק ו'",
+   "date": "2026-09-06",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

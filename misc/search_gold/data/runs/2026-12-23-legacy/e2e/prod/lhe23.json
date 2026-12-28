@@ -1,0 +1,339 @@
+{
+ "session_id": "d7ab5cc529ecc30092c9e7e9ca84689e",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d7ab5cc529ecc30092c9e7e9ca84689e",
+  "cache_hit": false,
+  "query": "חיים חדשים זוגיות",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 63936,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "IEWBUgNF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "לעורר את האהבה בזוגיות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2019-08-01",
+    "original_language": "he",
+    "reason": "פרק מתוכנית \"חיים חדשים\" (1148) בנושא \"לעורר את האהבה בזוגיות\", עם הרב ד\"ר מיכאל לייטמן.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חיים חדשים\n\n1148\n\nלעורר את האהבה <em>בזוגיות</em>\n\nשיחה 01.08.19 עם הרב ד\"ר מיכאל לייטמן- אחרי עריכה\n\n\nאורן"
+     },
+     {
+      "field": "description.language",
+      "text": "מהי הגישה החדשה שמלמדת איך להתמודד עם מצבים לא בריאים <em>בזוגיות</em>?"
+     },
+     {
+      "field": "description.language",
+      "text": "מה קורה בחיים המודרניים, שמערער את היציבות בחיי <em>הזוגיות</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sjbwnCSu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מה מיוחד באהבה שבין בני זוג?",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2019-07-02",
+    "original_language": "he",
+    "reason": "שיחה מסדרת \"חיים חדשים\" שמוקדה האהבה הזוגית, מקומה בחיי האדם המודרני וההבדל בינה לבין אהבה כללית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>חיים</em> <em>חדשים</em>\n\nשיחה 1132\n\nמה מיוחד באהבה זוגית?"
+     },
+     {
+      "field": "content.language",
+      "text": "ננסה להבין למה, לאן זה אמור לקחת אותנו בדרך <em>לחיים</em> <em>חדשים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "האהבה עצמה יש לה מקום מרכזי <em>בחיים</em> של הבן אדם, <em>ובחיים</em> של האדם המודרני עוד יותר."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dT3l0wUK",
+    "origin": "original",
+    "result_type": "units",
+    "title": " חינוך לזוגיות - משימה לאומית",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2013-07-22",
+    "original_language": "he",
+    "reason": "שיחה מתוכנית \"חיים חדשים\" (שיחה 213) שעוסקת ישירות בחינוך לזוגיות, עם הרב ד\"ר מיכאל לייטמן.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חיים חדשים\n\nשיחה 213\n\nחינוך <em>לזוגיות</em> – משימה לאומית\n\nשיחה עם הרב ד\"ר מיכאל לייטמן 22.07.13 – אחרי עריכה"
+     },
+     {
+      "field": "description.language",
+      "text": "מה מקור הצורך שלנו <em>בזוגיות</em> ובבניית התא המשפחתי, אילו שינויים התחוללו ביחס אל האהבה, <em>הזוגיות</em> והיחסים ואיך"
+     },
+     {
+      "field": "content",
+      "text": "כמו שהסברת לנו בשיחות הקודמות בנושאי <em>זוגיות</em> ואהבה, כל החיים אנחנו מחפשים בעצם את החיבוק, אותה אהבה של"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SKO0EYSO",
+    "origin": "original",
+    "result_type": "units",
+    "title": " מיניות וזוגיות בדרגת המדבר",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2013-11-29",
+    "original_language": "he",
+    "reason": "שיחה מתוכנית \"חיים חדשים\" (שיחה 264) בנושא \"מיניות וזוגיות\", עם הרב ד\"ר מיכאל לייטמן.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חיים חדשים\n\nשיחה 264 \n\nמיניות <em>וזוגיות</em> בדרגת המדבר\n\nשיחה עם הרב ד\"ר מיכאל לייטמן 29.11.13 – אחרי עריכה"
+     },
+     {
+      "field": "content.language",
+      "text": "ניצה: אנחנו עכשיו בקורס הורים מרתק בתחום של חינוך למיניות, <em>זוגיות</em> ומשפחה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mwBQ5lBS",
+    "origin": "original",
+    "result_type": "units",
+    "title": " בניית הזוגיות מעל האופי של בני הזוג",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2012-06-28",
+    "original_language": "he",
+    "reason": "שיחה העוסקת בבניית הזוגיות ובקשיים בחיי הנישואין, בסגנון התוכנית \"חיים חדשים\" עם אורן לוי ועם הרב ד\"ר מיכאל לייטמן.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "את תורת <em>הזוגיות</em>. \n\nאורן: אחר כך זו יהיה תורת המשפחה, ואחר כך זה יהיה תורת היחסים במקום העבודה."
+     },
+     {
+      "field": "content.language",
+      "text": "התקופה הראשונה <em>בזוגיות</em>, בחיי הנישואין עברה סך הכל די בסדר."
+     },
+     {
+      "field": "content",
+      "text": "אנחנו עכשיו מלמדים אותם, זו בדיוק מטרת התכנית שלנו, ללמד אותם, לתת להם כלים, הכְוונה, עצה, איך לפתח <em>זוגיות</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eFIiHTml",
+    "origin": "original",
+    "result_type": "units",
+    "title": " אהבה מעל האגו",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2012-07-11",
+    "original_language": "he",
+    "reason": "שיחה מתוך סדרת \"חיים חדשים\" עם הרב לייטמן, והיא עוסקת ישירות בזוגיות: מה נדרש כדי לעבור לחיי זוגיות מאושרים ומדוע זוגיות נכונה היא הבסיס להצלחה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיחה 11.07.12 – עם הרב ד\"ר מיכאל לייטמן\n\n<em>חיים</em> <em>חדשים</em>\n\nשיחה 31\nheb_o_rav_2012-07-11_program_haim-hadashim_n31"
+     },
+     {
+      "field": "content.language",
+      "text": "אורן: שלום לכם ותודה שאתם מצטרפים אלינו לסדרת השיחות \"<em>חיים</em> <em>חדשים\"</em> עם הרב לייטמן, שלום לך ושלום לניצה"
+     },
+     {
+      "field": "content",
+      "text": "זאת אומרת יש כאן לא סתם <em>זוגיות</em> יפה, לעשות <em>חיים</em> <em>חדשים</em> יפים, לא חיי חברה יפה חדשה, אלא בשיטה הזאת שאני"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "S4xmLwNL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בניית יחסי אמון בזוגיות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2021-12-12",
+    "original_language": "he",
+    "reason": "שיחה עם הרב ד\"ר מיכאל לייטמן בנושא בניית יחסי אמון בזוגיות.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Mt96XZDN",
+    "origin": "original",
+    "result_type": "units",
+    "title": " ויתור כאמצעי לתקשורת זוגית",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2021-05-30",
+    "original_language": "he",
+    "reason": "שיחה עם הרב ד\"ר מיכאל לייטמן בנושא ויתור כאמצעי לתקשורת זוגית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "גבר הוא מי שמתגבר על האגו\n<em>זוגיות</em>, משפחה, שלום - הכול עומד על ויתור. כי מהוויתור מגיעים להכול."
+     },
+     {
+      "field": "description",
+      "text": "להתקרב אחד לשני, אך מטבע הדברים יש הבדלים משמעותיים בין גבר ואישה, ולכן חשוב לבחןן את  האמצעים לבניית <em>זוגיות</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "כדי להקנות גישה כזו <em>לזוגיות</em>, צריך לחנך אליה כבר מילדות. חינוך לוויתור הדדי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qp9J1WCz",
+    "origin": "original",
+    "result_type": "units",
+    "title": " קורונה: הקשר  הזוגי",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2020-03-31",
+    "original_language": "he",
+    "reason": "שיחה עם הרב ד\"ר מיכאל לייטמן על הקשר הזוגי בתקופת הקורונה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>בזוגיות</em> החדשה תהיה יותר אהבה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZAYACl4L",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרמוניה ביחסים זוגיים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2018-07-10",
+    "original_language": "he",
+    "reason": "שיחה עם הרב ד\"ר מיכאל לייטמן בנושא הרמוניה ביחסים זוגיים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "האם יש \"נוסחה\" בעזרתה אפשר להגיע למצב של הרמוניה תמידית <em>בזוגיות</em>, במערכת זוגית למשל?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FGYkLfvM",
+    "origin": "original",
+    "result_type": "units",
+    "title": " הגבר החדש",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2018-01-28",
+    "original_language": "he",
+    "reason": "שיחה שמתייחסת לחיים החדשים ולשינוי ביחסים בין גברים לנשים ולתפקידים בזוגיות, ועוסקת בחוסר הדוגמה לזוגיות טובה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>החיים</em> היום מסובכים מבעבר, אנשים חנוקים מרוב הוצאות ואין דוגמה <em>לזוגיות</em> טובה.\nשינוי גדול עומד בפנינו."
+     },
+     {
+      "field": "content.language",
+      "text": "בתנאי <em>החיים</em> <em>החדשים</em>, גברים ונשים יצטרכו להגדיר מחדש את היחסים ביניהם ואת התפקידים שלהם."
+     },
+     {
+      "field": "content.language",
+      "text": "ההתפתחות הטכנולוגית כיום גורמת לשינויים רבים בחיי הגבר ובפונקציות שהוא ממלא <em>בחיים</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EYXVRoXw",
+    "origin": "original",
+    "result_type": "units",
+    "title": " בגידות, מין ורגשות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2012-07-01",
+    "original_language": "he",
+    "reason": "שיחה מסדרת \"חיים חדשים\" שעוסקת ביחסים זוגיים, בגידות ורגשות, ובשינויים בתפיסת הזוגיות לאורך החיים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיחה 01.07.12 – הרב ד\"ר מיכאל לייטמן – אחרי עריכה\n\n\n<em>חיים</em> <em>חדשים</em>\n\nשיחה 28\n\n\nאורן: שלום ותודה שאתם מצטרפים"
+     },
+     {
+      "field": "content.language",
+      "text": "ואז נראה לו שעכשיו אלה <em>חיים</em> <em>חדשים</em> ובאמת זה כך, לפעמים נפגשים עם נשים שמכירים לפני עשרים שנה, אז נראה"
+     },
+     {
+      "field": "content.language",
+      "text": "אלינו לסדרת השיחות \"<em>חיים</em> <em>חדשים\"</em>."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe23",
+  "kind": "legacy",
+  "language": "he",
+  "query": "חיים חדשים זוגיות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים + נושא",
+  "weight": 35.8,
+  "comment": "",
+  "expected": []
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:03:35"
+}

@@ -1,0 +1,187 @@
+{
+ "query": {
+  "id": "lhe27",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אסף אוחיון",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מרצה-חבר",
+  "weight": 29.75,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "Group all the programs where he is host",
+    "unresolved": "text"
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: programs he hosts: לומדים ביחד",
+    "result_type": "collections",
+    "uid": "p31Y8Eb6",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   },
+   {
+    "raw": "resolved from the 2021 text expectation: programs he hosts: יסודות",
+    "result_type": "collections",
+    "uid": "aJC609vq",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.57,
+ "total": 99,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "w5rIOjDz",
+   "score": 165.81,
+   "title": "מבוא לבינה מלאכותית ושימוש ב-ChatGPT ",
+   "date": "2024-07-26",
+   "group": null,
+   "passage": "אסף אוחיון על מבוא לבינה מלאכותית ושימוש"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "8Y8TWu93",
+   "score": 151.474,
+   "title": "מה הטבע רוצה מהאנושות במאה ה-21? עם אסף אוחיון, מרצה לחכמת הקבלה ומנהל תוכן אנגלית ב\"קבלה לעם\"",
+   "date": "2022-01-10",
+   "group": null,
+   "passage": "מה הטבע רוצה מהאנושות במאה ה-21? עם אסף אוחיון, מרצה לחכמת הקבלה ומנהל תוכן אנגלית ב\"קבלה לעם\""
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "r1ZTw9SA",
+   "score": 106.545,
+   "title": "מבנה העולמות - שלבי התפתחות הרצון",
+   "date": "2009-03-20",
+   "group": null,
+   "passage": "מתוך המאמר \"פתיחה לחכמת הקבלה\" מאת בעל הסולם על ארבעת שלבי התפתחות הרצון בדרך ליצירת הנברא, בהנחיית אסף … אוחיון"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "KaqEGGYi",
+   "score": 106.472,
+   "title": " מבנה העולמות - הרצון הרוחני",
+   "date": "2008-08-22",
+   "group": null,
+   "passage": "בהנחיית אסף אוחיון"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "IiOvBBeE",
+   "score": 104.495,
+   "title": " מבנה העולמות - מבנה העולמות הרוחניים",
+   "date": "2009-03-13",
+   "group": null,
+   "passage": "הקבלה\" מאת בעל הסולם על המושג \"מבנה העולמות\", כיצד נוצרו ומהם הספירות המרכיבות כל עולם ועולם, בהנחיית אסף … אוחיון"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "gbEvPD4o",
+   "score": 104.3,
+   "title": " ד' בחינות",
+   "date": "2010-08-13",
+   "group": null,
+   "passage": "בהנחיית אסף אוחיון"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "SERHIHsM",
+   "score": 103.301,
+   "title": "תפיסת המציאות - חלק א'",
+   "date": "2010-07-30",
+   "group": null,
+   "passage": "אסף אוחיון ותלמידי מכללת \"קבלה לעם\" מבררים את השאלות"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "IvkHtgLn",
+   "score": 103.016,
+   "title": " מבנה העולמות - התפתחות עולם החומר",
+   "date": "2009-03-27",
+   "group": null,
+   "passage": "בהנחיית אסף אוחיון"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "82yaP49J",
+   "score": 101.568,
+   "title": "מבנה העולמות - השתוות הצורה",
+   "date": "2009-03-13",
+   "group": null,
+   "passage": "בהנחיית אסף אוחיון"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "agDTV0MC",
+   "score": 101.101,
+   "title": " מבנה העולמות - הטיפוס בסולם הרוחני",
+   "date": "2009-03-27",
+   "group": null,
+   "passage": "הסולם, על התפתחות עולם החומר והתפתחות הנקודה שבלב דרך קו אמצעי, מדרגות ומחסום אל עולם אין סוף, בהנחיית אסף … אוחיון"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "CcgnH63e",
+   "score": 101.031,
+   "title": "\"חוק נתן ולא יעבור\". בעל הסולם. השלום. ",
+   "date": "2008-08-29",
+   "group": null,
+   "passage": "בהנחיית אסף אוחיון"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "f5VOJkHy",
+   "score": 99.705,
+   "title": " מבנה העולמות - אור חסדים ואור חכמה",
+   "date": "2009-03-13",
+   "group": null,
+   "passage": "בהנחיית אסף אוחיון"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "x6vt1o1y",
+   "score": 86.663,
+   "title": " צמצום ומסך",
+   "date": "2010-08-13",
+   "group": null,
+   "passage": "תלמידי מכללת \"קבלה לעם\" ואסף אוחיון לומדים יחד"
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "4-53695",
+   "score": 82.815,
+   "title": "השולחן העגול בבאר שבע",
+   "date": "2012-02-14",
+   "group": null,
+   "passage": "אסף אוחיון, עורך תוכן בתנועת הערבות, פנה לקהל הצעיר שמילא את האולם: \"דווקא לכם יש הכי הרבה כוח."
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "eubebEQ5",
+   "score": 17.921,
+   "title": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, שיר השירים > עיר קטנה, ובא אליה מלך גדול",
+   "date": null,
+   "group": null,
+   "passage": "ומאסף אותה בתוכה, וכולל אותה, וסובב אותה באות אחת, ט'."
+  }
+ ]
+}

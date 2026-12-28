@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru25",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "ешиват",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "friends_gatherings",
+   "score": 0,
+   "title": "landing page: friends_gatherings",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

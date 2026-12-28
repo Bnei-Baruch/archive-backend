@@ -1,0 +1,187 @@
+{
+ "query": {
+  "id": "lhe08",
+  "kind": "legacy",
+  "language": "he",
+  "query": "זוהר",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "זוהר",
+  "weight": 176.4285714,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_fF9Awl9y_m3u0BC6T",
+    "result_type": "tags",
+    "uid": "m3u0BC6T",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=rh_AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.35,
+ "total": 14988,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "AwGBQX2L",
+   "score": 3000,
+   "title": "רשב\"י > זוהר לעם",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "AwGBQX2L",
+   "score": 2940,
+   "title": "רשב\"י > זוהר לעם",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "AwGBQX2L",
+   "score": 2940,
+   "title": "רשב\"י > זוהר לעם",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "m3u0BC6T",
+   "score": 371.437,
+   "title": "חכמת הקבלה - מהי קבלה - ספר הזוהר",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "m3u0BC6T",
+   "score": 371.437,
+   "title": "חכמת הקבלה - מהי קבלה - ספר הזוהר",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "ih6yIZN1",
+   "score": 304.561,
+   "title": "זוהר לעם. הקדמת ספר הזוהר",
+   "date": "2025-10-25",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "N2UjoSa1",
+   "score": 299.208,
+   "title": "זוהר לעם",
+   "date": "2026-01-03",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "TvjI12EN",
+   "score": 283.122,
+   "title": "הקדמת ספר הזוהר",
+   "date": "2024-01-21",
+   "group": null,
+   "passage": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על \"הקדמת ספר הזוהר\"."
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "0YoB8sn7",
+   "score": 270.723,
+   "title": "רשב\"י > זוהר לעם > כרך יב > ספר הזוהר",
+   "date": null,
+   "group": null,
+   "passage": "(\"העורב והיונה\", בהעלותך) הסודות שנגלו לחכמי זוהר 159. … ספר הזוהר בעזרת הזוהר נצא מהגלות 89. כעין זה יעשה לנסות ישראל בגאולה האחרונה. … (\"הסוטָה\", נשוא) המשתדלים בספר הזוהר 88. והמשכילים יזהירו כזוהר הרקיע. אלו הם בעלי קבלה."
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "MjwMkWrb",
+   "score": 269.658,
+   "title": "הקדמת ספר הזוהר (קטעים נבחרים) ",
+   "date": "2023-06-04",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "43BXTx3C",
+   "score": 266.856,
+   "title": "רשב\"י > זוהר לעם > כרך א' > הקדמת ספר הזוהר",
+   "date": null,
+   "group": null,
+   "passage": "רשב\"י > זוהר לעם > כרך א' > הקדמת ספר הזוהר"
+  },
+  {
+   "rank": 12,
+   "result_type": "sources",
+   "uid": "MXq8Wh4v",
+   "score": 266.856,
+   "title": "רשב\"י > זוהר לעם > כרך ב' > בראשית - א > זוהר הרקיע",
+   "date": null,
+   "group": null,
+   "passage": "זוהר הרקיע, הארת ג\"ר, המתגלה ע\"י שיתוף דמדה\"ר. … זוהר בראשית, א\"א, שממנו נאצל ישסו\"ת. ג. … זוהר הרקיע השני הוא הנושא לנקודה עליונה, מפתחא. לכן נחשב ראשית לכל המוחין של זוהר הרקיע."
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "f8zL1Pcv",
+   "score": 263.097,
+   "title": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, איכה",
+   "date": null,
+   "group": null,
+   "passage": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, איכה"
+  },
+  {
+   "rank": 14,
+   "result_type": "sources",
+   "uid": "fvoatVgM",
+   "score": 263.097,
+   "title": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, חוקת",
+   "date": null,
+   "group": null,
+   "passage": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, חוקת"
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "d0fm0QHB",
+   "score": 263.097,
+   "title": "רשב\"י > זוהר לעם > כרך ג' > ויצא > זוהר המראה המאירה",
+   "date": null,
+   "group": null,
+   "passage": "זוהר המראה המאירה [זהר אספקלריאה דנהרא] 17. … וייצא יעקב: בתוך סבַך הסתום, ומתוך סֵתר הסתום, יוצא זוהר המראה המאירה, כלול משני צבעים המתחברים יחד. … כלומר, כמו צבע ארגמן, שהוא התכללות מכל מיני צבעים, כן זוהר המראה המאירה נכללים בו כל האורות."
+  }
+ ]
+}

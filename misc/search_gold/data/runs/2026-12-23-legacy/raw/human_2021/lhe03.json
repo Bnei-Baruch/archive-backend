@@ -1,0 +1,52 @@
+{
+ "query": {
+  "id": "lhe03",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פתיחה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 0,
+   "title": "בעל הסולם > הקדמות > פתיחה לחכמת הקבלה",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "XZoflItG",
+   "score": 0,
+   "title": "פתיחה לחכמת הקבלה 2017",
+   "content_type": "LESSONS_SERIES",
+   "date": "2017-06-21",
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "Y4ybN1qM",
+   "score": 0,
+   "title": "הסתכלות כללית של המציאות 2005",
+   "content_type": "LESSONS_SERIES",
+   "date": "2005-05-31",
+   "passage": null
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "yoLixtE4",
+   "score": 0,
+   "title": "פתיחה לחכמת הקבלה 2004",
+   "content_type": "LESSONS_SERIES",
+   "date": "2004-05-28",
+   "passage": null
+  }
+ ]
+}

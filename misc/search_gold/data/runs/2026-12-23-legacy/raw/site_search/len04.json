@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "len04",
+  "kind": "legacy",
+  "language": "en",
+  "query": "shamati",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שמעתי",
+  "weight": 967.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.3,
+ "total": 2354,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "qMUUn22b",
+   "score": 3000,
+   "title": "Baal HaSulam > Shamati",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "qMUUn22b",
+   "score": 2940,
+   "title": "Baal HaSulam > Shamati",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "qMUUn22b",
+   "score": 2940,
+   "title": "Baal HaSulam > Shamati",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "TO6D2nNF",
+   "score": 98.549,
+   "title": "\"Shamati\"  Articles",
+   "date": "2022-01-10",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "dA1wsJcr",
+   "score": 84.122,
+   "title": "Shamati",
+   "date": "2025-12-22",
+   "group": null,
+   "passage": "Shamati"
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "8vPVoRq2",
+   "score": 83.434,
+   "title": "Baal HaSulam. Shamati, 50. Two States",
+   "date": "2025-08-23",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "wdcjqEl6",
+   "score": 83.282,
+   "title": "Baal HaSulam. Shamati, 22. Torah Lishma",
+   "date": "2025-07-11",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "IMSHqLiE",
+   "score": 78.871,
+   "title": "Baal HaSulam. Shamati, 113. The Eighteen Prayer",
+   "date": "2025-10-29",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "stg8xI3n",
+   "score": 78.871,
+   "title": "Baal HaSulam. Shamati, 213. Revealing the Deficiency",
+   "date": "2025-10-29",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "7rWo9mft",
+   "score": 78.447,
+   "title": "Baal HaSulam. Shamati, 11. Joy with Trembling",
+   "date": "2025-06-18",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "DmgUA1gp",
+   "score": 74.447,
+   "title": "Baal HaSulam. Shamati, 56. Torah Is Called Indication",
+   "date": "2025-08-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "Zz20LuDi",
+   "score": 74.435,
+   "title": "Baal HaSulam. Shamati, 53. The Matter of Limitation",
+   "date": "2025-08-27",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "sLsBLLpG",
+   "score": 74.28,
+   "title": "Baal HaSulam. Shamati, 20. Lishma [for Her sake]",
+   "date": "2025-07-09",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "lOzD7W3k",
+   "score": 70.557,
+   "title": "Baal HaSulam. Shamati, 39. And They Sewed Fig Leaves",
+   "date": "2025-08-05",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "PjiZaptt",
+   "score": 70.53,
+   "title": "Baal HaSulam. Shamati, 35. Concerning the Vitality of Kedusha",
+   "date": "2025-07-27",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

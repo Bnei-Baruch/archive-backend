@@ -1,0 +1,396 @@
+{
+ "session_id": "9c3f5007016f033ae9ce2f3708458cd8",
+ "seconds": 1105.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "9c3f5007016f033ae9ce2f3708458cd8",
+  "cache_hit": false,
+  "query": "new life pregnancy",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 47130,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "Eumgl3Jo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 953 – Bringing Children Into The World",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2018-01-23",
+    "original_language": "he",
+    "reason": "New Life lesson titled 'Bringing Children Into The World'. Highlights discuss the connection between masculine and feminine forces during pregnancy and conception.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "connection between the feminine and masculine forces as well as the higher power grows every day during <em>pregnancy</em>"
+     },
+     {
+      "field": "description",
+      "text": "masculine force must have the right influence on the feminine force in order to for conception and <em>pregnancy</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DjxkvZ4P",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 96 – Pregnancy, Birth, And The Formation Of New Life",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2012-11-01",
+    "original_language": "he",
+    "reason": "New Life episode 96 is titled \"Pregnancy, Birth, And The Formation Of New Life\" and matches both the program name and the pregnancy topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 96 – <em>Pregnancy</em>, Birth, And The Formation Of <em>New</em> <em>Life</em>"
+     },
+     {
+      "field": "description",
+      "text": "The formation of <em>life</em> within the mother is a wonder and from this process we can learn about the essence"
+     },
+     {
+      "field": "description",
+      "text": "Today, there is a <em>new</em> awareness of the power of bestowal and the need for connection to one’s environment"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rb5uBd1B",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 97 – Pregnancy and Childbirth: Preparation",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2012-11-01",
+    "original_language": "he",
+    "reason": "New Life episode 97, \"Pregnancy and Childbirth: Preparation,\" is a direct match for the New Life program and the pregnancy topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "The beginning of a <em>new</em> <em>life</em> is determined at the highest level in nature and the only way humanity can"
+     },
+     {
+      "field": "description.language",
+      "text": "Children must be taught about integral perception in order to properly prepare them for future <em>pregnancy</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 97 – <em>Pregnancy</em> and Childbirth: Preparation"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VrwG8S4o",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 103 – Pregnancy And Childbirth: After Birth",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2012-11-13",
+    "original_language": "he",
+    "reason": "New Life episode 103, \"Pregnancy And Childbirth: After Birth,\" is a direct match for the New Life program and the pregnancy topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "The social environment that surrounds a family after the birth of a <em>new</em> baby affects the baby’s success"
+     },
+     {
+      "field": "description",
+      "text": "After being thrust into a <em>new</em> world, the baby needs to learn about connection through games, play, and"
+     },
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 103 – <em>Pregnancy</em> And Childbirth: After Birth"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "g5wMAte7",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 102 – Pregnancy And Birth: Preparation For Childbirth",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2012-11-13",
+    "original_language": "he",
+    "reason": "New Life episode 102, \"Pregnancy And Birth: Preparation For Childbirth,\" is a direct match for the New Life program and the pregnancy topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Mothers who understand this pass that onto their embryo and improve the <em>life</em> of their child."
+     },
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 102 – <em>Pregnancy</em> And Birth: Preparation For Childbirth"
+     },
+     {
+      "field": "description.language",
+      "text": "The embryo receives “<em>life’s</em> software” in the womb and develops it in the world."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xC0OE7oZ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 100 – Pregnancy And Birth: Parenting",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2012-11-11",
+    "original_language": "he",
+    "reason": "New Life episode 100, \"Pregnancy And Birth: Parenting,\" is a direct match for the New Life program and the pregnancy topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 100 – <em>Pregnancy</em> And Birth: Parenting"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tQe7obEL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 101 – Pregnancy And Birth: The Female Power",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2012-11-11",
+    "original_language": "he",
+    "reason": "New Life episode 101, \"Pregnancy And Birth: The Female Power,\" is a direct match for the New Life program and the pregnancy topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "A woman should feel that all of nature is her womb and through it provide everyone with <em>life</em>."
+     },
+     {
+      "field": "description",
+      "text": "She should learn so that she can teach her children the right attitude toward <em>life</em>."
+     },
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 101 – <em>Pregnancy</em> And Birth: The Female Power"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2jFZUfwd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 99 – Pregnancy And Birth From The Embryo’s Perspective",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2012-11-04",
+    "original_language": "he",
+    "reason": "New Life episode 99, \"Pregnancy And Birth From The Embryo's Perspective,\" is a direct match for the New Life program and the pregnancy topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "The relationship between the parents even affects the embryo’s future relationships and entire <em>life</em>."
+     },
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 99 – <em>Pregnancy</em> And Birth From The Embryo’s Perspective"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gQ55VTUu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 98 – Pregnancy And Birth From The Woman’s Perspective",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2012-11-04",
+    "original_language": "he",
+    "reason": "New Life episode 98, \"Pregnancy And Birth From The Woman's Perspective,\" is a direct match for the New Life program and the pregnancy topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>New</em> <em>Life</em> 98 – <em>Pregnancy</em> And Birth From The Woman’s Perspective"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fqVvlGQ9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 769 – The Embryo, The Baby And The Soul",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2016-09-13",
+    "original_language": "he",
+    "reason": "New Life lesson 'The Embryo, The Baby And The Soul'. Highlights describe how what a woman learns during pregnancy affects the embryo.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Whatever a woman learns during <em>pregnancy</em> affects her embryo."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "brwgkV0F",
+    "origin": "original",
+    "result_type": "units",
+    "title": "New Life 212 – Preparing Children For The Arrival Of Siblings",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "New Life with Kabbalist Dr. Michael Laitman",
+    "date": "2013-07-21",
+    "original_language": "he",
+    "reason": "New Life lesson 'Preparing Children For The Arrival Of Siblings'. It discusses pregnancy checkups and the periods before and after pregnancy, though the main focus is on siblings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "We talked about before <em>pregnancy</em>, after the <em>pregnancy</em> and all kinds of situations."
+     },
+     {
+      "field": "content.language",
+      "text": "Let us get back to the picture when the mother is going to the doctor for a checkup with her <em>pregnancy</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uEsKEmvq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "What Can We Learn from Being Pregnant and Why Is That?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-05-04",
+    "original_language": "he",
+    "reason": "Oren Levi's discussion \"What Can We Learn from Being Pregnant and Why Is That?\" is based on New Life 96 and covers pregnancy in the same framework.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "a woman would feel when she was ovulating, whether she had become pregnant, and even which week of <em>pregnancy</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "It is a <em>new</em> degree, which in addition to existence also contains <em>life</em>, personal development, and broad"
+     },
+     {
+      "field": "content.language",
+      "text": "Based on \"<em>New</em> <em>Life</em> 96 - <em>Pregnancy</em>, Birth, And The Formation Of <em>New</em> <em>Life</em>\" with Kabbalist Dr."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2K6CwisJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Is the Baby in the Womb Influenced by the Mother’s Thoughts?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-08-10",
+    "original_language": "he",
+    "reason": "Oren Levi's \"Is the Baby in the Womb Influenced by the Mother's Thoughts?\" is based on New Life 102 and addresses pregnancy from the same perspective.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "In the birth of <em>new</em> <em>life</em> they are partners with the general <em>life</em> force at the foundation of creation,"
+     },
+     {
+      "field": "content.language",
+      "text": "And if I, as a mother, want it to grow within me in the best possible way, that all the stages of <em>pregnancy</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Based on \"<em>New</em> <em>Life</em> 102 - <em>Pregnancy</em> and Birth: Preparation For Childbirth\" with Kabbalist Dr."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Wi1ATW0t",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Why Is Pregnancy So Complicated and Uncertain?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-05-23",
+    "original_language": "he",
+    "reason": "Oren Levi's \"Why Is Pregnancy So Complicated and Uncertain?\" is based on New Life 97 and directly addresses the pregnancy topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Why Is <em>Pregnancy</em> So Complicated and Uncertain?"
+     },
+     {
+      "field": "content.language",
+      "text": "human consciousness, such as education, culture, and the media, content that will progress us toward a <em>new</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Based on \"<em>New</em> <em>Life</em> 97 – <em>Pregnancy</em> and Childbirth: Preparation\" with Kabbalist Dr. Michael Laitman."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len23",
+  "kind": "legacy",
+  "language": "en",
+  "query": "new life pregnancy",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים + נושא",
+  "weight": 59.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/programs/c/zf4lLwyI?topic=VUpFlBnu_pXpozaXB_3cI4UcAW",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:04:22"
+}

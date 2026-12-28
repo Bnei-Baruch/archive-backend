@@ -1,0 +1,173 @@
+{
+ "query": {
+  "id": "lhe15",
+  "kind": "legacy",
+  "language": "he",
+  "query": "1988",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "שנה",
+  "weight": 53.0,
+  "comment": "Should be lessons and articles for this year of RAbash",
+  "expected": [
+   {
+    "raw": "group rabash articles by year 1988",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.28,
+ "total": 970,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "PWQQAe38",
+   "score": 103.07,
+   "title": "רב\"ש. מהו היסוד שהקדושה נבנית עליו. 16 (1988)",
+   "date": "2026-11-19",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "m8fAfgCF",
+   "score": 102.579,
+   "title": "רב\"ש. מהו תורה ומלאכה בדרך ה'. 12 (1988)",
+   "date": "2026-01-20",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "n3ooI0A8",
+   "score": 98.639,
+   "title": "רב\"ש. מהו תורה ומלאכה בדרך ה'. 12 (1988)",
+   "date": "2024-02-17",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "qT4tEx12",
+   "score": 96.726,
+   "title": "רב\"ש. מהו בעבודה, ישראל שגלו - שכינה עמהם. 5 (1988)",
+   "date": "2026-03-25",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "G4ohiR0i",
+   "score": 91.608,
+   "title": "רב\"ש. מהי הפעולה שבאדם בדרך העבודה, שמיחסים לה'. 31 (1988)",
+   "date": "2026-08-28",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "B3lb3Xcl",
+   "score": 91.374,
+   "title": "רב\"ש. מהו יום ולילה, בעבודה. 34 (1988)",
+   "date": "2020-07-17",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "vMcdZ1OR",
+   "score": 88.132,
+   "title": "שונות > מתחברים אל המקור > סדר ישיבת החברים",
+   "date": null,
+   "group": null,
+   "passage": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 11. … (הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 13. … (הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 15."
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "Rv5x5cnH",
+   "score": 83.753,
+   "title": "שונות > מתחברים אל המקור > איש את רעהו יעזורו",
+   "date": null,
+   "group": null,
+   "passage": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 2. אסור לעורר בזמן אסיפת חברים את הקו שמאל. … (הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 3. \"וישאלהו האיש לאמור, מה תבקש\". … (הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 6."
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "weo1JV2k",
+   "score": 78.359,
+   "title": "שונות > מתחברים אל המקור > חשיבות המטרה",
+   "date": null,
+   "group": null,
+   "passage": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 3. … (הרב\"ש, מאמר 14, \"הצורך לאהבת חברים\", 1988) 4."
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "O1QnO4re",
+   "score": 77.192,
+   "title": "שונות > מתחברים אל המקור > הכנה ללימוד",
+   "date": null,
+   "group": null,
+   "passage": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", 1988) 3. … (הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", 1988) 5."
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "ot3nZxVL",
+   "score": 74.467,
+   "title": "שונות > מתחברים אל המקור > הסגולה בלימוד - המאור המחזיר למוטב",
+   "date": null,
+   "group": null,
+   "passage": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", 1988) 21. … (הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", 1988) 24. … (הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", 1988) 26."
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "1ZZ5xjjb",
+   "score": 72.553,
+   "title": "רב\"ש. מהו היסוד שהקדושה נבנית עליו. 16 (1988)",
+   "date": "2015-08-20",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "W2tTcBtc",
+   "score": 65.488,
+   "title": "שונות > מתחברים אל המקור > והווי דן את כל האדם לכף זכות",
+   "date": null,
+   "group": null,
+   "passage": "(הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 3. … (הרב\"ש, מאמר 30, \"מה לדרוש מאסיפת חברים\", 1988) 4."
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "5LjHo4EJ",
+   "score": 64.723,
+   "title": "רב\"ש. הצורך לאהבת חברים. 14 (1988)",
+   "date": "2026-09-08",
+   "group": null,
+   "passage": "רב\"ש. הצורך לאהבת חברים. 14 (1988)"
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "wZpyPHm7",
+   "score": 61.787,
+   "title": "שונות > מתחברים אל המקור > כוונה",
+   "date": null,
+   "group": null,
+   "passage": "(הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", 1988) 11. … (הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", 1988) 15. כוונת המאציל היא שהתחתונים יקבלו תענוג. … (הרב\"ש, מאמר 12, \"מהו תורה ומלאכה בדרך ה'\", 1988) 22."
+  }
+ ]
+}

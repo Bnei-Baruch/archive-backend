@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "len03",
+  "kind": "legacy",
+  "language": "en",
+  "query": "congress",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "כנס",
+  "weight": 1491.5,
+  "comment": "1st result: current congress landing page link. 2nd result onward: chronological listing of complete congress lesson and song packages in chronological order from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/events",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.32,
+ "total": 8771,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 3000,
+   "title": "landing page: conventions",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 740.83,
+   "title": "landing page: conventions",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "1MzvoL8o",
+   "score": 740.83,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "Salvk5yF",
+   "score": 150.497,
+   "title": "Special parts of lesson - Preparation for convention",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "Salvk5yF",
+   "score": 150.497,
+   "title": "Special parts of lesson - Preparation for convention",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "tags",
+   "uid": "dYoiyjCM",
+   "score": 150.033,
+   "title": "Special parts of lesson - Summary of  Convention",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "tags",
+   "uid": "dYoiyjCM",
+   "score": 150.033,
+   "title": "Special parts of lesson - Summary of  Convention",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "9NpENhZK",
+   "score": 132.4,
+   "title": "Preparing to Attack at the Congress ",
+   "date": "2026-02-18",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "hNPRK197",
+   "score": 129.569,
+   "title": "Preparation for Opening the Heart at the Congress",
+   "date": "2026-02-18",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "mUjw2D12",
+   "score": 129.1,
+   "title": "Continuing the Convention With an Ascent",
+   "date": "2026-11-07",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "quEpDLnL",
+   "score": 126.33,
+   "title": "Congress on Dissemination",
+   "date": "2023-03-31",
+   "group": null,
+   "passage": "Congress on Dissemination"
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "jTy3Lcwp",
+   "score": 123.697,
+   "title": "Getting ready for the congress",
+   "date": "2013-12-19",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "wBP3zP0S",
+   "score": 122.576,
+   "title": "TV Program \"Getting ready for the Congress\"",
+   "date": "2013-12-19",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "cfYFQziZ",
+   "score": 122.575,
+   "title": "TV Program \"Getting ready for the Congress\": Learning Center in Russia",
+   "date": "2013-12-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "W0BIVvQ0",
+   "score": 122.574,
+   "title": "TV Program \"Getting ready for the Congress\": Bulgaria",
+   "date": "2013-10-27",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

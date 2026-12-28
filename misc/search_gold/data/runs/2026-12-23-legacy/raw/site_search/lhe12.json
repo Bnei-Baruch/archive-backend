@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "lhe12",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שמעתי",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "ספר קבלה",
+  "weight": 158.25,
+  "comment": "groups - books",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.27,
+ "total": 9341,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "qMUUn22b",
+   "score": 3000,
+   "title": "בעל הסולם > שמעתי",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "qMUUn22b",
+   "score": 2940,
+   "title": "בעל הסולם > שמעתי",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "qMUUn22b",
+   "score": 2940,
+   "title": "בעל הסולם > שמעתי",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "TO6D2nNF",
+   "score": 112.007,
+   "title": "מאמרי \"שמעתי\" ",
+   "date": "2022-01-10",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "Zz20LuDi",
+   "score": 88.28,
+   "title": "בעל הסולם. שמעתי, נג. ענין הגבלה",
+   "date": "2025-08-27",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "8vPVoRq2",
+   "score": 88.266,
+   "title": "בעל הסולם. שמעתי, נ. שני מצבים",
+   "date": "2025-08-23",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "wdcjqEl6",
+   "score": 88.105,
+   "title": "בעל הסולם. שמעתי, כב. תורה לשמה",
+   "date": "2025-07-11",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "sLsBLLpG",
+   "score": 88.097,
+   "title": "בעל הסולם. שמעתי, כ. ענין לשמה",
+   "date": "2025-07-09",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "stg8xI3n",
+   "score": 87.066,
+   "title": "בעל הסולם. שמעתי, ריג. ענין גילוי החסרון",
+   "date": "2025-10-29",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "IMSHqLiE",
+   "score": 87.066,
+   "title": "בעל הסולם. שמעתי, קיג. תפילת שמונה עשרה",
+   "date": "2025-10-29",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "ePueKk7A",
+   "score": 87.056,
+   "title": "בעל הסולם. שמעתי, רמא. קראוהו בהיותו קרוב",
+   "date": "2025-10-26",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "NqySkJ6f",
+   "score": 86.907,
+   "title": "בעל הסולם. שמעתי, סא. וסביביו נשערה מאד",
+   "date": "2025-09-10",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "V1yMHyD8",
+   "score": 86.897,
+   "title": "בעל הסולם. שמעתי, נט. ענין מטה ונחש",
+   "date": "2025-09-07",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "DmgUA1gp",
+   "score": 86.873,
+   "title": "בעל הסולם. שמעתי, נו. תורה נקרא יורה",
+   "date": "2025-08-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "5rd5uBLs",
+   "score": 86.866,
+   "title": "בעל הסולם. שמעתי, נד. מטרת העבודה - א",
+   "date": "2025-08-29",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

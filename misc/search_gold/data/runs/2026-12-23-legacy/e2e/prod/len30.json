@@ -1,0 +1,169 @@
+{
+ "session_id": "802825a2913b380997781516f6050031",
+ "seconds": 964.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "802825a2913b380997781516f6050031",
+  "cache_hit": false,
+  "query": "lesson",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 42170,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "Jpihr0M5",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Lesson 1: There Is None Else Besides Him",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-05-31",
+    "reason": "Lesson 1 of a titled lesson series (2025), a direct match for the term 'lesson' and a starting point for the series.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Lesson</em> 1: There Is None Else Besides Him"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "9XUxjb6o",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Lesson 4: There Is None Else Besides Him in the Ten",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-05-28",
+    "reason": "Lesson 4 of the same 2025 series, a direct lesson match that continues the sequence.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Lesson</em> 4: There Is None Else Besides Him in the Ten"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "0Cgm0gXo",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Lesson 3: If I Am Not for Me, Who Is for Me?",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-05-15",
+    "reason": "Lesson 3 of the same 2025 series, a direct lesson match that continues the sequence.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Lesson</em> 3: If I Am Not for Me, Who Is for Me?"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "d45yMoRp",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Lesson 2: Believing that the Creator Is Good and Does Good",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-05-12",
+    "reason": "Lesson 2 of the same 2025 series, a direct lesson match that continues the sequence.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Lesson</em> 2: Believing that the Creator Is Good and Does Good"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "o3Yx5Gim",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Hanukkah\" (23.12.2016)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-12-21",
+    "original_language": "he",
+    "reason": "Lesson by Michael Laitman on Hanukkah, part of the daily morning lesson content, a clear lesson match.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "These Candles Are Sacred\n\nReader: Hello, in the first part of the <em>lesson</em>, we will study a <em>lesson</em> from"
+     },
+     {
+      "field": "content",
+      "text": "Reader: We'll move to the next part of the <em>lesson</em>. Then before that, we'll sing a song. \nSong:"
+     },
+     {
+      "field": "content",
+      "text": "We will continue in the times just as in the <em>lesson</em> itself.\n\nReader: We are continuing to read."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "S6EgS4bN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Work with Faith Above Reason\" (05.11.2020)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-12-04",
+    "original_language": "he",
+    "reason": "Full lesson by Michael Laitman on 'Work with Faith Above Reason' that is presented within a daily morning lesson, a clear lesson match.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Daily Morning <em>Lesson</em>: December 4, 2025 \nPart 1: Recorded <em>lesson</em> - Nov 5, 2020\nExcerpts from the sources"
+     },
+     {
+      "field": "content",
+      "text": "In the first part of the <em>lesson</em>, we will study a <em>lesson</em> from November 5, 2020, on the topic of “Work"
+     },
+     {
+      "field": "content",
+      "text": "Question (Beer Sheva ):  This work is throughout all the hours of the day, during the <em>lesson</em>, outside"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len30",
+  "kind": "legacy",
+  "language": "en",
+  "query": "lesson",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור בוקר",
+  "weight": 23.0,
+  "comment": "Chronological order of daily lessons from most recent to oldest",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons",
+    "result_type": "landing_pages",
+    "uid": "lessons",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:20:26"
+}

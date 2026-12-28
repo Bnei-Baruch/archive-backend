@@ -1,0 +1,425 @@
+{
+ "session_id": "8db474c42134530fdaed0e486abafbac",
+ "seconds": 2.8,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "8db474c42134530fdaed0e486abafbac",
+  "cache_hit": true,
+  "query": "הפצה",
+  "summary": null,
+  "reasoning_summary": null,
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 0,
+  "reasoning_iterations": 0,
+  "used_tools": [],
+  "results": [
+   {
+    "mdb_uid": "XaSLmXqJ",
+    "result_type": "units",
+    "title": " הפצת חכמת הקבלה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "יסודות",
+    "date": "2010-10-01",
+    "original_language": "he",
+    "reason": "יחידת תוכן בשם 'הפצת חכמת הקבלה' שמתמקדת בתפקיד תלמידי הקבלה בהפצה, ומתאימה ישירות לנושא החיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "מהו התפקיד של תלמידי הקבלה <em>בהפצת</em> <em>החכמה</em>, מדוע זקוק הבורא לאדם לצורך פעולה זו והאם משמעות פעולת ההפצה הינה"
+     },
+     {
+      "field": "title",
+      "text": "<em>הפצת</em> חכמת הקבלה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "euK8EscW",
+    "result_type": "sources",
+    "title": "בעל הסולם > מאמרים > שופר של משיח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר של בעל הסולם (מאמר 'שופר של משיח') שעוסק במפורש בהפצת חכמת הקבלה בעולם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הפצת</em><em> חכמת הקבלה</em> בכל העולם\nוהפצת החכמה בהמון מכונה שופר, דוגמת השופר שקולו הולך עד למרחק המרובה, כן יתפשט"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qBJtmmiV",
+    "result_type": "units",
+    "title": "כנס גרמניה, יום ב', שיעור 4 - חשיבות ההפצה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-03-22",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן בכנס גרמניה בשם 'חשיבות ההפצה', המסביר את חשיבות ההפצה בהקשר של החינוך האינטגרלי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "מהי האחריות של בני ברוך כלפי העולם וכיצד החיבור שלנו למטרה משותפת <em>בהפצת</em> <em>החכמה</em> והחינוך האינטגרלי תורמת"
+     },
+     {
+      "field": "content.language",
+      "text": "כמובן שצריך לעשות את זה בצורה מאורגנת, אבל בעצם זאת המטרה שלנו, <em>הפצה</em> אקטיבית של החינוך האינטגרלי באירופה"
+     },
+     {
+      "field": "content.language",
+      "text": "המכה הרצינית ביותר הולכת על <em>הפצה</em> של שיטת החיבור האינטגרלי, או החינוך האינטגרלי, ההשכלה האינטגרלית."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1NxJ60lo",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > חשיבות הפצת חכמת הקבלה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר שעוסק בחשיבות הפצת חכמת הקבלה, והוא תואם בדיוק למונח החיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חשיבות <em>הפצת</em><em> חכמת הקבלה</em>\n1."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FTflQfDk",
+    "result_type": "collections",
+    "title": "כנס הפצה: טקס פרסי ״הדור האחרון״ להפצת חכמת הקבלה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-01-27",
+    "reason": "אירוע מסוג 'כנס הפצה' שמופיע בכותרת ביחד עם המונח 'הפצה' ועוסק בהפצת חכמת הקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס <em>הפצה</em>: טקס פרסי ״הדור האחרון״ להפצת חכמת הקבלה"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "4r9IYtE2",
+    "result_type": "collections",
+    "title": "כנס הפצה וירטואלי \"הדור האחרון\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2021-03-14",
+    "reason": "כנס הפצה וירטואלי בכותרתו, ולכן הוא תואם ישירות למונח החיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס <em>הפצה</em> וירטואלי \"הדור האחרון\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "9qyIVuKw",
+    "result_type": "collections",
+    "title": "כנס הפצה: ״להפיץ או לא להפיץ? זאת השאלה!״",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2021-08-01",
+    "reason": "כנס הפצה שמופיע בכותרתו, ועוסק בשאלת ההפצה של חכמת הקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס <em>הפצה</em>: ״להפיץ או לא להפיץ? זאת השאלה!״"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "rXQkWJ74",
+    "result_type": "units",
+    "title": "בעל הסולם. שופר של משיח",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-11-16",
+    "original_language": "he",
+    "reason": "שיעור יומי של הרב לייטמן על המאמר 'שופר של משיח' של בעל הסולם, הדן בהפצת חכמת הקבלה בעולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הפצת</em> חכמת הקבלה בכל העולם\n\"<em>והפצת</em> <em>החכמה</em> בהמון מכונה שופר, דוגמת השופר שקולו הולך עד למרחק המרובה, כן יתפשט"
+     },
+     {
+      "field": "content.language",
+      "text": "הוא אומר, \"<em>והפצת</em> <em>החכמה</em> בהמון מכונה שופר,\" אז נקווה שאנחנו נוכל לפרסם את חכמת הקבלה כך שהיא תגיע לכולם"
+     },
+     {
+      "field": "content",
+      "text": "<em>הפצת</em> חכמת הקבלה בכל העולם זו לא השתוקקות, זו פעולה.\n\nתלמיד: אז מה הפעולה שנקראת שופר?\nהפצה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OB76Dyb6",
+    "result_type": "units",
+    "title": "בעל הסולם. שופר של משיח",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-11-14",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על 'שופר של משיח' של בעל הסולם, שעוסק בהפצת חכמת הקבלה בכל העולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הפצת</em> חכמת הקבלה בכל העולם\n\"<em>והפצת</em> <em>החכמה</em> בהמון מכונה שופר, דוגמת השופר שקולו הולך עד למרחק המרובה, כן יתפשט"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>הפצה</em>, הוא כותב על כך בהמשך, <em>הפצת</em> חכמת הקבלה בכל העולם."
+     },
+     {
+      "field": "content.language",
+      "text": "הד <em>החכמה</em> בכל העולם, שאפילו האומות ישמעו ויודו, כי יש חכמת אלקים בקרב ישראל.\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "myHFbZ6h",
+    "result_type": "units",
+    "title": "בעל הסולם. שופר של משיח",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-08-24",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על 'שופר של משיח' עם כותרת 'הפצת חכמת הקבלה בכל העולם', המתמקד בנושא ההפצה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הפצת</em> חכמת הקבלה בכל העולם\n\"<em>והפצת</em> <em>החכמה</em> בהמון מכונה שופר, דוגמת השופר שקולו הולך עד למרחק המרובה, כן יתפשט"
+     },
+     {
+      "field": "content",
+      "text": "קריין: כותרת \"<em>הפצת</em> חכמת הקבלה בכל העולם\"."
+     },
+     {
+      "field": "content",
+      "text": "הד <em>החכמה</em> בכל העולם, שאפילו האומות ישמעו ויודו, כי יש חכמת אלקים בקרב ישראל\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "quEpDLnL",
+    "result_type": "collections",
+    "title": "אירוע חיבור והפצה \"מפיצים למחר טוב יותר\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2023-03-31",
+    "reason": "אירוע חיבור והפצה בשם 'מפיצים למחר טוב יותר', שעוסק בהפצה ובחיבור בין המשתתפים.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "4-1121",
+    "result_type": "posts",
+    "title": "הפצת החכמה – למען האהובים!",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-05-11",
+    "original_language": "he",
+    "reason": "פוסט בבלוג בשם 'הפצת החכמה – למען האהובים!' שמסביר את ההפצה כחלק מתכונת האהבה והנתינה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אך כאשר אתה רוכש את תכונת האהבה והנתינה, <em>הפצת</em> <em>החכמה</em> הופכת עבורך למשהו שהכרחי לעשות למען האהובים."
+     },
+     {
+      "field": "title",
+      "text": "<em>הפצת</em> <em>החכמה</em> – למען האהובים!"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-1152",
+    "result_type": "posts",
+    "title": "על רב&quot;ש והפצת החכמה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-05-11",
+    "original_language": "he",
+    "reason": "פוסט בבלוג 'על רב\"ש והפצת החכמה' שדן בדרישת בעל הסולם להפצה כתנאי לגאולה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלתו של מיכאל : בעל הסולם כמעט בכל כתביו ממש מצווה על <em>הפצה</em> כתנאי לגאולה."
+     },
+     {
+      "field": "title",
+      "text": "על רב\"ש והפצת <em>החכמה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8NCoFu0Q",
+    "result_type": "collections",
+    "title": "מפגש הפצה ארצי: המקובלים - דוגמה והשראה להפצת חכמת הקבלה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-08-18",
+    "reason": "מפגש הפצה ארצי שמציג את המקובלים כדוגמה והשראה להפצת חכמת הקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מפגש <em>הפצה</em> ארצי: המקובלים - דוגמה והשראה להפצת חכמת הקבלה"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "hmDBXsF4",
+    "result_type": "collections",
+    "title": "כרטיס לרוחניות. כנס הפצה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-06-26",
+    "reason": "כנס הפצה שמופיע בכותרתו, ולכן הוא קשור ישירות לנושא ההפצה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כרטיס לרוחניות. כנס <em>הפצה</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "ZyMLp9Pb",
+    "result_type": "collections",
+    "title": "מחלקות הפצה",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2022-08-27",
+    "reason": "מידע על מחלקות ההפצה, שהן חלק מהפעילות הארגונית הקשורה להפצה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מחלקות <em>הפצה</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "Hx7RqSma",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > החיוב בלימוד חכמת הקבלה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך 'החיוב בלימוד חכמת הקבלה' שמצטט את דברי בעל הסולם על הפצת החכמה ותלות ביאת המשיח בה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>והפצת</em> <em>החכמה</em> בהמון מכונה שופר, דוגמת השופר שקולו הולך עד למרחק המרובה, כן יתפשט הד <em>החכמה</em> בכל העולם, שאפילו"
+     },
+     {
+      "field": "content.language",
+      "text": "תדע, שהוא על ידי <em>הפצת</em> <em>החכמה</em> האמיתית, שיראו בעליל אלוקים אמת ותורת אמת."
+     },
+     {
+      "field": "content.language",
+      "text": "כל מי שמתיירא אותי ועושה דברי תורה, כל <em>החכמה</em> וכל התורה בליבו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Fp0LVa87",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > תפקיד ישראל",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך 'תפקיד ישראל' שכולל את הקטע של בעל הסולם על הפצת החכמה בכל העולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>והפצת</em> <em>החכמה</em> בהמון מכונה שופר, דוגמת השופר שקולו הולך עד למרחק המרובה, כן יתפשט הד <em>החכמה</em> בכל העולם, שאפילו"
+     },
+     {
+      "field": "content.language",
+      "text": "תדע, שהוא על ידי <em>הפצת</em> <em>החכמה</em> האמיתית, שיראו בעליל אלוקים אמת ותורת אמת."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>וחכמה</em> זו מיוחסת רק לנו. (בעל הסולם, \"כתבי הדור האחרון\")\n\n17."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CkyOE05Q",
+    "result_type": "sources",
+    "title": "רב\"ש > מהסתר לגילוי",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור של רב\"ש ('מהסתר לגילוי') שמתייחס ללימוד ולהפצת חכמת הקבלה על ידי חברי התנועה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חברי התנועה עוסקים במחקר, בלימוד <em>ובהפצת</em> <em>חכמת</em> <em>הקבלה</em>."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe22",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הפצה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "הפצה",
+  "weight": 39.33333333,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "group the dissemination lessons/lectures",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:58:33"
+}

@@ -1,0 +1,199 @@
+{
+ "query": {
+  "id": "len06",
+  "kind": "legacy",
+  "language": "en",
+  "query": "pticha",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מאמר בקבלה",
+  "weight": 536.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons?source=bs_L2jMWyce_kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/XZoflItG",
+    "result_type": "collections",
+    "uid": "XZoflItG",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/Y4ybN1qM",
+    "result_type": "collections",
+    "uid": "Y4ybN1qM",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/yoLixtE4",
+    "result_type": "collections",
+    "uid": "yoLixtE4",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.36,
+ "total": 126,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "posts",
+   "uid": "2-197057",
+   "score": 127.277,
+   "title": "Why Study Pticha?",
+   "date": "2019-07-26",
+   "group": null,
+   "passage": "*laitman_962.3 ( https://laitman.com/wp-content/gallery/informal-900/laitman_962.3.jpg ) Why study Pticha … Why Study Pticha?"
+  },
+  {
+   "rank": 2,
+   "result_type": "posts",
+   "uid": "2-1727",
+   "score": 73.835,
+   "title": "Preface to the Science of Kabbalah (“Pticha”) – Item 1",
+   "date": "2008-11-05",
+   "group": null,
+   "passage": "*Preface to the Science of Kabbalah (“ Pticha ”) ( http://www.kabbalahbooks.info/product_info.php? … Related Material: Download PDF version of Pticha … Preface to the Science of Kabbalah (“Pticha”) – Item 1"
+  },
+  {
+   "rank": 3,
+   "result_type": "posts",
+   "uid": "2-297073",
+   "score": 61.044,
+   "title": "Experience Feelings Behind the Mechanics",
+   "date": "2023-12-26",
+   "group": null,
+   "passage": "headshots_100-300/laitman_209.jpg ) Question:* In our group, everyone is very involved in the study of Pticha … If I have an aversion to Pticha , is it a state of descent or is it just not suitable for me? … *Answer:* Slowly return to Pticha and you will see that one day it will capture you and begin to reveal"
+  },
+  {
+   "rank": 4,
+   "result_type": "posts",
+   "uid": "2-315845",
+   "score": 55.389,
+   "title": "Feel the Flow of the Thought",
+   "date": "2024-10-14",
+   "group": null,
+   "passage": ") Comment:* In order to understand The Study of the Ten Sefirot , a person must at least fully know Pticha … Currently, not many graduates of KabU and MAK have completed all of Pticha."
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "Ldgel5zV",
+   "score": 53.248,
+   "title": "Baal HaSulam > Letters > Letter 40",
+   "date": null,
+   "group": null,
+   "passage": "And what he imagines to be my words in the Pticha [preface], that “The light and all the abundance are"
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "coFOcACU",
+   "score": 53.248,
+   "title": "Baal HaSulam > Letters > Letter 32",
+   "date": null,
+   "group": null,
+   "passage": "London To the honorable students, may the Lord be upon them: Yesterday I received the 200 copies of Pticha"
+  },
+  {
+   "rank": 7,
+   "result_type": "posts",
+   "uid": "2-334243",
+   "score": 47.911,
+   "title": "Studying TES",
+   "date": "2025-09-28",
+   "group": null,
+   "passage": "laitman.com/wp-content/gallery/headshots_100-300/laitman_256.jpg ) Question:* When we study “The Preface” ( Pticha"
+  },
+  {
+   "rank": 8,
+   "result_type": "posts",
+   "uid": "2-199139",
+   "score": 46.645,
+   "title": "A Sign Of Good Advancement",
+   "date": "2019-09-30",
+   "group": null,
+   "passage": "Both the “Preface to the Wisdom of Kabbalah” ( Pticha ) and TES were really understandable and clear. … three years, I’m beginning to feel that not only do I not understand what was clear before, but also, Pticha"
+  },
+  {
+   "rank": 9,
+   "result_type": "posts",
+   "uid": "2-302808",
+   "score": 44.81,
+   "title": "Studying the Torah",
+   "date": "2024-03-19",
+   "group": null,
+   "passage": "*Answer:* In Pticha (Preface to the Wisdom of Kabbalah) or in The Study of the Ten Sefirot , we study"
+  },
+  {
+   "rank": 10,
+   "result_type": "posts",
+   "uid": "2-327672",
+   "score": 44.074,
+   "title": "Kabbalah Is the Language of Feelings",
+   "date": "2025-05-14",
+   "group": null,
+   "passage": "Question:* How should we deal with a reluctance to study “ The Preface to the Wisdom of Kabbalah ” (“ Pticha"
+  },
+  {
+   "rank": 11,
+   "result_type": "posts",
+   "uid": "2-235211",
+   "score": 43.217,
+   "title": "Connecting With Our Hearts",
+   "date": "2021-04-11",
+   "group": null,
+   "passage": "gallery/informal-900/laitman_963.8.jpg ) Question:* When we study The Preface to the Wisdom of Kabbalah (Pticha"
+  },
+  {
+   "rank": 12,
+   "result_type": "posts",
+   "uid": "2-194138",
+   "score": 42.978,
+   "title": "Women’s Spiritual Work",
+   "date": "2019-05-21",
+   "group": null,
+   "passage": "300/laitman_294.4.jpg ) Question:* How well should women know the Preface to The Wisdom of Kabbalah ( Pticha … *Answer:* Technically, women do not have to study Pticha as deeply as men do, but it is advisable to"
+  },
+  {
+   "rank": 13,
+   "result_type": "posts",
+   "uid": "2-235180",
+   "score": 41.948,
+   "title": "The World Needs Us to Make Haste",
+   "date": "2021-04-09",
+   "group": null,
+   "passage": "material of the structure of the upper worlds while reading The Preface to the Wisdom of Kabbalah ( Pticha"
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "2-234202",
+   "score": 41.643,
+   "title": "Preparing Several Levels",
+   "date": "2021-03-22",
+   "group": null,
+   "passage": "interview-mode500-700/laitman_534.jpg ) Question:* We are studying the Preface to the Wisdom of Kabbalah ( Pticha … There is a feeling that if we begin to study Pticha again in another year and a half or two, we will"
+  },
+  {
+   "rank": 15,
+   "result_type": "posts",
+   "uid": "2-1816",
+   "score": 40.567,
+   "title": "Find The Answers Inside The Texts!",
+   "date": "2008-11-18",
+   "group": null,
+   "passage": "*My Answer:* Everything besides Talmud Eser Sefirot and Pticha is written for people who are *beneath … Talmud Eser Sefirot and Pticha are also for them, in order to study and thereby draw the Light of correction … Related Material: Purchase the book: The Zohar Purchase the book: The Science of Kabbalah ( Pticha )"
+  }
+ ]
+}

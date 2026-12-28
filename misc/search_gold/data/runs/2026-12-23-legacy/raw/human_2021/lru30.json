@@ -1,0 +1,42 @@
+{
+ "query": {
+  "id": "lru30",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "псалмы",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "XmZdDMdS",
+   "score": 0,
+   "title": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Теилим - в сокращении",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "uspRWF11",
+   "score": 0,
+   "title": "Михаэль Лайтман > Конспекты статей и писем Бааль Сулама > Теилим - сокращенные для Твиттера",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "4J0HCOhJ",
+   "score": 0,
+   "title": "Неизвестные псалмы",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": null
+  }
+ ]
+}

@@ -1,0 +1,631 @@
+{
+ "session_id": "269961592a34cf627a7dc126887c1708",
+ "seconds": 22.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "269961592a34cf627a7dc126887c1708",
+  "cache_hit": false,
+  "query": "what to look for in the assembly of friends",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"yeshivat haverim friends gathering\",\"filters\":{\"content_type\":[\"FRIENDS_GATHERING\"]},\"size\":12,\"language\":\"en\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ישיבת חברים\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"assembly of friends what to look for\",\"size\":12,\"language\":\"en\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11904,
+     "input_tokens": 11388,
+     "cached_input_tokens": 2349,
+     "uncached_input_tokens": 4,
+     "output_tokens": 516,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 4666
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"מה לחפש באסיפת החברים\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"what to look for in the assembly of friends Rabash article 30\",\"filters\":{\"content_type\":[\"LESSON_PART\",\"LECTURE\",\"LESSONS_SERIES\",\"CLIP\",\"ARTICLE\"]},\"size\":12,\"language\":\"en\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 29936,
+     "input_tokens": 29497,
+     "cached_input_tokens": 11384,
+     "uncached_input_tokens": 2,
+     "output_tokens": 439,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5055
+   },
+   {
+    "number": 3,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 53543,
+     "input_tokens": 53528,
+     "cached_input_tokens": 29495,
+     "uncached_input_tokens": 2,
+     "output_tokens": 15,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 573
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 131816,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "WhVeEvxC",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Articles > What to Look for in the Assembly of Friends",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Direct source match: the Rabash article 'What to Look for in the Assembly of Friends' itself.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-305566",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Order of the Assembly of Friends according to Rabash",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-05-08",
+    "original_language": "en",
+    "reason": "Blog post explaining the order of the friends' assembly according to Rabash, closely related to the article's topic.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Time And Place\nMake Space <em>For</em> <em>The</em> Creator <em>In</em> <em>The</em> <em>Assembly</em> <em>Of</em> <em>Friends</em>\n<em>What</em> <em>To</em> <em>Look</em> <em>For</em> <em>In</em> <em>The</em> <em>Assembly</em>"
+     },
+     {
+      "field": "content",
+      "text": "Thus, a group that wants <em>to</em> advance spiritually sets <em>the</em> time <em>of</em> <em>the</em> <em>friends</em>’ <em>assembly</em> ( Yeshivat Haverim"
+     },
+     {
+      "field": "content",
+      "text": "This is <em>the</em> order <em>of</em> <em>the</em> <em>assembly</em> <em>of</em> <em>friends</em> <em>in</em> Rabash."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XaeuZBOD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "To Care like Rav",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2025-07-19",
+    "original_language": "he",
+    "reason": "Unit containing excerpts from Rabash's 'What to Look for in the Assembly of Friends', along with related Rabash material on caring for the friends.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), “<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>“\nEach one should try <em>to</em> bring"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nOur sages said, “A worry"
+     },
+     {
+      "field": "content",
+      "text": "Thus, each <em>of</em> <em>the</em> <em>friends</em> will be able <em>to</em> tell himself, “Now I am starting a clean slate <em>in</em> <em>the</em> work."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bOiobiJj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Receiving from the Friends the Force of Faith Above Reason",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2024-05-17",
+    "original_language": "he",
+    "reason": "Unit with excerpts from Rabash's 'What to Look for in the Assembly of Friends' on receiving the force of faith from the friends.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nBy reason, <em>the</em> <em>friends</em> are <em>the</em>"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), “<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>”\n<em>The</em> <em>friends</em>’ discussions"
+     },
+     {
+      "field": "content",
+      "text": "<em>In</em> other words, when all <em>the</em> <em>friends</em> <em>look</em> at <em>the</em> society as being at a high level, both <em>in</em> thoughts and"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ryeMmQsl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Spiritual Power of a Physical Gathering",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2024-07-21",
+    "original_language": "he",
+    "reason": "Lesson unit that discusses Rabash's Article 30, \"What to Look For in the Assembly of Friends,\" alongside Article 17, with the article's text in the highlights.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> in the <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nThe matter <em>of</em> the <em>assembly</em>"
+     },
+     {
+      "field": "content",
+      "text": "Thus, it is important <em>to</em> try that when each <em>of</em> the <em>friends</em> goes home, he should see <em>what</em> he came <em>to</em> the"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> in the <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nWhen a group <em>of</em> people gathers"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-76769",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "What To Look For In The Assembly Of Friends",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-03-25",
+    "original_language": "en",
+    "reason": "Blog post from a daily Kabbalah lesson on Rabash's article 'What to Look for in the Assembly of Friends', with the same title.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>to</em> <em>Look</em> <em>for</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>”: It is <em>the</em> same with love <em>of</em> <em>friends</em>."
+     },
+     {
+      "field": "content",
+      "text": "achieve <em>the</em> love <em>of</em> <em>the</em> Creator, is <em>the</em> opposite <em>of</em> <em>what</em> is normally considered love <em>of</em> <em>friends</em>."
+     },
+     {
+      "field": "content",
+      "text": "He knows <em>for</em> certain that he hates him, or he would not be slandering him, so <em>what</em> is <em>the</em> point <em>in</em> subduing"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jSTiVuT4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Deriving the Greatness of the Goal from the Friends",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2022-01-08",
+    "original_language": "he",
+    "reason": "Collection of excerpts from Rabash's article 'What to Look for in the Assembly of Friends' among other sources on the friends' role.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\n<em>The</em> <em>friends</em>’ discussions <em>of</em>"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), “<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nEach one should try <em>to</em> bring"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 17 (1986), \"<em>The</em> Agenda <em>of</em> <em>the</em> <em>Assembly</em>-2\"\nIf two <em>friends</em> sit together and contemplate"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xb6aswv3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "They Helped Every One His Friend",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2021-04-24",
+    "original_language": "he",
+    "reason": "Unit with excerpts from Rabash's 'What to Look for in the Assembly of Friends' on helping one another in the group.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nWhen a group <em>of</em> people gathers"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\n<em>What</em> can one do when he"
+     },
+     {
+      "field": "content",
+      "text": "That is, when <em>the</em> <em>friends</em> are not <em>in</em> a good mood, they are not all <em>the</em> same <em>in</em> their needs."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JvOuAMu9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Work in The Ten",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2019-04-29",
+    "original_language": "he",
+    "reason": "Lesson unit covering Rabash's Article 30, \"What to Look For in the Assembly of Friends,\" with passages from that article in the highlights.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Article 30. (1988) <em>What</em> <em>to</em> <em>Look</em> <em>For</em> in the <em>Assembly</em> <em>of</em> <em>Friends</em>  \nLove <em>of</em> <em>friends</em> that is built on the"
+     },
+     {
+      "field": "content",
+      "text": "Article 30. (1988) <em>What</em> <em>to</em> <em>Look</em> <em>For</em> in the <em>Assembly</em> <em>of</em> <em>Friends</em>\nThe <em>friends</em> should primarily speak together"
+     },
+     {
+      "field": "content",
+      "text": "Article 30. (1988) <em>What</em> <em>to</em> <em>Look</em> <em>For</em> in the <em>Assembly</em> <em>of</em> <em>Friends</em> \nEach one should try <em>to</em> bring into the"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-25171",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Kabbalists On Spiritual Work In The Group, Part 6",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-08-10",
+    "original_language": "en",
+    "reason": "Blog post that quotes Rabash's \"What to Look For in the Assembly of Friends\" in the context of spiritual work in the group.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "the Creator.\n– The Rabash, Rabash—the Social Writings , “ <em>What</em> <em>to</em> <em>Look</em> <em>For</em> in the <em>Assembly</em> <em>of</em> <em>Friends</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>for</em> the Completion <em>of</em> The Zohar ”\n\nThe <em>friends</em> should primarily speak together about the greatness <em>of</em>"
+     },
+     {
+      "field": "content",
+      "text": "And one’s only choice is <em>to</em> either work <em>for</em> oneself or <em>to</em> not work at all since <em>for</em> him, bestowing contentment"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ArIVVUw4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"The Spiritual Power of a Physical Gathering\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-07-25",
+    "original_language": "he",
+    "reason": "Lesson on 'The Spiritual Power of a Physical Gathering' that reads from Rabash's article No. 30 on the assembly of friends alongside article No. 17.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Reader: <em>RABASH</em>, <em>Article</em> No. <em>30</em> (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nWhen a group <em>of</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>RABASH</em>, <em>Article</em> No. 17 (1986), \"<em>The</em> Agenda <em>of</em> <em>the</em> <em>Assembly</em> – 2\"\nWhen <em>the</em> <em>friends</em> gather <em>in</em> one place,"
+     },
+     {
+      "field": "content",
+      "text": "Reading Item:  <em>RABASH</em>, <em>Article</em> 17 (1984), Part 2, “<em>The</em> Agenda <em>of</em> <em>the</em> <em>Assembly</em> – 1\"\nAt <em>the</em> very beginning"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wwb385R1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"The power of internal dissemination of the ten\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-30",
+    "original_language": "he",
+    "reason": "Daily lesson on the power of internal dissemination of the Ten that reads Rabash's article No. 30 and discusses what to look for in the Ten's gatherings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>RABASH</em>, <em>Article</em> No. <em>30</em> (1988), “<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nEach one should try <em>to</em> bring"
+     },
+     {
+      "field": "content",
+      "text": "Student: As a Ten, <em>what</em> action do we need <em>to</em> do <em>in</em> order <em>for</em> us <em>to</em> truly have <em>the</em> influence <em>of</em> <em>the</em> group"
+     },
+     {
+      "field": "title",
+      "text": "Lesson on <em>the</em> topic <em>of</em> \"<em>The</em> power <em>of</em> internal dissemination <em>of</em> <em>the</em> ten\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "53CtpliX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash. What to Look for in the Assembly of Friends. 30 (1988) (28.03.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-07-01",
+    "original_language": "he",
+    "reason": "Daily morning lesson by Michael Laitman that reads and discusses Rabash's article 'What to Look for in the Assembly of Friends' (No. 30, 1988).",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Reading:  <em>What</em> <em>to</em> <em>Look</em> <em>for</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\n<em>Article</em> No. <em>30</em>, 1988\nOur sages said (Avot, Chapter"
+     },
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>. <em>What</em> <em>to</em> <em>Look</em> <em>for</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>. <em>30</em> (1988) (28.03.2003)"
+     },
+     {
+      "field": "content",
+      "text": "on <em>the</em> <em>article</em>, <em>What</em> <em>to</em> <em>Look</em> <em>for</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vMcdZ1OR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Various > Connecting to the Source > The Agenda of the Assembly",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Source text from Rabash (Article 17, \"The Order of the Assembly\") on how the assembly of friends should be conducted. It is closely related to the query, though it is not the Article 30 text titled \"What to Look For in the Assembly of Friends.\"",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "צריך תמיד להשגיח, כשבא <em>לישיבת</em> <em>החברים</em>, אם יש <em>לחברים</em> את המטרה, שהוא משתוקק אליה."
+     },
+     {
+      "field": "content.language",
+      "text": "אז צריכים לומר, עכשיו גמרנו שלב א' <em>מישיבת</em> <em>החברים</em> ולהתחיל בשלב ב'."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 17, \"סדר <em>ישיבת</em> התוועדות\", 1986)\n\n10. עניין אסיפת <em>חברים</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IIwMQ6Gl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash. article 30 (1988). What to Look For in the Assembly of Friends",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-10-23",
+    "original_language": "he",
+    "reason": "Lesson titled after Rabash's article 'What to Look For in the Assembly of Friends' (No. 30, 1988), by Michael Laitman.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>. <em>article</em> <em>30</em> (1988). <em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1wKaumly",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash. article 30 (1988). What to Look For in the Assembly of Friends",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-10-19",
+    "original_language": "he",
+    "reason": "Lesson titled after Rabash's article 'What to Look For in the Assembly of Friends' (No. 30, 1988), by Michael Laitman.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Rabash</em>. <em>article</em> <em>30</em> (1988). <em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 95383,
+    "input_tokens": 94413,
+    "cached_input_tokens": 43228,
+    "cache_write_tokens": 51177,
+    "uncached_input_tokens": 8,
+    "output_tokens": 970,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 8.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00043228,
+    "estimated_cache_write_cost_usd": 0.006397125,
+    "estimated_output_cost_usd": 0.00048499999999999997,
+    "estimated_cost_usd": 0.007315205
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 36433,
+    "input_tokens": 31634,
+    "cached_input_tokens": 5694,
+    "cache_write_tokens": 2847,
+    "uncached_input_tokens": 23093,
+    "output_tokens": 4799,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0023093000000000002,
+    "estimated_cached_input_cost_usd": 5.694e-05,
+    "estimated_cache_write_cost_usd": 0.000355875,
+    "estimated_output_cost_usd": 0.0023995,
+    "estimated_cost_usd": 0.0051216149999999995
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11130,
+     "input_tokens": 9982,
+     "cached_input_tokens": 0,
+     "cache_write_tokens": 2847,
+     "uncached_input_tokens": 7135,
+     "output_tokens": 1148,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0.125,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007135,
+     "estimated_cached_input_cost_usd": 0,
+     "estimated_cache_write_cost_usd": 0.000355875,
+     "estimated_output_cost_usd": 0.000574,
+     "estimated_cost_usd": 0.0016433749999999999
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 8679,
+     "input_tokens": 7022,
+     "cached_input_tokens": 2847,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 4175,
+     "output_tokens": 1657,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0004175,
+     "estimated_cached_input_cost_usd": 2.847e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0008285,
+     "estimated_cost_usd": 0.00127447
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 16624,
+     "input_tokens": 14630,
+     "cached_input_tokens": 2847,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 11783,
+     "output_tokens": 1994,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0011783,
+     "estimated_cached_input_cost_usd": 2.847e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000997,
+     "estimated_cost_usd": 0.00220377
+    }
+   ],
+   "rapid_gather_latency_ms": 10295,
+   "rapid_gathered_candidate_count": 42,
+   "rapid_classifier_result_count": 16,
+   "rapid_finalizer_result_count": 16,
+   "total_tokens": 131816,
+   "input_tokens": 126047,
+   "cached_input_tokens": 48922,
+   "cache_write_tokens": 54024,
+   "uncached_input_tokens": 23101,
+   "output_tokens": 5769,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0023101000000000003,
+   "estimated_cached_input_cost_usd": 0.00048922,
+   "estimated_cache_write_cost_usd": 0.006753,
+   "estimated_output_cost_usd": 0.0028845,
+   "estimated_cost_usd": 0.01243682
+  }
+ },
+ "query": {
+  "id": "ct04",
+  "kind": "exact",
+  "language": "en",
+  "query": "what to look for in the assembly of friends",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:35:38"
+}

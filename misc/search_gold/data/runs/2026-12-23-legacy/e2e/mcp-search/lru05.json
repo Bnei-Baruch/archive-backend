@@ -1,0 +1,178 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "hFeGidcS",
+    "title": "Бааль Сулам > Шамати > 1. Нет никого, кроме Него",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "zuwiS72C",
+    "title": "Нет никого кроме Него",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "oDKmefGv",
+    "title": "Различные > Соединяемся с Источником > Нет никого кроме Него",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "3pKtJJWs",
+    "title": "Нет никого, кроме Него",
+    "content_type": "LESSON_PART",
+    "date": "2025-06-03",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "wglqlUOu",
+    "title": "Нет никого кроме Него",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "veacxnDh",
+    "title": "Нет никого, кроме Него",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ww2ElihI",
+    "title": "Нет никого кроме Него",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-18",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "3S3URVBT",
+    "title": "Нет никого, кроме Него",
+    "content_type": "LIKUTIM",
+    "date": "2025-05-06",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Нет никого, кроме Него\n\n1. Бааль Сулам. Шамати. 1."
+     },
+     {
+      "text": "\"Нет никого, кроме Него\"\nСказано: «Нет никого, кроме Него», что означает, что нет никакой другой силы"
+     },
+     {
+      "text": "Т.е. даже в «ло лишма» [т.е. ради себя] у него нет сил исполнять Тору и заповеди."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "r3zCKdKC",
+    "title": "Нет никого кроме Него",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2022-06-28",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Нет никого кроме Него. Эпизод 196. 28 июня 2022 г.\n\nВедущая: Здравствуйте!"
+     },
+     {
+      "text": "никого кроме Него»."
+     },
+     {
+      "text": "Что означает эта фраза «Нет никого кроме Него»?\nМ."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "KIKnH1rE",
+    "title": "Нет никого, кроме Него в десятке",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "qo7Gndnq",
+    "title": "Урок 1 \"Нет никого, кроме Него\"",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-22",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Мы входим в наш первый урок «Соединяемся с нет никого, кроме Него»."
+     },
+     {
+      "text": "Тема урока «Нет никого, кроме Него». Просто.\n Рав, если можно, я бы хотел спросить."
+     },
+     {
+      "text": "И сейчас мы должны войти в эту основную статью «Нет никого, кроме Него»."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "lNFn54aM",
+    "title": "Урок 1: Нет никого, кроме Него",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.93,
+ "tool": "search",
+ "arguments": {
+  "query": "нет никого кроме него",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

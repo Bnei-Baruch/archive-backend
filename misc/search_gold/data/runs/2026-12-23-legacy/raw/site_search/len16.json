@@ -1,0 +1,197 @@
+{
+ "query": {
+  "id": "len16",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tora",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תנך",
+  "weight": 185.0,
+  "comment": "Chronological order from most recent to oldest within each result",
+  "expected": [
+   {
+    "raw": "http://www.kabbalahblog.info/category/torah-portion/",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/FMekSMpp",
+    "result_type": "collections",
+    "uid": "FMekSMpp",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?source=mr_bvA8ZB1w",
+    "result_type": "sources",
+    "uid": "bvA8ZB1w",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/X6NjpGB0",
+    "result_type": "collections",
+    "uid": "X6NjpGB0",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/mmnCkYgm",
+    "result_type": "sources",
+    "uid": "mmnCkYgm",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.29,
+ "total": 747,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tags",
+   "uid": "sDsGrrTH",
+   "score": 239.88,
+   "title": "Tradition of Israel - Jewish holidays - Simhat Tora",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "sDsGrrTH",
+   "score": 239.88,
+   "title": "Tradition of Israel - Jewish holidays - Simhat Tora",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "FCtTF3xV",
+   "score": 198.537,
+   "title": "Unity Day Shavuot Matan Tora",
+   "date": "2022-05-29",
+   "group": null,
+   "passage": "Unity Day Shavuot Matan Tora"
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "Y4TA9hLP",
+   "score": 130.711,
+   "title": "Capítulo semanal de Tora",
+   "date": "2025-11-26",
+   "group": null,
+   "passage": "Capítulo semanal de Tora"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "RjWrC3lD",
+   "score": 109.195,
+   "title": "Unity Day Shavuot Matan Tora",
+   "date": "2022-05-29",
+   "group": null,
+   "passage": "Unity Day Shavuot Matan Tora"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "P9qPHGnN",
+   "score": 96.728,
+   "title": "Unity Day Shavuot Matan Tora. Event Part",
+   "date": "2022-05-29",
+   "group": null,
+   "passage": "Unity Day Shavuot Matan Tora. Event Part"
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "FMekSMpp",
+   "score": 89.77,
+   "title": "Capítulo semanal de Tora",
+   "date": "2013-07-31",
+   "group": null,
+   "passage": "Capítulo semanal de Tora"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "KeUKm5AN",
+   "score": 83.344,
+   "title": "Lesson on the topic of \"Simhat Tora\"",
+   "date": "2018-10-01",
+   "group": null,
+   "passage": "Lesson on the topic of \"Simhat Tora\""
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "BuEPxxdo",
+   "score": 80.987,
+   "title": "Lesson on the topic of \"Simhat Tora\", lesson 1",
+   "date": "2020-10-10",
+   "group": null,
+   "passage": "Lesson on the topic of \"Simhat Tora\", lesson 1"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "vhvEpoyw",
+   "score": 80.987,
+   "title": "Lesson on the topic of \"Simhat Tora\", lesson 2",
+   "date": "2020-10-10",
+   "group": null,
+   "passage": "We always study Rabash and Baal Hasulam so what is so special about Tora? R. … Lesson on the topic of \"Simhat Tora\", lesson 2"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "TdqAQo3o",
+   "score": 80.42,
+   "title": "Lesson on the topic \"Simhat Tora”",
+   "date": "2015-10-04",
+   "group": null,
+   "passage": "Lesson on the topic \"Simhat Tora”"
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "Mr5dS31w",
+   "score": 79.65,
+   "title": "Capítulo semanal de Tora (Clips)",
+   "date": "2023-03-15",
+   "group": null,
+   "passage": "Capítulo semanal de Tora (Clips)"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "cS30ZIEq",
+   "score": 77.671,
+   "title": "Lesson on the topic of \"Simhat Tora\", lesson 2",
+   "date": "2019-10-21",
+   "group": null,
+   "passage": "Lesson on the topic of \"Simhat Tora\", lesson 2"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "SpE4Lacf",
+   "score": 77.671,
+   "title": "Lesson on the topic of \"Simhat Tora\", lesson 1",
+   "date": "2019-10-21",
+   "group": null,
+   "passage": "Lesson on the topic of \"Simhat Tora\", lesson 1"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "xHFaxrFL",
+   "score": 76.37,
+   "title": "\"To Feel the Zohar\": Simhat Tora",
+   "date": "2010-08-12",
+   "group": null,
+   "passage": "\"To Feel the Zohar\": Simhat Tora"
+  }
+ ]
+}

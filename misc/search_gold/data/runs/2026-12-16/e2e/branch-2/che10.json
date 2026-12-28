@@ -1,0 +1,730 @@
+{
+ "session_id": "2bf4b029cc28ebfffd749566702a5b72",
+ "seconds": 36.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "2bf4b029cc28ebfffd749566702a5b72",
+  "cache_hit": false,
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים מלחמות סכסוכים\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"למה ילדים סובלים מהמלחמה\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"why children suffer in wars and conflicts, children are not left outside of wars, connection between souls and the world\",\"size\":12}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"מדוע ילדים לא נשארים מחוץ למלחמות וסכסוכים, הקשר בין הילדים לחטא ולקליפה\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13936,
+     "input_tokens": 12857,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 1079,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 8974
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 36535,
+     "input_tokens": 36316,
+     "cached_input_tokens": 12853,
+     "uncached_input_tokens": 2,
+     "output_tokens": 219,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1947
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 93651,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "semantic_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "TEd44fGJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Syrian Father Who Went Viral Teaching His Daughter to Laugh at Falling Rockets",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2020-02-21",
+    "original_language": "en",
+    "reason": "המאמר עוסק ישירות בשאלה מדוע ילדים נפגעים במלחמות ובסכסוכים ומסביר שהמלחמות נובעות מחוסר חינוך לחיבור חיובי בין בני אדם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Step by step over time, children need to understand that wars and destruction take place because society has received no education to develop positive relations, and that there is no concern in society to learn how to positively connect above each person’s innate divisive drives.\nThey need to know that in order to stop the wars once and for all, we need to try and connect to each other correctly, and in accordance with the unifying laws of nature"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zDBUDgUk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אימא, למה יש מלחמה?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-09",
+    "original_language": "he",
+    "reason": "המאמר עונה לשאלת ילדים על מלחמה ומסביר שהמלחמה נובעת מהאגו שפועל בכל אדם מגיל צעיר, ומה יש להסביר להם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אבא, למה בכלל נלחמים?\nלילדים צריך לענות באופן פשוט וישיר. הם יכולים להבין את הסיבה למלחמה, בגלל שגם הם נלחמים ומתקוטטים ביניהם. האגו, התכונה שדוחפת אותנו להתייצב אחד נגד השני, פועל בכל אחד ממש מגיל צעיר, כמו שכתוב \"יצר לב האדם רע מנעוריו\". לכן אין מסר שצריך להסתיר מהצעירים.\nצריך להסביר להם דרך העולם שלהם: אם לכם ילדים, יש מקל ואת חפירה ביד, אז למבוגרים יש טנקים ופצצות. כשאתם משחקים עם חבר ורוצים לחטוף לו את הצעצוע שיש בידו, וגם הוא רוצה…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "P3V9r49v",
+    "origin": "original",
+    "result_type": "units",
+    "title": "קשר בין אחים, קשר בין אנשים",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-10-20",
+    "original_language": "he",
+    "reason": "המאמר בוחן את הקשר שבין קטטות הילדים לסכסוכים בחברה ומתייחס לשורש ההתנגדות שבין בני אדם, בהתאם לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Is There a Connection Between Children’s Fights and Conflicts in Society?\nFights between children, endless teasing, and other family issues, is there a connection between these and what is happening in society today between people in general?\nEvery process of development has its laws. Just as parents aspire to see their children connected, the force of nature advances a complementary connection among all its parts: the still, vegetative, animate"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xqzfWQ1P",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Scarred Children of the War",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-17",
+    "original_language": "en",
+    "reason": "המאמר עוסק ישירות בסבל הילדים במלחמה ובפגיעה הקשה שהם סופגים, ומתאים לשאלה מדוע ילדים אינם נשארים מחוץ לסכסוכים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "The Scarred Children of the War\nAny war is horrific, but a war that involves civilian casualties is many times more so. Of these civilians, children are the most vulnerable. The war in Ukraine will scar its children and change them forever. Still, I believe that it will plant in them the conviction that war brings nothing good, and there is no way to justify the harm and pain that it inflicts.\nIn the past, wars meant occupation, plundering of pos"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OQ9pDptn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לספר פנים מאירות ומסבירות, שיעור 7",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-09-10",
+    "original_language": "he",
+    "reason": "שיעור של בעל הסולם שבו נשאלת השאלה מדוע אפילו ילדים סובלים, והתשובה מסבירה את אי האיזון שלנו מול הטבע.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: בגלל החוק הזה, איך יכול להיות שאנחנו רואים שאפילו ילדים סובלים עכשיו?\nמפני שאנחנו כבר לא נמצאים בחוק הנקי של הטבע. אנחנו נמצאים בשגיאה, בעבירה, באי האיזון המצטבר שלנו כנגד הטבע.\nנניח שהיינו הדור הראשון של בני האדם על פני האדמה, ולא חשוב מה מספרנו. אם היינו מולידים ילדים ומתייחסים אליהם יפה, והחיים שלנו כלפי הילדים היו יפים, והיינו מגדלים אותם ממש בצורה נפלאה עד שהם גדלים. ולאחר שגדלו, מתחילים לשחרר אותם מהטיפול שלנו, לדחוף אותם, שיתחילו את"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nLgsGdQX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Mommy, Why Is There War?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-10",
+    "original_language": "en",
+    "reason": "המאמר עוסק בשאלה של ילד על מלחמה ובקושי של ילדים להתמודד עם מלחמות, ומציג הסבר לשורש המלחמות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Mommy, Why Is There War?\nThe deplorable  of a children's hospital in Mariupol, southern Ukraine, brings to mind the story of the mother who told reporters that her son asked her, “Mommy, why is there a war?” She said that a few weeks prior, she had eased her son’s concerns by saying that people no longer fight wars like they used to, that we are past that. Now, she and her son were hiding in the metro station, a makeshift bomb shelter, while"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6PQEyiL4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "החיים (כמעט) יפים",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2020-02-19",
+    "original_language": "he",
+    "reason": "שיעור העוסק בילדים ובהבנה מדוע מתרחשים הרס ומלחמות, ומתאים לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>ילדים</em> צריכים להבין שהרס ומלחמות מתרחשים מתוך כך שאנחנו לא משכילים לפתח בינינו יחסים טובים."
+     },
+     {
+      "field": "content.language",
+      "text": "ליממה, וזיכתה אותו באלפי לייקיים ותגובות מחזקות, הכוללות גם הצעות לאמץ את השיטה על ילדי עוטף עזה בדרום <em>שסובלים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "לכן, את התגובות מהפחדים עלינו להרגיע, ורק אז להסביר בצורה ברורה ובגובה העיניים את המצב, <em>ולמה</em> הוא קורה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2XIH33xP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס זוהר לעם 2010, שיעור 6",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2010-02-23",
+    "original_language": "he",
+    "reason": "שיעור מכנס הזוהר העוסק במלחמות ובהשפעת הרצון שלנו על המצב בעולם, כולל השוואה לתינוק שצועק.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אנחנו נמצאים במצבים האלו, כול זה לא צריך להיות בצורה חיצונית, המלחמה הזאת היא לא צריכה להיות בגופים ובעולם הזה, ששני המלכים יפלו, אחד מאומות העולם ואחד מישראל, שיהרגו את משיח בן יוסף וכולי. כל הדברים האלה כבר מתרחשים במאבקים האלה שאנחנו גם נמצאים בהם, ואנחנו הכוח הפעיל שבהם, אנחנו רק לא יודעים מה אנחנו מפעילים.\nכמו תינוק שצועק ומפעיל אולי עשרות אנשים שמתחילים להסתובב סביבו, להכין תרופות, בגדים, מיטה, עריסה ומשחקים למיניהם והכול, ואבא ואמא משתגעים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KXoPGLgn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. השלום בעולם, שיעור 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2009-05-01",
+    "original_language": "he",
+    "reason": "שיעור בנושא השלום בעולם של בעל הסולם, שבו מוזכרים ילדים, תינוקות וסבל במלחמה, ולכן הוא קשור לשאלה על ילדים ומלחמות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תראה איך התינוקות, <em>הילדים</em>, הנשים והטף, עד <em>כמה</em> שהם <em>סובלים\"</em>. <em>סובלים</em> מתוך הרצון לקבל שלהם."
+     },
+     {
+      "field": "content.language",
+      "text": "יהיו שם שיעורים, סדנאות, ערבי תרבות, פעולות <em>לילדים</em>. <em>ילדים</em> רבים מגיעים לקונגרס ואני מאוד שמח בזה."
+     },
+     {
+      "field": "content.language",
+      "text": "אתם יודעים <em>כמה</em> אני תולה תקווה <em>בילדים</em> שלנו <em>וכמה</em> אני מוכן להשקיע בהם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "86gGNdrt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בית ספר לוויתור",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2020-08-07",
+    "original_language": "he",
+    "reason": "שיעור העוסק במצב החברה, כולל מלחמות וסכסוכים וילדים הסובלים מהם, ומתאים לשאלה על ילדים ומלחמות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "וגנבות, סמים וזנות; הסתכלות בכיכרות מראה מהומות ומחאות, מאבקים ומלחמות; הצצה לבתים מגלה משפחות הרוסות, <em>סכסוכים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "מבט חטוף ברחובות מגלה התפרצויות וגנבות, סמים וזנות; הסתכלות בכיכרות מראה מהומות ומחאות, מאבקים <em>ומלחמות</em>"
+     },
+     {
+      "field": "content",
+      "text": "לאמצע יולי בתי הספר היו סגורים ב-160 מדינות, כך שמיליארד תלמידים היו ללא מסגרות, ובסביבות 40 מיליון <em>ילדים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4LTEcBYy",
+    "origin": "original",
+    "result_type": "units",
+    "title": " קשר בין אחים, חלק 1",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2013-07-28",
+    "original_language": "he",
+    "reason": "תוכנית 'חיים חדשים' העוסקת בריב בין אחים ובחשיבות הדוגמה של ההורים לילדים בקשרים בינם לבין עצמם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "We need to truly understand that there is no chance to succeed in relations between kids if the adults do not give them an example, a powerful example that would obligate them to see a highlighted example that this is how things are between us. That the child goes with his father, with the entire family or goes to events where we are all connecting.\nThis means that we are actually returning to the state that once was in clans. Once upon a time we"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "m8iXzF1v",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לספר הזוהר",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-10-13",
+    "original_language": "he",
+    "reason": "שיעור של בעל הסולם שבו נשאלת השאלה על המשמעות של מותם של ילדים במלחמה, והתשובה מתייחסת לאחריות שלנו למצב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "S. Maybe it's a hard-hitting question but do you think there's a special message from the Creator for us in the fact that so many little children are killed in this war?\nR. We have a special message, a simple message: This war is a clear state that we are in a bad state, and we are guilty of what's happening, only us. There is nothing to hide, but it has to be balanced with our understanding and our willingness to correct ourselves an"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZVoijV1n",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. והיה כי תבוא אל הארץ אשר ה' אלקיך נתן לך. 18 (1984)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2010-05-21",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש המסביר מדוע אין ענישה לילדים ומתייחס להתפתחות הילד ולחוקי המערכת, בהקשר לשאלה על ילדים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "לילד אין ענישה אלא הסבר, כי ילד כל פעם בגשמיות נמצא במצב חדש. אנחנו לא, אנחנו ברוחניות נמצאים במצב חדש, והוא בגשמיות נמצא במצב חדש, הוא שוכח מרגע לרגע, הוא לא אחראי על מה שהוא עושה. למה? האם אין לו שכל סתם לדברים הקטנים? כי הוא נמצא במערכת שמתפתחת. מתפתחת, זאת אומרת, מוחק מה שהיה אתמול, ומגיע משהו חדש היום, אנחנו לא מבינים את זה כל כך.\nאבל למה אנחנו לא מענישים את הילדים? בגלל שהם קטנים? הוא לא אחראי על עצמו, כמו שהילד אומר, \"זה בעצמו נפל, זה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-133190",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "העם שהפנה עורף לייעוד שלו",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2015-01-28",
+    "original_language": "he",
+    "reason": "מאמר שמתייחס למלחמות ולמיליוני ילדים הסובלים, ולשאלה מדוע קורים דברים כאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*תשובתי:* מפני שיש <em>מלחמות</em> עם הרוגים ופצועים, מיליוני <em>ילדים</em> מתים באפריקה, מפני שאנשים סובלים מחום או מקור"
+     },
+     {
+      "field": "content.language",
+      "text": ", מכל הבעיות, <em>הסכסוכים</em> והמאבקים, מתופעות הטבע השונות בדרגות הדומם, צומח וחי."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>מלחמות</em>, וירוסים, הוריקנים, רעידות אדמה, התפרצויות הרי געש."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eArucG9w",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הדור האחרון",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-08-16",
+    "original_language": "he",
+    "reason": "שיעור על הדור האחרון שעוסק בסבל, במלחמות ובשאלה אם ילדים נסחפים למלחמה, ולכן הוא קרוב לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אחרת אין מנוס, אנחנו ניכנס למצב של <em>מלחמה</em> טוטאלית. \n\nתלמיד: כמו <em>לילדים</em>?\nכן."
+     },
+     {
+      "field": "content.language",
+      "text": "אבל האם התיקון הוא ביחס שלי כלפי <em>המלחמה</em> או שאני רוצה להפסיק את <em>המלחמה</em>?"
+     },
+     {
+      "field": "content",
+      "text": "אני חושב שאנחנו פשוט נראה שאין לנו בידיים שום עצה שיכולה להסביר לנו איפה אנחנו קיימים, <em>למה</em> <em>סובלים</em>, איך"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "boHWOyYO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מנצחים את המלחמה (על היצר הרע)\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-03-08",
+    "original_language": "he",
+    "reason": "שיעור על מלחמה בין אנשים ומדינות ועל השורש הרוחני למלחמות, כולל הדגשה שהפתרון הוא חיבור.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "S. When I see war through my eyes between people, between nations whatever, I don't want them to stop, I just want to pass them on to the spiritual realm?\nR. Of course, what is the question. Also, by being in this collision with others I don't win by this, I don't win anything, we do not end the wars we see that wars don’t end. We have to come to a state where we know the roots for the war and that the Creator is stirring up these sta"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "RlGfoou3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הדור האחרון. חלק א׳, שיעור 4",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-08-28",
+    "original_language": "he",
+    "reason": "שיעור של בעל הסולם שבו נשאלת השאלה על מלחמות עולם והקשר להורים וילדים בתיקון החברה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: יש כאן ממש הסבר לכך שאנחנו שצריכים להוביל, או להתחיל בתיקון של כל העולם, אולי להראות את התיקון הזה לכל העולם, אחרת לפנינו מלחמות עולם שלישית ורביעית. אבל בפועל אנחנו אפילו בינינו לבין עצמנו לא מסוגלים לסדר את היחסים. יש איזה הבנה שזאת עבודה עצומה ואפילו מתעורר מזה סוג של ייאוש, במה אתה יכול להמשיך?\nזה לא צריך לעצור אותנו שאנחנו עוד לא הגענו לתיקון בינינו. כי דווקא על ידי זה שאנחנו גורמים לתיקון החיצון, אז אותם החוגים החיצוניים הם ילחצו עלינ"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dyRFrQKM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. אגרת ו'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-01-31",
+    "original_language": "he",
+    "reason": "שיעור של בעל הסולם העוסק במלחמות העולם ובשימוש שעושים בני אדם בכוח הטוב והרע, כולל שאלות על מלחמה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אנחנו לא יכולים עכשיו לראות את הדברים הללו במציאות המלחמות העולם, באיך שמשתמשים בזה כל העמים, בני אדם, שהמגן הופך להיות לחומה ולבית. יש כאן הרבה. סך הכל זה היסוד של התיקון, שעל זה אנחנו בונים כל מיני תיקונים כאלו בכל מיני צורות שונות. וזה גם חרב.\nאז ברוחניות זה מגן וחרב. בגשמיות מה שמשתמשים, זאת אומרת בצורה הפוכה, שזה קליפה, יותר טוב לא לפרש.\nשאלה: בכל המלחמה של הבן, שהוא כאילו מתגאה בה, האם הוא יודע שהוא כאילו עובד הפוך? האם הוא בכלל יודע שפוצעי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GLCMbZNj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Human Relations in the Age of Lockdowns",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2021-07-05",
+    "original_language": "en",
+    "reason": "המאמר מתאר את המצב של יחסים שגויים בין בני אדם ומדינות ומסביר שהחיבור השגוי הוא שגורם לאלימות וסבל, כולל השפעתו על הדור הצעיר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Currently, there is no question that we are connecting incorrectly. A quick scan of human relations around the world reveals a frightening picture of enmity, abuse, rampant killing and murders between countries and within countries, financial exploitation, a military arms race, ambitions to obtain nuclear weapons, race related social tensions, depression, oppression, aggression, and every imaginable form of malice. Human society is rife with inhu"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kYmyBjKz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות מ'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-07-05",
+    "original_language": "he",
+    "reason": "שיעור מהקדמה לתע\"ס העוסק בחינוך הילדים ובהבדל בין ילדים למבוגרים לגבי הטוב והרע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ש (תהלים ע\"ג): \"הנה, אלה רשעים ושלוי עולם, השגו חיל וגו'\".\nולפיכך, \"לא כל הרוצה, ליטול את השם, יבא ויטול\".\" זה לא כמו אצל הילדים. לילדים אנחנו אומרים אל תעשה את זה כי חלילה יהיה לך כך וכך, אסור, ה' יעניש אותך, ייתן לך כך וכך. אבל כשהילדים גדלים הם כבר רואים שזה לא בדיוק, אלא ההיפך, וכאן זו הבעיה.\nזאת אומרת אם לא התקופה שאנחנו יכולים להכניס אותם לאיזה חינוך, להרגל, לאיזו מערכת, לאיזו מסגרת, ובמסגרת הזאת הם כבר נשארי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LQcNfptz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. והיה כי תבוא אל הארץ אשר ה' אלקיך נתן לך. 18 (1984)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-12-21",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש הכולל שאלה על הקשר בין המלחמה הפנימית לחיצונית ועל הסבל החיצוני, אך אינו עוסק ישירות בילדים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "R. Yes, yes.\nS.  It also feels to me that what he is saying about the Tefillin of the Rosh is like a flag of our nation. I don't want to confuse people but is it relevant for us to pray after the lesson, everybody with if the friends can put Tefillin together?\nR. If you want by all means.\n53. S. (02:04:59) Is the result of some inner war in our effort to connect, does it have to be external like now with an external war or the opposite? If we"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dbTxQ9yL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס מתחברים באכזיב - להיות כמו הטבע - שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-09-02",
+    "original_language": "he",
+    "reason": "שיעור שעוסק בקשר בין הילדים לחטא ולקליפה ובשאלת הילדים והמלחמות, ולכן מתאים לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "לכן אם אני עושה מאמצים כדי להגיע לקשר הנכון שלי עם הזולת, עם הסביבה הנכונה, המאמצים האלה מזמינים עלי כוח המפַתח אותי. והכוח הזה הוא כמו הכוח שמופעל על הילד, גם אנחנו ילדים, מי שרוצה להתפתח נקרא \"ילד\". מי שלא רוצה להתפתח, הוא ממש דומם, מי שלא משתנה. לכן כתוב \"מה לעשות עם ילדים שהזקינו\", הם נשארו ילדים ולא רוצים להתפתח, וכך נעשים זקנים.\nלכן אנחנו כל הזמן צריכים לדאוג האם אנחנו משתדלים לשנות את הסביבה שלנו לטובה יותר ויותר. כשאני לומ"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wmGOsT46",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוהר לעם. שמות, פרשת בוא, אות קנ\"ח",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-04-14",
+    "original_language": "he",
+    "reason": "שיעור בזוהר לעם שמתייחס לחינוך הילדים ולשאלת היצר הרע והתחברות מעל הרע, קרוב לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "תנו להם לצייר לעצמם את היצר הרע שלהם, כשהוא נמצא מולם כמו מפלצת, לא בתוכם, ואז שינסו לשבור אותו, לחתוך אותו, לשרוף אותו. תעשו להם כל מיני משחקים, אמנם זאת כאילו עבודת אלילים, משהו חיצון, אבל עלינו לתאר לעצמנו כמה שיותר, עד כמה שהרע שבנו גדל וגדל, ואנחנו צריכים להבין אותו ועל פניו להתחבר, למרות שהוא בוער בנו. לא למחוק אותו, אלא להתחבר מעליו. כי \"על כל פשעים תכסה האהבה\", האהבה לא יכולה להיות, אלא על הפשעים. אם אין פשע, איזו אהבה יכולה להיות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FY2bgvFQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "התביעה בהאג: כל ישראל אחראים לפשעים שבאנושות",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2019-12-23",
+    "original_language": "he",
+    "reason": "המאמר מסביר שכל ישראל אחראים לפשעי האנושות וששנאה בין בני אדם משפיעה על העולם, כולל מלחמות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אנחנו אלה שלא מתעלים מעל הדחייה והשנאה בינינו, ואומות העולם משקפות את מערכת היחסים בינינו. אנחנו לא רק אחראים על העולם הזה, אלא על כל העולמות, לרע ולטוב. אפילו אם איזו חיה בג'ונגל טורפת חיה אחרת, זו אשמתנו. אפילו אם חרק הורג חרק אחר, זה בגללנו; בגלל שאנחנו לא מעוררים בינינו כוח חיובי שיאזן את הכוח השלילי הטבעי שמתגלה, כמו שכתוב \"על כל פשעים תכסה אהבה\". האיזון בין השנאה לאהבה הוא שיביא לייצוב העולם.\nעד שלא נתאחד ונביא איזון לכל ארצות ת"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 50471,
+    "input_tokens": 49173,
+    "cached_input_tokens": 25603,
+    "cache_write_tokens": 23564,
+    "uncached_input_tokens": 6,
+    "output_tokens": 1298,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00025602999999999997,
+    "estimated_cache_write_cost_usd": 0.0029454999999999998,
+    "estimated_output_cost_usd": 0.0006490000000000001,
+    "estimated_cost_usd": 0.0038511300000000004
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 43180,
+    "input_tokens": 38271,
+    "cached_input_tokens": 13464,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 24807,
+    "output_tokens": 4909,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0024807000000000006,
+    "estimated_cached_input_cost_usd": 0.00013464000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0024544999999999997,
+    "estimated_cost_usd": 0.00506984
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 5778,
+     "input_tokens": 4792,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1426,
+     "output_tokens": 986,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0001426,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000493,
+     "estimated_cost_usd": 0.00066926
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 16188,
+     "input_tokens": 14167,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10801,
+     "output_tokens": 2021,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0010801,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0010105,
+     "estimated_cost_usd": 0.00212426
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 15590,
+     "input_tokens": 14027,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10661,
+     "output_tokens": 1563,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0010661000000000002,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0007815,
+     "estimated_cost_usd": 0.00188126
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 5624,
+     "input_tokens": 5285,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1919,
+     "output_tokens": 339,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0001919,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0001695,
+     "estimated_cost_usd": 0.00039506000000000003
+    }
+   ],
+   "rapid_gather_latency_ms": 10922,
+   "rapid_gathered_candidate_count": 44,
+   "rapid_classifier_result_count": 24,
+   "rapid_finalizer_result_count": 24,
+   "total_tokens": 93651,
+   "input_tokens": 87444,
+   "cached_input_tokens": 39067,
+   "cache_write_tokens": 23564,
+   "uncached_input_tokens": 24813,
+   "output_tokens": 6207,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0024813000000000005,
+   "estimated_cached_input_cost_usd": 0.00039066999999999997,
+   "estimated_cache_write_cost_usd": 0.0029454999999999998,
+   "estimated_output_cost_usd": 0.0031034999999999995,
+   "estimated_cost_usd": 0.00892097
+  }
+ },
+ "query": {
+  "id": "che10",
+  "kind": "idea",
+  "language": "he",
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:22:32"
+}

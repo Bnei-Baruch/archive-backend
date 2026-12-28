@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "len15",
+  "kind": "legacy",
+  "language": "en",
+  "query": "webinar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור קבלה כללי",
+  "weight": 211.7,
+  "comment": "After first result of all webinars, it should be chronological ordering of all webinars from most recent to oldest. Also, webinars should include main topic/keyword/title",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons/virtual/c/VwCQ0OBq",
+    "result_type": "collections",
+    "uid": "VwCQ0OBq",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons/virtual",
+    "result_type": "landing_pages",
+    "uid": "virtual_lessons",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.31,
+ "total": 73,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "virtual_lessons",
+   "score": 3000,
+   "title": "landing page: virtual_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "VwCQ0OBq",
+   "score": 210.143,
+   "title": "Webinar with Dr. Michael Laitman",
+   "date": "2020-05-24",
+   "group": null,
+   "passage": "Webinar with Dr. Michael Laitman"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "YtNlfVys",
+   "score": 115.77,
+   "title": "Webinar with Dr. Michael Laitman",
+   "date": "2020-06-07",
+   "group": null,
+   "passage": "Webinar with Dr. Michael Laitman"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "lI0D8oyB",
+   "score": 115.674,
+   "title": "Webinar with Dr. Michael Laitman",
+   "date": "2020-05-31",
+   "group": null,
+   "passage": "Webinar with Dr. Michael Laitman"
+  },
+  {
+   "rank": 5,
+   "result_type": "tweets",
+   "uid": "944837897726976001",
+   "score": 48.79,
+   "title": "RT @Kabbalahinfo: Live Webinar With Dr. Michael Laitman Sunday 8:00 am EST @ https://t.co/44xkuM7BVf #michaellaitman #ka",
+   "date": "2017-12-24",
+   "group": "tweets_many",
+   "passage": "RT @Kabbalahinfo: Live Webinar With Dr. Michael Laitman Sunday 8:00 am EST @ https://t.co/44xkuM7BVf #michaellaitman #kabbalahinfo #kabbal…"
+  },
+  {
+   "rank": 6,
+   "result_type": "posts",
+   "uid": "2-206778",
+   "score": 47.603,
+   "title": "How To Help A Person With An Awakening Point in the Heart?",
+   "date": "2020-03-27",
+   "group": null,
+   "passage": "meet people with the same craving for spirituality, invite them to an introductory lecture or to our webinar"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "VsAlgKia",
+   "score": 46.007,
+   "title": "Baal HaSulam. The Teaching of the Kabbalah and Its Essence.  Part 2",
+   "date": "2018-03-18",
+   "group": null,
+   "passage": "In this webinar we continue to study Baal HaSulam’s article The Teaching of The Kabbalah And Its Essence"
+  },
+  {
+   "rank": 8,
+   "result_type": "posts",
+   "uid": "2-147699",
+   "score": 43.974,
+   "title": "Give Your Pillow To Your Slave",
+   "date": "2016-07-11",
+   "group": null,
+   "passage": "they had to take care of their slaves and were forbidden to cause them any harm. [188114] From the Webinar"
+  },
+  {
+   "rank": 9,
+   "result_type": "posts",
+   "uid": "2-147942",
+   "score": 43.727,
+   "title": "The Jews’ Mission",
+   "date": "2016-07-17",
+   "group": null,
+   "passage": "how to implement it in this terrible world that has nothing to save us but unity. [188534] From the Webinar"
+  },
+  {
+   "rank": 10,
+   "result_type": "posts",
+   "uid": "2-146570",
+   "score": 43.391,
+   "title": "Unification For Everyone",
+   "date": "2016-06-23",
+   "group": null,
+   "passage": "invites everyone, without distinction, to join in studying it and implementing it. [187737] From the Webinar"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "GeWmYlKf",
+   "score": 42.904,
+   "title": "Year’s best questions",
+   "date": "2017-12-31",
+   "group": null,
+   "passage": "time was not an exception, as soon as the first letters with questions and requests for the nearest webinar"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "vTdU2mgn",
+   "score": 42.732,
+   "title": "The Personal Management of The Creator, Part 2",
+   "date": "2019-03-24",
+   "group": null,
+   "passage": "Throughout the webinar, Michael Laitman explains every point. You can listen to the recording."
+  },
+  {
+   "rank": 13,
+   "result_type": "posts",
+   "uid": "2-146309",
+   "score": 42.615,
+   "title": "Two Reasons For The Scattering Of The Jews Throughout The World",
+   "date": "2016-06-20",
+   "group": null,
+   "passage": "transmit “sparks” of attraction toward a higher state to all the peoples of the world. [187484] From the Webinar"
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "2-146293",
+   "score": 42.121,
+   "title": "As The Jews Doom Themselves To Death",
+   "date": "2016-06-21",
+   "group": null,
+   "passage": "The Kabbalists managed to escape in time. [187544] From the Webinar 5/8/16 Related Material: Fighting"
+  },
+  {
+   "rank": 15,
+   "result_type": "posts",
+   "uid": "2-145332",
+   "score": 42.046,
+   "title": "Uniting The Twelve Tribes",
+   "date": "2016-05-26",
+   "group": null,
+   "passage": "aren’t leveled but complement each other as everyone retains his own individuality. [183660] From the Webinar"
+  }
+ ]
+}

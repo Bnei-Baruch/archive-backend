@@ -1,0 +1,306 @@
+{
+ "session_id": "24bb28454820602278db80cb31fc70cb",
+ "seconds": 1121.8,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "24bb28454820602278db80cb31fc70cb",
+  "cache_hit": false,
+  "query": "aguda-ahat",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 39409,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "ccQhyidk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Excerpts from the Daily Kabbalah Lesson",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2025-03-18",
+    "original_language": "he",
+    "reason": "Lesson titled \"Aguda Achat\" by Michael Laitman (2025), directly on the requested concept.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>אגודה</em> <em>אחת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "elhnNjT5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Excerpts from the Daily Kabbalah Lesson",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2025-03-18",
+    "original_language": "he",
+    "reason": "Lesson titled \"Aguda Achat\" by Michael Laitman (2025), directly on the requested concept.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>אגודה</em> <em>אחת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "khGxNt6J",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Excerpt from the Daily Kabbalah Lesson",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2016-05-09",
+    "original_language": "he",
+    "reason": "Lesson titled \"Aguda Achat\" by Michael Laitman (2016), directly on the requested concept.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>אגודה</em> <em>אחת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Jpm8p4ps",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Rosh HaShana\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-09-22",
+    "original_language": "he",
+    "reason": "Rosh Hashanah lesson on \"Aguda Achat\" by Michael Laitman (2022), with the concept as its main topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בנוהג שבעולם, אם נוטל אדם <em>אגודה</em> של קנים, שמא יכול לשברם בבת <em>אחת</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "איזה סוג של חיבור צריך להתמקד בו כדי ליצור <em>אגודה</em> <em>אחת</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "בזמן שתהיו כלכם <em>אגודה</em> <em>אחת</em>, שנאמר: חיים כלכם היום."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XDeXjQ55",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Rosh Hashanah\", lesson 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-09-19",
+    "original_language": "he",
+    "reason": "Rosh Hashanah lesson on \"Aguda Achat\" by Michael Laitman (2020), with the concept as its main topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>אחת</em>, שבקבוצה אנחנו צריכים להיות כמו <em>אגודה</em> <em>אחת</em> או <em>אגודה</em> <em>אחת</em>, בזה תלוי כל הקידום שלנו."
+     },
+     {
+      "field": "content.language",
+      "text": "עד שכולנו נהיה ממש <em>כאגודה</em> <em>אחת</em>. כמו שכתוב \"אין ישראל נגאלין עד שיהיו <em>כאגודה</em> <em>אחת</em>.\"."
+     },
+     {
+      "field": "content",
+      "text": "<em>אגודה</em> <em>אחת</em>, שהמון, אבל מחוברים והופכים להיות אחד בזה שאתה לא יכול להבדיל ביניהם, למרות שביניהם כולם, כל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "o0M6eByC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Rosh Hashanah\", lesson 8",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-10-01",
+    "original_language": "he",
+    "reason": "Rosh Hashanah lesson on \"Building the Kingdom, Aguda Achat\" by Michael Laitman (2019), covering the concept in its title.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "פירוש, שצריך להתדבק ולהתקשר זה לזה, ושנהיה נסגרים זה לתוך זה בלב כל אחד, שנהיה <em>לאגודה</em> <em>אחת</em> לעבוד ה' בכל"
+     },
+     {
+      "field": "content",
+      "text": "זה יפעל אחרת, זו דרגה <em>אחת</em> של חיבור. זה יידרש מכם להגדיל את היחס. אנחנו נראה במקום."
+     },
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"ראש השנה - בניין המלכות, <em>אגודה</em> <em>אחת</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UgpkiWIP",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Letters > Letter 34",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Rabash letter (Letter 4) from the source texts, where the term \"aguda achat\" appears in the original writing. Authoritative source for the concept.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וכן את מוצא שאין ישראל נגאלין עד שיהיו כולן <em>אגודה</em> <em>אחת</em>, שנאמר: בימים ההמה ובעת ההיא נאום ה' יבואו בני"
+     },
+     {
+      "field": "content.language",
+      "text": "כי בזמן שאין <em>אגודה</em> <em>אחת</em> אזי קשה לעבוד בלבב שלם, אלא חלק מהלב נשאר לתועלת עצמו ולא לתועלת הבורא."
+     },
+     {
+      "field": "content.language",
+      "text": "הגם שבטח יש אחד מהחברים שעומד וצווח: תנו יד <em>לאגודה</em> <em>אחת</em>, ותולה תמיד את ההתרשלות בחברים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "l6xqBpLF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Excerpts from the Daily Kabbalah Lesson",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2024-10-19",
+    "original_language": "he",
+    "reason": "Lesson \"Life in order to reach connection as one association\" by Michael Laitman (2024), which discusses the concept.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "חיים כדי להגיע לחיבור כאגודה <em>אחת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nXSIHx8c",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Excerpts from the Daily Kabbalah Lesson",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2020-08-28",
+    "original_language": "he",
+    "reason": "Lesson titled \"And they all became one association\" by Michael Laitman (2020), built on the same phrase.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "\"ויעשו כולם כאגודה <em>אחת</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-87789",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "באגודה אחת",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-04-07",
+    "original_language": "he",
+    "reason": "Blog post \"Being in one association\" (2013) that uses the concept in an accessible format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*תשובתי:* אתם תרגישו מה זה להיות ביחד, <em>באגודה</em> <em>אחת</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-124461",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "להיות כאגודה אחת (קליפ)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-08-12",
+    "original_language": "he",
+    "reason": "Blog post and clip \"To be as one association\" (2014), a short accessible item on the concept.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "להיות כאגודה <em>אחת</em> (קליפ)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-36351",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "באגודה אחת עם כל העולם",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-07-21",
+    "original_language": "he",
+    "reason": "Blog post \"In one association with the whole world\" (2011), which applies the concept to the wider student body.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "יש לנו רק אפשרות <em>אחת</em> להשיג את העולם הרוחני: לעבד באופן קבוע את הרצונות שלנו ולקרב אותם יותר ויותר להרגשה"
+     },
+     {
+      "field": "content.language",
+      "text": "פעם היה די בקבוצה ומורה, ואילו היום אנחנו <em>באגודה</em> <em>אחת</em> עם כל העולם."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len18",
+  "kind": "legacy",
+  "language": "en",
+  "query": "aguda-ahat",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תכנית טלוויזיה",
+  "weight": 114.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/programs/c/QEFwTp2Q",
+    "result_type": "collections",
+    "uid": "QEFwTp2Q",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:28:18"
+}

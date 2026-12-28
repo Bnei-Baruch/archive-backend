@@ -1,0 +1,215 @@
+{
+ "session_id": "b0f45a631c65f17f3b764058ae608cba",
+ "seconds": 303.9,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "b0f45a631c65f17f3b764058ae608cba",
+  "cache_hit": false,
+  "query": "нет никого кроме него",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 40152,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "hFeGidcS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Нет никого, кроме Него",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Первоисточник: статья Бааль Сулама «Шамати» 1 «Нет никого, кроме Него», точно соответствующая запросу и раскрывающая это понятие.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Сказано: «<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>», что означает, что <em>нет</em> никакой другой силы в мире, у которой была бы"
+     },
+     {
+      "field": "content",
+      "text": "И тогда он приходит к решению, что <em>нет</em> <em>никого</em>, кто мог бы помочь ему, <em>кроме</em> самого Творца."
+     },
+     {
+      "field": "content",
+      "text": "<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>\nУслышано 6 февраля, 1944 г."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3pKtJJWs",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Нет никого, кроме Него",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-06-03",
+    "original_language": "he",
+    "reason": "Материал с точным названием «Нет никого, кроме Него» (03.06.2025), прямо относящийся к запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wglqlUOu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Нет никого кроме Него",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-31",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана (31.05.2025) с точным названием, посвящённый этой теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "veacxnDh",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Нет никого, кроме Него",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-31",
+    "original_language": "he",
+    "reason": "Материал с точным названием «Нет никого, кроме Него» (31.05.2025), соответствующий запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ww2ElihI",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Нет никого кроме Него",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-18",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана (18.05.2025) с точным названием по запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "r3zCKdKC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Нет никого кроме Него",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Мир",
+    "date": "2022-06-28",
+    "original_language": "he",
+    "reason": "Эпизод 196 программы в формате вопросов и ответов (28.06.2022) с точным названием и обсуждением фразы «Нет никого кроме Него»; удобен для знакомства с темой.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>. Эпизод 196. 28 июня 2022 г.\n\nВедущая: Здравствуйте!"
+     },
+     {
+      "field": "content",
+      "text": "Лайтман: Что мы находимся в Творце, в «<em>нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>»."
+     },
+     {
+      "field": "content.language",
+      "text": "Как мы можем смириться с этим условием, что «нет <em>никого</em> <em>кроме</em> Него»?\nМ."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "p7Gs3xVt",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Международный каббалистический конгресс \"Соединяемся с Нет никого, кроме Него\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2025-05-29",
+    "reason": "Международный каббалистический конгресс «Соединяемся с Нет никого, кроме Него»; подходит, если ищется мероприятие на эту тему.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Международный каббалистический конгресс \"Соединяемся с <em>Нет</em> <em>никого</em>, <em>кроме</em> <em>Него</em>\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "oDKmefGv",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Различные > Соединяемся с Источником > Нет никого кроме Него",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Материал в разделе «Соединяемся с Источником» с точным названием «Нет никого кроме Него», подборка по этой теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Различные &gt; Соединяемся с Источником &gt; <em>Нет</em> <em>никого</em> <em>кроме</em> <em>Него</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru05",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "нет никого кроме него",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Topic in Kabbalah",
+  "weight": 426.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=bs_qMUUn22b_hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:23:51"
+}

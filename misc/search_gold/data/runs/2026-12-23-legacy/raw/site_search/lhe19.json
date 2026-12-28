@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "lhe19",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שיחות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור קבלה כללי",
+  "weight": 52.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/YvPmFc3Z",
+    "result_type": "collections",
+    "uid": "YvPmFc3Z",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/lectures",
+    "result_type": "landing_pages",
+    "uid": "lectures",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.31,
+ "total": 4023,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "lectures",
+   "score": 3000,
+   "title": "landing page: lectures",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "WWh3NuPD",
+   "score": 824.86,
+   "title": "בעל הסולם > פרי חכם - שיחות > מאמר במקום הקדמה",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "EBc96va7",
+   "score": 132.222,
+   "title": "שיחות על הדרך",
+   "date": "2026-12-19",
+   "group": null,
+   "passage": "שיחות הרב עם תלמידיו במהלך היום … שיחות על הדרך"
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "TZywesWn",
+   "score": 119.0,
+   "title": "בעל הסולם > פרי חכם - שיחות",
+   "date": null,
+   "group": null,
+   "passage": "בעל הסולם > פרי חכם - שיחות"
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "YvPmFc3Z",
+   "score": 109.86,
+   "title": "שיחות",
+   "date": "2024-09-21",
+   "group": null,
+   "passage": "שיחות שונות עם הרב ד״ר מיכאל לייטמן … שיחות"
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "ZhlEuYWR",
+   "score": 93.191,
+   "title": "מושגי יסוד בחכמת הקבלה",
+   "date": "2024-09-29",
+   "group": null,
+   "passage": "סדרת שיחות עם הרב ד\"ר מיכאל לייטמן, שמבררת את מושגי היסוד של חכמת הקבלה ומנגישה אותם בצורה פשוטה."
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "DqexjdGu",
+   "score": 90.396,
+   "title": "קבלה אקספרס",
+   "date": "2024-06-30",
+   "group": null,
+   "passage": "סדרת שיחות עם הרב ד\"ר מיכאל לייטמן על מגוון נושאים מרתקים כגון: אקטואליה ועתיד העולם, מדע, משפחה, העצמה"
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "H087K88t",
+   "score": 88.718,
+   "title": "אקטואליה עולמית",
+   "date": "2022-11-18",
+   "group": null,
+   "passage": "סדרת שיחות עם הרב ד\"ר מיכאל לייטמן על מגוון נושאים אקטואליים שעומדים על סדר היום העולמי."
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "zaJ2GJwp",
+   "score": 88.539,
+   "title": "שיחות עם מקובל",
+   "date": "2010-04-28",
+   "group": null,
+   "passage": "שיחות עם מקובל"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "e7yLP2D2",
+   "score": 87.59,
+   "title": "שיחות קודמות",
+   "date": "2021-05-06",
+   "group": null,
+   "passage": "שיחות קודמות"
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "fxX7hsRq",
+   "score": 85.378,
+   "title": "מתחברים לעשר הספירות",
+   "date": "2023-07-18",
+   "group": null,
+   "passage": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על עשר הספירות."
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "TvjI12EN",
+   "score": 85.207,
+   "title": "הקדמת ספר הזוהר",
+   "date": "2024-01-21",
+   "group": null,
+   "passage": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על \"הקדמת ספר הזוהר\"."
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "sfIs6mxE",
+   "score": 84.222,
+   "title": "קבלה מעשית",
+   "date": "2024-04-11",
+   "group": null,
+   "passage": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על מאמרי החברה של הרב\"ש (הרב ברוך שלום הלוי אשלג)."
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "jbxyfh3x",
+   "score": 84.003,
+   "title": "מבט פנימי (קטעים נבחרים) ",
+   "date": "2021-08-30",
+   "group": null,
+   "passage": "(\"מבט פנימי\" היא סדרת שיחות על אקטואליה שבועית עם הרב ד\"ר מיכאל לייטמן)"
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "zf4lLwyI",
+   "score": 82.651,
+   "title": "חיים חדשים",
+   "date": "2021-12-19",
+   "group": null,
+   "passage": "סדרת שיחות עם הרב ד\"ר מיכאל לייטמן, שמטרתן ליצור תשתית לקידום כל אדם, ארגון, חברה או מדינה, להבין טוב"
+  }
+ ]
+}

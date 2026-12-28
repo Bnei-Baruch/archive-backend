@@ -1,0 +1,229 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "collections",
+    "mdb_uid": "zf4lLwyI",
+    "title": "חיים חדשים",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2021-12-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "suS7S4KN",
+    "title": "מאמרים על בסיס \"חיים חדשים\"",
+    "content_type": "ARTICLES",
+    "date": "2026-10-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "G30TMsPn",
+    "title": "חיים חדשים (קטעים נבחרים)",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2020-03-12",
+    "description": "",
+    "highlights": [
+     {
+      "text": "לקט קטעים נבחרים מתוך הסדרה \"חיים חדשים\"."
+     },
+     {
+      "text": "(\"חיים חדשים\" היא סדרת שיחות עם הרב ד\"ר מיכאל לייטמן שמטרתן ליצור תשתית לקדם כל אדם, ארגון, חברה או מדינה"
+     },
+     {
+      "text": ", להבין טוב יותר את מציאות חיינו ולהגיע לחיים טובים)"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "KSrUn3bZ",
+    "title": "חיים חדשים (קליפ)",
+    "content_type": "CLIPS",
+    "date": "2021-08-29",
+    "description": "",
+    "highlights": [
+     {
+      "text": "אוסף קטעי וידאו קצרים מתוך הסדרה \"חיים חדשים\"."
+     },
+     {
+      "text": "(\"חיים חדשים\" היא סדרת שיחות עם הרב ד\"ר מיכאל לייטמן שמטרתן ליצור תשתית לקדם כל אדם, ארגון, חברה או מדינה"
+     },
+     {
+      "text": ", להבין טוב יותר את מציאות חיינו ולהגיע לחיים טובים)"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "G5gpJZgJ",
+    "title": "צוות חיים חדשים",
+    "content_type": "EVENT_PART",
+    "date": "2021-06-05",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Y7aNASmR",
+    "title": "מאמר מבוסס על \"חיים חדשים\" 224",
+    "content_type": "ARTICLE",
+    "date": "2026-10-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Un6lfJVf",
+    "title": "מאמר מבוסס על \"חיים חדשים\" 217",
+    "content_type": "ARTICLE",
+    "date": "2026-09-22",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "FUP7KVBT",
+    "title": "חיים חדשים למדינת ישראל",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2018-05-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "מתוך \"חיים חדשים\", בהנחיית אורן לוי"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "AC8TwUD3",
+    "title": "חיים חדשים למדינת ישראל",
+    "content_type": "ARTICLE",
+    "date": "2018-04-22",
+    "description": "",
+    "highlights": [
+     {
+      "text": "חיים חדשים למדינת ישראל\n70 שנה כבר מאחורינו, האופק לפנינו, לאיזה מקום היינו חולמים לקחת את חיינו וחיי"
+     },
+     {
+      "text": "הרהורים על חיים חדשים בישראל המתבגרת."
+     },
+     {
+      "text": "שיטת חיים חדשה."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "S4xmLwNL",
+    "title": "בניית יחסי אמון בזוגיות",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-12-12",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "TT3G5Pm1",
+    "title": "החיים החדשים שבפתח",
+    "content_type": "ARTICLE",
+    "date": "2018-04-22",
+    "description": "",
+    "highlights": [
+     {
+      "text": "החיים החדשים שבפתח\nאם סבא של סבא שלנו היה רואה איך אנחנו חיים, הוא היה נדהם."
+     },
+     {
+      "text": "לשם מה בכלל אנו חיים? האם מתאים לנו לחיות כמו עבדים מודרניים בשביל שבועיים חופש בשנה?"
+     },
+     {
+      "text": "ומתוך כך שנרגיש את החיים שלנו לא בתוך עצמנו בלבד אלא בתוך כולם, בכלי המשותף, תהיה זו תחושת חיים בלתי"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "qCIi8TMy",
+    "title": "הפער המעמדי בארגונים",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-12-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "JMZzTBhj",
+    "title": "לאן-חיים חדשים 2016",
+    "content_type": "ARTICLE",
+    "date": "2016-01-05",
+    "description": "",
+    "highlights": [
+     {
+      "text": "חד וחלק, אם לא היו גורמים שתומכים בדאעש במגוון דרכים, לא היו להם טנדרים יפנים חדשים, משאיות להעברת נפט"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "4-168259",
+    "title": "יום חדש, חיים חדשים",
+    "content_type": null,
+    "date": "2018-11-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "k7EOLYDo",
+    "title": "אמון בין הורים לילדים",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-12-05",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.85,
+ "tool": "search",
+ "arguments": {
+  "query": "חיים חדשים",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

@@ -1,0 +1,197 @@
+{
+ "query": {
+  "id": "lru17",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Рабаш",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalist",
+  "weight": 94.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/persons/rabash",
+    "unresolved": "page without a search result type"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=rb_rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=rb_b8SHlrfH",
+    "result_type": "sources",
+    "uid": "b8SHlrfH",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_ssPpRE7p_NreYiGEg",
+    "result_type": "tags",
+    "uid": "NreYiGEg",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.41,
+ "total": 12833,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "library",
+   "score": 3000,
+   "title": "landing page: library",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "sfIs6mxE",
+   "score": 558.694,
+   "title": "Практическая Каббала",
+   "date": "2024-04-11",
+   "group": null,
+   "passage": "Серия передач на основе работ великого каббалиста XX века РАБАШа."
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "NreYiGEg",
+   "score": 542.481,
+   "title": "Наука Каббала - Великие каббалисты - Рабаш (Барух Шалом а-Леви Ашлаг)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "NreYiGEg",
+   "score": 542.481,
+   "title": "Наука Каббала - Великие каббалисты - Рабаш (Барух Шалом а-Леви Ашлаг)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "z8wvL3MA",
+   "score": 539.766,
+   "title": "Наука Каббала - Великие каббалисты - Рабаш (Барух Шалом а-Леви Ашлаг) - День памяти Рабаша",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "yFyJEgfb",
+   "score": 483.417,
+   "title": "Рабаш. Письма",
+   "date": "2024-07-19",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "YRomv9ar",
+   "score": 483.403,
+   "title": "Рабаш. Письмо 52",
+   "date": "2026-05-21",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "RHDOxVuN",
+   "score": 467.441,
+   "title": "Рабаш. Сделай себе рава и купи себе товарища – 1. 1 (1985)",
+   "date": "2026-08-11",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "311ohGh8",
+   "score": 457.075,
+   "title": "Рабаш. И вышел Яаков . 10 (1985)",
+   "date": "2026-11-17",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "SKwyIFxT",
+   "score": 457.055,
+   "title": "Рабаш. Статья о возвращении. 27 (1985)",
+   "date": "2026-11-05",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "QmYiEb0s",
+   "score": 456.071,
+   "title": "Рабаш. По поводу радости. 19 (1986)",
+   "date": "2026-05-07",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "I8zcRkGw",
+   "score": 454.496,
+   "title": "Рабаш. Свечи эти святы. 12 (1991)",
+   "date": "2025-12-21",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "z0x8n5wW",
+   "score": 449.584,
+   "title": "Рабаш. Записка 924. И говорил Всесильный Моше",
+   "date": "2025-04-03",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "h4yZttSo",
+   "score": 446.246,
+   "title": "Рабаш. Статьи о работе в группе",
+   "date": "2023-11-07",
+   "group": null,
+   "passage": "Рабаш. Статьи о работе в группе"
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "4qZaJoA1",
+   "score": 443.757,
+   "title": "Рабаш. Отличие милости от подарка. 24 (1986)",
+   "date": "2026-05-20",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

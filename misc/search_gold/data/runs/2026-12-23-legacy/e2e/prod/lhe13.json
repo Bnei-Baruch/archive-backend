@@ -1,0 +1,338 @@
+{
+ "session_id": "d37380a0a37d9ea15cfea7ae2ed93ade",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d37380a0a37d9ea15cfea7ae2ed93ade",
+  "cache_hit": false,
+  "query": "זוגיות",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 67667,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "ZJ6Bs14F",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוגיות שהיא מתנה",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "תוכנית 'זוגיות שהיא מתנה' עם אורן לוי, העוסקת במשמעות האהבה ובבניית שטח פנימי משותף עם אדם אחר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>זוגיות</em> שהיא מתנה\nמה זה אומר לאהוב? איך בונים שטח פנימי משותף עם אדם אחר?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TKFBCnpS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "להצליח בזוגיות, לפתוח את המציאות",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "שיעור של אורן לוי בנושא 'להצליח בזוגיות', שעוסק בזוגיות כחלק מההתפתחות האישית והחברתית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "להצליח <em>בזוגיות</em>, לפתוח את המציאות\nמה יהיה קוד ההצלחה בעולם שנעשה מקושר יותר ויותר ועם תלות הדדית מתגברת"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "udRmU0uN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הזוגיות כמקפצה לתפיסת עולם חדשה ",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-10-11",
+    "original_language": "he",
+    "reason": "שיעור של אורן לוי שבמרכזו הנושא 'הזוגיות כמקפצה לתפיסת עולם חדשה', ומתייחס לזוגיות כחלק מתהליך רוחני.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הזוגיות</em> כמקפצה לתפיסת עולם חדשה\nאם במערכת אלקטרונית או ביולוגית היו מתרחשות תקלות כמו אלה שרואים במערכות"
+     },
+     {
+      "field": "content.language",
+      "text": "ובמקום לפרק לנו את <em>הזוגיות</em>, האגו מביא אותנו למגע יותר פנימי, להבנה יותר עמוקה, הדדית."
+     },
+     {
+      "field": "content.language",
+      "text": "לא על <em>זוגיות</em> כזו, לא על כאלה יחסים עם הילדים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MQbTb4pe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוגיות מתפתחת",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-10-24",
+    "original_language": "he",
+    "reason": "שיעור בשם 'זוגיות מתפתחת' עם אורן לוי, שמציג את הזוגיות כאמצעי להרחבת התפיסה ולהכרת עצמו ואחרים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>זוגיות</em> כזו היא אמצעי להרחבת התפיסה. בעזרתה בני זוג מכירים לעומק את עצמם ואת הסביבה."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן, גם <em>בזוגיות</em> וגם בחיי החברה, כל הסוד הוא בעומק המימוש של הכלל \"ואהבת לרעך כמוך\".\nשיהיה לנו בהצלחה"
+     },
+     {
+      "field": "content.language",
+      "text": "אחרי שהגדרה כזו <em>לזוגיות</em> נמצאת מול עיניהם של אנשים, היא משפיעה על היחס שלהם לחיפוש בני זוג."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KdAfTBYA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "התאמה, זוגיות ואהבה",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-10-19",
+    "original_language": "he",
+    "reason": "תוכנית 'התאמה, זוגיות ואהבה' עם אורן לוי, שמתייחסת במפורש לנושא הזוגיות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "התאמה, <em>זוגיות</em> ואהבה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vyOpJzZu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוגיות בעולם של מחר",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-10-06",
+    "original_language": "he",
+    "reason": "שיעור של אורן לוי שכותרתו ישירות 'זוגיות', ועוסק בזוגיות ובמשפחה בעולם של מחר, בהתאם לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מדור לדור אנחנו משתנים, ואין מה להשוות את <em>הזוגיות</em> של זמנינו <em>לזוגיות</em> של לפני חמישים, מאה, או מאתיים שנה"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>זוגיות</em> בעולם של מחר\nהתאמה זוגית? ילדים מאושרים? משפחה מקסימה?"
+     },
+     {
+      "field": "content.language",
+      "text": "כלי התקשורת שוטפים אותנו בתמונות מעוותות של <em>זוגיות</em> ומשפחה, גם מבפנים האגו צמח והביא לכך שהסבלנות נגמרה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ooROMWKO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוגיות",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2017-06-20",
+    "original_language": "he",
+    "reason": "שיחה בשם 'זוגיות' עם הרב ד\"ר מיכאל לייטמן, שעוסקת ישירות במתכון לזוגיות מוצלחת ובסודה לפי הקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "רחלי: יש היום אין ספור יועצים <em>לזוגיות</em> ואין ספור שיטות לשיפור <em>הזוגיות</em>, אז מה הסוד <em>לזוגיות</em> מאושרת לפי הקבלה"
+     },
+     {
+      "field": "content",
+      "text": "מיכאל לייטמן 20.06.17 –אחרי עריכה\n\n\n\nדודי: היום אנחנו הולכים לדבר איתכם על נושא מאוד חם, מאוד מעניין, <em>זוגיות</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "רחלי: בעניין חינוך <em>לזוגיות</em>, מה היית מלמד ומאיזה גיל, את הילדים, את הנוער <em>לזוגיות</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "slYroeY5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "התאמה זוגיות מלאה",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-08-24",
+    "original_language": "he",
+    "reason": "תוכנית 'התאמה זוגיות מלאה' עם אורן לוי, שבוחנת כיצד נראית זוגיות שיש בה התאמה מלאה. הנושא קרוב מאוד לחיפוש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כיצד אמורה להיראות <em>זוגיות</em> שיש בה התאמה מלאה? מבט עומק, לחידוד התפיסה.\nפעם היינו חלק מעולם החי."
+     },
+     {
+      "field": "title",
+      "text": "התאמה <em>זוגיות</em> מלאה"
+     },
+     {
+      "field": "content.language",
+      "text": "אחר כך חינוך לקשר נכון בין המינים, בניית <em>זוגיות</em> והשלמה הדדית."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6Jjmll9A",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוגיות חברתית רוחנית",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-07-12",
+    "original_language": "he",
+    "reason": "תוכנית 'זוגיות חברתית רוחנית' עם אורן לוי. הכותרת מתייחסת לזוגיות, אך הדגש בה הוא על התפיסה החברתית הרחבה יותר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>זוגיות</em> חברתית רוחנית\nבעידן שבו התא המשפחתי מתרסק למרות כל הטיפולים הזוגיים, יש צורך במהפכה כוללת בתפיסת"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xdPtGAGd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בלי סודות בזוגיות",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-10-14",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן בנושא 'בלי סודות בזוגיות', העוסק בזוגיות ובתקשורת בין בני הזוג.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בלי סודות <em>בזוגיות</em>\nלכל אחד יש קופסת סודות משלו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QLhL0nkG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מזוגיות המתפרקת לרוחניות  בונה",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-06-28",
+    "original_language": "he",
+    "reason": "שיעור של אורן לוי על משבר הזוגיות בימינו ועל הפיכתה מזוגיות מתפרקת לרוחניות בונה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>מזוגיות</em> מתפרקת לרוחניות בונה\nלמה יש היום משבר <em>בזוגיות</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9gWc7dH9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בניית יחסי אמון בזוגיות",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2021-12-12",
+    "original_language": "he",
+    "reason": "שיעור העוסק בבניית יחסי אמון בזוגיות ובעיקרון היסוד לבניית אמון בקשר זוגי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בניית יחסי אמון <em>בזוגיות</em>\nמהו עקרון היסוד לבניית אמון בקשר זוגי?"
+     },
+     {
+      "field": "content.language",
+      "text": "למרבה הצער, אף אחד לא לימד אותנו מילדות איך לבנות אמון <em>בזוגיות</em>, אין גוף במדינה שזה תפקידו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CufryO6s",
+    "origin": "original",
+    "result_type": "units",
+    "title": "חינוך לזוגיות, משימה לאומית דחופה",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-09-21",
+    "original_language": "he",
+    "reason": "שיעור של אורן לוי בנושא 'חינוך לזוגיות', שמציג את הזוגיות כקשר רוחני ומתייחס לחשיבותה במשפחה ובחברה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חינוך <em>לזוגיות</em>, משימה לאומית דחופה\nהתא המשפחתי מתפרק, כידוע, ואת המחיר אנחנו משלמים בכל תחומי החיים."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>זוגיות</em>, במלוא מובן המילה, היא קשר רוחני שבו משניים נעשה אחד."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe13",
+  "kind": "legacy",
+  "language": "he",
+  "query": "זוגיות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "נושא חינוך אינטגראלי",
+  "weight": 120.25,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=VUpFlBnu_pXpozaXB_BdfLfqsa",
+    "result_type": "tags",
+    "uid": "BdfLfqsa",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:48:22"
+}

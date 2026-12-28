@@ -1,0 +1,247 @@
+{
+ "session_id": "bbfa3f432e06255c409a9978153620b8",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "bbfa3f432e06255c409a9978153620b8",
+  "cache_hit": false,
+  "query": "Новости",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 31701,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "sWlL4GmI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Новости (клипы)",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2024-12-16",
+    "reason": "Коллекция «Новости (клипы)» содержит короткие новостные материалы, что прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em> (клипы)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "SmssHWWs",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Новости (полные передачи)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-12-16",
+    "reason": "Коллекция «Новости (полные передачи)» содержит полные выпуски новостей, что прямо соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em> (полные передачи)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "zmLF9pyK",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Новости недели",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2017-07-20",
+    "reason": "Коллекция «Новости недели» напрямую соответствует запросу «Новости» и объединяет выпуски новостей.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em> недели"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "IVamaX7T",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новости",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-03-21",
+    "original_language": "ru",
+    "reason": "Единица архива «Новости» (2004) с указанием лектора Михаэля Лайтмана соответствует запросу по названию.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GYRa9VO5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новости",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-03-07",
+    "original_language": "ru",
+    "reason": "Единица архива «Новости» (2004) с указанием лектора Михаэля Лайтмана соответствует запросу по названию.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "m0AVx3RV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новости",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-03-02",
+    "original_language": "ru",
+    "reason": "Единица архива «Новости» (2004) с указанием лектора Михаэля Лайтмана соответствует запросу по названию.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EH4T2vZf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новости",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-02-15",
+    "original_language": "ru",
+    "reason": "Единица архива «Новости» (2004) соответствует запросу по названию.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "b1mEi1Bg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новости",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-02-08",
+    "original_language": "ru",
+    "reason": "Единица архива «Новости» (2004) с указанием лектора Михаэля Лайтмана соответствует запросу по названию.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8BIxbSRB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новости",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-02-03",
+    "original_language": "ru",
+    "reason": "Единица архива «Новости» (2004) с указанием лектора Михаэля Лайтмана соответствует запросу по названию.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xW7rPwDd",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Статьи основанные на \"Новости на русском языке\"",
+    "description": "",
+    "content_type": "ARTICLES",
+    "date": "2020-08-17",
+    "reason": "Коллекция статей, основанных на «Новостях на русском языке», связана с запросом по теме новостей.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Статьи основанные на \"<em>Новости</em> на русском языке\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "Bkixo25J",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Новости на иврите",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2020-08-11",
+    "reason": "Коллекция «Новости на иврите» относится к новостям, но на другом языке.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Новости</em> на иврите"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lru29",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Новости",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Clip",
+  "weight": 38.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/Bkixo25J",
+    "result_type": "collections",
+    "uid": "Bkixo25J",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:54:18"
+}

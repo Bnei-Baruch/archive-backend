@@ -1,0 +1,74 @@
+{
+ "session_id": "f174dcdf4bd7166f218bcb8381157c5a",
+ "seconds": 1059.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "f174dcdf4bd7166f218bcb8381157c5a",
+  "cache_hit": false,
+  "query": "lc",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 28748,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "0AkqBlz8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Clip - LC",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2010-11-24",
+    "original_language": "en",
+    "reason": "The title directly matches the query 'LC'. The content type is not specified, and the meaning of 'LC' in this archive is unclear, so the match is possible but not confirmed.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Clip - <em>LC</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-19279",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Urgent Call To Inner Work",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-03-10",
+    "original_language": "en",
+    "reason": "The blog post only contains 'lc' inside a tracking parameter (utm_source=lc-special) in an email link, not as a topic. It is a weak match and may not be useful.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "utm_source=<em>lc</em>-special&amp;utm_medium=email&amp;utm_campaign=Kabtv ).*\n\nI will guide a special *Question &amp; Answer"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len22",
+  "kind": "legacy",
+  "language": "en",
+  "query": "lc",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "KabU",
+  "weight": 60.0,
+  "comment": "",
+  "expected": []
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:45:57"
+}

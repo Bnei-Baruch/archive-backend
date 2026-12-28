@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lru29",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Новости",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Clip",
+  "weight": 38.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/Bkixo25J",
+    "result_type": "collections",
+    "uid": "Bkixo25J",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.36,
+ "total": 6070,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "zmLF9pyK",
+   "score": 117.627,
+   "title": "Новости недели",
+   "date": "2017-07-20",
+   "group": null,
+   "passage": "Новости недели"
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "sWlL4GmI",
+   "score": 108.782,
+   "title": "Новости (клипы)",
+   "date": "2024-12-16",
+   "group": null,
+   "passage": "Новости (клипы)"
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "SmssHWWs",
+   "score": 99.109,
+   "title": "Новости (полные передачи)",
+   "date": "2024-12-16",
+   "group": null,
+   "passage": "Новости (полные передачи)"
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "xW7rPwDd",
+   "score": 97.808,
+   "title": "Статьи основанные на \"Новости на русском языке\"",
+   "date": "2020-08-17",
+   "group": null,
+   "passage": "Статьи основанные на \"Новости на русском языке\""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "Bkixo25J",
+   "score": 84.523,
+   "title": "Новости на иврите",
+   "date": "2020-08-11",
+   "group": null,
+   "passage": "Новости на иврите"
+  },
+  {
+   "rank": 6,
+   "result_type": "posts",
+   "uid": "1-210514",
+   "score": 64.834,
+   "title": "Новости: Фальшивые новости (клип)",
+   "date": "2017-07-20",
+   "group": null,
+   "passage": "Новости: Фальшивые новости (клип)"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "IVamaX7T",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-03-21",
+   "group": null,
+   "passage": "Новости"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "GYRa9VO5",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-03-07",
+   "group": null,
+   "passage": "Новости"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "m0AVx3RV",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-03-02",
+   "group": null,
+   "passage": "Новости"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "EH4T2vZf",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-02-15",
+   "group": null,
+   "passage": "Новости"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "b1mEi1Bg",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-02-08",
+   "group": null,
+   "passage": "Новости"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "8BIxbSRB",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-02-03",
+   "group": null,
+   "passage": "Новости"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "X3QEATt2",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-02-01",
+   "group": null,
+   "passage": "Новости"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "4lrqmm2N",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-01-25",
+   "group": null,
+   "passage": "Новости"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "49dew0rk",
+   "score": 64.593,
+   "title": "Новости",
+   "date": "2004-01-15",
+   "group": null,
+   "passage": "Новости"
+  }
+ ]
+}

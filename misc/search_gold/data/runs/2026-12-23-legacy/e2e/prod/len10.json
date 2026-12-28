@@ -1,0 +1,311 @@
+{
+ "session_id": "bcc8ffa2fda897b82df25427f9e5d4b0",
+ "seconds": 304.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "bcc8ffa2fda897b82df25427f9e5d4b0",
+  "cache_hit": false,
+  "query": "sviva-tova",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 49057,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "AWJfuLtv",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program - Good environment.",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Good environment",
+    "date": "2011-07-21",
+    "original_language": "he",
+    "reason": "TV program titled \"Good environment\" by Michael Laitman, an accessible introduction to the topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "TV Program - <em>Good</em> <em>environment</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9OUjeSvp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program - Good environment.",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Good environment",
+    "date": "2011-05-29",
+    "original_language": "he",
+    "reason": "TV program titled \"Good environment\" by Michael Laitman, an accessible introduction to the topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "TV Program - <em>Good</em> <em>environment</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "stELTN6T",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program - Good environment.",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Good environment",
+    "date": "2011-05-15",
+    "original_language": "he",
+    "reason": "TV program titled \"Good environment\" by Michael Laitman, an accessible introduction to the topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "TV Program - <em>Good</em> <em>environment</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WcT7IFKi",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program - Good environment.",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Good environment",
+    "date": "2011-05-01",
+    "original_language": "he",
+    "reason": "TV program titled \"Good environment\" by Michael Laitman, an accessible introduction to the topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "TV Program - <em>Good</em> <em>environment</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VSVazTnG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Good environment",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Ask the kabbalist (Hebrew)",
+    "date": "2010-09-01",
+    "original_language": "he",
+    "reason": "Lesson titled \"Good environment\" by Michael Laitman, directly covering the requested concept.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Good</em> <em>environment</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6Mlx17rk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Sviva tova team",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2021-06-06",
+    "original_language": "he",
+    "reason": "Title directly matches the query term 'Sviva Tova' and refers to the Sviva Tova team, which is the closest match to the user's request.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Sviva</em> <em>tova</em> team"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1u0bG6a8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Virtual Women's Convention \"Good Environment\". Lesson",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2019-01-13",
+    "original_language": "he",
+    "reason": "Lesson from the Virtual Women's Convention on \"Good Environment\" by Michael Laitman, directly on topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Virtual Women's Convention \"<em>Good</em> <em>Environment</em>\". Lesson"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wUb2fOWP",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Raising Oneself",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's Shamati article 225, \"Raising Oneself\", an authoritative source that explicitly discusses choosing a good environment.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Therefore, if one chooses for oneself a <em>good</em> <em>environment</em>, he saves time and efforts since he is drawn"
+     },
+     {
+      "field": "content.language",
+      "text": "Hence, one must nurse from one’s <em>environment</em>, and he has no other way except through Torah and much work"
+     },
+     {
+      "field": "content.language",
+      "text": "according to his <em>environment</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-18031",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Everything Requires A Skill",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-01-27",
+    "original_language": "en",
+    "reason": "Blog post that explicitly directs readers to enter the Sviva Tova (Good Environment) site, so it describes the platform itself.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "addition, if it is possible, open my blog and read it daily; as much as the time allows, enter the <em>Sviva</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Tova</em> (Good Environment—the worldwide Internet connection) site and answer the questions."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-58627",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Good Environment For The World",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-06-25",
+    "original_language": "en",
+    "reason": "Blog post \"The Good Environment For The World\" offering an accessible article on the concept.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The <em>Good</em> <em>Environment</em> For The World *Question:* How can 1% become the <em>environment</em> for the 99%?"
+     },
+     {
+      "field": "content.language",
+      "text": "The <em>Good</em> <em>Environment</em> For The World On the whole, there are three levels: the nations of the world (99%"
+     },
+     {
+      "field": "content.language",
+      "text": "What is the right <em>environment</em> for the general population?\n\n*Answer:* We are."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zTXwzfkf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program, There is No Place Like Home, Good Environment in the House",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "There is No Place Like Home",
+    "date": "2009-04-21",
+    "original_language": "he",
+    "reason": "TV program \"There is No Place Like Home, Good Environment in the House\", which addresses the concept in a home setting.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "TV Program, There is No Place Like Home, <em>Good</em> <em>Environment</em> in the House"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "z9GNvMVm",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Virtual Women's Congress \"Good Environment\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2019-01-13",
+    "reason": "Collection for the Virtual Women's Congress \"Good Environment\", grouping related lessons.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Virtual Women's Congress \"<em>Good</em> <em>Environment</em>\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "rRbaQ827",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Good environment",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2011-07-21",
+    "reason": "Collection grouping the \"Good environment\" materials, useful for browsing related content.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Good</em> <em>environment</em>"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "len10",
+  "kind": "legacy",
+  "language": "en",
+  "query": "sviva-tova",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "אתר",
+  "weight": 294.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://www.kabbalahgroup.info",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:04:32"
+}

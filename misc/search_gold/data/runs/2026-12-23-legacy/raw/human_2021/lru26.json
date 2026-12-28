@@ -1,0 +1,11 @@
+{
+ "query": {
+  "id": "lru26",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Статья дня",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": []
+}

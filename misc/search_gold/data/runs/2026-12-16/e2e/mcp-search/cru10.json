@@ -1,0 +1,53 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "B4h231eK",
+    "title": "У кого учился каббале Моисей?",
+    "content_type": "CLIP",
+    "date": "2010-05-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tweets",
+    "mdb_uid": "18291056760066049",
+    "title": null,
+    "content_type": null,
+    "date": "2010-12-24",
+    "description": "У кого учился каббале Моисей? http://ht.ly/3u3u5",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-19826",
+    "title": "У кого учился Моисей (клип)",
+    "content_type": null,
+    "date": "2010-08-27",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*Вопрос:* У кого учился каббале Моисей?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 1.0,
+ "tool": "search",
+ "arguments": {
+  "query": "у кого учился каббале моисей?",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

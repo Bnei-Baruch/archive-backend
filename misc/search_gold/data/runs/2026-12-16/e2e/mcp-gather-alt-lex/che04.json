@@ -1,0 +1,264 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "L9pAFpXu",
+    "title": "איך לנהל מחלוקת",
+    "content_type": "CLIP",
+    "date": "2002-07-23",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "iARn3B5a",
+    "title": "מה מכריע מחלוקת?",
+    "content_type": "ARTICLE",
+    "date": "2023-09-08",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.735
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "4-64509",
+    "title": "איך לנהל את העולם האינטגרלי?",
+    "content_type": null,
+    "date": "2012-06-29",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.603
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "fiEYjDN0",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\", שיעור 1",
+    "content_type": "LESSON_PART",
+    "date": "2021-12-18",
+    "description": "",
+    "highlights": [
+     {
+      "text": "תלמיד: אם מתגלה מחלוקת בין שני חברים, הנטייה היא בדרך כלל נטייה טבעית לחבר את זה מיד."
+     },
+     {
+      "text": "שאלה: יש חברים שאין להם נטייה לוותר, איך להתמודד במצב כזה?"
+     }
+    ],
+    "found_by": [
+     "0",
+     "1",
+     "3"
+    ],
+    "similarity": 0.577
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "9xQs2PnZ",
+    "title": "שיעור בנושא \"מנצחים את המלחמה (על היצר הרע)\"",
+    "content_type": "LESSON_PART",
+    "date": "2022-03-11",
+    "description": "",
+    "highlights": [
+     {
+      "text": "ולכן המחלוקת זה דבר הכרחי לקיום, ואם לא הייתה מחלוקת, הבדלים, הרגשת הפער בין דבר לדבר, לא היינו מרגישים"
+     },
+     {
+      "text": "\"הלא ענין \"שלום\" שייך דוקא במקום שיש מחלוקת. אם כן מדוע ברא הקב\"ה את העולם לכתחילה שתהיה מחלוקת."
+     }
+    ],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.577
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "RyEQpfGn",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "content_type": "LESSON_PART",
+    "date": "2023-09-02",
+    "description": "",
+    "highlights": [
+     {
+      "text": "באדם עם עצמו, בין בני ביתו, בין השכנים, בין העמים, בין המדינות, יש כל הזמן מחלוקת יותר גדולה מאשר בין"
+     },
+     {
+      "text": "אבל ככל שהאנושות מתפתחת, כך יש מחלוקת בין בני אדם, בין משפחות, בין עמים, בין מדינות, אנחנו כל הזמן נמצאים"
+     }
+    ],
+    "found_by": [
+     "0",
+     "1",
+     "3"
+    ],
+    "similarity": 0.558
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "meMD2Kdt",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "content_type": "LESSON_PART",
+    "date": "2023-09-01",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0",
+     "3"
+    ],
+    "similarity": 0.55
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "MMoTK7X7",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "content_type": "LESSON_PART",
+    "date": "2023-09-03",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.55
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "uDZ88Veo",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "content_type": "LESSON_PART",
+    "date": "2023-08-31",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.55
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "5gATfaSP",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "content_type": "LESSON_PART",
+    "date": "2023-08-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.55
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "75DRUGxF",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "content_type": "LESSON_PART",
+    "date": "2023-08-29",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.55
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "eay7SI6y",
+    "title": "שיעור בנושא \"מנצחים את המלחמה (על היצר הרע)\"",
+    "content_type": "LESSON_PART",
+    "date": "2022-03-12",
+    "description": "",
+    "highlights": [
+     {
+      "text": "תלמיד: אבל מה ההבדל בין שאתה חלק מהמחלוקת לבין שאתה רואה מחלוקת?"
+     },
+     {
+      "text": "אנחנו לא מצליחות להבין מה ההבדל בין להתכלל עם חברים, לבין להתחבר או לרחם על החברים?"
+     }
+    ],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.534
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "wKxACoiD",
+    "title": "שיעור בנושא \"אמונה למעלה מהדעת\", שיעור 44",
+    "content_type": "LESSON_PART",
+    "date": "2020-05-25",
+    "description": "",
+    "highlights": [
+     {
+      "text": "תלמיד: אז במה עוזרת השפעה שאנחנו משפיעים אחד לשני בעשירייה?"
+     },
+     {
+      "text": "שאלה: אם אנחנו מדברים על ויכוחים, כאשר מתגלה ויכוח באיזו סיטואציה בעשירייה, איך להשתמש בזה נכון?"
+     }
+    ],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.532
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "FZT5hZfT",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\", שיעור 2",
+    "content_type": "LESSON_PART",
+    "date": "2021-12-18",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.492
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ZRIJHJR8",
+    "title": "מעבר למשחקי הכיסאות",
+    "content_type": "ARTICLE",
+    "date": "2020-08-09",
+    "description": "",
+    "highlights": [
+     {
+      "text": "דואגות בעיקר לעצמן, איך לשרוד בשלטון."
+     },
+     {
+      "text": "\"רק תתנו לי לנהל, ותראו איך מיד יהיה פה טוב\"."
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.492
+   }
+  ]
+ },
+ "seconds": 10.11,
+ "tool": "gather",
+ "arguments": {
+  "query": "איך לנהל מחלוקת",
+  "language": "he",
+  "size": 15,
+  "alternative_queries": [
+   "מחלוקת בין חברים",
+   "ויכוח בעשירייה",
+   "מחלוקת לשם שמיים"
+  ],
+  "semantic": false
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 53
+}

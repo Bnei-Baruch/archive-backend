@@ -1,0 +1,69 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "TpCRaC3k",
+    "title": "רב\"ש > מאמרים > מהו ההבדל בין חוק למשפט, בעבודה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "fRIgyRPA",
+    "title": "שאלות ותשובות בדרך הרוחנית",
+    "content_type": "LIKUTIM",
+    "date": "2024-08-21",
+    "description": "",
+    "highlights": [
+     {
+      "text": "מאמר 22 \"מהו שדוקא בליל פסח, שואלים ד' קשיות\" 1989)\n\n5."
+     },
+     {
+      "text": "מאמר 16 \"בכדי לדעת שה' הוא אלקים, צריכים ל\"השבות אל לבבך\" בעבודה\" 1991)\n\n6."
+     },
+     {
+      "text": "\"שאלות בעבודה\")\n\n8."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "CRTrWgQs",
+    "title": "שיעור בנושא \"אתם עשיתם אותי\"",
+    "content_type": "LESSON_PART",
+    "date": "2023-04-25",
+    "description": "",
+    "highlights": [
+     {
+      "text": "זה ההבדל בין בהמה, שכך אנחנו נולדים, בדרגת חי, כחיה קטנה, לבין זה שאנחנו לומדים מהבורא את תכונות השפעה"
+     },
+     {
+      "text": "זה ההבדל בין בהמה לאדם, או בין בהמה לבורא, בין האדם לבורא. זה מה שאנחנו צריכים לעשות."
+     },
+     {
+      "text": "מאמר 30 \"מהו שחוק ומשפט הוא השם של הקב\"ה, בעבודה\" 1990) \n\nשאלה: מה ההבדל בין להיות עבד ה', ולהיות השותף"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 1.14,
+ "tool": "search",
+ "arguments": {
+  "query": "מהו ההבדל בין חוק למשפט, בעבודה",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

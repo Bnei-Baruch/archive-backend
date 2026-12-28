@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "len12",
+  "kind": "legacy",
+  "language": "en",
+  "query": "rabash",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מקובל",
+  "weight": 263.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/b8SHlrfH",
+    "result_type": "sources",
+    "uid": "b8SHlrfH",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.35,
+ "total": 10165,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "group_articles",
+   "score": 3000,
+   "title": "landing page: group_articles",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "rabash_lessons",
+   "score": 2521.318,
+   "title": "landing page: rabash_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "z8wvL3MA",
+   "score": 400.428,
+   "title": "The Wisdom of Kabbalah - The great Kabbalists - Rabash (Baruch Shalom HaLevi Ashlag) - Rabash Memorial Day",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "NreYiGEg",
+   "score": 349.066,
+   "title": "The Wisdom of Kabbalah - The great Kabbalists - Rabash (Baruch Shalom HaLevi Ashlag)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "NreYiGEg",
+   "score": 349.066,
+   "title": "The Wisdom of Kabbalah - The great Kabbalists - Rabash (Baruch Shalom HaLevi Ashlag)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "yFyJEgfb",
+   "score": 339.394,
+   "title": "Rabash. Letters",
+   "date": "2024-07-19",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "YRomv9ar",
+   "score": 337.185,
+   "title": "Rabash. Letter 52",
+   "date": "2026-05-21",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "SKwyIFxT",
+   "score": 325.996,
+   "title": "Rabash. Repentance. 27 (1985)",
+   "date": "2026-11-05",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "h4yZttSo",
+   "score": 320.566,
+   "title": "Rabash - The Social Writings",
+   "date": "2023-11-07",
+   "group": null,
+   "passage": "Rabash - The Social Writings"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "QmYiEb0s",
+   "score": 314.291,
+   "title": "Rabash. Concerning Joy. 19 (1986)",
+   "date": "2026-05-07",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "I8zcRkGw",
+   "score": 313.205,
+   "title": "Rabash. These Candles Are Sacred. 12 (1991)",
+   "date": "2025-12-21",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "311ohGh8",
+   "score": 304.677,
+   "title": "Rabash. And Jacob Went Out. 10 (1985)",
+   "date": "2026-11-17",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "dMF7dWt0",
+   "score": 303.371,
+   "title": "Rabash. Concerning Above Reason. 21 (1986)",
+   "date": "2026-02-06",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "rSAmg7qG",
+   "score": 303.288,
+   "title": "Rabash. Lishma and Lo Lishma. 29 (1986)",
+   "date": "2026-01-27",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "z0x8n5wW",
+   "score": 299.683,
+   "title": "Rabash. Record 924. And God Spoke to Moses",
+   "date": "2025-04-03",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "session_id": "fabd02911d924af30be5dc62fc5d71ae",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "fabd02911d924af30be5dc62fc5d71ae",
+  "cache_hit": false,
+  "query": "שבת",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 77585,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "RQ4nC8R6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו ששבת נקראת \"ש-בת\", בעבודה. 19 (1989)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-03-30",
+    "original_language": "he",
+    "reason": "שיעור בוקר של הרב לייטמן על המושג \"ש-בת\" ומשמעות השבת בעבודה הרוחנית, התואם את חיפוש המושג.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תקציר שיעור בוקר – 30.3.24 \n\nאתה מקבל במתנה כלים דהשפעה <em>בבת</em> אחת בקבלת <em>השבת</em>, כלים שאף פעם לא היו לך."
+     },
+     {
+      "field": "content.language",
+      "text": "לחלל <em>שבת</em> נקרא שהאדם לא הכין כלי שיוכל לקבל בו את האור בהשתוות הצורה, ואז האור נכנס בכלים דקבלה."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שבת</em> נקראת קודש כי רק בה אנחנו יכולים לקבל על מנת להשפיע."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CQ8ix4Se",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"בירור על מצב שבת\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-06-12",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן בנושא \"בירור על מצב שבת\" שמסביר מהי השבת כמצב רוחני ואיתערותא דלעילא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"בירור על מצב <em>שבת</em>\""
+     },
+     {
+      "field": "content.language",
+      "text": "שיעור <em>שבת</em> בוקר 12.6.15 – הרב ד\"ר מיכאל לייטמן – אחרי עריכה\n\n\nבירור על <em>שבת</em>\n\nשאלה: <em>בשבת</em> יש הרגשה שכולם"
+     },
+     {
+      "field": "content.language",
+      "text": "למה אנחנו נמצאים כך <em>בשבת</em>, ומהו המצב הזה שנקרא \"<em>שבת\"</em>?\nאת עניין <em>השבת</em> אנחנו בונים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fxegfrd5",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, כי תבוא > שבת, אותיות ש' בת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מזוהר חדש שמסביר את המשמעות הרוחנית של המילה שבת כאותיות ש' בת, וכיצד נקראת שבת כשהאבות מתחברים עם המלכות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>שבת</em>, אותיות ש' <em>בת</em>, שבזמן שיתחברו שלושה אבות, חג\"ת, עם המלכות, <em>בת</em>, תיקרא <em>שבת</em>.\n\n32."
+     },
+     {
+      "field": "title",
+      "text": "רשב\"י &gt; זוהר לעם &gt; כרך י' &gt; זוהר חדש, כי תבוא &gt; <em>שבת</em>, אותיות ש' בת"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שבת</em>, אותיות ש' <em>בת</em>\n\n31."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dEM0imoj",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > בחינת שבת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "רשומה של רב\"ש בשם \"בחינת שבת\" שעוסקת במהות השבת ובתוספת השבת, ומקשרת אותה להודאה לה'.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ומהו הטוב של <em>שבת</em>, אמר הכתוב \"טוב להודות לה'\". אם אדם יכול לתת תודה לה', נקרא זה <em>שבת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "בחינת <em>שבת</em>\nתוספת <em>שבת</em> - בדבר טוב מוסיפים מלפניו ומאחריו."
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת אם הוא יכול לתת תודה לה', זה נקרא בחינת <em>שבת</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PEzuJYNr",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > ענין שבת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש שמוקדש לענין השבת, ומסביר את המשמעות של ש-בת ואת הקשר לבחינת המקבל והתענוג העליון.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ענין <em>שבת</em>\n<em>שבת</em> נקרא ש-<em>בת</em> (זהר ויקהל), שענין <em>בת</em> הוא בחינת נקבה, שהוא בחינת מקבל."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן כשמתגלה אור התענוגים <em>בשבת</em>, נקרא זה בשם ראיה ובשם <em>בת</em> עין, היינו מה שהעין רואה."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן אומר הזהר הקדוש, כי בזמן שהג' אבות מתייחדים <em>בבת</em>, אז הוא <em>שבת</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OO8hjIBb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ה' > ויקהל > מהו שבת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מזוהר לעם שעוסק ישירות במהות השבת, ומסביר מדוע נקראת בשם שבת ומהו הקשר בין המלכות לאבות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כיוון שהיא עולה, נקראת <em>שבת</em>.\n\n180. למה נקראת בשם <em>שבת</em>? האם משום השביתה, כמ\"ש, כי בו <em>שבת</em> מכל מלאכתו?"
+     },
+     {
+      "field": "content.language",
+      "text": "וזהו <em>שבת</em>.\n\n181. <em>שבת</em> הגדול, שהיא בינה, והיא למעלה, ששם החכמה נסתרת ואינה מגולה. למה נקראת <em>שבת</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "ונקרא הכול <em>שבת</em>. כלומר, המלכות עם האבות ביחד נקראים <em>שבת</em>.\n<em>שבת</em> אותיות ש' <em>בת</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SewXP4wJ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > ענין שומר שבת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "רשומה של רב\"ש בנושא שמירת השבת, המסבירה את תפקידה מבחינת המוסר והקדושה של השבת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן <em>בשבת</em> צריך לשמור את <em>השבת</em>, שלא יבואו המפריעים, היינו הרצון לקבל, כי אחרת תיכף תסתלק ממנו בחינת <em>השבת</em>"
+     },
+     {
+      "field": "content",
+      "text": "ענין שומר <em>שבת</em>\nמוצש\"ק יתרו תשל\"ב\nענין שומר <em>שבת</em>, מה תפקידו מבחינת המוסר."
+     },
+     {
+      "field": "content",
+      "text": "וכשמתייגע על זה, וזכה בעל מנת להשפיע, אז מתחיל להרגיש את הקדושה, וזוכה לבחינת <em>שבת</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WGoBTWn3",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ה' > ויקהל > סודות של שבת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מזוהר לעם שעוסק בסודות השבת ובהלכותיה הרוחניות, כולל משמעות הקדושה והעונג בשבת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "הקדושה של כניסת <em>השבת</em>, המלכות, זוהי הקדושה של <em>שבת</em> בראשית, בינה, ל\"ב (32) אלקים של מעשה בראשית, שהתקדשו"
+     },
+     {
+      "field": "content.language",
+      "text": "התקנה שלו, שיישב תענית על תענית שלו <em>שבשבת</em>. כי זה ביטל עונג <em>שבת</em>, יבטל משום זה עונג חול.\n\n249."
+     },
+     {
+      "field": "content",
+      "text": "שאם ייצא ממנו, הוא מחלל <em>שבת</em>. ולא בידיו בעבודה, ולא ברגליו, ללכת חוץ מאלפיים אמה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cv6KIbx1",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > פרי חכם - שיחות > באה שבת באה מנוחה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של בעל הסולם בנושא \"באה שבת באה מנוחה\" מתוך פרי חכם. מקור מרכזי ומוסמך על מהות השבת בחכמת הקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "בעל הסולם &gt; פרי חכם - שיחות &gt; באה <em>שבת</em> באה מנוחה"
+     },
+     {
+      "field": "content",
+      "text": "באה <em>שבת</em> באה מנוחה\nבאה <em>שבת</em> באה מנוחה, פירוש בסוד הכתוב, (הושע יא ט) \"בקרבך קדוש ולא אבוא בעיר\"."
+     },
+     {
+      "field": "content.language",
+      "text": "מדברת מתוך גרונו של משה, וזה צריך  להתגלות משבח של הבריאה בעצמו, וזה עניין השתא אלפי שני וששה יומין אחר <em>השבת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "AnzGDumW",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו \"מי שלא טרח בערב שבת, מה יאכל בשבת\" בעבודה. 7 (1989)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-05-23",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על המאמר של רב\"ש \"מי שלא טרח בערב שבת, מה יאכל בשבת\", הקשור למושג השבת בעבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "בעבודה\"\n\nקראנו מאמר מכרך ה' \"שלבי הסולם\" על \"תלמוד בבלי\", \"עבודה זרה\", שם המאמר \"מהו \"מי שלא טרח בערב <em>שבת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "\"מי שלא טרח בערב <em>שבת</em>, מה יאכל <em>בשבת\"</em> בעבודה\"."
+     },
+     {
+      "field": "title",
+      "text": "רב\"ש. מהו \"מי שלא טרח בערב <em>שבת</em>, מה יאכל בשבת\" בעבודה. 7 (1989)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0DXtSCbr",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו \"מי שלא טרח בערב שבת, מה יאכל בשבת\" בעבודה. 7 (1989)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-03-19",
+    "original_language": "he",
+    "reason": "שיעור על המאמר של רב\"ש \"מי שלא טרח בערב שבת, מה יאכל בשבת\" בעבודה, הקשור למושג השבת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. מהו \"מי שלא טרח בערב <em>שבת</em>, מה יאכל בשבת\" בעבודה. 7 (1989)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OFWZzYdu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו \"מי שלא טרח בערב שבת, מה יאכל בשבת\" בעבודה. 7 (1989)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-03-16",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על המאמר \"מי שלא טרח בערב שבת, מה יאכל בשבת\", העוסק בשבת כמושג רוחני.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מאמר \n\"מהו \"מי שלא טרח בערב <em>שבת</em>, מה יאכל <em>בשבת\"</em> בעבודה\"\n\n\nמהו \"מי שלא טרח בערב <em>שבת</em>, מה יאכל <em>בשבת\"</em> בעבודה"
+     },
+     {
+      "field": "content.language",
+      "text": "וזהו סעודת <em>שבת</em>. וזהו \"מי שלא טרח בערב <em>שבת</em>, מה יאכל <em>בשבת\"</em>."
+     },
+     {
+      "field": "title",
+      "text": "רב\"ש. מהו \"מי שלא טרח בערב <em>שבת</em>, מה יאכל בשבת\" בעבודה. 7 (1989)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JEzpDXCY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהי ההכנה בערב שבת, בעבודה. 25 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-03-18",
+    "original_language": "he",
+    "reason": "שיעור של רב\"ש על ההכנה לשבת בעבודה, המסביר את משמעות ערב שבת ושבת כמתנה רוחנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אמר להם הקב\"ה, שוטים שבעולם, מי שטרח בערב <em>שבת</em> יאכל <em>בשבת</em>, ומי שלא טרח בערב <em>שבת</em>, מהיכן יאכל <em>בשבת\"</em>, עד כאן"
+     },
+     {
+      "field": "content.language",
+      "text": "אמר להם הקב\"ה, שוטים שבעולם, מי שטרח בערב <em>שבת</em> יאכל <em>בשבת</em>, ומי שלא טרח בערב <em>שבת</em>, מהיכן יאכל <em>בשבת\"\"</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "וכמו כן <em>שבת</em> נקראת \"מתנה\", כנ\"ל שהקב\"ה אמר, מתנה טובה יש לי בבית גנזי, <em>ושבת</em> שמה, לך והודיע אותם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dmkhrHlq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהי ההכנה בערב שבת, בעבודה. 25 (1988)  (מוקלט מתאריך 26.03.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-03-20",
+    "original_language": "he",
+    "reason": "שיעור מוקלט של הרב לייטמן על המאמר \"מהי ההכנה בערב שבת\", המתייחס לשבת כמטרת העבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לייטמן - אחרי עריכה\n\nשיעור מוקלט מתאריך 26.03.2003\n\n\nספר \"כתבי רב\"ש\", כרך א', עמ' 720, \n\"מהי ההכנה בערב <em>שבת</em>"
+     },
+     {
+      "field": "title",
+      "text": "רב\"ש. מהי ההכנה בערב <em>שבת</em>, בעבודה. 25 (1988)  (מוקלט מתאריך 26.03.2003)"
+     },
+     {
+      "field": "content.language",
+      "text": "ערב <em>שבת</em> זה נקרא כל התקופה שאדם מגיע בעבודתו לרוחניות, ואחר כך דרך כל שלבי העלייה שלו ברוחניות, בדרגות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cr6K0G63",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו שדיבור של שבת לא יהיה כדיבור של חול, בעבודה. 18 (1990)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-03-17",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על המאמר \"מהו שדיבור של שבת לא יהיה כדיבור של חול\", העוסק במהות השבת בעבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. מהו שדיבור של <em>שבת</em> לא יהיה כדיבור של חול, בעבודה. 18 (1990)"
+     },
+     {
+      "field": "content",
+      "text": "לא יהיה כדיבור של חול, בעבודה\"\n\n\nמהו, שדיבור של <em>שבת</em> לא יהיה כדיבור של חול, בעבודה\nתש\"ן - מאמר י\"ח\n1989"
+     },
+     {
+      "field": "content.language",
+      "text": "17.03.24 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\nספר \"כתבי רב\"ש\", כרך ב', עמ' 1043, מאמר\n\"מהו, שדיבור של <em>שבת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0uvbhKtF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו שדיבור של שבת לא יהיה כדיבור של חול, בעבודה. 18 (1990)  (מוקלט מתאריך 05.03.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-03-14",
+    "original_language": "he",
+    "reason": "שיעור מוקלט של הרב לייטמן על המאמר \"מהו שדיבור של שבת לא יהיה כדיבור של חול\", המסביר את ההבדל בין חול לשבת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. מהו שדיבור של <em>שבת</em> לא יהיה כדיבור של חול, בעבודה. 18 (1990)  (מוקלט מתאריך 05.03.2002)"
+     },
+     {
+      "field": "content.language",
+      "text": "לייטמן - אחרי עריכה\n\nשיעור מוקלט מתאריך 05.05.2002\n\n\n\nספר \"כתבי רב\"ש\", כרך ב', \nמאמר \"מהו, שדיבור של <em>שבת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "לא יהיה כדיבור על חול, בעבודה\" \n\nאנחנו קראנו מאמר \"מהו, שדיבור של <em>שבת</em> לא יהיה כדיבור של חול, בעבודה\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cCd6V7El",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > פרי חכם - שיחות > שבת ושמיטה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "שיחה של בעל הסולם בנושא שבת ושמיטה, המתייחסת לשמירת השבת ולקשר שלה לברכה ולשמיים, אך עיקר הדיון רחב יותר מהשבת עצמה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>שבת</em> ושמיטה\n… ועושים את <em>השבת</em> בקדושה וטהרה בלתי להוי' לבדו, אבל כאן מקום השאלה, (ויקרא כה כ) \"מה נאכל בשנה"
+     },
+     {
+      "field": "content.language",
+      "text": "נאסוף\", ומי שזורע הוא האוסף, והוא האוכל, ולא נשאר לנו כלום כסריסים הנ\"ל, אם כן מה נאכל, והאיך שומרים את <em>השבת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "עלמין, שבהם מקום הברכה להגלות, ומתחילה הורה לנו דרך, שבחפץ ה' אינו צריך לעבודה כלל, והכל משמים, וזה סוד <em>השבת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZZwECbC2",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי > שבת שקלים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "שיחה של בעל הסולם על שבת שקלים ועל ההבדל בין שבת ליום טוב, המסבירה את שבת כבחינת אהבה ורצון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ואמר, שיש הפרש בין <em>שבת</em> ליום טוב. <em>שבת</em> נקרא בחינת אהבה, ויום טוב נקרא בחינת שמחה."
+     },
+     {
+      "field": "content",
+      "text": "לכן <em>שבת</em> נקראת \"אהבה ורצון\", ויום טוב נקרא \"שמחה וששון\"."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שבת</em> שקלים\nשמעתי כ\"ו אדר תש\"ח\n\n<em>בשבת</em> שקלים, בעת שנכנס לקידוש. .."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IO7ZgZAU",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > תבשיל של שבת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "רשומה של רב\"ש שעוסקת בתבשיל של שבת ובמשמעות השבת כזמן של קבלת התענוג, ולכן קשורה לנושא אך פחות למהות הכללית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וזה מה שאמרו חז\"ל \"מי שטרח בערב <em>שבת</em> יאכל <em>בשבת\"</em> (עבודה זרה ג' ע\"א). כי <em>שבת</em> הוא זמן של קבלת התענוג."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שבת</em> היא בחינת אתערותא דלעילא, שפירוש הוא, <em>שבשבת</em> אין זמן של עבודה, כי <em>שבת</em> הוא מעין עולם הבא, שענינו הוא"
+     },
+     {
+      "field": "content.language",
+      "text": "תבשיל של <em>שבת</em>\n\"אמר ליה קיסר לרבי יהושע בן חנניה, מפני מה תבשיל של <em>שבת</em> ריחו נודף."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8hX12vXb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ה' > ויקהל > מדורת אש שבערב שבת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מהזוהר לעם (ויקהל) על \"מדורת אש שבערב שבת\", העוסק באורות השבת ובמשמעותה הרוחנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מדורת אש שבערב <em>שבת</em>\n[מדורא דאשא שבערב <em>שבת</em>]\n\n158. לא תבערו אש בכל מושבותיכם ביום <em>השבת</em>."
+     },
+     {
+      "field": "title",
+      "text": "רשב\"י &gt; זוהר לעם &gt; כרך ה' &gt; ויקהל &gt; מדורת אש שבערב <em>שבת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "ויושבת שם בתהום הגדול עד שיוצא <em>השבת</em>. כיוון שיוצא <em>השבת</em>, צריכים עם ישראל לברך על האש."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uDX8MP4a",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ו' > בהר > ושבתה הארץ שבת לה'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מהזוהר לעם (בהר) על הכתוב \"ושבתה הארץ שבת לה'\", המציג את השבת כמנוחה ברוחניות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רשב\"י &gt; זוהר לעם &gt; כרך ו' &gt; בהר &gt; ושבתה הארץ <em>שבת</em> לה'"
+     },
+     {
+      "field": "content",
+      "text": "ושבתה הארץ <em>שבת</em> לה'. בלי דינים כלל.\n\n6. כי תִקנה עבד עברי, שש שנים יעבוד ובשביעית ייצא לחופשי."
+     },
+     {
+      "field": "content.language",
+      "text": "כמו <em>ששבת</em> היא מנוחת כל, כך השמיטה מנוחת כל, מנוחה לרוח ולגוף."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe06",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שבת",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מושג בקבלה",
+  "weight": 195.75,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/es/programs?topic=VUpFlBnu_rw4zkyI3_nU31MQX5",
+    "result_type": "tags",
+    "uid": "nU31MQX5",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/Il2LP4Z4",
+    "result_type": "units",
+    "uid": "Il2LP4Z4",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/ofPjKepN",
+    "result_type": "units",
+    "uid": "ofPjKepN",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/9SMgzyOn",
+    "result_type": "units",
+    "uid": "9SMgzyOn",
+    "missing": false
+   },
+   {
+    "raw": "shabat morning lesson?",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:43:17"
+}

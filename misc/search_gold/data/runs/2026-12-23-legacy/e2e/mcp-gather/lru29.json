@@ -1,0 +1,211 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "IVamaX7T",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-03-21",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "GYRa9VO5",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-03-07",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "m0AVx3RV",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-03-02",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "EH4T2vZf",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-02-15",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "b1mEi1Bg",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-02-08",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "8BIxbSRB",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-02-03",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "X3QEATt2",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-02-01",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "4lrqmm2N",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-01-25",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "49dew0rk",
+    "title": "Новости",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2004-01-15",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "zmLF9pyK",
+    "title": "Новости недели",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2017-07-20",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.727
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "Bkixo25J",
+    "title": "Новости на иврите",
+    "content_type": "CLIPS",
+    "date": "2020-08-11",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.713
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "sWlL4GmI",
+    "title": "Новости (клипы)",
+    "content_type": "CLIPS",
+    "date": "2024-12-16",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.587
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "SmssHWWs",
+    "title": "Новости (полные передачи)",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-12-16",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.538
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "xW7rPwDd",
+    "title": "Статьи основанные на \"Новости на русском языке\"",
+    "content_type": "ARTICLES",
+    "date": "2020-08-17",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.488
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-210514",
+    "title": "Новости: Фальшивые новости (клип)",
+    "content_type": null,
+    "date": "2017-07-20",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.435
+   }
+  ]
+ },
+ "seconds": 1.34,
+ "tool": "gather",
+ "arguments": {
+  "query": "Новости",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 35
+}

@@ -1,0 +1,716 @@
+{
+ "session_id": "8412a0cd6eee9c19f9b4fe327f8108c5",
+ "seconds": 34.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "8412a0cd6eee9c19f9b4fe327f8108c5",
+  "cache_hit": false,
+  "query": "איך לא להפוך את התפילה למכאנית",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"איך לא להפוך את התפילה למכאנית\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"תפילה מכאנית\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"how to avoid making prayer mechanical, turning prayer into a routine without inner intention\",\"size\":12}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"איך לא להפוך את התפילה לשגרה מכנית, כוונה בתפילה ורצון לקרב\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13668,
+     "input_tokens": 12844,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 824,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 6078
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 30776,
+     "input_tokens": 30722,
+     "cached_input_tokens": 12840,
+     "uncached_input_tokens": 2,
+     "output_tokens": 54,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 874
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 78379,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "semantic_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "hSWkEkgJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"חנוכה על פי חכמת הקבלה\", שיעור 5, חלק ב'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-12-15",
+    "original_language": "he",
+    "reason": "השיעור דן ישירות במושג \"תפילה מכנית\", במה היא מתבטאת, ומדוע אין לקרוא מהסידור ללא פנייה אמיתית לבורא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן אנחנו נמצאים <em>בתפילה</em> <em>מכאנית</em>. מה זה \"<em>מכאנית\"</em>? שאתה לא מצרף <em>לתפילה</em> פנייה לבורא."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>תפילה</em> <em>מכאנית</em> זה שאני לוקח סידור, פותח אותו ואז אני קורא, \"ברוך אתה ה' א-לוהינו מלך העולם המברך את עמו"
+     },
+     {
+      "field": "content.language",
+      "text": "זה נקרא \"<em>תפילה</em> <em>מכאנית\"</em>. ויש עוד כאלה סידורים ששם כתוב, \"כאן בוכים\", \"כאן ממתינים\", ככה כתוב. למה?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "c3dNM0Xx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. הכנה לקבלת התורה מהו - א. 18 (1987)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-05-22",
+    "original_language": "he",
+    "reason": "שיעור מהרב\"ש המבחין בין תפילת ההמונים לתפילת הכוונות, ישירות רלוונטי להבחנה בין תפילה מכנית לתפילה אמיתית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שרויות. תפילה אחת היא, שאנחנו מכוונים את עצמנו לאיזה כוח עליון, מבקשים ממנו, מצפים ממנו, מחכים ממנו שיבוא ויעזור, שיתרשם מאיתנו וכולי וכולי, זו תפילת ההמונים. ויש תפילה שהיא נקראת \"כוונות\", שאני בטוח שמלמעלה יש רצון קבוע, טוב ומיטיב, ואין לי מה לשנות ברצון הזה, אלא רק לשנות את עצמי. זה נקרא \"תפילה אמיתית\", \"תפילה  של כוונות\", שאני בתפילה הזאת רק מסדר את עצמי, מפרמט את עצמי נכון, לאותו הרצון הקבוע \"הטוב ומיטיב לרעים ולט"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Casae0CS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. רשומה 14. כה תאמר לבית יעקב",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-10-19",
+    "original_language": "he",
+    "reason": "שיעור מהרב\"ש העוסק בכוונה שבאה מתוך הלב ובתפילה כעבודה פנימית, ישירות רלוונטי לשאלה על מניעת מכניות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "כוונה באה מתוך הלב, וזו עבודה בתוך הלב. תפילה היא עבודה בתוך הלב, שמגיעים אליה על ידי עבודה קפדנית, שאוספים בפרוטות במשך הזמן. אוספים עוד קצת חיסרון ועוד קצת, עוד בירורים ועוד בירורים, עד שזה מתפרץ ומגיע לגילוי. זה צריך להיות בגובה שנקרא \"מצח הרצון\". ממקום שמגיע אלינו כל האור, ממצח דאריך אנפין. זו צריכה להיות התפרצות כזאת, רצון העליון.\nאני אגיד להם על מה הם צריכים להתפלל? למה הם צריכים לכוון? אתם עושים צחוק ממני? אבל, הפעולות האלו, לא צרי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "RiKx6bL5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"הכול מושג בכוח התפילה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-02-23",
+    "original_language": "he",
+    "reason": "שיעור בנושא כוח התפילה שעוסק בשאלת הכוונה בתפילה ובאופן שבו התפילה נשארת חיה ולא הופכת לשגרה, ולכן הוא מתאים מאוד לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: האם צריכה להיות כוונה בתפילה?\nכוונה היא למה אני מתכוון, מה אני רוצה להשיג, ודאי שצריכה להיות, בלי כוונה הפעולה לא נחשבת כפעולה, כי הכול נשקל, נמדד לפי הכוונה.\nשאלה: איך להתאחד בתפילה ממצב טוב ולא תחת איומים בעולם המודרני?\nיש לנו שני תמריצים כאילו, סיבות לחזור לעבודה רוחנית, או סיבות גשמיות מהעולם הזה, מהבעיות שיש לנו, לכל אחד, לכולם יחד, וכן הלאה. או סיבה עליונה רוחנית שאנחנו רוצים להשפיע נחת רוח לבורא, שהוא הסיבה ולא שאצלנו אנחנו הסיבה. נק"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IUHGXlG9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"תפילה\", שיעור 2, חלק ב'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-09-28",
+    "original_language": "he",
+    "reason": "שיעור על תפילה שמסביר שהתפילה היא כוונות ולא רק פעולה, ומתייחס לשאלה כיצד לשמור על כוונה בתפילה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "תלמיד: האם התפילה לא משתנה כל הזמן בהתאם לרצון?\nהכול משתנה. הרצון? לא. בהתאם לכוונה. מה זה תפילה? תפילה זה כוונות. רצון הוא גולם כמו חומר, חומר דלק. זה חומר. הכוונה היא המובילה, היא המניע, כמו הגה שמוביל אותנו קדימה.\nשאלה: תפילה זה מצב או פעולה?\nתפילה זאת פעולה. העלאת מ\"ן, העלאת חיסרון. חוץ מזה לא צריכים שום דבר. תפילה זאת הפעולה היחידה המעשית שלנו. לא כמו שבעולם הזה חושבים על תפילה. העלאת החיסרון שאנחנו צריכים לייצב אותו, לפרמט אותו, לתת לו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jybVkI03",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, רט. ג' תנאים בתפילה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-12-03",
+    "original_language": "he",
+    "reason": "שיעור משמתי של בעל הסולם על שלושה תנאים בתפילה, ובו שאלה ישירה כיצד לא להפוך את התפילה לשגרה ללא כוונה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "2. S. (07:32) How can we keep from our prayer becoming a routine without the intention? That it comes as a result of our efforts?\nR.  We need to make an effort to awaken one another. It cannot be that each one of us knows that we can fall into some black hole, bad mood, weaknesses, pessimism, everything - right. It is natural to each and every one of us, especially in our times, we are such big egoists. By the way, we are the biggest egoists in a"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DtrF1qZ5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"לעשות הכנה לתפילה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-06-25",
+    "original_language": "he",
+    "reason": "השיעור עוסק בהכנה לתפילה ובשאלות על כוחה, על תפילה דרך העשירייה ועל איך לתפלל באמת, כולל שאלות על תפילה שאינה מכנית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: לפעמים קורה שקל יותר <em>להתפלל</em> לבורא דרך הכלי העולמי, וכשאני מנסה <em>להתפלל</em> דרך העשירייה פתאום אני מרגישה"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: אם הכול תלוי <em>בתפילה</em>, למה <em>התפילה</em>, היכולת <em>להתפלל</em> נסתרת מהאדם?"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: מהו כוחה של <em>תפילה</em>? והאם <em>תפילה</em> יכולה לתקן את הרצון האגואיסטי?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dCSnTL6E",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. אגרת ט'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-05-27",
+    "original_language": "he",
+    "reason": "השיעור עוסק ישירות בשאלה כיצד לא לנתק את הפעולה מהכוונה ולצרף כוונה לפעולה בתפילה, כך שהתפילה לא תהיה מכנית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "M. Laitman: You mean you disconnect the action from the intention?\nStudent: Yes, how not to disconnect these two? Yesterday, we had a Lag B’Omer meal. We sat, we read excerpts, we raised the importance of things. Maybe we came out losing because there's no prayer. Maybe we're sitting here in the lesson, we connect, there are friends who only pray. How do we not lose the connection between these two actions, so we'll come out with a co"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Y94ZhFBw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוהר לעם. כרך י\"ב, פרק \"ישראל והעמים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-06-29",
+    "original_language": "he",
+    "reason": "שיעור מהזוהר לעם שמתייחס לתפילה כשריר ולצורך לבקש כשהאדם אינו מסוגל, ונוגע לשאלה על תפילה חיה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ה, איך אנחנו את הרצון לקבל שלנו שהוא אגואיסטי, מוציאים אותו קצת מהאגו ומצרפים לעל מנת להשפיע.\nמה אנחנו עושים? אנחנו צריכים אור, אין לנו שום אפשרות אחרת. אני עושה את כל הפעולות, אני צריך להתחיל את הפעולה ואז אני לא עוצר באמצע, אלא יחד עם הפעולה אני מתחיל להתפלל, שאני לא יכול לעשות את זה. כל הבעיה היא שאנחנו לא מבקשים.\nתלמיד: תפילה זה שריר? כמו שריר שאתה מפתח אותו.\nכשאתה מתחיל ואתה רואה שאתה לא יכול, כאן חייבת להיות תפילה, אבל תפילה יכולה להיות כא…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "liB1EoWF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוהר לעם. כרך י\"ב, פרק  \"תפילה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-07-03",
+    "original_language": "he",
+    "reason": "שיעור מהזוהר לעם שעוסק בסדר הנכון של כוונה ומעשה ובשמירה על כוונה פנימית בזמן פעולה חיצונית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "(\"פרק שלישי\", סִפְרָא דצניעותא)\nשאלה: כשאני מרוכז פנימית בכוונה, ויחד עם זה עושה איזה מעשה חיצוני. למשל אני שואל שאלה, איך אפשר להישאר מרוכז פנימית, בכוונה פנימית, ולא להתפזר לפעולות גשמיות, מעשה גשמי?\nקודם כל צריכים כל הזמן לדאוג לכוונה. ואחרי הכוונה, במידה שאתה עושה את הכוונה, לעשות את המעשה. לא לרוץ עם המעשה. לא להריץ את המעשה לפני הכוונה, אלא קודם כל הכוונה, מעשה, הכוונה, מעשה. כל פעם עוד מילימטר, עוד גרם, עוד גרם. כל הזמן כוונה, מעשה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IZVOtzwq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוהר לעם. כרך י\"ב, פרק \"תפילה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-06-30",
+    "original_language": "he",
+    "reason": "שיעור מתוך הזוהר לעם שדן באיכות התפילה לעומת כמותה ובחיבור לקבוצה, וקשור לשאלה על התפילה כרוטינה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "זה טוב, אז כמות. אם אתה חושב שאולי עשר דקות זה טוב, אבל טוב מעט בכוונה, זה איכות. או בזה או בזה, תבחר מה שאתה רוצה. אלא, לא זאת תפילה ולא זאת תפילה. התפילה היא האם אתה מגיע לחיבור, לקו האמצעי בתוך הקבוצה, ומעלה חיסרון של הקבוצה לדביקות עם הבורא. אם עשית את זה, אז אתה יודע מה עשית ומה לא, ובאיזו עוצמה, זו כל התפילה. אתה גומר את זה, יש לך את התפילה הבאה, מתגלים חסרונות חדשים, פירוד חדש בין כל חברי הקבוצה עוד שנאה אפילו, וכן הלאה, ואז אתה שוב מתחיל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-115451",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "העבודה המשותפת של האדם והבורא",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-04-13",
+    "original_language": "he",
+    "reason": "פוסט על העבודה המשותפת של האדם והבורא, שמסביר שהתפילה צריכה לצאת מעומק הלב ולהיות תפילה כללית, מה שמתייחס לשאלה כיצד לא להפוך אותה למכנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>התפילה</em> צריכה לצאת מתוך עומק הלב, עליה להיות <em>תפילה</em> כללית עבור הכלל, מלאה בשבח, הודיה ושמחה."
+     },
+     {
+      "field": "content",
+      "text": "מתוך שיעור על פי מאמרו של הרב\"ש, 07.04.2014\n\nידיעות קודמות בנושא:\nאם אין בקשה, אין שינויים\nהמרכיבים של <em>תפילה</em>"
+     },
+     {
+      "field": "content",
+      "text": "הדרישה נקראת *<em>תפילה</em> ( http://laitman.co.il/category/%d7%9b%d7%95%d7%95%d7%a0%d7%94/ )* , עליית מ\"ן, חיסרון"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xl52k7Zd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. פתיחה לחכמת הקבלה, אות נ''ג, שיעור 29",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-09-28",
+    "original_language": "he",
+    "reason": "בשיעור על הבעל הסולם מוסבר שאין לבנות את התפילה כמכונה, אלא לחבר את הלבבות והמחשבות לבורא, וזה רלוונטי לשאלת התפילה המכנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "15. S. (40:45) We will soon build a prayer after the lesson and It's not always simple. How from what we just learned I use practically in the 10 to build the prayer, let's say, with the Peh and going down to the Guf; how do we implement it practically now as we build the prayer?\nR. I wouldn't do that, it will confuse you. It will pull you away from doing actions in your heart, in your desire, it'll just take you to the drawing. Y"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tnjQIBxM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. בית שער הכוונות",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-08-21",
+    "original_language": "he",
+    "reason": "שיעור מבעל הסולם שעוסק בכוונה מול פעולות גשמיות ובהשלכה על מניעת מכניות במעשים ובתפילה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "תלמיד: בדת נתנו לנו לעשות הרבה פעולות במשך היום, יש גם שלוש תפילות, זאת אומרת נותנים לנו לעשות דברים פיזיים ועליהם להשתדל להלביש כביכול כוונה. האם אנחנו צריכים לקרא לדוגמה שלושה מאמרי \"שמעתי\" ביום?\nאתה יכול לקחת גם תפילות, לא חשוב מה, אתה יכול לקחת גם מצוות.\nתלמיד: והעיקר שזה יהיה אמצעי בשביל להכניס כוונה.\nכן, זה חשוב. תעשה, מישהו מפריע לך?\nתלמיד: אני מנסה לחשוב איזה פעולות אפשר, כי כשאנחנו מדברים על כוונות ומחשבות, זה כאילו כלום בשבילי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MzOxFTSP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"להילחם עם יצר הרע\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-10-13",
+    "original_language": "he",
+    "reason": "שיעור שמדבר על תפילה כנשק ועל הקשר בין מעשה לכוונה, ומתייחס לשאלה כיצד לא להתרוקן מתוכן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ום. לא דנים במצב בארץ אלא קוראים תהילים או עושים משהו שנקבע מראש שקשור לדרך הרוחנית, אז נוצר משהו מאוד מיוחד דווקא בגלל כל המצב הזה. האם גם מעשה מביא לכוונה הנכונה?\nכן, ודאי ולכן מעשים גם מביאים לכוונות הנכונות, בהצלחה.\nשאלה: מלחמה מעלה רגשות קשים של הרבה כאב וצער. כשאנחנו מדברים על מלחמת היצר, האם גם שם רגשות כאלה נמצאים בצורה כה חזקה?\nעוד יותר חזקה.\nתלמיד: מהו הכאב והצער במלחמת היצר, במלחמה הרוחנית?\nתרגיש, אז תראה.\nשאלה: האם אפשר לחלוק ניסיון ש"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tmEAbyBq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מתקרבים לבורא דרך רשת הקשר בינינו\", שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-12-29",
+    "original_language": "he",
+    "reason": "השיעור עוסק בשאלה האם עבודה מכנית לפעמים היא עבודה נכונה, ומסביר שפעולות רבות בקבוצה נעשות באופן מכני, מה שמתאים לשאלת המשתמש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "22. S. (01:08:38) Is the right state the one where I don’t think about myself at all but pray for everyone, do whatever I can do to serve my friends, even though sometimes it becomes mechanical and my heart does not fluctuate emotionally? Is my right state one where I don't think about myself at all but to pray for everyone and to do what I can to serve my friends, even if sometimes this work becomes mechanical and my heart does not fluctuate"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "P95w3apa",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו \"הנסתרות לה' אלקינו\" בעבודה. 45 (1990)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-01-07",
+    "original_language": "he",
+    "reason": "שיעור מהרב\"ש על התפילה כעבודה שבלב ועל הצורך לרכך את הלב כדי שהתפילה לא תהיה מכנית, רלוונטי לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "תפילה היא נקראת \"עבודה שבלב\". עבודה ותפילה זה קצת לא מסתדר יחד. על מה אני צריך לעבוד, על זה שיכאב לי? על זה שאני אצעק? אבקש? על זה שאני מחדד את הלב, עושה אותו יותר עדין, יותר רגיש?\nאז אולי אני אתפלל אפילו שאני לא רוצה, כמו שמתפללים לפי הסידור ג' פעמים ביום? זאת אומרת, תפילה זו עבודה על הרצון, שהרצון באיזו צורה ירצה לקבל מצבים חדשים. אני רוצה שהלב שלי יתרכך, שהוא יהיה יותר רך, יותר רגיש, שיפעם. שלא יהיה רגוע, לא מת, לא מכני. אלא אני רו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WcLzp8S5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"הכול מושג בכוח התפילה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-02-26",
+    "original_language": "he",
+    "reason": "שיעור על התפילה ככלי המלחמה החזק ביותר ועל הקשר בין הכנות לפנייה לבורא, רלוונטי לשאלה על תפילה חיה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: למה התפילה נחשבת לכלי המלחמה החזק ביותר ולאו דווקא פעולות של השפעה כלפי הקבוצה?\nפעולות השפעה כלפי הקבוצה הן כמו הכנה למלחמה, אבל המלחמה בעצמה היא הפנייה לבורא, הדרישה, הבקשה ממנו לתקן. כי זה בעצם מה שאתה יכול לעשות בתיקון, במלחמה עצמה עם האגו שלך, עם היצר הרע שלך או הכללי בעולם, זה לא חשוב. העיקר הפנייה שלך לבורא. וכל מה שאתה עושה לפני זה בקבוצה, חיבור, כל מיני פעולות הפצה, הכול, זה כבר הכנה שאיתה אנחנו אחר כך מגיעים לבורא. הפנייה לבורא היא"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ExmtDPyc",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"הכול מושג בכוח התפילה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-10-18",
+    "original_language": "he",
+    "reason": "שיעור שכותרתו כוח התפילה ודן בבקשה מתוך חיבור הקבוצה ובתפילה אמיתית, רלוונטי לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "R. Of course, there are actions more correct, less correct, you have to scrutinize, sort the actions, the demands, that are the most beneficial, so as we read it should become clear to us what is more beneficial.\n12. S. (23:28) How do we build a common womb between us to the point that I feel the deficiency of the group and then can raise a true prayer?\nR. When we incorporate in one another, annul to one another, and in this way we begin to feel"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9Vu5Am9Y",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. ה. לשמה זהו אתערותא דלעילא. ולמה צריכים אתערותא דלתתא?",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-05-15",
+    "original_language": "he",
+    "reason": "שיעור מבעל הסולם שדן בהבדל בין כוונה לתפילה ובחשיבות הכוונה מול פעולות, קשור לשאלה על מניעת מכניות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "יוון מסוים, אבל כדי לבטא אותה אתה צריך כמו ב\"בית שער הכוונות\" שאנחנו לומדים, כמו כוונות ב\"סידור\", שלזה צריכים הרבה מילים, צריכים הרבה פעולות. כוונה בעצמה היא צריכה להתפרש במשהו, להתגלות במשהו, לכן יש הרבה אותיות גימטריות.\nתלמיד: מה יוצר בחברה, איך חברה מגיעה למצב שעל המעשים שלה יש כוונות?\nמעשים גשמיים?\nתלמיד: כן. נגיד אנחנו עושים פעולות הפצה, באים לשיעור ויושבים בסעודות. קודם אמרת, יש לכם אינסוף פעולות ומה שחסר לכם זה כוונות, ואתם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pRtEuRFu",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. ההבדל בין דת וקבלה - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור מאמר של הבעל הסולם על ההבדל בין דת לקבלה, שבו מוסבר שהתפילה בקבלה היא חשבון נפש ושינוי פנימי ולא פנייה טקסית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן בחוכמת הקבלה \"<em>תפילה\"</em> נקראת חשבון נפש, ניתוח עצמי – כאשר האדם אינו פונה אל הבורא, אלא דן את עצמו,"
+     },
+     {
+      "field": "content.language",
+      "text": "ומכיוון שהקבלה טוענת, שלא צריך <em>להתפלל</em>, אלא להשתנות, היא מעוררת עליה את שנאת הדתיים, משום שהיא, הרי, מאשימה"
+     },
+     {
+      "field": "content.language",
+      "text": "אף על פי שהדת קוראת לאדם לעשות בתוך עצמו שינוי כלשהו, היא כולה בנויה על <em>התפילה</em> המופנית לבורא."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-56231",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "ליטוש הבקשה להשפעה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-03-22",
+    "original_language": "he",
+    "reason": "פוסט על ליטוש הבקשה להשפעה, שמגדיר את התפילה כעבודה שבלב ומדגיש את הכוונה הפנימית, רלוונטי לשאלה על תפילה מכנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זה…\n\n*הרב\"ש, \"שלבי הסולם\", שנת 1989 (תשמ\"ט), מאמר מ\"ב: \"אדם צריך לדעת, שכל התחלה בעבודה נקראת \"יום\", <em>והתפילה</em>"
+     },
+     {
+      "field": "content",
+      "text": "מתוך שיעור מס' 7 בכנס הערבה, 25.02.2012\n\nידיעות קודמות בנושא:\nהתפילה שגדֵלה בסתר בתוך הלב\nמעומק הלב…\n<em>תפילה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שאדם נותן, שה' יקרב אותו לעבודה, <em>התפילה</em> נקראת \"יום\".*\n\nעל ידי כל *התפילות* והבקשות שלנו, על ידי אותם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "th63TUdB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן - מבקשים מהבורא שיקדם אותנו אליו",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2023-06-30",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן על התפילה ועל איך לא מפספסים את ההזדמנות של קריאת מאמרי רב\"ש על תפילה, שרלוונטית לשאלה איך לתת לתפילה משמעות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "- אחרי עריכה\n\n\nדודי: איך לא מפספסים את ההזדמנות שיש לנו עכשיו, כל החודש אנחנו קוראים מאמרי רב\"ש על <em>תפילה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "רואי: מה תפקיד <em>התפילה</em> אם הבורא כבר יודע מראש מה יהיה איתך?\nתפקיד <em>התפילה</em> הוא לתקן את האדם."
+     },
+     {
+      "field": "content.language",
+      "text": "כך מדויק, כמו שאתה אומר, זה עניין של גלגולים ומצבים ואתה לא יודע איפה כל אחד, זה כביכול מתמטי, אז גם <em>התפילה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YQtFdtmV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, קכב. להבין מה שמבואר בשולחן ערוך (מוקלט מתאריך 24.09.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-12",
+    "original_language": "he",
+    "reason": "שיעור משמתי על הבנת מה שכתוב בשולחן ערוך, שבו נאמר שמצווה ללא כוונה היא כגוף ללא נשמה, קשור לשאלה על מכניות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Otherwise, the action itself isn't worth a thing. That's called a Mitzvah without an intention is like a body without a soul. So your body is performing many actions, but there's no soul in it. There's no spiritual force that you want to enter into it. That is really missing. That is why I always say, even here in the holidays also, that we should buy as many machines as possible, work as little as possible, and make efforts; so t"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 44444,
+    "input_tokens": 43566,
+    "cached_input_tokens": 25590,
+    "cache_write_tokens": 17970,
+    "uncached_input_tokens": 6,
+    "output_tokens": 878,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.0002559,
+    "estimated_cache_write_cost_usd": 0.00224625,
+    "estimated_output_cost_usd": 0.000439,
+    "estimated_cost_usd": 0.00294175
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 33935,
+    "input_tokens": 29003,
+    "cached_input_tokens": 10098,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 18905,
+    "output_tokens": 4932,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0018905000000000003,
+    "estimated_cached_input_cost_usd": 0.00010098000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0024660000000000003,
+    "estimated_cost_usd": 0.00445748
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 5881,
+     "input_tokens": 4608,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1242,
+     "output_tokens": 1273,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0001242,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0006365,
+     "estimated_cost_usd": 0.00079436
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 16077,
+     "input_tokens": 14027,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10661,
+     "output_tokens": 2050,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0010661000000000002,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.001025,
+     "estimated_cost_usd": 0.0021247600000000003
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11977,
+     "input_tokens": 10368,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 7002,
+     "output_tokens": 1609,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007002,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0008045,
+     "estimated_cost_usd": 0.00153836
+    }
+   ],
+   "rapid_gather_latency_ms": 6953,
+   "rapid_gathered_candidate_count": 36,
+   "rapid_classifier_result_count": 24,
+   "rapid_finalizer_result_count": 24,
+   "total_tokens": 78379,
+   "input_tokens": 72569,
+   "cached_input_tokens": 35688,
+   "cache_write_tokens": 17970,
+   "uncached_input_tokens": 18911,
+   "output_tokens": 5810,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0018911000000000002,
+   "estimated_cached_input_cost_usd": 0.00035688,
+   "estimated_cache_write_cost_usd": 0.00224625,
+   "estimated_output_cost_usd": 0.0029050000000000005,
+   "estimated_cost_usd": 0.00739923
+  }
+ },
+ "query": {
+  "id": "che03",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך לא להפוך את התפילה למכאנית",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:13:18"
+}

@@ -1,0 +1,702 @@
+{
+ "session_id": "bf64c87582cf0e6e70b22d2a7ec79a54",
+ "seconds": 16.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "bf64c87582cf0e6e70b22d2a7ec79a54",
+  "cache_hit": false,
+  "query": "what to look for in the assembly of friends",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"yeshivat haverim friends gathering\",\"filters\":{\"content_type\":[\"FRIENDS_GATHERING\"]},\"language\":\"en\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ישיבת חברים\",\"language\":\"he\",\"size\":12}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"what to look for in a friends gathering (yeshivat haverim): connection between friends, giving to the group\",\"size\":12}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13412,
+     "input_tokens": 12830,
+     "cached_input_tokens": 2808,
+     "uncached_input_tokens": 4,
+     "output_tokens": 582,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 3803
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 19328,
+     "input_tokens": 19159,
+     "cached_input_tokens": 12826,
+     "uncached_input_tokens": 2,
+     "output_tokens": 169,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1323
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 58558,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "semantic_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "WhVeEvxC",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rabash > Articles > What to Look for in the Assembly of Friends",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Direct source: Rabash article 'What to Look for in the Assembly of Friends', exactly matching the query title.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-76769",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "What To Look For In The Assembly Of Friends",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-03-25",
+    "original_language": "en",
+    "reason": "Blog post from a Daily Kabbalah Lesson on Rabash's article 'What to Look for in the Assembly of Friends', directly discussing the query topic.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>to</em> <em>Look</em> <em>for</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>”: It is <em>the</em> same with love <em>of</em> <em>friends</em>."
+     },
+     {
+      "field": "content",
+      "text": "achieve <em>the</em> love <em>of</em> <em>the</em> Creator, is <em>the</em> opposite <em>of</em> <em>what</em> is normally considered love <em>of</em> <em>friends</em>."
+     },
+     {
+      "field": "content",
+      "text": "He knows <em>for</em> certain that he hates him, or he would not be slandering him, so <em>what</em> is <em>the</em> point <em>in</em> subduing"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ArIVVUw4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"The Spiritual Power of a Physical Gathering\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-07-25",
+    "original_language": "he",
+    "reason": "Lesson on the spiritual power of a physical gathering quoting Rabash's Agenda of the Assembly on what one should acquire and take home from the assembly.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "a purpose, since when one allocates part of his time—which he would use for his own needs, relinquishing his engagements, and partaking in an assembly—he wishes to acquire something. Thus, it is important to try that when each of the friends goes home, he should see what he came to the assembly with, and what he has acquired now that he is going home.\nM. Laitman: That means that after the Yeshivat Haverim, the Gathering of Friends, each one has…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GEFLQpnJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "The Importance of Participating in Social Activities",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2024-07-29",
+    "original_language": "he",
+    "reason": "Excerpt from Maor VaShemesh describing the intention for assembling with friends: annulling before them, seeking a word about the work of the Creator, and receiving blessings from the assembly.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "8. Maor VaShemesh, VaYechi\nEach one should assemble with his friend and come to him to hear from him a word about the work of the Creator, and how to find the Creator. He should annul before his friend, and his friend should do the same toward him, and so should everyone do. Then, when the assembly is with this intention, then “More than the calf wants to suckle, the cow wants to nurse,” and the Creator approaches them and He is with them, and th"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8UmzJecE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash. The Agenda of the Assembly - 1. 17-2 (1984) (25.05.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-03-18",
+    "original_language": "he",
+    "reason": "Rabash agenda lesson explaining that the gathering of friends is early preparation for falls, so the society can help the individual.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ness and importance, it will be as easy as possible for me, as convenient as possible for me to turn to the society. And the Ten, the society will immediately, will discover that it needs to help me even if I don't ask of it and that this help will be purposeful help. This is why we need what is called, Yeshivat Chaverim – the assembly of friends, the gathering of friends. The gathering of friends means early preparation for the falls, for t…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vMcdZ1OR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Various > Connecting to the Source > The Agenda of the Assembly",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Source section on the order of the Yeshivat Haverim from Rabash's article 17, directly describing what to look for in the assembly of friends.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "צריך תמיד להשגיח, כשבא <em>לישיבת</em> <em>החברים</em>, אם יש <em>לחברים</em> את המטרה, שהוא משתוקק אליה."
+     },
+     {
+      "field": "content.language",
+      "text": "אז צריכים לומר, עכשיו גמרנו שלב א' <em>מישיבת</em> <em>החברים</em> ולהתחיל בשלב ב'."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 17, \"סדר <em>ישיבת</em> התוועדות\", 1986)\n\n10. עניין אסיפת <em>חברים</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ehc0a4SJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash. The Agenda of the Assembly - 1. 17-2 (1984) (09.01.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-01-11",
+    "original_language": "he",
+    "reason": "Rabash lesson on the agenda of the assembly, explaining that the assembly should provide energy for the day and week and aim at the greatness of the Creator and the society.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "r for the rest of the day, the week. And certainly, this is as we learned in the previous article, he says that the main thing we should reach is the greatness of the Creator. The greatness of the society brings about praise for the society, which brings about praise for the greatness of the Creator. And with that feeling, one should emerge from the assembly with the feeling that he did attain, he did receive these powers that can assist him in r"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0c1SaQoY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"To Bestow in Order to Bestow\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-12-09",
+    "original_language": "he",
+    "reason": "Lesson part where Dr. Laitman discusses how friends in a Yeshivat Haverim should turn shared deficiencies into a unified state and bring it to the Creator, directly addressing what to bring to the assembly of friends.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "le; and bring it to that ruler.\nStudent: Yesterday we had a Yeshivat Haverim, Gathering of Friends, where we had gathering where friends raised their deficiencies from the bottom of the heart. And we are incorporated from their deficiencies, especially here, the friends that are sitting here. How do we turn all those deficiencies that we heard – there was a special feeling. How do we turn that into a ring? Can we give this to the king?\nM. Laitman"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-305566",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Order of the Assembly of Friends according to Rabash",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-05-08",
+    "original_language": "en",
+    "reason": "Blog post on the order of the assembly of friends according to Rabash, closely related to the query.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Time And Place\nMake Space <em>For</em> <em>The</em> Creator <em>In</em> <em>The</em> <em>Assembly</em> <em>Of</em> <em>Friends</em>\n<em>What</em> <em>To</em> <em>Look</em> <em>For</em> <em>In</em> <em>The</em> <em>Assembly</em>"
+     },
+     {
+      "field": "content",
+      "text": "Thus, a group that wants <em>to</em> advance spiritually sets <em>the</em> time <em>of</em> <em>the</em> <em>friends</em>’ <em>assembly</em> ( Yeshivat Haverim"
+     },
+     {
+      "field": "content",
+      "text": "This is <em>the</em> order <em>of</em> <em>the</em> <em>assembly</em> <em>of</em> <em>friends</em> <em>in</em> Rabash."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xb6aswv3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "They Helped Every One His Friend",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2021-04-24",
+    "original_language": "he",
+    "reason": "Unit quoting Rabash's article 'What to Look for in the Assembly of Friends' on helping one another in the group.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nWhen a group <em>of</em> people gathers"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\n<em>What</em> can one do when he"
+     },
+     {
+      "field": "content",
+      "text": "That is, when <em>the</em> <em>friends</em> are not <em>in</em> a good mood, they are not all <em>the</em> same <em>in</em> their needs."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Cl8MJF2A",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Principles of Spiritual Work in the Top Ten",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2020-08-01",
+    "original_language": "he",
+    "reason": "Maor VaShemesh excerpt on the essence of the assembly: unity among the ten, seeking one purpose of finding the Creator, and annulling before friends.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "10. Maor VaShemesh, VaYechi\nThe essence of the assembly is for everyone to be in one unity and for all to seek but one purpose: to find the Creator. In every ten there is the Shechina [Divinity]. Clearly, if there are more than ten then there is more revelation of the Shechina. Thus, each one should assemble with his friend and come to him to hear from him a word about the work of the Creator, and how to find the Creator. He should annul before h"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jSTiVuT4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Deriving the Greatness of the Goal from the Friends",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2022-01-08",
+    "original_language": "he",
+    "reason": "Unit of selected excerpts from the sources, including Rabash's article 'What to Look for in the Assembly of Friends'.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\n<em>The</em> <em>friends</em>’ discussions <em>of</em>"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), “<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nEach one should try <em>to</em> bring"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 17 (1986), \"<em>The</em> Agenda <em>of</em> <em>the</em> <em>Assembly</em>-2\"\nIf two <em>friends</em> sit together and contemplate"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bOiobiJj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Receiving from the Friends the Force of Faith Above Reason",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2024-05-17",
+    "original_language": "he",
+    "reason": "Unit on receiving from the friends the force of faith above reason, quoting Rabash's 'What to Look for in the Assembly of Friends'.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nBy reason, <em>the</em> <em>friends</em> are <em>the</em>"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), “<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>”\n<em>The</em> <em>friends</em>’ discussions"
+     },
+     {
+      "field": "content",
+      "text": "<em>In</em> other words, when all <em>the</em> <em>friends</em> <em>look</em> at <em>the</em> society as being at a high level, both <em>in</em> thoughts and"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XaeuZBOD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "To Care like Rav",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2025-07-19",
+    "original_language": "he",
+    "reason": "Unit quoting Rabash's article 'What to Look for in the Assembly of Friends' in the context of caring for friends.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), “<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>“\nEach one should try <em>to</em> bring"
+     },
+     {
+      "field": "content",
+      "text": "RABASH, Article No. 30 (1988), \"<em>What</em> <em>to</em> <em>Look</em> <em>For</em> <em>in</em> <em>the</em> <em>Assembly</em> <em>of</em> <em>Friends</em>\"\nOur sages said, “A worry"
+     },
+     {
+      "field": "content",
+      "text": "Thus, each <em>of</em> <em>the</em> <em>friends</em> will be able <em>to</em> tell himself, “Now I am starting a clean slate <em>in</em> <em>the</em> work."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kmpsYdi8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Gathering of Friends",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-03-08",
+    "original_language": "he",
+    "reason": "Titled 'Yeshivat HaHaverim' (assembly of friends), directly matching the query's subject; the item is a social gathering unit, so it addresses the topic though it may not explain what to look for.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pB4211Av",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Gathering of Friends",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-02-17",
+    "original_language": "he",
+    "reason": "Titled 'Yeshivat HaHaverim' (assembly of friends), matching the query's subject as a unit about the social gathering.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WPjzbeZz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Gathering of Friends",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-02-16",
+    "original_language": "he",
+    "reason": "Titled 'Yeshivat HaHaverim' (assembly of friends), matching the query's subject as a unit about the social gathering.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-297837",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Greatness of the Friends is Equal to the Greatness of the Creator",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-01-05",
+    "original_language": "en",
+    "reason": "Blog post on the greatness of friends and the Creator, linking to material on the assembly of friends.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Both <em>the</em> greatness <em>of</em> <em>the</em> <em>friends</em> and <em>the</em> greatness <em>of</em> <em>the</em> Creator must be on <em>the</em> same level.\n[322602"
+     },
+     {
+      "field": "content",
+      "text": "Greatness“\n\nRelated Material:\nAsk <em>The</em> Creator <em>To</em> Raise Your <em>Friends</em> <em>To</em> Him\n<em>What</em> <em>To</em> <em>Look</em> <em>For</em> <em>In</em> <em>The</em> <em>Assembly</em>"
+     },
+     {
+      "field": "content",
+      "text": "*Question:* Is it necessary <em>to</em> cultivate <em>the</em> greatness <em>of</em> <em>the</em> Creator <em>in</em> my eyes and reduce <em>the</em> greatness"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KUFfabdS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Baal HaSulam. Introduction to the Preface to the Wisdom of Kabbalah, item 7",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-12-06",
+    "original_language": "he",
+    "reason": "Baal HaSulam introduction lesson where a question addresses how a Ten receives the gift from society at a Yeshivat Haverim on love.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Question (Petah Tikva Center):  To continue this topic: First of all, we have a Yeshivat Haverim this Sunday. The topic is gifts of love. So, in practice, there's going to be a big gathering here. It'll be very nice with the whole world Kli, the friends are gathering and we'll all be sitting in Tens, mainly in the world Kli. Everyone's in the Arvut system experiencing their own Ten, here, we might experience a bit more, not only o"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fV1tp7we",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Annulment as a Preparation for Ibur [Impregnation]\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-08-09",
+    "original_language": "he",
+    "reason": "Lesson on annulment discussing attending Yeshivat Haverim despite egoistic resistance, bestowing on friends, and gradually discovering its benefit.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "g me to the Yeshivat Haverim, I don't want to but I need to do something for them because it won't be nice that is those egoistic discernments of mine they help me to be in the society, to be influenced by them and to bestow to them and this is how we start. Until later on we discover that there is benefit to it, gradually from corporeality, we shift to spirituality, you do and do and do many times, something with your hands and later on…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nN1f3pCG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Rabash. Letter 40",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-22",
+    "original_language": "he",
+    "reason": "Rabash letter lesson discussing the friend as a source of connection and giving to the friend so that the Creator joins, relevant to the purpose of gathering with friends.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "eator? Because if we elevate a deficiency of a friend to the Creator, then the Creator enjoys it, that He has someone to fill, to satisfy now.\nM. Laitman: Yes.\nQuestion (Petah Tikva Center): (34:05) Teacher, let's get down to basics. How do you come to even feel that you have friends, that you need to give them anything? Use this word, friends, casually, but…\nM. Laitman: Friend, Haver, comes from the word Hibur, connection. And we need to tr…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DZveulpr",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Hanukkah\", lesson 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-12-13",
+    "original_language": "he",
+    "reason": "Hanukkah lesson where the teacher explains that Yeshivat Haverim should be simple and should maintain the connection attained at the congress to keep it growing.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "R. Beautiful, thank you for asking the question. Yeshivat Haverim, assembly of friends, should be simple, we have connection with the Creator that we didn't have before, let us maintain and keep that connection to constantly keep it burning, that then out of this tiny connection, this tiny candle that we can develop a very great light, increasingly more until we come to receive in order to bestow, until we come to the end of correction becaus"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QaQP4YmN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Lesson on the topic of \"Crown the King over Us\" ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-09-26",
+    "original_language": "he",
+    "reason": "Lesson on Crown the King over Us where the teacher advises deriving a result and action from the friends' connection so the Yeshivat Haverim is not wasted.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "R. Were you connected and close, since you were close and connected with each other then try and derive some kind of result from your connection some total, I can’t get into it. You certainly have a special kind of connection among yourselves, so try and derive some kind of conclusions out of this connection and some kind of action, no matter what it'll be good, but any action, any gathering, any thing needs to end with you deciding that the"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 32740,
+    "input_tokens": 31989,
+    "cached_input_tokens": 15634,
+    "cache_write_tokens": 16349,
+    "uncached_input_tokens": 6,
+    "output_tokens": 751,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00015633999999999998,
+    "estimated_cache_write_cost_usd": 0.0020436250000000003,
+    "estimated_output_cost_usd": 0.0003755,
+    "estimated_cost_usd": 0.0025760649999999998
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 25818,
+    "input_tokens": 23186,
+    "cached_input_tokens": 6716,
+    "cache_write_tokens": 3358,
+    "uncached_input_tokens": 13112,
+    "output_tokens": 2632,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0013112,
+    "estimated_cached_input_cost_usd": 6.716e-05,
+    "estimated_cache_write_cost_usd": 0.00041975,
+    "estimated_output_cost_usd": 0.001316,
+    "estimated_cost_usd": 0.00311411
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11250,
+     "input_tokens": 10492,
+     "cached_input_tokens": 0,
+     "cache_write_tokens": 3358,
+     "uncached_input_tokens": 7134,
+     "output_tokens": 758,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0.125,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007134000000000001,
+     "estimated_cached_input_cost_usd": 0,
+     "estimated_cache_write_cost_usd": 0.00041975,
+     "estimated_output_cost_usd": 0.000379,
+     "estimated_cost_usd": 0.00151215
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10659,
+     "input_tokens": 9045,
+     "cached_input_tokens": 3358,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5687,
+     "output_tokens": 1614,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005687,
+     "estimated_cached_input_cost_usd": 3.358e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000807,
+     "estimated_cost_usd": 0.00140928
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 3909,
+     "input_tokens": 3649,
+     "cached_input_tokens": 3358,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 291,
+     "output_tokens": 260,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 2.9100000000000003e-05,
+     "estimated_cached_input_cost_usd": 3.358e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.00013,
+     "estimated_cost_usd": 0.00019267999999999998
+    }
+   ],
+   "rapid_gather_latency_ms": 5127,
+   "rapid_gathered_candidate_count": 34,
+   "rapid_classifier_result_count": 23,
+   "rapid_finalizer_result_count": 23,
+   "total_tokens": 58558,
+   "input_tokens": 55175,
+   "cached_input_tokens": 22350,
+   "cache_write_tokens": 19707,
+   "uncached_input_tokens": 13118,
+   "output_tokens": 3383,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0013118,
+   "estimated_cached_input_cost_usd": 0.00022349999999999998,
+   "estimated_cache_write_cost_usd": 0.0024633750000000003,
+   "estimated_output_cost_usd": 0.0016914999999999999,
+   "estimated_cost_usd": 0.005690175
+  }
+ },
+ "query": {
+  "id": "ct04",
+  "kind": "exact",
+  "language": "en",
+  "query": "what to look for in the assembly of friends",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:23:45"
+}

@@ -1,0 +1,115 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "collections",
+    "mdb_uid": "1MzvoL8o",
+    "title": "Convention in Austria 2005",
+    "content_type": "CONGRESS",
+    "date": "2005-12-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "Salvk5yF",
+    "title": "Preparation for convention",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "dYoiyjCM",
+    "title": "Summary of  Convention",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "JkMUT06L",
+    "title": "Kabbalah convention",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "jTy3Lcwp",
+    "title": "Getting ready for the congress",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2013-12-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "wBP3zP0S",
+    "title": "TV Program \"Getting ready for the Congress\"",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-12-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "cfYFQziZ",
+    "title": "TV Program \"Getting ready for the Congress\": Learning Center in Russia",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-12-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "W0BIVvQ0",
+    "title": "TV Program \"Getting ready for the Congress\": Bulgaria",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-10-27",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ZW34wKQJ",
+    "title": "TV Program \"Getting ready for the Congress\": World Arvut Convention 2011",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2011-12-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.42,
+ "tool": "search",
+ "arguments": {
+  "query": "congress",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

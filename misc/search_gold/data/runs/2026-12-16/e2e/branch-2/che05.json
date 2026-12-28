@@ -1,0 +1,712 @@
+{
+ "session_id": "ce4a3275d0f428127821ee34fcf2ecbd",
+ "seconds": 34.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "ce4a3275d0f428127821ee34fcf2ecbd",
+  "cache_hit": false,
+  "query": "האם ניתן לשחזר מידע מגלגול קודם?",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"גלגול קודם\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"גלגולים קודמים זיכרון\",\"size\":12}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"האם ניתן לשחזר מידע מגלגול קודם? זיכרון מהגלגולים הקודמים של הנשמה\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"gilgul previous incarnations memory\",\"size\":12}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13876,
+     "input_tokens": 12849,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 1027,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 8417
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 29216,
+     "input_tokens": 28656,
+     "cached_input_tokens": 12845,
+     "uncached_input_tokens": 2,
+     "output_tokens": 560,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 3424
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 91445,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "semantic_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "4-172923",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "האם ניתן לשחזר מידע מגלגול קודם?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-02-18",
+    "original_language": "he",
+    "reason": "הכתבה נושאת את אותה שאלה בדיוק (האם ניתן לשחזר מידע מגלגול קודם) ומשיבה עליה ישירות, כולל הסבר שלימוד חכמת הקבלה מחזיר ידע שנרכש קודם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>האם</em> <em>ניתן</em> <em>לשחזר</em> <em>מידע</em> <em>מגלגול</em> <em>קודם</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמד את \"חכמת הקבלה\" אז כל <em>הידע</em> שרכשת <em>קודם</em> לכן יחזור אליך במהרה ותתחיל להרגיש ולתפוס אותו כאמת שמובנת"
+     },
+     {
+      "field": "content",
+      "text": "-----------------------------------------------\n\n*תשובתי:* אם תלמד את \"חכמת הקבלה\" אז כל הידע שרכשת <em>קודם</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xGnJlbCq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. לאיזה דרגה האדם צריך להגיע שלא יצטרך להתגלגל. 10 (1984)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-06-08",
+    "original_language": "he",
+    "reason": "השיעור של הרב",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: האם אדם שחוזר הוא בדיוק אותו אדם שהיה בגלגול הקודם. האם אני הייתי בגלגול הקודם?\nאיזה גלגול קודם הוא היה?\nשאלה: בין גלגול לגלגול נמחק הזיכרון והמודעות. מה גורם למחיקה הזו, והאם בגלגול האחרון נשמרת המודעות גם כשהגוף מת?\nגלגולים אילו פרצופים רוחניים, שיש בהם רצון, רשימו ומסך, ושלושתם עובדים לעומת האור, כדי להתאים את עצמם לאור. והאור משפיע על הרצון וממלא אותו. ואז תהיה דבקות בין האור לכלי שכולל רצון, רשימו, ומסך. על כך מדובר.\nמשום מה אנחנו חושב"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Bonx4fQO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "גלגולים קודמים • בחירה • עשר הספירות • אור אין סוף • אמונה באלוהים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שאל את המקובל",
+    "date": "2007-11-29",
+    "original_language": "he",
+    "reason": "שיעור וידאו שבו הרב לייטמן עונה ישירות מדוע איננו זוכרים גלגולים קודמים ומסביר שאין מסירה של זיכרון מכני מגלגול לגלגול.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "גול. כלומר, אנחנו הולכים ומחכימים מגלגול לגלגול. מדוע אם כן לא שמעתי על מישהו, וזה כולל אותי, איננו זוכרים בכלל מה עשינו, או מה היינו, או מה קרה לנו בגלגולים קודמים?\nהרב לייטמן: הסברתי על הגלגולים, ולא פעם אחת. מגלגול לגלגול, אדם לא צריך לקבל כל הזיכרון המכני, שיש לו את כל התמונות מגלגול לגלגול, כמו שאנחנו זוכרים תמונות מהחיים שלנו. אדם יכול פתאום להיזכר, לפי הריח, לפי רעש, לפי איזשהו תזכורת, על מה שקרה לו לפני שלושים, או חמישים שנה. אבל מגלגול ל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DeftHA0f",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. השלום. שיעור 5",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-09-26",
+    "original_language": "he",
+    "reason": "השיעור של בעל הסולם עונה ישירות על השאלה האם אנשים זוכרים תופעות מגלגולים קודמים ומסביר את מקור התופעה, כולל הקשר לנשמות ולגלגולים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: איך קורה שאנשים זוכרים תופעות שהיו בגלגולים קודמים, למרות שלא עסקו בהתקדמות רוחנית ולא נגעו בנשמה כלל?\nיכול להיות שהתופעות האלה מגיעות אליהם מנשמות שמתגלגלות, ויכול להיות שזו תופעה פסיכולוגית בלבד, כמו דה ז'ה וו ועוד תופעות כאלה למיניהן. צריכים לבדוק את זה, אבל ישנם גם מצבים כאלה וגם כאלה, רובם הם בדיוניים. אבל לעיתים יש באמת תופעות, כמו שמסביר לנו הרח\"ו על הגלגולים שהאר\"י סיפר לו, וכן הלאה.\nשאלה: האם גם נשמת האדם הקדמון מתגלגלת"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eYjg6NSM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרע בעולם • חמשת העולמות • בורא •  רשימו • התגלות נשמת האר\"י בבעל הסולם",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שאל את המקובל",
+    "date": "2007-11-15",
+    "original_language": "he",
+    "reason": "שיעור וידאו שבו מוסבר שאין לאדם אפשרות לדעת או לגלות את גלגולו הקודם אלא אם הוא מקובל בדרגה מסוימת, עם הפניה לספר שער הגלגולים, וזה עונה ישירות על השאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שה הנכונה. מצד שני, אין שום אפשרות לאדם לנחש, לדעת, לגלות את הגלגול הקודם שלו, אם הוא לא מקובל שנמצא בגובה מסוים. כמו שכותב האר\"י, בספרו \"שער הגלגולים\". אז אני ממליץ, אם האדם חושב שזה כל כך פשוט, לעיין בספר \"שער הגלגולים\" של אר\"י, ששם הוא כותב, שרק מדַרגה מסוימת והלאה, אפשר לגלות את סוד הגלגול.\n14. שאלה: מדוע יש לעיתים מצב, בו אנו נתקלים באנשים שאנו לא מכירים כלל, אלא רק בהתלכדות עיניים, והתחושה המלוּוה היא חיבור. לעומת אנ"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-2274",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "גלגול נשמות וזיכרון מגלגולים קודמים",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-09-26",
+    "original_language": "he",
+    "reason": "פוסט בנושא גלגול נשמות וזיכרון מגלגולים קודמים, ובו שאלה ותשובה ישירה על האפשרות לזכור ולהשתמש בזיכרונות מגלגול קודם, והתשובה כי אלה אינן זיכרונות אמיתיים אלא פנטזיות מהגלגול הנוכחי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תשובה: אין אלה זיכרונות <em>מהגלגול</em> <em>הקודם</em>, אלא פנטזיות <em>מהגלגול</em> הנוכחי."
+     },
+     {
+      "field": "content.language",
+      "text": "המשך השאלה: איך אפשר להסביר זיכרונות <em>מהגלגול</em> <em>הקודם</em>, ועד כמה הם יכולים להישמר?"
+     },
+     {
+      "field": "title",
+      "text": "<em>גלגול</em> נשמות וזיכרון מגלגולים קודמים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VRmDz3ZW",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הפריה מלאכותית • מים • ארבעה נכנסו לפרד\"ס • דה-ז'וו  • יום הולדת",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שאל את המקובל",
+    "date": "2008-07-03",
+    "original_language": "he",
+    "reason": "שיעור וידאו שבו הרב לייטמן עונה על השאלה האם אדם יכול לחוות את חוויות גלגול קודם, ומסביר שאיננו זוכרים מגלגול לגלגול.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "תי לשאול אותך, איך מתייחסת הקבלה לתופעה כמו \"דֶזָ'ה ווּ\", והאם זה באמת כמו שאומרים שאדם עובר אותה חוויה שהנשמה שלו עברה בגלגול הקודם?\nהרב לייטמן: לא. מגלגול לגלגול אנחנו לא זוכרים שום דבר, ולא יכולים לזכור. כי כל מה שאנחנו עוברים בחיים האלו, התמונות שאני רואה כעת - אתכם, את המצלמות האלו, ואת כל מה שסביבי – אני רואה בשכל הגשמי, בכל החושים הגשמיים שלי, בחמישה חושים, ראיה, שמיעה, ריח, טעם, מישוש. וכשהגוף שלי מת ונרקב, התמונות האלה מסתלקו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xFCDqblT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בגלגול הקודם היינו אחד...",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2008-04-10",
+    "original_language": "he",
+    "reason": "שיעור בשם בגלגול הקודם היינו אחד, העוסק בקשר בין גלגולים ונשמות ועשוי לענות על השאלה.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "myEbE8Wk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחות על חוכמת הקבלה, שיחה 4",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "program_name": "שיחות קודמות",
+    "date": "2005-07-20",
+    "original_language": "he",
+    "reason": "שיחה על חוכמת הקבלה שמסבירה שהזיכרון וההרגלים מושפעים מגלגולים קודמים, ומתייחסת לעניין הגלגולים בכללותו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בצמוד אל המוח נמצאים <em>הזיכרון</em> וההרגלים שנקנו מהסביבה <em>ומגלגולים</em> <em>קודמים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "יהיו אלו תכונותיו המולדות, הסביבה שבה יתחנך, הוריו, או הניסיון שנצבר במהלך <em>הגלגולים</em> <em>הקודמים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "את עניין <em>הגלגולים</em> מסביר מורי, הרב ברוך שלום אשלג, במאמרו \"לאיזה דרגה אדם צריך להגיע\" ."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uuHG6AaU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. ענין זכות אבות. 11 (1984)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2006-01-27",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש בענין זכות אבות, הכולל שאלה מדוע אין זיכרון מגלגולים קודמים ומה נשמר מהם כנטיות במצע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(שרטוט)\n\nשאלה: מדוע כל מה שעוברים <em>בגלגולים</em> <em>הקודמים</em> בא בתור נטיות במצע, ולא בתור <em>זיכרון</em> מאותם <em>גלגולים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: מדוע אין <em>זיכרון</em> <em>מגלגולים</em> <em>קודמים</em>, שהרי אם הוא היה יתכן והיה קל יותר להגיע לתיקון?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>בגלגולים</em> <em>הקודמים</em> היה בשורש שלנו מצב שנקרא \"אדם הראשון\", שכל הנשמות היו בו יחד כפרצוף אחד (עם מסך אפשר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6Bw3WpSG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "גלגול הנשמות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "צעדים ראשונים בקבלה (הגרסה המלאה)",
+    "date": "2020-05-11",
+    "original_language": "he",
+    "reason": "שיעור מבוא לקבלה העוסק בגלגול, כולל דיון על מקרים של זכירת גלגול קודם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אכיל אותו נותן לו לישון וכן הלאה. ומעבר לזה המחשבות שלי, הרגשות שלי, כל מה שקיים בי, זה כנראה נשמה. וכך הדבר הזה איכשהו כנראה נתפס בציבור, שהוא לא הגוף שלי, עובר אחר כך לאיזה גוף אחר ושם אני ממשיך.\nאמנם שכחתי את מה שהיה, הנה יש מקרים שאפילו זוכרים.\nאתה יודע בטיבט כשבוחרים את הדלאי למה, אז כשהדלאי למה הקודם נפטר, הולכים לחפש ילד קטן ועושים לו מבחן. ואם הוא יודע תשובות שרק הדלאי למה הזקן ידע, אז אומרים הנה זה גלגול של דלאי למה. זה מנגן לרצון לקבל,…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-176926",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מה זו נשמה?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-06-03",
+    "original_language": "he",
+    "reason": "רשומה שבה נשאלת השאלה מה לגבי אנשים שטוענים שהם יודעים מה היו בגלגול קודם, והתשובה היא שאין בכך אמת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*שאלה: מה לגבי אנשים שאומרים שהם יודעים מה הם היו <em>בגלגול</em> <em>קודם</em>?*\n\n*תשובתי:* אין בכך אמת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "O78FeqgN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לספר פי חכם",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2006-09-15",
+    "original_language": "he",
+    "reason": "שיעור מבוא של בעל הסולם שבו נדונים גלגולים קודמים והמעבר בין גלגולים, כולל השגה רוחנית מול זיכרון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "לכן יש נשמות כאלו. ודאי שזו תוצאה מגלגולים קודמים אבל יש לכך תנאים נוספים, הנוגעים לתפקיד הנשמה, ולמיקום המדויק אליו היא שייכת בכלל הנשמות. אם היא שייכת למקום של הראש, או לאיברים הראשיים בתוך המערכת הכללית של הנשמות. אבל בכל זאת, שום דבר לא נעלם, ומגלגול לגלגול הכל עובר, אלא שהופך מ\"השגות\" ל\"טבע\" ממש. ולכן גם אלו שלא גמרו את התיקון הרוחני שלהם, אלא נמצאים בחלק כלשהו מהדרך, הם צריכים לפי החשבונות האלו למיניהם, להתחיל גלגול חדש.\nאבל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-2478",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "לבוש",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-10-26",
+    "original_language": "he",
+    "reason": "פוסט מסדרת הקליפים הליכה על דרך האמת, ששואל מי הייתי בגלגול הקודם, ומתייחס לשאלת המודעות לגלגול קודם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(מתוך סדרת הקליפים \"הליכה על דרך האמת\")\n\nמי ומה הייתי <em>בגלגול</em> <em>הקודם</em>? האם אמשיך ואתגלגל הלאה?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-146571",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שום דבר לא נמחק ולא נאבד ",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-03-01",
+    "original_language": "he",
+    "reason": "פוסט שמסביר שהאדם אינו זוכר את הגלגולים הקודמים מפני שלא הגיע להשגות, וכך עונה ישירות על שאלת השחזור של המידע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "האדם לא זוכר את <em>הגלגולים</em> <em>הקודמים</em> שלו, מפני שהוא אף פעם לא יצא מהגוף שלו, כלומר הוא לא הגיע לשום השגות"
+     },
+     {
+      "field": "content.language",
+      "text": "מוטיבציה יכולה להיות לי להשגת הכוח העליון על ידי חכמת הקבלה, ולחיבור עם אחרים, אם לאחר המוות הכל נמחק <em>מהזיכרון</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mQunD2ac",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > דרך ה'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור העוסק בהשפעת גלגול הנשמה על מצבי האדם בעולם הזה, ובתיקון מה שלא הושלם בגלגול קודם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שונים, ועל ידי זה הנה תוכל לתקן בפעם אחת את אשר קלקלה בפעם אחרת, או להשלים מה שלא השלימה. ואולם בסוף כל הגלגולים, לדין שלעתיד לבא, הנה הדין יהיה עליה כפי כל מה שעבר עליה מן הגלגולים שנתגלגלה ומן המצבים שהיתה בם. והנה אפשר שיגיעו ענינים לאדם שנשמתו מגולגלת, כפי מה שיוגרם לה מצד מה שעשתה בגלגול קודם, וינתן לאדם ההוא בעולם מצב כפי זה, וכפי המצב שינתן לו יהיה המשא אשר יוטל עליו וכמש\"ל. וכבר דינו ית\"ש מדוקדק על כל אדם לפי מה שהוא בכל בחינותי…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "i9We1heJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אנטומיה רוחנית",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שלבי הסולם",
+    "date": "2010-01-18",
+    "original_language": "he",
+    "reason": "שיעור באנטומיה רוחנית שמסביר שבחלק הזיכרון של המוח נשמר גם מידע מהגלגולים הקודמים, ומתייחס ישירות לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "יש חלק המוח ששייך <em>לזיכרון</em>, הארכיון שלנו, שם נשמר הכול, אפילו <em>מהגלגולים</em> <em>הקודמים</em>, ומההורים ומכל הסביבה."
+     },
+     {
+      "field": "content.language",
+      "text": "למשל אפילו אתה, עכשיו אתה שומע את המילים שלי, כל צליל וכל מילה אתה משווה עם <em>הזיכרון</em> שלך, ואז אתה מוציא"
+     },
+     {
+      "field": "content.language",
+      "text": "חוץ מזה הזיכרונות שלי, ההשוואות שאני עושה, מה שאני מרגיש עכשיו, ומה שנמצא <em>בזיכרון</em> שלי וכולי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "R5wgW9iY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. השלום",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-06-08",
+    "original_language": "he",
+    "reason": "שיעור בעל הסולם שבו נשאלת השאלה האם האדם מקבל את הזיכרון הנדרש לו ומה קורה לזיכרון לאורך הדורות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "תלמיד: כלומר אדם בעצמו תמיד מקבל את הזיכרון הנדרש לו במידה?\nכל אחד מקבל מה שהוא צריך לעבודה. אחר כך, כשהכול יתגלה וכל האמת תתגלה לא יהיו שום טענות לאף אחד שלא נתנו לו מה שצריך. דווקא ההיפך, בכל רגע ורגע כל אחד קיבל בדיוק מה שהוא צריך לתיקון נשמתו.\nתלמיד: ועל זה אומרים שהזיכרון נמחק במשך דורות?\nלא, אין דבר כזה, תלמד ממה שכתוב.\nשאלה: הוא אומר פה \"שאותם הנפשות, שהיו בדור המבול, הם נעתקו ובאו בדור הפלגה, ואח\"כ בגלות מצרים\", מה התפקיד של ה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "et8WbUZ3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. השלום, שיעור 5",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-08-13",
+    "original_language": "he",
+    "reason": "שיעור על מהות גלגול הנשמות, שבו נדונה השאלה על קבלת זיכרון ומעבר בין גלגולים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "הנשמה. ומה שנדמה לנו שהנשמה הזאת מתלבשת בגוף זה דבר המדומה. מזה אנחנו עוד מעט נפטר ויהיה לנו קשר רק עם הנשמה.\nתלמיד: האם הנשמה לא מקבלת שינויים בזמן הגלגולים?\nהנשמה היא אותה נשמה רק שהיא מתפתחת, לכן זה נקרא גלגול נשמות. על הגוף הגשמי אנחנו לא מדברים בכלל.\nשאלה: גלגול הנשמות בחוכמת הקבלה זה נושא מעניין, וכאן כתוב שיש מדע נפלא כזה שנקרא מהות גלגול הנשמות. על מה מדובר כאן,  מה זה מדע נפרד?\nזו חכמה גדולה ועמוקה והיא חלק מחוכמת הקבלה שמדברת על גלגול ה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mVaOdua5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוהר לעם. דברים, פרשת כי תצא, פסקה 29, שיעור 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-04-11",
+    "original_language": "he",
+    "reason": "שיעור בזוהר לעם שעוסק בגלגול הנשמה ובהשפעת עוונות מגלגול קודם על הנשמה בגלגול הנוכחי, מה שנוגע לשאלה על מידע מגלגול קודם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שהנשמה אינה מוצאת בו מנוח, מחמת העוונות <em>שבגלגול</em> <em>הקודם</em>, והיצה\"ר רודף אחריה, להיכנס בגוף, שהוא שפחה אל"
+     },
+     {
+      "field": "content.language",
+      "text": "ולפעמים הנשמה הולכת <em>בגלגול</em>, מחמת שהאדם חטא עימה <em>בגלגול</em> <em>הקודם</em>, אז כמ\"ש, ולא מצאה היונה מנוח לכף רגלה,"
+     },
+     {
+      "field": "content.language",
+      "text": "ובה השד הזה, כוח העוונות של <em>גלגול</em> <em>קודם</em>, מתהפך להיות שד\"י, מחמת ששמר הנשמה וחזר על ידה בתשובה, ומברך עימה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "puuMXb1j",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ח' > כי תצא > ולו תהיה לאישה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מזוהר לעם העוסק בגלגול הנשמה ובעוונות של גלגול קודם המשפיעים על הגלגול הנוכחי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אז כמ\"ש, ולא מצאה היונה מנוח לכף רגלה, שהנשמה אינה מוצאת בו מנוח, מחמת העוונות <em>שבגלגול</em> <em>הקודם</em>, והיצה\"ר"
+     },
+     {
+      "field": "content.language",
+      "text": "ולפעמים הנשמה הולכת <em>בגלגול</em>, מחמת שהאדם חטא עימה <em>בגלגול</em> <em>הקודם</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "ואותו שד שהוא בעל חובו, שהוא כוח העוונות שבגוף <em>מהגלגול</em> <em>הקודם</em>, כתוב בו, והוא ייצא בגפו, שייצא בלי תיקון"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 43092,
+    "input_tokens": 41505,
+    "cached_input_tokens": 25595,
+    "cache_write_tokens": 15904,
+    "uncached_input_tokens": 6,
+    "output_tokens": 1587,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00025595,
+    "estimated_cache_write_cost_usd": 0.001988,
+    "estimated_output_cost_usd": 0.0007934999999999999,
+    "estimated_cost_usd": 0.00303805
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 48353,
+    "input_tokens": 43093,
+    "cached_input_tokens": 16830,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 26263,
+    "output_tokens": 5260,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0026263,
+    "estimated_cached_input_cost_usd": 0.00016830000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.00263,
+    "estimated_cost_usd": 0.0054246
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 3959,
+     "input_tokens": 3820,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 454,
+     "output_tokens": 139,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 4.5400000000000006e-05,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 6.95e-05,
+     "estimated_cost_usd": 0.00014856
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 6369,
+     "input_tokens": 4591,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1225,
+     "output_tokens": 1778,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0001225,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000889,
+     "estimated_cost_usd": 0.00104516
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 13893,
+     "input_tokens": 13720,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10354,
+     "output_tokens": 173,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0010354000000000001,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 8.65e-05,
+     "estimated_cost_usd": 0.0011555600000000001
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 14100,
+     "input_tokens": 12467,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 9101,
+     "output_tokens": 1633,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0009101000000000001,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0008165,
+     "estimated_cost_usd": 0.00176026
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10032,
+     "input_tokens": 8495,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5129,
+     "output_tokens": 1537,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0005128999999999999,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0007685,
+     "estimated_cost_usd": 0.0013150599999999998
+    }
+   ],
+   "rapid_gather_latency_ms": 11841,
+   "rapid_gathered_candidate_count": 35,
+   "rapid_classifier_result_count": 21,
+   "rapid_finalizer_result_count": 21,
+   "total_tokens": 91445,
+   "input_tokens": 84598,
+   "cached_input_tokens": 42425,
+   "cache_write_tokens": 15904,
+   "uncached_input_tokens": 26269,
+   "output_tokens": 6847,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0026268999999999997,
+   "estimated_cached_input_cost_usd": 0.00042425000000000004,
+   "estimated_cache_write_cost_usd": 0.001988,
+   "estimated_output_cost_usd": 0.0034235,
+   "estimated_cost_usd": 0.00846265
+  }
+ },
+ "query": {
+  "id": "che05",
+  "kind": "idea",
+  "language": "he",
+  "query": "האם ניתן לשחזר מידע מגלגול קודם?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:20:05"
+}

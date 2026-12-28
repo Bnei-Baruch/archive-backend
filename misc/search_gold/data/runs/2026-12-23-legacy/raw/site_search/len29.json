@@ -1,0 +1,185 @@
+{
+ "query": {
+  "id": "len29",
+  "kind": "legacy",
+  "language": "en",
+  "query": "kosinec",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מרצה-חבר",
+  "weight": 24.3,
+  "comment": "(1) \"Kabbalah Revealed\" - https://kabbalahmedia.info/programs/c/946KH4AF - should be organized according to lesson numbers, not according to date. Also, there are some title changes needed in the series (fixing of spelling and grammar errors). (2) The 5 songs that are currently the first results here need to be re-categorized from \"Lesson Part\" to \"Music.\" Also, each of the songs don't work - needs fixing. Also, they should be grouped in a new section called \"Tony Kosinec - Songs.\"",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/946KH4AF",
+    "result_type": "collections",
+    "uid": "946KH4AF",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons/cu/voo2mKrE",
+    "result_type": "units",
+    "uid": "voo2mKrE",
+    "missing": false
+   },
+   {
+    "raw": "Tony Kosinec - Songs",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.31,
+ "total": 44,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "Mr2GC1cy",
+   "score": 111.325,
+   "title": "Live Q&A With Tony Kosinec",
+   "date": "2022-12-04",
+   "group": null,
+   "passage": "Live Q&A With Tony Kosinec"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "Yuabv6gj",
+   "score": 110.509,
+   "title": "Live Q&A With Tony Kosinec",
+   "date": "2022-09-25",
+   "group": null,
+   "passage": "Live Q&A With Tony Kosinec"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "MwIKPX1m",
+   "score": 110.095,
+   "title": "Live Q&A with Tony Kosinec",
+   "date": "2022-08-21",
+   "group": null,
+   "passage": "Live Q&A with Tony Kosinec"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "JuklEhkq",
+   "score": 109.69,
+   "title": "Live Q&A with Tony Kosinec",
+   "date": "2022-07-18",
+   "group": null,
+   "passage": "Live Q&A with Tony Kosinec"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "W9EmghQ8",
+   "score": 99.8,
+   "title": "Tony Kosinec, Marriage",
+   "date": "2011-12-30",
+   "group": null,
+   "passage": "Tony Kosinec, Marriage"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "VE1YQHr9",
+   "score": 94.899,
+   "title": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply ",
+   "date": "2023-02-13",
+   "group": null,
+   "passage": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "pVETyzlK",
+   "score": 94.553,
+   "title": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply",
+   "date": "2023-01-08",
+   "group": null,
+   "passage": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "vx5eqSwi",
+   "score": 93.869,
+   "title": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply",
+   "date": "2022-10-30",
+   "group": null,
+   "passage": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "8xYDIj5M",
+   "score": 92.925,
+   "title": "Tony Kosinec, One Kli",
+   "date": "2011-12-30",
+   "group": null,
+   "passage": "Tony Kosinec, One Kli"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "Rucr76tm",
+   "score": 92.925,
+   "title": "Tony Kosinec, Whose Love",
+   "date": "2011-12-30",
+   "group": null,
+   "passage": "Tony Kosinec, Whose Love"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "B1nZ6vXs",
+   "score": 88.295,
+   "title": "Live Q&A with Tony Kosinec on July 17, 2022",
+   "date": "2022-07-17",
+   "group": null,
+   "passage": "Live Q&A with Tony Kosinec on July 17, 2022"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "zcNToz4c",
+   "score": 86.936,
+   "title": "Tony Kosinec, The King's Song",
+   "date": "2011-12-30",
+   "group": null,
+   "passage": "Tony Kosinec, The King's Song"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "R0xbKqJF",
+   "score": 72.852,
+   "title": "Tony Kosinec, The Song We Long to Sing",
+   "date": "2011-12-30",
+   "group": null,
+   "passage": "Tony Kosinec, The Song We Long to Sing"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "N690JKb9",
+   "score": 72.852,
+   "title": "Tony Kosinec, All Things Come From G-d",
+   "date": "2011-12-30",
+   "group": null,
+   "passage": "Tony Kosinec, All Things Come From G-d"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "1fEy5qoo",
+   "score": 56.871,
+   "title": "Tony Kosinec's Clips",
+   "date": "2008-10-02",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

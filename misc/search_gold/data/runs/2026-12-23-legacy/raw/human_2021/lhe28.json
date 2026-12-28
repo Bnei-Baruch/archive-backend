@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lhe28",
+  "kind": "legacy",
+  "language": "he",
+  "query": "קבוצה צעירה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "dhwDY32y",
+   "score": 0,
+   "title": "פגישה  של קבוצה צעירה עם מיכאל לייטמן",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2016-01-12",
+   "passage": null
+  }
+ ]
+}

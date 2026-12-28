@@ -1,0 +1,192 @@
+{
+ "query": {
+  "id": "len17",
+  "kind": "legacy",
+  "language": "en",
+  "query": "purim",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "חגים",
+  "weight": 170.7,
+  "comment": "After reference page, then sources, lessons on Purim from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/bb/purim-meaning/",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/events/c/9rlfiGE6?language=en",
+    "result_type": "collections",
+    "uid": "9rlfiGE6",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?topic=g3ml0jum_1nyptSIo_ZjqGWdYE",
+    "result_type": "tags",
+    "uid": "ZjqGWdYE",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/events/holidays?holidays=ZjqGWdYE",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=ZjqGWdYE",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.31,
+ "total": 478,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "holidays",
+   "score": 3000,
+   "title": "landing page: holidays",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "c40mBIrI",
+   "score": 1217.399,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "Nl2v5Q18",
+   "score": 1205.225,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "ZjqGWdYE",
+   "score": 187.235,
+   "title": "Tradition of Israel - Jewish holidays - Purim",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "ZjqGWdYE",
+   "score": 187.235,
+   "title": "Tradition of Israel - Jewish holidays - Purim",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "nzvEGISM",
+   "score": 176.203,
+   "title": "Baal HaSulam > Shamati > 37. An Article for Purim",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "2ufLabof",
+   "score": 167.608,
+   "title": "Rabash > Assorted Notes > 912. What Is Purim",
+   "date": null,
+   "group": null,
+   "passage": "What Is Purim At a Purim meal, March 1, 1953 Concerning Mordechai and Haman, Mordechai is regarded as … Rabash > Assorted Notes > 912. What Is Purim"
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "uJ91xqZ9",
+   "score": 159.926,
+   "title": "Purim",
+   "date": "2017-03-08",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "nzvEGISM",
+   "score": 156.062,
+   "title": "Baal HaSulam > Shamati > 37. An Article for Purim",
+   "date": null,
+   "group": null,
+   "passage": "An Article for Purim I heard in 1948 We must understand several precisions in the Megilla: 1. … What does it mean that our sages said, “On Purim, one must intoxicate until he cannot tell the cursed … Now we can understand what our sages said, “On Purim, one must intoxicate until one cannot tell between"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "a5b47G7a",
+   "score": 150.442,
+   "title": "Purim at the Kabbalah Academy",
+   "date": "2023-03-07",
+   "group": null,
+   "passage": "Purim at the Kabbalah Academy"
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "kNDy8Czz",
+   "score": 141.362,
+   "title": "Purim at the \"Kabbalah La'Am\" College",
+   "date": "2023-03-09",
+   "group": null,
+   "passage": "Purim at the \"Kabbalah La'Am\" College"
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "0MCUNJSk",
+   "score": 137.904,
+   "title": "Increasing the Joy - Unity Day for Purim",
+   "date": "2024-03-23",
+   "group": null,
+   "passage": "Increasing the Joy - Unity Day for Purim"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "VQ10xdX8",
+   "score": 119.764,
+   "title": "Purim",
+   "date": "2026-03-01",
+   "group": null,
+   "passage": "Purim"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "XquL7AAB",
+   "score": 115.37,
+   "title": "Purim",
+   "date": "2024-03-24",
+   "group": null,
+   "passage": "Purim"
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "UkX0YpwP",
+   "score": 109.548,
+   "title": "Hiding to Discover: Purim Event for Kabbalah La'am College Students",
+   "date": "2022-03-17",
+   "group": null,
+   "passage": "Hiding to Discover: Purim Event for Kabbalah La'am College Students"
+  }
+ ]
+}

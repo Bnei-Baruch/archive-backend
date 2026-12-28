@@ -1,0 +1,501 @@
+{
+ "session_id": "1d818a862f386829e07dafbc65450ed3",
+ "seconds": 304.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "1d818a862f386829e07dafbc65450ed3",
+  "cache_hit": false,
+  "query": "שרטוטים",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 57748,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "WmDpQ43b",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך א'. חלק ב'. הסתכלות פנימית. פרק ט', אות קי\"ד (מוקלט מתאריך 25.12.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-12-02",
+    "original_language": "he",
+    "reason": "שיעור בתלמוד עשר הספירות של בעל הסולם שבו מופיעים שרטוטים רבים (שרטוט מס' 1 עד 6) וההסברים מתבססים עליהם ישירות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "יש חכמה, ויש בה עשר ספירות (ראו <em>שרטוט</em> מס' 3)\n\n\n\n<em>שרטוט</em> מס' 3\n\n\"שבחכמה הכללית\", חכמה וכתר ובינה ."
+     },
+     {
+      "field": "content.language",
+      "text": "זה מה שיש לה מאור ישר, וזה מה שיש לה מאור חוזר (ראו <em>שרטוט</em> מס' 2) \n\n<em>שרטוט</em> מס' 2\n\nמה אני רוצה להגיד בזה"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס' 1\n\nלכן החוק הוא שתמיד יש לנו עשר ספירות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rtC5MW7D",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. פתיחה לחכמת הקבלה  (מוקלט מתאריך 31.05.2001)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-07-15",
+    "original_language": "he",
+    "reason": "שיעור בפתיחה לחכמת הקבלה של בעל הסולם שבו מוצגים ומוסברים שרטוטים רבים (שרטוט מס' 7 עד 10).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס' 7\n\n\nתלמיד: גלגלתא, ע\"ב ס\"ג וכל זה נוצרים אחרי שיש מסך ואור חוזר במלכות."
+     },
+     {
+      "field": "content.language",
+      "text": "רק הבדל הוא בזה, שבאדם הראשון חלק המלכות לגמרי לא ניתן לשימוש (ראו <em>שרטוט</em> מס' 10)."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס' 10\n\nלכן הם דומים, ויכולים להיות אחד בתוך השני."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7AEd9J0H",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך א'. חלק א'. פרק א', אות ג'  (מוקלט מתאריך 13.08.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-08-06",
+    "original_language": "he",
+    "reason": "שיעור מתלמוד עשר הספירות של בעל הסולם הכולל הפניות לשרטוטים מס' 1 עד 4 ומבוסס עליהם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס' 2\n\nתלמיד: הוא כותב \"הסתלקות הרצון לקבל מן בחינה הד' הזאת\". מה זאת אומרת?"
+     },
+     {
+      "field": "content.language",
+      "text": "זאת התוספת שלכן בחינה ד' נקראת \"נאצל\" או \"נברא\" (ראו <em>שרטוט</em> מס' 1)."
+     },
+     {
+      "field": "content.language",
+      "text": "ובסופו של דבר על ידי קו הוא מגיע שוב לעיגול (ראו <em>שרטוט</em> מס' 3)."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MJAZyKkz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך א'. חלק א'. פרק א'  (מוקלט מתאריך 15.08.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-08-16",
+    "original_language": "he",
+    "reason": "שיעור מתלמוד עשר הספירות של בעל הסולם שבו מופיעים שרטוטים מס' 2 עד 4 כחלק מההסבר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "של דבקות, וכאן מתגלה אור של הטבע, של הבהמה שצריכה לחיות, שפשוט מקבלת ונהנית ללא שום קשר לכוונה (ראו <em>שרטוט</em>"
+     },
+     {
+      "field": "content",
+      "text": "דאין סוף מחליטה, היא מבינה שאומנם תהיה קבלה, בתוך הרצון זו קבלה, אבל לפי הכוונה זו תהיה נתינה (ראו <em>שרטוט</em>"
+     },
+     {
+      "field": "content",
+      "text": "זה כל התיקון (ראו <em>שרטוט</em> מס' 2). \n\n\n<em>שרטוט</em> מס' 2\n\nכל העבודה שלנו היא בכוונה בלבד."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sgqDqGHD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. פתיחה לחכמת הקבלהבעל הסולם. פתיחה לחכמת הקבלה, אות ק\"כ (מוקלט מתאריך 22.10.2006)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-09-06",
+    "original_language": "he",
+    "reason": "שיעור מתוך פתיחה לחכמת הקבלה של בעל הסולם שבו מוצגים שרטוטים מס' 1 עד 5 ומוסברים בהמשך השיעור.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "הזיווג על הגדלות אינו עניין פשוט: תחילה מאירה נקודת החולם לכתר דנקודים (ראה <em>שרטוט</em> מס 1, חץ מס. 1); אבא"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס. 5\n \n\nבעולם הרוחני אנו מעבירים את החיים, החיות והתענוגים, מהבורא, דרכנו, לאחרים."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס. 1\n\n\n\n\nאור החכמה שנמשך לזו\"ן הגדולים גורם לשבירת הכלים ולהזדככות המסכים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DvjvkXKN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. פתיחה לחכמת הקבלה  (מוקלט מתאריך 31.05.2001)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-07-13",
+    "original_language": "he",
+    "reason": "שיעור מתוך פתיחה לחכמת הקבלה של בעל הסולם שבו מופיעים שרטוטים מס' 1 עד 4 בהקשר ישיר להסבר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס' 4\n\nתלמיד: האם האור הזה לא עובר דרך ס'?\t \nאלו כבר תיקונים שאני לא רוצה לנגוע בהם."
+     },
+     {
+      "field": "content.language",
+      "text": "אנחנו מכירים את זה עוד מד' בחינות דאור ישר (ראו <em>שרטוט</em> מס' 4).\nאיך ז\"ת דבינה בנויה?"
+     },
+     {
+      "field": "content.language",
+      "text": "יש לנו בשבירה גוף אחד שהתפשט עד הסוף על ד'/ג' וזה נקרא מלך דעת (ראו <em>שרטוט</em> מס' 2)."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zjORsrVt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. פתיחה לחכמת הקבלה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-08-29",
+    "original_language": "he",
+    "reason": "שיעור מתוך פתיחה לחכמת הקבלה של בעל הסולם הכולל שרטוטים מס' 2 עד 6 ומתייחס אליהם בהרחבה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן על רשימו א' שורש יוצא ראש בלי גוף שנקרא \"ראש הדעת\" (ראה <em>שרטוט</em> מס. 6)."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס. 5\n \n\n\"והגוף שלו הוא מוציא מהחזה ולמטה בב\"ש ת\"ת עד סיום הת\"ת."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס. 2\n\n\n\n\nלאחר הזדככות הרשימות ג' ב' נשארות רשימות ב' א'."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kMZd5v1v",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך א'. חלק ב'. הסתכלות פנימית. פרק ט', אות ק\"ה (מוקלט מתאריך 24.12.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-12-01",
+    "original_language": "he",
+    "reason": "שיעור מתלמוד עשר הספירות של בעל הסולם שבו מופיעים שרטוטים מס' 1, 2 ו-4 בתוך ההסברים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(ראו <em>שרטוט</em> מס' 2).\n\n\n<em>שרטוט</em> מס' 2\n\nאות ק\"ח\nבחסד ו' דאו\"י, וד' דאו\"ח. בגבורה ה'\nדאו\"י וה' דאו\"ח."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>שרטוט</em> מס' 1\n\nתלמיד: אני מבין שיש אור חוזר, אבל מה זה כל הספירות בתוכו?"
+     },
+     {
+      "field": "content.language",
+      "text": "אין במלכות אור ישר, יש במלכות רק אור חוזר (ראו <em>שרטוט</em> מס' 1)."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wfggQute",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שרטוטים שלנו לתלמידים מתחילים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2016-06-09",
+    "original_language": "en",
+    "reason": "שיעור בשם \"שרטוטים שלנו לתלמידים מתחילים\" ומתאים ישירות לנושא השרטוטים בלימוד הקבלה, בצורה נגישה לקהל רחב.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שרטוטים</em> שלנו לתלמידים מתחילים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0CKnakyA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שרטוטים על בסיס המאמר פתיחה לחמת הקבלה אותיות יז-כט",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-01-01",
+    "original_language": "he",
+    "reason": "סדרת שיעורי שרטוטים של הרב לייטמן על בסיס המאמר \"פתיחה לחכמת הקבלה\", אותיות יז-כט, ישירות על נושא השרטוטים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שרטוטים</em> על בסיס המאמר פתיחה לחמת הקבלה אותיות יז-כט"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KJdGp5Wg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שרטוטים על בסיס המאמר פתיחה לחמת הקבלה אותיות ל-מ״ה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-01-01",
+    "original_language": "he",
+    "reason": "שיעור שרטוטים על בסיס \"פתיחה לחכמת הקבלה\", אותיות ל-מ״ה, ישירות על נושא השרטוטים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שרטוטים</em> על בסיס המאמר פתיחה לחמת הקבלה אותיות ל-מ״ה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tZy0LlzJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שרטוטים על בסיס המאמר פתיחה לחמת הקבלה אותיות א-טז",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-01-01",
+    "original_language": "he",
+    "reason": "שיעור שרטוטים על בסיס \"פתיחה לחכמת הקבלה\", אותיות א-טז, ישירות על נושא השרטוטים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שרטוטים</em> על בסיס המאמר פתיחה לחמת הקבלה אותיות א-טז"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vj2hP6cR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שרטוטים על בסיס המאמר פתיחה לחמת הקבלה אותיות מו-צא",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-01-01",
+    "original_language": "he",
+    "reason": "שיעור שרטוטים על בסיס \"פתיחה לחכמת הקבלה\", אותיות מו-צא, ישירות על נושא השרטוטים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שרטוטים</em> על בסיס המאמר פתיחה לחמת הקבלה אותיות מו-צא"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lT0arVYQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שרטוטים על בסיס המאמר פתיחה לחמת הקבלה אותיות צב-קפח",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-01-01",
+    "original_language": "he",
+    "reason": "שיעור שרטוטים על בסיס \"פתיחה לחכמת הקבלה\", אותיות צב-קפח, ישירות על נושא השרטוטים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שרטוטים</em> על בסיס המאמר פתיחה לחמת הקבלה אותיות צב-קפח"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ESGSjcdU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן - בלי שרטוטים בתע\"ס",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2025-08-18",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן על השימוש בשרטוטים בלימוד תע\"ס, ומתייחסת ישירות לנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בלי <em>שרטוטים</em> בתע\"ס\n\nשיחה עם הרב ד\"ר מיכאל לייטמן 28.08.25 – אחרי עריכה\n\n\nדודי: הם לומדים תע\"ס שאנחנו"
+     },
+     {
+      "field": "title",
+      "text": "שיחה עם הרב לייטמן - בלי <em>שרטוטים</em> בתע\"ס"
+     },
+     {
+      "field": "content.language",
+      "text": "לתלמידים שלנו עדיף היום בלי <em>שרטוטים</em>, גם לעצמם, רק להקשיב ולהיות עם עצמם. \nכן, ודאי שלעצמם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2Cn6wE8Y",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, כט. כשבאים הרהורים לאדם  (מוקלט מתאריך 22.10.2021)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-26",
+    "original_language": "he",
+    "reason": "שיעור על כתבי בעל הסולם (שמעתי) שבו מוצגים שרטוטים מס' 1 עד 3 ובהם דיון על השרטוט.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "נניח שישנה מטרה ואנחנו נמצאים למטה (ראו <em>שרטוט</em> מס' 1), אנחנו לא יכולים להגיע למטרה בצורה ישירה, זה בלתי"
+     },
+     {
+      "field": "content.language",
+      "text": "נגיד שאני נמצא כאן, (ראו <em>שרטוט</em> מס' 1, נקודה אדומה) אני תמיד צריך למדוד את עצמי, כלפי מה אני נמצא במצב"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: <em>בשרטוט</em> שעשית אמרת שככל שאנחנו עולים למעלה, כך המצב שלנו קצר יותר וחשוב יותר. מה זה אומר?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "D5VZ0xnz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך א'. חלק ב'. לוח התשובות לפירוש המלות",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-12-22",
+    "original_language": "he",
+    "reason": "שיעור בלוח התשובות לפירוש המלים בתלמוד עשר הספירות של בעל הסולם, שמפנה לשרטוטים מס' 1 עד 5.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "נכון שהוא מקבל יותר חיות או פחות חיות גם בהתאם לרוחניות, אבל הוא חי (ראו <em>שרטוט</em> מס' 5)."
+     },
+     {
+      "field": "content.language",
+      "text": "אין לא גוף ולא ראש לפני שקורית הפעולה הזאת שנקראת \"ראש הפרצוף\" (ראו <em>שרטוט</em> מס' 3)."
+     },
+     {
+      "field": "content.language",
+      "text": "חייבות להיות בחינות שורש, א', ב', ג', ד' בתוך בחינה ד' (ראו <em>שרטוט</em> מס' 1)."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mxcIif7L",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך ב'. חלק ו', אות כ'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-11-23",
+    "original_language": "he",
+    "reason": "שיעור מתוך \"בעל הסולם. תלמוד עשר הספירות\" שדן בשרטוטים שנלמדו בפתיחה ובתע\"ס ובהבנתם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "יכולים לראות את זה בארכיון, אבל בסופו של דבר אנחנו צריכים להימנע מזה, אחרת בעל הסולם היה מכין המון <em>שרטוטים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "אולי כדאי כל כמה שיעורים לעשות שיעור מסכם עם <em>שרטוטים</em> בשביל להבין את מה שהרגשנו לפי <em>השרטוטים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "לבעל הסולם אין <em>שרטוטים</em>, רק בסוף ספר \"האילן\", והם מתארים את היחסים בין הפרצופים והעולמות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-46732",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "לעבור דרך המחסום – על פי השרטוט או בלעדיו?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-11-12",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שמתייחס למושג השרטוט בלימוד הקבלה ולדרך ההבנה שמתחילה ממנו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": ", אנחנו מעוררים על ידי הלימוד את האור העליון שמחבר אותנו, ודווקא מתוך החיבור אנחנו מתחילים להבין את <em>השרטוט</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe20",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שרטוטים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור בוקר",
+  "weight": 49.75,
+  "comment": "אין שרטוטים?",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons",
+    "result_type": "landing_pages",
+    "uid": "lessons",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:53:30"
+}

@@ -1,0 +1,170 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "CP7TYbSP",
+    "title": "הרווח ביציאה לעשירייה העולמית - התכווצות והתפשטות",
+    "content_type": "LIKUTIM",
+    "date": "2019-11-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "jSTiVuT4",
+    "title": "יונקים גדלות המטרה מהחברים",
+    "content_type": "LIKUTIM",
+    "date": "2022-01-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "oR4gtgR7",
+    "title": "רב\"ש > מאמרים > סדר ישיבת התועדות",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "cS8uJvVH",
+    "title": "שיעור בנושא \"להשיג מגע עם הבורא\"",
+    "content_type": "LESSON_PART",
+    "date": "2025-01-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "6eUIkaZh",
+    "title": "רב\"ש. רשומה 17. ענין שכינה",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-23",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "f7xtwear",
+    "title": "תפילה קודם תפילה",
+    "content_type": "LIKUTIM",
+    "date": "2025-10-04",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "vMcdZ1OR",
+    "title": "שונות > מתחברים אל המקור > סדר ישיבת החברים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "4-38773",
+    "title": "מקובלים על העבודה הרוחנית בקבוצה – חלק ט\"ז",
+    "content_type": null,
+    "date": "2011-08-14",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "XIlMX8fb",
+    "title": "להשיג מגע עם הבורא",
+    "content_type": "LIKUTIM",
+    "date": "2025-01-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "MEhIgU2U",
+    "title": "יונקים גדלות המטרה מהחברים",
+    "content_type": "LIKUTIM",
+    "date": "2022-01-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ryeMmQsl",
+    "title": "העוצמה הרוחנית שבהתאספות הפיזית",
+    "content_type": "LIKUTIM",
+    "date": "2024-07-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "NRZ6vnyx",
+    "title": "הכנה לשיעור",
+    "content_type": "LESSON_PART",
+    "date": "2013-06-04",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "4-6468",
+    "title": "מן המקורות 04.02.10",
+    "content_type": null,
+    "date": "2010-02-04",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "GEFLQpnJ",
+    "title": "חשיבות ההשתתפות בפעולות חברתיות",
+    "content_type": "LIKUTIM",
+    "date": "2024-07-29",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 5.3,
+ "tool": "search",
+ "arguments": {
+  "query": "איך להגדיל את חשיבות הבורא",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

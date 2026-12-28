@@ -1,0 +1,187 @@
+{
+ "query": {
+  "id": "lhe17",
+  "kind": "legacy",
+  "language": "he",
+  "query": "רב\"ש",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מקובל",
+  "weight": 52.6,
+  "comment": "group - mekorot",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources",
+    "result_type": "landing_pages",
+    "uid": "library",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/5i0S9RMc?language=he",
+    "result_type": "units",
+    "uid": "5i0S9RMc",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_ssPpRE7p_NreYiGEg",
+    "result_type": "tags",
+    "uid": "NreYiGEg",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.43,
+ "total": 15951,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "library",
+   "score": 3000,
+   "title": "landing page: library",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "rabash_lessons",
+   "score": 1673.854,
+   "title": "landing page: rabash_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "NreYiGEg",
+   "score": 976.812,
+   "title": "חכמת הקבלה - מקובלים - הרב\"ש (הרב ברוך שלום הלוי אשלג)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "NreYiGEg",
+   "score": 976.812,
+   "title": "חכמת הקבלה - מקובלים - הרב\"ש (הרב ברוך שלום הלוי אשלג)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "z8wvL3MA",
+   "score": 937.032,
+   "title": "חכמת הקבלה - מקובלים - הרב\"ש (הרב ברוך שלום הלוי אשלג) - יום השנה להסתלקותו של  הרב\"ש",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "YRomv9ar",
+   "score": 677.998,
+   "title": "רב\"ש. אגרת נב",
+   "date": "2026-05-21",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "rF8gIgIJ",
+   "score": 669.521,
+   "title": "לימוד מעמיק של מאמרי הרב\"ש",
+   "date": "2026-12-15",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "SKwyIFxT",
+   "score": 669.456,
+   "title": "רב\"ש. מאמר התשובה. 27 (1985)",
+   "date": "2026-11-05",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "QmYiEb0s",
+   "score": 668.014,
+   "title": "רב\"ש. ענין שמחה. 19 (1986)",
+   "date": "2026-05-07",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "yFyJEgfb",
+   "score": 662.544,
+   "title": "רב״ש. אגרות",
+   "date": "2024-07-19",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "dMF7dWt0",
+   "score": 661.829,
+   "title": "רב\"ש. ענין למעלה מהדעת. 21 (1986)",
+   "date": "2026-02-06",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "rSAmg7qG",
+   "score": 661.647,
+   "title": "רב\"ש. לשמה ושלא לשמה. 29 (1986)",
+   "date": "2026-01-27",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "4qZaJoA1",
+   "score": 658.652,
+   "title": "רב\"ש. ההבדל בין צדקה למתנה. 24 (1986)",
+   "date": "2026-05-20",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "Ceht63Be",
+   "score": 656.745,
+   "title": "רב\"ש. מטרת החברה - א. 1-1 (1984)",
+   "date": "2026-01-17",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "I8zcRkGw",
+   "score": 656.216,
+   "title": "רב\"ש. הנרות הללו קדש הם. 12 (1991)",
+   "date": "2025-12-21",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

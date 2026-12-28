@@ -1,0 +1,512 @@
+{
+ "session_id": "e108f3eee009375d100417999f583bed",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "e108f3eee009375d100417999f583bed",
+  "cache_hit": false,
+  "query": "zohar",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 46394,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "ih6yIZN1",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All. Introduction of The Book of Zohar",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2025-10-25",
+    "reason": "Introductory collection on The Book of Zohar from the 'Zohar for All' series, suited to a broad audience searching for the term.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All. Introduction of The Book of <em>Zohar</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "i3z8u1ip",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All. Introduction of The Book of Zohar",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2024-03-28",
+    "reason": "Introductory collection on The Book of Zohar from the 'Zohar for All' series, suited to a broad audience searching for the term.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All. Introduction of The Book of <em>Zohar</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "TvjI12EN",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Introduction of the book of Zohar ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-01-21",
+    "reason": "Collection dedicated to the introduction of The Book of Zohar, a direct introduction to the main text.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Introduction of the book of <em>Zohar</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "02Z6onuY",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All. Introduction of The Book of Zohar",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2020-08-29",
+    "reason": "Introductory collection on The Book of Zohar from the 'Zohar for All' series, suited to a broad audience searching for the term.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All. Introduction of The Book of <em>Zohar</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "QpoP3NiP",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All. Introduction of The Book of Zohar",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2020-01-13",
+    "reason": "Introductory collection on The Book of Zohar from the 'Zohar for All' series, suited to a broad audience searching for the term.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All. Introduction of The Book of <em>Zohar</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "AwGBQX2L",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "This is the root source item for The Book of Zohar, the primary text matching the query 'zohar'.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "N2UjoSa1",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-01-03",
+    "reason": "'Zohar for All' collection covering The Book of Zohar in an accessible format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "R25HIPAm",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-12-29",
+    "reason": "'Zohar for All' collection covering The Book of Zohar in an accessible format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "FbNAUthR",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2020-03-23",
+    "reason": "'Zohar for All' collection covering The Book of Zohar in an accessible format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "AT7IPye6",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2019-11-28",
+    "reason": "'Zohar for All' collection covering The Book of Zohar in an accessible format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "WugaxqS6",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Zohar for All",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2019-08-15",
+    "reason": "'Zohar for All' collection covering The Book of Zohar in an accessible format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Zohar</em> for All"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "kVVhuoxu",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 13 > Tikuney Zohar",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Tikuney Zohar is a section of the Zohar for All collection, directly within the Zohar text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 13 &gt; Tikuney <em>Zohar</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5EcABSEr",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Jethro",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar, Jethro is a portion of the Zohar for All collection, and the search highlights show direct Zohar passages.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "We could ask why The <em>Zohar</em> takes a different order here in the seven righteous that correspond to the"
+     },
+     {
+      "field": "content.language",
+      "text": "First, The <em>Zohar</em> explains the death of the children, which comes through the middle line in the world"
+     },
+     {
+      "field": "content.language",
+      "text": "The <em>Zohar</em> interprets the three lines united by the middle line, which is the face of a man."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VnorG0pb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, VaEtchanan",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar, VaEtchanan is a portion of the Zohar for All collection, with highlights matching the term Zohar in the text.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "This is the precision that The <em>Zohar</em> makes, that this zone expands from the point that stands between"
+     },
+     {
+      "field": "content.language",
+      "text": "Hence, in a place where The <em>Zohar</em> wants to clarify the measure of the revealed light in the lines or"
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 10 &gt; New <em>Zohar</em>, VaEtchanan"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IPGwdkek",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Naso",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar, Naso is a portion of the Zohar for All collection, a direct Zohar source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 10 &gt; New <em>Zohar</em>, Naso"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fvoatVgM",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Hukat",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar, Hukat is a portion of the Zohar for All collection, a direct Zohar source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 10 &gt; New <em>Zohar</em>, Hukat"
+     },
+     {
+      "field": "content",
+      "text": "New <em>Zohar</em>, Hukat\nThey Journeyed from Mount Hor\n1."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xGk6fQAx",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Matot",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar, Matot is a portion of the Zohar for All collection, a direct Zohar source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 10 &gt; New <em>Zohar</em>, Matot"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KeWP6tLN",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, VaYera",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar, VaYera is a portion of the Zohar for All collection, a direct Zohar source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Zohar</em> Hadash – VaYera\nAbraham Will Surely Become\n1) “And Abraham will surely become a great nation.”"
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 9 &gt; New <em>Zohar</em>, VaYera"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kQjCACFy",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 >  New Zohar, BaHar",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar, BaHar is a portion of the Zohar for All collection, a direct Zohar source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 10 &gt;  New <em>Zohar</em>, BaHar"
+     },
+     {
+      "field": "content.language",
+      "text": "New <em>Zohar</em>, BaHar\nTo Bequeath Those Who Love Me with Substance\n1."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "r6bbryoa",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Tzav",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "New Zohar, Tzav is a portion of the Zohar for All collection, a direct Zohar source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 9 &gt; New <em>Zohar</em>, Tzav"
+     },
+     {
+      "field": "content.language",
+      "text": "New <em>Zohar</em>, Tzav\nBurnt Offering\n1."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1ZauIeHo",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Acharei",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Original source text from the New Zohar (Acharei), providing direct source material on the Zohar.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 10 &gt; New <em>Zohar</em>, Acharei"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YKPTFv0l",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Balak",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Original source text from the New Zohar (Balak), providing direct source material on the Zohar.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "The four phases Tohu, Bohu, darkness, and the spirit of God, have already been explained in The <em>Zohar</em>"
+     },
+     {
+      "field": "content",
+      "text": "New <em>Zohar</em>, Balak\nThe Creator’s Delights with the Righteous in the Garden of Eden\n1."
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 10 &gt; New <em>Zohar</em>, Balak"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Zn8UxZLY",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Trumah",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Original source text from the New Zohar (Trumah), providing direct source material on the Zohar.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "New <em>Zohar</em>, Trumah\nThe Order of the Morning Prayer\n1."
+     },
+     {
+      "field": "title",
+      "text": "Rashbi &gt; <em>Zohar</em> for All &gt; Vol. 9 &gt; New <em>Zohar</em>, Trumah"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len02",
+  "kind": "legacy",
+  "language": "en",
+  "query": "zohar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "זוהר",
+  "weight": 1578.0,
+  "comment": "1st result: links to text of Zohar. 2nd result onward, chronological listing of Zohar lessons from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/engkab/the-zohar/study-the-zohar",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/yUcfylRm",
+    "result_type": "sources",
+    "uid": "yUcfylRm",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/programs?topic=0db5BBS3_fF9Awl9y_m3u0BC6T",
+    "result_type": "tags",
+    "uid": "m3u0BC6T",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons?source=rh_AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:54:22"
+}

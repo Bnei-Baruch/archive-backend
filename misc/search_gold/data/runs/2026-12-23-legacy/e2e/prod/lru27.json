@@ -1,0 +1,407 @@
+{
+ "session_id": "340c8e095aee591a24bc312adfcfede2",
+ "seconds": 304.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "340c8e095aee591a24bc312adfcfede2",
+  "cache_hit": false,
+  "query": "семинары",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 40035,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "1-306973",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Зачем нужны семинары?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-12-25",
+    "original_language": "ru",
+    "reason": "Статья «Зачем нужны семинары?» напрямую объясняет назначение семинаров в группе как формы духовного действия и объединения.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Поэтому на сегодняшний день нет ничего более действенного, чем <em>семинары</em>, где все мы пронизаны одной целью"
+     },
+     {
+      "field": "content.language",
+      "text": "один другого, быть равными, говорить на определенную тему, которую задает руководитель <em>семинара</em>, и затем"
+     },
+     {
+      "field": "content.language",
+      "text": "Если в течение <em>семинара</em> поднимаются от пяти до десяти вопросов, которые люди обсуждают, то это помогает"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-259253",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Средство объединения: семинары",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-01-28",
+    "original_language": "ru",
+    "reason": "Статья «Средство объединения: семинары» описывает семинары как инструмент объединения в группе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*Реплика:* В последние годы мы ввели такое средство объединения в группе, как <em>семинары</em>."
+     },
+     {
+      "field": "content",
+      "text": "*Ответ:* <em>Семинары</em> нужны, для того чтобы не пускать на самотек объединение в десятке , а дать людям и"
+     },
+     {
+      "field": "title",
+      "text": "Средство объединения: <em>семинары</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uMU60fNV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар промежуточных итогов",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-01-09",
+    "original_language": "ru",
+    "reason": "Семинар промежуточных итогов — прямое соответствие запросу «семинары».",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинар</em> промежуточных итогов"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JUuj1bI3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар мирового кли",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-01-07",
+    "original_language": "ru",
+    "reason": "Семинар мирового кли — прямое соответствие запросу, относится к мировому кли.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинар</em> мирового кли"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GRXvLhbH",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар подготовки вопросов в десятках",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-01-08",
+    "original_language": "ru",
+    "reason": "Семинар подготовки вопросов в десятках — прямое соответствие запросу, посвящён работе в десятках.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинар</em> подготовки вопросов в десятках"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-76458",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Семинары, семинары, семинары…",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-04-28",
+    "original_language": "ru",
+    "reason": "Блог-пост «Семинары, семинары, семинары…» посвящен семинарам: как настроиться на них, как их проводить и чего избегать.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинары</em>, <em>семинары</em>, <em>семинары</em>…"
+     },
+     {
+      "field": "content.language",
+      "text": "Что я, как участник, передаю всей группе во время <em>семинара</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "**\n\n*Вопрос:* Как правильно настроиться на <em>семинар</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wAFItkRQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар единства",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-12-10",
+    "original_language": "he",
+    "reason": "Семинар единства — прямое соответствие запросу «семинары».",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинар</em> единства"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nDtpH1PR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар 2",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-12-03",
+    "original_language": "he",
+    "reason": "Семинар 2 — прямое соответствие запросу «семинары».",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинар</em> 2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "woyXVmwh",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар \"Итоги конгресса\"",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-12-04",
+    "original_language": "en",
+    "reason": "Семинар «Итоги конгресса» — прямое соответствие запросу, тема связана с итогами конгресса.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинар</em> \"Итоги конгресса\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IIOpL5vh",
+    "origin": "original",
+    "result_type": "units",
+    "title": " Семинар \"Игра\"",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2019-05-25",
+    "original_language": "he",
+    "reason": "Семинар «Игра» — прямое соответствие запросу «семинары».",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинар</em> \"Игра\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "iuDy43Lv",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар по статье Бааль Сулама. Мир",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-01-01",
+    "original_language": "he",
+    "reason": "Семинар по статье Бааль Сулама «Мир» с лектором Михаэлем Лайтманом — семинар по статье Бааль Сулама.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Семинар</em> по статье Бааль Сулама. Мир"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hpADVDdf",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Посланники единства 2",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-08-09",
+    "reason": "Коллекция «Посланники единства 2» содержит учебный семинар о practical инструментах объединения и отдачи.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Учебный <em>семинар</em>: практические инструменты объединения и отдачи"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "Hkcr2ePo",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Посланники единства 1",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-07-26",
+    "reason": "Коллекция «Посланники единства 1» содержит учебный семинар о практических инструментах объединения и отдачи.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Учебный <em>семинар</em>: практические инструменты объединения и отдачи"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "D6XD0jIc",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар единства\t",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-01-09",
+    "original_language": "he",
+    "reason": "Юнит «Семинар единства» относится к семинарам единства, как запрошено.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qgxsTVR8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар единства\t",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-01-06",
+    "original_language": "he",
+    "reason": "Юнит «Семинар единства» относится к семинарам единства, как запрошено.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kRaTunHk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар единства\t",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-15",
+    "original_language": "he",
+    "reason": "Юнит «Семинар единства» относится к семинарам единства, как запрошено.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "R5vQUBtk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар единства\t",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-13",
+    "original_language": "he",
+    "reason": "Юнит «Семинар единства» относится к семинарам единства, как запрошено.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "g0m9fOD3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Весенний конгресс 2005. Семинар \"Структура предприятия\" ",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2005-04-24",
+    "original_language": "ru",
+    "reason": "Семинар «Структура предприятия» в рамках Весеннего конгресса 2005 — семинар, но в составе конгресса.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Весенний конгресс 2005. <em>Семинар</em> \"Структура предприятия\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EDgaex3m",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Семинар",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-03",
+    "original_language": "he",
+    "reason": "Юнит «Семинар» напрямую соответствует запросу по названию.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru27",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "семинары",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Workshops",
+  "weight": 40.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/cu/XAN8FLr3",
+    "result_type": "units",
+    "uid": "XAN8FLr3",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/ML6cughQ",
+    "result_type": "units",
+    "uid": "ML6cughQ",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:44:13"
+}

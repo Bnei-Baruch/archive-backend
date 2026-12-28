@@ -1,0 +1,58 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "posts",
+    "mdb_uid": "3-109842",
+    "title": "¿Por qué parece que tras el esfuerzo, en lugar de progresar, retrocedemos?",
+    "content_type": null,
+    "date": "2025-05-18",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Si invertimos esfuerzo y sentimos que retrocedemos, indica que estamos experimentando la revelación de"
+     },
+     {
+      "text": "Y, en efecto, retrocedemos, nos alejamos de la espiritualidad."
+     },
+     {
+      "text": "En primer lugar, la persona misma pasa por la Majsom y transforma su deseo de recibir en «por el bien"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "3-114418",
+    "title": "Sigue a Moisés con los ojos cerrados",
+    "content_type": null,
+    "date": "2026-05-25",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*¿Qué significa seguir a Moisés, si él está en un plano espiritual y el pueblo en el material?"
+     },
+     {
+      "text": "Por eso no entró en la Tierra de Israel junto con todo el pueblo."
+     },
+     {
+      "text": "*Respuesta:*\n\nEn otras palabras, estás dispuesto a esforzarte, consciente de que sin esfuerzo no se consigue"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 1.02,
+ "tool": "search",
+ "arguments": {
+  "query": "¿por qué parece que tras el esfuerzo, en lugar de progresar, retrocedemos?",
+  "language": "es",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

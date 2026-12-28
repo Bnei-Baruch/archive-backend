@@ -1,0 +1,319 @@
+{
+ "session_id": "7a8cc5f42cc81797c921790e0796842e",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "7a8cc5f42cc81797c921790e0796842e",
+  "cache_hit": false,
+  "query": "שיחות",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 50166,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "EBc96va7",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שיחות על הדרך",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2026-12-19",
+    "reason": "התוכנית \"שיחות על הדרך\" היא תוכנית פופולרית של שיחות הרב עם תלמידיו, ומתאימה ישירות לחיפוש המונח \"שיחות\".",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שיחות</em> על הדרך"
+     },
+     {
+      "field": "description.language",
+      "text": "<em>שיחות</em> הרב עם תלמידיו במהלך היום"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "YvPmFc3Z",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שיחות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-09-21",
+    "reason": "אוסף \"שיחות\" מכיל שיחות שונות עם הרב ד\"ר מיכאל לייטמן, וזו התאמה ישירה למונח החיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "<em>שיחות</em> שונות עם הרב ד״ר מיכאל לייטמן"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "LWAzBfi4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב לייטמן בשיחה עם הכלי הישראלי על המלחמה בישראל",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות",
+    "date": "2023-10-20",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן על המלחמה בישראל, עם הכלי הישראלי. הכותרת מתאימה לחיפוש שיחות, אך התוכן עוסק בנושא ספציפי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "לא יכולנו להעביר את השינויים שהיינו צריכים לקבל <em>בדרך</em> טובה, <em>בדרך</em> תורה ולא בסגנון של ייסורים ודברים קשים"
+     },
+     {
+      "field": "content",
+      "text": "כחבר \"בני ברוך\", מה אני יכול לתרום להם, כאשר אנחנו יודעים שזו אוכלוסייה חילונית, <em>בדרך</em> כלל קיבוצים או"
+     },
+     {
+      "field": "content",
+      "text": "האם אתה חושב שאנחנו <em>בדרך</em> להתגלגל למשהו הרבה יותר גדול?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UT4zNhs1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן על מאמר הרב\"ש \"עשה לך רב וקנה לך חבר - א\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות",
+    "date": "2024-09-19",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן על מאמר הרב\"ש \"עשה לך רב וקנה לך חבר\". מדובר בשיחה על מאמר של הרב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואז אתה <em>דרך</em> האויב הזה שרוצה לפגוע בך, אתה מנסה לדון אותו לכף זכות <em>ודרך</em> זה אתה מתחיל להבין מה הבורא רוצה"
+     },
+     {
+      "field": "content.language",
+      "text": "מושי: אתה לא יכול לזהות <em>דרך</em> כל המקרים האלו, <em>דרך</em> האישה, הילדים, הבוס בעבודה את הכוח העליון איך הוא פועל"
+     },
+     {
+      "field": "content.language",
+      "text": "אדם שהולך <em>בדרך</em> יש לו כלים דקבלה.\nכן.\n\nרואי: כדי שהוא יהיה ברוחנית צריך שיהיו לו כלים דהשפעה.\nכן."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PR0OoeeO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן על מאמר הרב\"ש \"תפלת רבים\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות",
+    "date": "2024-09-21",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן על מאמר הרב\"ש \"תפלת רבים\". מדובר בשיחה על מאמר של הרב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ועתה, אם הוא רוצה שה' יעזור לו ללכת <em>בדרך</em> של השפעה נקיה וטהורה בלי שום עירוב דקבלה עצמית."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>בדרך</em> כלל אנחנו אומרים שרק עבור תכונת ההשפעה צריכים להתפלל, לזה הבורא עונה.\nכן."
+     },
+     {
+      "field": "content.language",
+      "text": "רואי: כשעובר השפע <em>דרך</em> האדם הוא מתפתח מזה?\nכן, ודאי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OEz42AKh",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה בנושא \"שאלות של נשים מהכלי העולמי\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות",
+    "date": "2018-12-12",
+    "original_language": "he",
+    "reason": "שיחה בנושא \"שאלות של נשים מהכלי העולמי\" עם הרב לייטמן, המתאימה לחיפוש שיחות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "להתקשר ולראות השפעה הדדית ביניכן, ואיך שאתן עוזרות ולוחצות על הגברים, עוזרות להם גם קצת יותר להתעורר <em>בדרך</em>"
+     },
+     {
+      "field": "content",
+      "text": "עובר מצבים לא נעימים, קשים ואפילו מסוכנים, וזה סימן שאנחנו לא כל כך מושכים את העולם להתפתחות הטובה, <em>בדרך</em>"
+     },
+     {
+      "field": "content",
+      "text": "תשלחו לכאן את השאלות הבוערות באמת, שמפריעות <em>בדרך</em>, ואני אשתתף."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "n8by3KC6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה ביער בן שמן",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות",
+    "date": "2019-12-11",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן ביער בן שמן. הכותרת היא שיחה, אך אין בה נושא מפורש בכותרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אני צריך לקבוע מה שנקרא \"עבודה רוחנית\" על טקסטים שאנחנו לומדים, לחזור עליהם בחומר של בעל הסולם, משם <em>בדרך</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שמעון: אם אפשר לסדר למרצה לינה במקום, ואז הוא ינהג בין 4 ל 6 וישמע <em>בדרך</em> את השיעור.\nרצוי."
+     },
+     {
+      "field": "content.language",
+      "text": "ברור לנו איך להגיע לערבות, <em>הדרך</em> ברורה, ברור שזה לוקח זמן. מה יש לפה לברר?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZhlEuYWR",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "מושגי יסוד בחכמת הקבלה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-09-29",
+    "reason": "סדרת שיחות עם הרב ד\"ר מיכאל לייטמן שמבררת את מושגי היסוד של חכמת הקבלה בצורה פשוטה ונגישה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "סדרת <em>שיחות</em> עם הרב ד\"ר מיכאל לייטמן, שמבררת את מושגי היסוד של חכמת הקבלה ומנגישה אותם בצורה פשוטה."
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "DqexjdGu",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "קבלה אקספרס",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-06-30",
+    "reason": "סדרת שיחות עם הרב ד\"ר מיכאל לייטמן על נושאים מגוונים, המתאימה למונח \"שיחות\" ולקהל רחב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "סדרת <em>שיחות</em> עם הרב ד\"ר מיכאל לייטמן על מגוון נושאים מרתקים כגון: אקטואליה ועתיד העולם, מדע, משפחה, העצמה"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "e7yLP2D2",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שיחות קודמות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2021-05-06",
+    "reason": "אוסף \"שיחות קודמות\" כולל שיחות קודמות עם הרב, ומתאים לחיפוש המונח \"שיחות\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שיחות</em> קודמות"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "TZywesWn",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > פרי חכם - שיחות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור של בעל הסולם בשם \"פרי חכם - שיחות\", המתאים לחיפוש המונח \"שיחות\" ומביא מקור מוסמך מכתבי המחבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "בעל הסולם &gt; פרי חכם - <em>שיחות</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zaJ2GJwp",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שיחות עם מקובל",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2010-04-28",
+    "reason": "סדרת \"שיחות עם מקובל\" עוסקת בשיחות עם מקובל ומתאימה לחיפוש המונח \"שיחות\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שיחות</em> עם מקובל"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe19",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שיחות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור קבלה כללי",
+  "weight": 52.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/YvPmFc3Z",
+    "result_type": "collections",
+    "uid": "YvPmFc3Z",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/lectures",
+    "result_type": "landing_pages",
+    "uid": "lectures",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:58:30"
+}

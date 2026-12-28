@@ -1,0 +1,180 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "vMcdZ1OR",
+    "title": "שונות > מתחברים אל המקור > סדר ישיבת החברים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "סדר ישיבת החברים\n1."
+     },
+     {
+      "text": "(הרב\"ש, מאמר 17, \"סדר ישיבת התוועדות\", 1986)\n\n3."
+     },
+     {
+      "text": "(הרב\"ש, מאמר 17, \"סדר ישיבת התוועדות\", 1986)\n\n4."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "5XeRMoSF",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-11-29",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Fiq1qWbc",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-10-25",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "FW0xhkrg",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-10-15",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "5rbgztvw",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-09-06",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "xBtNvHmt",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-07-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "jIySpYOx",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-05-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "he7dDCH4",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-03-15",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "kmpsYdi8",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-03-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "pB4211Av",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-02-17",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "WPjzbeZz",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-02-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "AU3kAmg0",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-02-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "gLWRuam7",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-01-18",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "RvJ2tSiL",
+    "title": "ישיבת החברים",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2025-09-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.54,
+ "tool": "search",
+ "arguments": {
+  "query": "ישיבת חברים",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

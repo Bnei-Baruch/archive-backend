@@ -1,0 +1,217 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "posts",
+    "mdb_uid": "4-17849",
+    "title": "לשוות חשיבות לבורא",
+    "content_type": null,
+    "date": "2010-12-17",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.845
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "o9MGAPC3",
+    "title": "חשיבות הבורא",
+    "content_type": "CLIP",
+    "date": "2015-09-10",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.808
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "JpoxGAQK",
+    "title": "חשיבות הבורא",
+    "content_type": "CLIP",
+    "date": "2015-08-07",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.808
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "X04v2Fl6",
+    "title": "חשיבות הבורא",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2014-11-28",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.808
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "4-132150",
+    "title": "שיחה על חשיבות הבורא",
+    "content_type": null,
+    "date": "2015-01-02",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.778
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "41LEXtYb",
+    "title": "גדלות הבורא",
+    "content_type": "LIKUTIM",
+    "date": "2021-11-06",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.704
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "jr6QGWTM",
+    "title": "גדלות הבורא",
+    "content_type": "LIKUTIM",
+    "date": "2019-04-05",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.704
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "0oOlPKE1",
+    "title": "גדלות הבורא",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2015-04-28",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.704
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "T6mjfxQv",
+    "title": "גדלות הבורא",
+    "content_type": "LESSON_PART",
+    "date": "2019-02-11",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.704
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "xBeWMCQo",
+    "title": "גדלות הבורא",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.704
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "XIlMX8fb",
+    "title": "להשיג מגע עם הבורא",
+    "content_type": "LIKUTIM",
+    "date": "2025-01-09",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.685
+   },
+   {
+    "result_type": "tweets",
+    "mdb_uid": "977109783672184833",
+    "title": null,
+    "content_type": null,
+    "date": "2018-03-23",
+    "description": "עליה רוחנית תיתכן במידת חשיבות הבורא, תכונת ההשפעה והאהבה. חשיבות הבורא תיתכן במידת חשיבות החיבור בקבוצה. חיבור, פירושו יציאה מעצמי אל החברים, שהיא גם היציאה לעולם העליון, לאמונה למעלה מהדעת, אל הבורא.",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.647
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "N0OAF05k",
+    "title": "חיים בגדלות הבורא",
+    "content_type": "LIKUTIM",
+    "date": "2020-02-27",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.64
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ULiBrqRx",
+    "title": "שיעור 1 - גדלות הבורא בעשירייה",
+    "content_type": "LESSON_PART",
+    "date": "2026-05-29",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.637
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "f7pcf6Yf",
+    "title": "דיון בנושא \"גדלות הבורא\"",
+    "content_type": "LESSON_PART",
+    "date": "2020-05-12",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.636
+   }
+  ]
+ },
+ "seconds": 7.45,
+ "tool": "gather",
+ "arguments": {
+  "query": "איך להגדיל את חשיבות הבורא",
+  "language": "he",
+  "size": 15,
+  "alternative_queries": [
+   "גדלות הבורא",
+   "חשיבות הבורא",
+   "רוממות הבורא"
+  ],
+  "semantic": false
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 76
+}

@@ -1,0 +1,501 @@
+{
+ "session_id": "d3713b1c59179f947d8ae9dde7ef39d7",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d3713b1c59179f947d8ae9dde7ef39d7",
+  "cache_hit": false,
+  "query": "הכנה לישיבת החברים",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 73273,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "4VmSTAqp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מה לדרוש מאסיפת חברים. 30 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-01-20",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על מאמר הרב\"ש \"מה לדרוש מאסיפת חברים\", שעוסק ישירות בהכנה לישיבת החברים ובאופן הגעה אליה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לא מזמן למדנו שנקודת הבחירה של האדם היא רק בביטול כלפי <em>החברים</em>, אבל <em>ההכנה</em> <em>לישיבת</em> <em>החברים</em>, זה איזה שהם מאמצים"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>הכנה</em> <em>לישיבת</em> <em>חברים</em>, זה כמו שאני הולך לנשף, לחתונה, לפסטיבל, לכזה אירוע גדול משמח, יפה, חזק שאין יותר ממנו"
+     },
+     {
+      "field": "content",
+      "text": "וגם לפני זה, כמו לכל האירועים החשובים, אנחנו צריכים לדעת איך מתקדמים, איך מכינים את עצמנו <em>לישיבת</em> חברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tiLZF77k",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס \"כולנו כאחד\" באיטליה, ישיבת הכנה חברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2018-07-26",
+    "original_language": "he",
+    "reason": "כותרת הפריט היא \"ישיבת הכנה חברים\" בכנס \"כולנו כאחד\" באיטליה, וזו התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס \"כולנו כאחד\" באיטליה, <em>ישיבת</em> <em>הכנה</em> <em>חברים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Fs4Pajlx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ישיבת החברים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-12-19",
+    "original_language": "he",
+    "reason": "שיעור בנושא \"ישיבת החברים\" שמסביר את ההכנה הנדרשת לקראתה ואת מטרתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "איך להגיע <em>לישיבת</em> <em>החברים</em> השבועית שבה אנחנו נרגיש שאנחנו בעצם מזמינים את הבורא שיהיה בינינו, שישרה בינינו"
+     },
+     {
+      "field": "content",
+      "text": "ובכל זאת מה עוד חסר לנו בשביל להגיע <em>לישיבת</em> <em>החברים</em> כמו שמתכוונים אבותינו הרוחניים, רב\"ש בעל הסולם ועוד"
+     },
+     {
+      "field": "content",
+      "text": "כשהייתי שם פיזית, זה היה מורגש מאוד חזק, ישיבה מאוד פנימית, ואחרי זה כשמצטרפים <em>לישיבת</em> <em>החברים</em> הכללית,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3Tell1zf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הכנה לכנס הערבות העולמי. ישיבת החברים העולמית.",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2011-12-04",
+    "original_language": "he",
+    "reason": "הפריט עוסק בהכנה לכנס הערבות העולמי ובישיבת החברים העולמית, וזו התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>הכנה</em> לכנס הערבות העולמי. <em>ישיבת</em> החברים העולמית."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "s5O1ydis",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סדנת חיבור \"חשיבות ההכנה\"",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2012-06-03",
+    "original_language": "he",
+    "reason": "סדנה בישיבת חברים שנושאה חשיבות ההכנה, וזו התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>ישיבת חברים</em>\n\nסדנה\n\n\nסדנה 03.06.12- אחרי עריכה\n\n\nאנחנו נכנסים לסדנה שהנושא שלה הוא חשיבות <em>ההכנה</em>."
+     },
+     {
+      "field": "content",
+      "text": "תלמידים: לא הייתה <em>הכנה</em>.\nלא הייתה <em>הכנה</em>. \n\n(שיר \"תפילת רבים\", \"הנה מה טוב\")\n\n\n(סוף הסדנה)"
+     },
+     {
+      "field": "content",
+      "text": "כי בכל רגע הוא יכול, אם הוא עושה <em>הכנה</em>, ליהנות מהמאור המחזיר למוטב."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Zkv0VXis",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מה לדרוש מאסיפת חברים. 30 (1988), שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-08-12",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על מאמר הרב\"ש \"מה לדרוש מאסיפת חברים\", כולל דיון מפורש בהבדל בין ההכנה לישיבת החברים להכנה לשיעור.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "מהו ההבדל בין <em>ההכנה</em> <em>לישיבת</em> <em>החברים</em> <em>להכנה</em> לשיעור?"
+     },
+     {
+      "field": "description.language",
+      "text": "הרב לייטמן ממשיך לפרט ולבאר את עקרונות אסיפת <em>החברים</em>:\r\n  \r\n<em>ישיבת החברים</em> כאמצעי להשגת המטרה: אנו רוצים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OGTUDayA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס ברומא \"כולנו כאחד\", ישיבת הכנה חברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2017-07-28",
+    "original_language": "en",
+    "reason": "כותרת הפריט היא \"ישיבת הכנה חברים\" לכנס ברומא \"כולנו כאחד\", וזו התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס ברומא \"כולנו כאחד\", <em>ישיבת</em> <em>הכנה</em> <em>חברים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "K2ewyDd0",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס באלמאטי \"כולנו כאחד\", ישיבת הכנה חברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2017-06-15",
+    "original_language": "en",
+    "reason": "כותרת הפריט היא \"ישיבת הכנה חברים\" לכנס באלמאטי, וזו התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס באלמאטי \"כולנו כאחד\", <em>ישיבת</em> <em>הכנה</em> <em>חברים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zYVdpfNf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס \"העתיד מתחיל כאן\" באירופה, ישיבת הכנה חברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2017-08-24",
+    "original_language": "en",
+    "reason": "כותרת הפריט היא \"ישיבת הכנה חברים\" לכנס \"העתיד מתחיל כאן\" באירופה, וזו התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס \"העתיד מתחיל כאן\" באירופה, <em>ישיבת</em> <em>הכנה</em> <em>חברים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DzCBVIiv",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הכנה לשבוע הזוהר העולמי 2014, ישיבת חברים 10",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2014-01-30",
+    "original_language": "en",
+    "reason": "הכותרת מציינת הכנה לשבוע הזוהר העולמי 2014 בישיבת חברים 10, וזו התאמה טובה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>הכנה</em> לשבוע הזוהר העולמי 2014, <em>ישיבת</em> <em>חברים</em> 10"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "he7dDCH4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2026-03-15",
+    "original_language": "he",
+    "reason": "הפריט נושא את הכותרת 'ישיבת החברים' ועוסק בנושא המבוקש, אך מטא-הנתונים אינם מאשרים שהוא עוסק בהכנה לישיבה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>ישיבת</em> החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "97y6faFe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, נג. ענין הגבלה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-05-11",
+    "original_language": "he",
+    "reason": "שיעור בעל הסולם שבו מוזכרת ההכנה לישיבת החברים כסדנאות ופעילויות לפני האירוע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "קהל היעד של <em>ישיבת החברים</em> הוא לא בהכרח <em>החברים</em> שנמצאים כאן בזמן <em>ישיבת חברים</em>, אלה <em>חברים</em> שנמצאים בכל העולם"
+     },
+     {
+      "field": "content",
+      "text": "עם כל זה הכבוד <em>לישיבת</em> עשירייה זה נחמד ויפה, אבל איך אחרת אני אוכל להתכלל עם כל <em>החברים</em> בכל הכלי העולמי"
+     },
+     {
+      "field": "content.language",
+      "text": "הם באים שעה קודם, הם מדברים, הם עושים סדנאות, זו <em>הכנה</em> <em>לישיבת</em> <em>חברים</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hFSEalPs",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הכנה לכנס וירטואלי 2018",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-11-26",
+    "original_language": "he",
+    "reason": "הכנה לכנס וירטואלי 2018, הכוללת התייחסות להכנה בישיבת חברים ולשיעורי הכנה לעשיריות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "יכינו את סעודת החומוס, וצוות <em>ישיבת החברים</em> יכינו את <em>ישיבת החברים</em> ביום ראשון, כך שכל השבוע נהיה מעורבים"
+     },
+     {
+      "field": "content.language",
+      "text": "בשני שיעורים אנחנו רוצים ליצור <em>הכנה</em> <em>בישיבת</em> <em>חברים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>החברים</em>, או שאתם תעשו <em>ישיבת חברים</em>, אני לא יודע איך זה לפי הלו\"ז, אבל נצטרך להעביר אותו אחר כך."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Mp6H0Lgq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת החברים העולמית",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2018-01-04",
+    "original_language": "he",
+    "reason": "שיחה עם הרב ד\"ר מיכאל לייטמן על ישיבת החברים העולמית, שבה מוזכרים ההתרגשות וההכנה לקראתה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כנס\n<em>ישיבת החברים</em> העולמית\n\nשיחה 04.01.18 - עם הרב ד\"ר מיכאל לייטמן – אחרי עריכה\n\n\n\nתלמיד: יש חיסרון"
+     },
+     {
+      "field": "content.language",
+      "text": "כמו שהרב\"ש אומר לנו, שכל אחד צריך להכניע את עצמו כלפי האחרים, זה להיות כעובר, וכל אחד צריך לדאוג עבור <em>החברים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "נראה לי שבאמת יש התרגשות <em>והכנה</em>, ושכל אחד יכול להיות כרחם מחבר וכל אחד מוכן להיכנס כעובר לתוך החבר."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LQUsqUO6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הכנה לשיעור",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-05-19",
+    "original_language": "he",
+    "reason": "שיעור הכנה שבו נדונה ההכנה לישיבת החברים ודוגמאות לחיבור בין החברים לפניה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואז אותו חלל זמן, לא משנה אם זה <em>הכנה</em> <em>לישיבת</em> <em>חברים</em>, כולם זוכרים כשהחלטנו ללכת <em>להכנה</em> <em>לישיבת</em> <em>חברים</em> מה היה"
+     },
+     {
+      "field": "content",
+      "text": "פעם, שזה בידיים שלנו וזה דוגמה ממש, עוד אחת מהדוגמאות שנרשמת ככה טוב טוב ברצון, עד כמה הכול תלוי בין <em>החברים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שיעור 19.05.2017  - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\n<em>הכנה</em> - 4\n \n\n\nאולי יש למישהו רצון להתבטא בצורה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WJxfjz9c",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"הכנה לכנס\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-11-12",
+    "original_language": "he",
+    "reason": "שיעור בנושא \"הכנה לכנס\" הכולל דיון על ישיבות החברים בכנסים ועל ההכנה אליהן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור בוקר 12.11.2015 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\nשיעור בנושא: \"<em>הכנה</em> לכנס מוסקבה\"\n\nסדנה"
+     },
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"<em>הכנה</em> לכנס\""
+     },
+     {
+      "field": "content",
+      "text": "אלא קודם כל ישיבת <em>החברים</em> זה קשר בין <em>החברים</em> השווים, שרוצים דווקא בשוויון ביניהם, בקשר הדדי, בהתפעלות כל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ofEQi9io",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוהר לעם. שמות, פרשת בוא, אות קס\"ט",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-04-17",
+    "original_language": "he",
+    "reason": "שיעור בזוהר לעם שבו נשאלת השאלה אם להתמקד במטרה מסוימת כהכנה לישיבת חברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: הייתה דרישה מאחד <em>החברים</em> לעשות <em>הכנה</em> <em>לישיבת</em> <em>חברים</em>, להתמקד בנושא מסוים, להציב מטרה, ולנסות להשיג תוצאה"
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, <em>כהכנה</em> <em>לישיבת</em> <em>חברים</em> האם אפשר להחליט על התמקדות במשהו?"
+     },
+     {
+      "field": "content.language",
+      "text": "על כך כתב לי אחד <em>החברים</em> שלנו מניו יורק, שכבר כמה חודשים הוא לא יכול ללכת כמעט לשיעורים, ולא לישיבות <em>חברים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LPsZcTU3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס חיבור בצפון, ישיבת חברים.",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2012-07-05",
+    "original_language": "he",
+    "reason": "ישיבת חברים בכנס חיבור בצפון שבה מדובר על ההכנה הגדולה לכנס ועל הדריכות של המשתתפים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "כנס חיבור בצפון יולי 2012\n\n<em>ישיבת</em> <em>חברים</em> עם הרב ד\"ר מיכאל לייטמן\n\nישיבה 07.07.12- אחרי עריכה\n\n\nמוטי: \"הבורא"
+     },
+     {
+      "field": "content.language",
+      "text": "אני זוכר שאחרי השיעור הגעתי לפה בבוקר עם <em>חברים</em> גדולים <em>וההכנה</em> והדריכות הייתה ענקית."
+     },
+     {
+      "field": "title",
+      "text": "כנס חיבור בצפון, <em>ישיבת</em> <em>חברים</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vMcdZ1OR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > סדר ישיבת החברים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מאמר הרב\"ש \"סדר ישיבת התוועדות\" שמפרט את סדר ישיבת החברים, כולל הכנה לישיבה ותנאיה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "(הרב\"ש, מאמר 17, \"סדר <em>ישיבת</em> התוועדות\", 1986)\n\n10. עניין אסיפת <em>חברים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "צריך תמיד להשגיח, כשבא <em>לישיבת</em> <em>החברים</em>, אם יש <em>לחברים</em> את המטרה, שהוא משתוקק אליה."
+     },
+     {
+      "field": "content",
+      "text": "(הרב\"ש, מאמר 17, \"סדר <em>ישיבת</em> התוועדות\", 1986)\n\n3."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe26",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הכנה לישיבת החברים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "הכנות",
+  "weight": 31.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/cu/Fs4Pajlx",
+    "result_type": "units",
+    "uid": "Fs4Pajlx",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/WhVeEvxC",
+    "result_type": "sources",
+    "uid": "WhVeEvxC",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:03:38"
+}

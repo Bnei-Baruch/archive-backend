@@ -1,0 +1,397 @@
+{
+ "session_id": "befc8c281b41d1ed5bbec331288c01db",
+ "seconds": 304.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "befc8c281b41d1ed5bbec331288c01db",
+  "cache_hit": false,
+  "query": "סביבה טובה",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 63815,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "JVwpeqI4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סביבה טובה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "טעם של אור",
+    "date": "2011-03-13",
+    "original_language": "he",
+    "reason": "יחידה של הרב ד\"ר מיכאל לייטמן שנושאה הוא \"סביבה טובה\" ומתארת כיצד לבנות סביבה נכונה כדי להתקדם בחיבור לספר הזוהר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "כיצד נתחבר נכון אל ספר הזוהר, ובאיזה אופן ניתן, מתוך בחירה חופשית ובאמצעות בניית <em>סביבה</em> נכונה, להתקדם"
+     },
+     {
+      "field": "title",
+      "text": "<em>סביבה</em> <em>טובה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ArnOFhH3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בחירה בסביבה טובה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "המגזין",
+    "date": "2009-01-01",
+    "original_language": "he",
+    "reason": "יחידה בשם \"בחירה בסביבה טובה\" שעוסקת בהשפעת הסביבה על האדם לטוב ולרע, ונוגעת ישירות לביטוי המבוקש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "בחירה בסביבה <em>טובה</em>"
+     },
+     {
+      "field": "description.language",
+      "text": "על השפעת <em>הסביבה</em> עלינו, לטוב ולרע"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1u0bG6a8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס נשים וירטואלי \"סביבה טובה\", שיעור",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2019-01-13",
+    "original_language": "he",
+    "reason": "שיעור של הרב ד\"ר מיכאל לייטמן מכנס הנשים הווירטואלי \"סביבה טובה\" (2019), והנושא של השיעור הוא בדיוק המונח המבוקש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיעור נשים 13.01.2019 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\nכנס נשים וירטואלי\n\n<em>סביבה</em> <em>טובה</em>\n\n\nקריין:"
+     },
+     {
+      "field": "content.language",
+      "text": "שלום לכל הנשים בכלי העולמי, זכינו להיות היום בכנס נשים וירטואלי שהנושא שלו הוא \"<em>סביבה</em> <em>טובה\"</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן, אם האדם בוחר לעצמו <em>סביבה</em> <em>טובה</em>, אזי הוא מרויח זמן ויגיעה, יען שהוא נמשך לפי <em>הסביבה</em> שלו.\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4AtF9tGS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > מאמרים > מאמר החירות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר החירות של בעל הסולם, שבו מוסבר החיוב לבחור בסביבה טובה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לפיכך, יפה שיער רבי יוסי בן קסמא, אשר אם יעזוב את <em>הסביבה</em> <em>הטובה</em> שלו, אשר בחר, ויבוא <em>לסביבה</em> רעה ומזיקה,"
+     },
+     {
+      "field": "content.language",
+      "text": "לכן, המתאמץ בימי חייו, ובוחר בכל פעם <em>בסביבה</em> <em>טובה</em> יותר - הרי הוא ראוי לשבח ולשכר. - - - וגם כאן, לא מטעם"
+     },
+     {
+      "field": "content.language",
+      "text": "החיוב בבחירת <em>סביבה</em> <em>טובה</em>\nבאמור תבין דברי רבי יוסי בן קסמא (אבות פ\"ו) שהשיב לאדם שביקש ממנו שידור במקומו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-63924",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "סביבה טובה עבור העולם",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-06-21",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שכותרתו זהה לביטוי החיפוש ״סביבה טובה״ ועוסק בנושא ישירות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*שאלה:* עבורנו <em>סביבה</em> זה *הקבוצה* , *הספרים* ו *המורה*. מה תהווה <em>סביבה</em> נכונה עבור ההמונים?"
+     },
+     {
+      "field": "content.language",
+      "text": "אם אני פונה <em>לסביבה</em> מלמטה (1) ומעריך את החברים שהם יותר גדולים ממני (2), אז אני מקבל מהם השפעה נכונה ("
+     },
+     {
+      "field": "content.language",
+      "text": "כי <em>סביבה</em> <em>טובה</em> זו המדרגה העליונה כלפיי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hw2BkqhM",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > הבחירה בסביבה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור העוסק בבחירה בסביבה טובה ובהשפעתה על האדם, בהתאם לביטוי החיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן, אם האדם בוחר לעצמו <em>סביבה</em> <em>טובה</em>, אזי הוא מרוויח זמן ויגיעה, יען שהוא נמשך לפי <em>הסביבה</em> שלו."
+     },
+     {
+      "field": "content.language",
+      "text": "לפיכך, יפה שיער רבי יוסי בן קיסמא, אשר אם יעזוב את <em>הסביבה</em> <em>הטובה</em> שלו, אשר בחר, ויבוא <em>לסביבה</em> רעה ומזיקה"
+     },
+     {
+      "field": "content.language",
+      "text": "לכן, המתאמץ בימי חייו, ובוחר בכל פעם <em>בסביבה</em> <em>טובה</em> יותר - הרי הוא ראוי לשבח ולשכר."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "oQiMx1rl",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > השפעת הסביבה על האדם",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור העוסק ישירות בהשפעת הסביבה על האדם ובבחירה בסביבה טובה יותר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן, אם האדם בוחר לעצמו <em>סביבה</em> <em>טובה</em>, אזי הוא מרוויח זמן ויגיעה, יען שהוא נמשך לפי <em>הסביבה</em> שלו."
+     },
+     {
+      "field": "content.language",
+      "text": "המתאמץ בימי חייו, ובוחר בכל פעם <em>בסביבה</em> <em>טובה</em> יותר - הרי הוא ראוי לשבח ולשכר, לא מטעם מחשבותיו ומעשיו הטובים"
+     },
+     {
+      "field": "content.language",
+      "text": "לפיכך, יפה שיער רבי יוסי בן קסמא, אשר אם יעזוב את <em>הסביבה</em> <em>הטובה</em> שלו, אשר בחר, ויבוא <em>לסביבה</em> רעה ומזיקה,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wUb2fOWP",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי > להגביה את עצמו",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מכתבי בעל הסולם שבו מופיע הרעיון של בחירת סביבה טובה והשפעתה על האדם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן, אם האדם בוחר לעצמו <em>סביבה</em> <em>טובה</em>, אזי הוא מרויח זמן ויגיעה, יען שהוא נמשך לפי <em>הסביבה</em> שלו."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן האדם מוכרח לינוק מתוך <em>הסביבה</em> שלו. ואין לו שום עצה, אלא דרך תורה ויגיעה רבה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-115434",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "סביבה טובה ורעה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-04-13",
+    "original_language": "he",
+    "reason": "רשומת בלוג בשם \"סביבה טובה ורעה\" שמסבירה מהי סביבה טובה ומהי סביבה רעה, ומתאימה להבנה ראשונית של המונח.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סביבה</em> <em>טובה</em> ורעה"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>וסביבה</em> <em>טובה</em> מכוונת אותי בכזאת צורה, שאני רוצה לשנות מעיקרה את החברה הכי רעה לחברה של אחים."
+     },
+     {
+      "field": "content.language",
+      "text": "*תשובתי:* <em>סביבה</em> רעה מביאה אותי לכך, שאני לא רוצה להיות קשור עם כולם בקשרים טובים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "z9GNvMVm",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס נשים וירטואלי \"סביבה טובה\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2019-01-13",
+    "reason": "אוסף של כנס הנשים הווירטואלי \"סביבה טובה\" (2019), שמרכז את התכנים והשיעורים של הכנס הנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס נשים וירטואלי \"<em>סביבה</em> <em>טובה</em>\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "rRbaQ827",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "סביבה טובה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2011-07-21",
+    "reason": "אוסף (קולקציה) בשם \"סביבה טובה\" שמאגד תכנים בנושא, ומאפשר לעיין במכלול החומרים הקשורים אליו.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "0sPJ7FRW",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. חופש הבחירה - קיצור (2)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור מאמר של בעל הסולם על חופש הבחירה, הכולל את הרעיון של בחירת סביבה טובה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן מי שמשקיע מאמצים בבבחירת <em>סביבה</em> <em>טובה</em> יותר, זוכה להצלחה – לא על מחשבותיו הטובות המתעוררות בו באופן"
+     },
+     {
+      "field": "content.language",
+      "text": "שרירותי, אלא על השתדלותו לבחור בכל פעם <em>בסביבה</em> <em>טובה</em> יותר, שהיא זאת שמביאה אותו למחשבות כאלה."
+     },
+     {
+      "field": "content.language",
+      "text": "מי שבוחר בכל פעם <em>בסביבה</em> <em>טובה</em> יותר, משיג את השכר – את מצבו הבא כטוב וכמתקדם יותר."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dicwH8iR",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > צדיק ורשע",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "רשומה של רב״ש שבה נידון ההבדל בין מי שנולד בסביבה טובה לבין אחרים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שגם הגוף מבין, שהאדם צריך לעסוק בתורה ומצוות, ואי אפשר להיות אחרת, כי הוא מבין, כי מי שנולד בסביבה <em>טובה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "לעבודה, שגם הגוף מבין, שהאדם צריך לעסוק בתורה ומצוות, ואי אפשר להיות אחרת, כי הוא מבין, כי מי שנולד <em>בסביבה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>טובה</em>, נמשך אחר <em>הסביבה</em>, ואין לו חס ושלום שום מחשבות זרות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nCp1rMZY",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > מהו מחצית השקל בעבודה - ב",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב״ש שבו מוזכר כי השהייה בסביבה טובה מקלה על העבודה הרוחנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אולם אם הוא שומר את עצמו, והוא נמצא <em>בסביבה</em> <em>טובה</em>, אין הגוף מתנגד לעבודה זו, היות שאין זה נקרא, נגד הטבע"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "NyGRNpfE",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > אגרות > אגרת כט",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "אגרת של רב״ש העוסקת בהשפעת הסביבה, בסביבה טובה של ספרים ובסביבה שפלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ודבר זה נמשך עד שמרחמים עליו משמים, ומסבבים לו איזה סיבה, שנלכד לפעמים לתוך <em>סביבה</em> <em>טובה</em> של ספרים או של"
+     },
+     {
+      "field": "content.language",
+      "text": "היינו, כל מה שרכש <em>מהסביבה</em> בבחינת מצות אנשים מלומדה מצוות ותורות יבשות, צריכים לחתוך, דהיינו להשכיח את"
+     },
+     {
+      "field": "content.language",
+      "text": "כי ארץ-ישראל נקרא בחינת לשמה, ומה שלוקחים <em>מהסביבה</em> הוא רק בחינת שלא לשמה, ודי למבין.\nמזרדין."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe16",
+  "kind": "legacy",
+  "language": "he",
+  "query": "סביבה טובה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "אתר",
+  "weight": 52.66666667,
+  "comment": "תוכנית + נושא",
+  "expected": [
+   {
+    "raw": "http://kabbalahgroup.info/internet/he/users/login",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:48:26"
+}

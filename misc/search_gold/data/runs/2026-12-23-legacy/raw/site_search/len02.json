@@ -1,0 +1,191 @@
+{
+ "query": {
+  "id": "len02",
+  "kind": "legacy",
+  "language": "en",
+  "query": "zohar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "זוהר",
+  "weight": 1578.0,
+  "comment": "1st result: links to text of Zohar. 2nd result onward, chronological listing of Zohar lessons from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/engkab/the-zohar/study-the-zohar",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/yUcfylRm",
+    "result_type": "sources",
+    "uid": "yUcfylRm",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/programs?topic=0db5BBS3_fF9Awl9y_m3u0BC6T",
+    "result_type": "tags",
+    "uid": "m3u0BC6T",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons?source=rh_AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.32,
+ "total": 10219,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "AwGBQX2L",
+   "score": 3000,
+   "title": "Rashbi > Zohar for All",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "AwGBQX2L",
+   "score": 2940,
+   "title": "Rashbi > Zohar for All",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "AwGBQX2L",
+   "score": 2940,
+   "title": "Rashbi > Zohar for All",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "N2UjoSa1",
+   "score": 87.008,
+   "title": "Zohar for All",
+   "date": "2026-01-03",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "kVVhuoxu",
+   "score": 85.014,
+   "title": "Rashbi > Zohar for All > Vol. 13 > Tikuney Zohar",
+   "date": null,
+   "group": null,
+   "passage": "Rashbi > Zohar for All > Vol. 13 > Tikuney Zohar"
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "ih6yIZN1",
+   "score": 85.007,
+   "title": "Zohar for All. Introduction of The Book of Zohar",
+   "date": "2025-10-25",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "5EcABSEr",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Jethro",
+   "date": null,
+   "group": null,
+   "passage": "We could ask why The Zohar takes a different order here in the seven righteous that correspond to the … First, The Zohar explains the death of the children, which comes through the middle line in the world … The Zohar gives two explanations to this: 1) An image indicates a hidden depiction, since Dmut [image"
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "fvoatVgM",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Hukat",
+   "date": null,
+   "group": null,
+   "passage": "New Zohar, Hukat They Journeyed from Mount Hor 1. … Rashbi > Zohar for All > Vol. 10 > New Zohar, Hukat"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "VnorG0pb",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, VaEtchanan",
+   "date": null,
+   "group": null,
+   "passage": "New Zohar, VaEtchanan The Measuring Line 1. … The Zohar explains the place from which the measuring line emerged. … Hence, in a place where The Zohar wants to clarify the measure of the revealed light in the lines or"
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "KeWP6tLN",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, VaYera",
+   "date": null,
+   "group": null,
+   "passage": "Zohar Hadash – VaYera Abraham Will Surely Become 1) “And Abraham will surely become a great nation.” … Rashbi > Zohar for All > Vol. 9 > New Zohar, VaYera"
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "kQjCACFy",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 10 >  New Zohar, BaHar",
+   "date": null,
+   "group": null,
+   "passage": "New Zohar, BaHar To Bequeath Those Who Love Me with Substance 1. … Rashbi > Zohar for All > Vol. 10 > New Zohar, BaHar"
+  },
+  {
+   "rank": 12,
+   "result_type": "sources",
+   "uid": "dvoIxLeD",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Bereshit",
+   "date": null,
+   "group": null,
+   "passage": "After The Zohar explained the Katnut and Gadlut of the Partzuf of Ibur of the second YESHSUT, Partzuf … After The Zohar explained NH of the Vav of HaVaYaH, it now explains its Yesod. … This is what The Zohar tells us in the clarification of the third Sefira of Malchut: Bina."
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "r6bbryoa",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Tzav",
+   "date": null,
+   "group": null,
+   "passage": "New Zohar, Tzav Burnt Offering 1. … Rashbi > Zohar for All > Vol. 9 > New Zohar, Tzav"
+  },
+  {
+   "rank": 14,
+   "result_type": "sources",
+   "uid": "YKPTFv0l",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Balak",
+   "date": null,
+   "group": null,
+   "passage": "New Zohar, Balak The Creator’s Delights with the Righteous in the Garden of Eden 1. … The four phases Tohu, Bohu, darkness, and the spirit of God, have already been explained in The Zohar … Rashbi > Zohar for All > Vol. 10 > New Zohar, Balak"
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "f8zL1Pcv",
+   "score": 78.725,
+   "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Eicha",
+   "date": null,
+   "group": null,
+   "passage": "New Zohar, Eicha How Lonely Sits the City 1. … Rashbi > Zohar for All > Vol. 10 > New Zohar, Eicha"
+  }
+ ]
+}

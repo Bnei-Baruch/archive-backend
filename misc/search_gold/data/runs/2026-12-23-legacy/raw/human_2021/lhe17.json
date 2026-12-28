@@ -1,0 +1,42 @@
+{
+ "query": {
+  "id": "lhe17",
+  "kind": "legacy",
+  "language": "he",
+  "query": "רב\"ש",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "library",
+   "score": 0,
+   "title": "landing page: library",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "5i0S9RMc",
+   "score": 0,
+   "title": "הרב ברוך שלום אשלג",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2010-09-13",
+   "passage": "איך להפעיל את האור כדי שישנה אותנו, איך נכון ללמוד את חכמת הקבלה על פי הרב\"ש, וכיצד פועלו של הרב\"ש משפיע על דורנו? הרב לייטמן ותלמידיו בשיעור המוקדש למורהו הדגול"
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "NreYiGEg",
+   "score": 0,
+   "title": "חכמת הקבלה > מקובלים > הרב\"ש (הרב ברוך שלום הלוי אשלג)",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "sources": {
+  "qdrant": {
+   "embedding_model": "bge-m3",
+   "collections": {
+    "archive_chunks_v2": {
+     "status": "green",
+     "points_count": 1145907,
+     "indexed_vectors_count": 1145398
+    }
+   },
+   "size": 15,
+   "group_by": "unit_uid",
+   "collected_at": "2026-12-23T10:19:21Z"
+  },
+  "site_search": {
+   "url": "https://kabbalahmedia.info/backend",
+   "size": 15,
+   "params": "q, language=<query language>, page_no=1",
+   "collected_at": "2026-12-23T10:20:03Z"
+  }
+ },
+ "collected_at": "2026-12-23T10:19:19Z",
+ "git_commit": "ab473f26",
+ "queries_file": "misc/search_gold/data/queries_legacy.json",
+ "queries": 100,
+ "notes": [
+  {
+   "at": "2026-12-23T10:20:03Z",
+   "note": "legacy human recall set (2021), 100 queries sampled by bucket and weight"
+  }
+ ]
+}

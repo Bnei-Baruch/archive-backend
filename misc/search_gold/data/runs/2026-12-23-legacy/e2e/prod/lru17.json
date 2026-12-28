@@ -1,0 +1,354 @@
+{
+ "session_id": "a62abbca2a16bfa68bfad54301d5ca50",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "a62abbca2a16bfa68bfad54301d5ca50",
+  "cache_hit": false,
+  "query": "Рабаш",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 40749,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "9B6Wf7fE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Обрести внутренний свет от РАБАШа",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы в Пути",
+    "date": "2025-04-12",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана прямо посвящён Рабашу: в нём обсуждаются его статьи и ученики.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Знал ли <em>РАБАШ</em>, что в будущем у него будет так много учеников по всему миру?"
+     },
+     {
+      "field": "description.language",
+      "text": "Почему <em>РАБАШ</em> начал писать статьи?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sfIs6mxE",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Практическая Каббала",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-04-11",
+    "reason": "Серия передач «Практическая Каббала» основана на работах Рабаша, то есть посвящена именно ему и его наследию.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Серия передач на основе работ великого каббалиста XX века <em>РАБАШа</em>."
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "AdzyiTYZ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Трудно без РАБАШа",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы в Пути",
+    "date": "2023-09-22",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана о том, каково учиться без Рабаша и как оставаться с ним в связи; тема связана с Рабашем.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Вопрос: А что вы чувствуете, почему трудно без <em>РАБАШа</em>?\nМ. Лайтман: Это стена."
+     },
+     {
+      "field": "content.language",
+      "text": "Трудно без <em>РАБАШа</em>\nМ. Лайтман: Трудно без <em>РАБАШа</em>."
+     },
+     {
+      "field": "description.language",
+      "text": "Как постоянно находиться в связи с <em>РАБАШем</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3uU0yTwk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш сказал: \"Давайте помолчим\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы в Пути",
+    "date": "2023-06-23",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана о Рабаше и о чтении его статей вместе; рассказывает о Рабаше, но не является его текстом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "У <em>Рабаша</em> были такие случаи, когда собирались на тиш или на урок, и тогда он говорил: \"Давайте помолчим"
+     },
+     {
+      "field": "content.language",
+      "text": "раз когда я слышал товарищей, все говорили о том, что сейчас, когда мы начали снова изучать статьи <em>Рабаша</em>"
+     },
+     {
+      "field": "content",
+      "text": "Вопрос: Что <em>Рабаш</em> с нами делает, когда мы читаем полную статью все вместе?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uKg4B2Yc",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Беседа \"Рабаш, Суккот-1987\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Беседа самого Рабаша («Суккот-1987»), в метаданных указан лектор Рабаш. Это отдельная запись его материалов, а не программа о нём.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Беседа \"<em>Рабаш</em>, Суккот-1987\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "h4yZttSo",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Рабаш. Статьи о работе в группе",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "reason": "Подборка статей Рабаша о работе в группе: это его собственные тексты, но не отдельный урок о нём.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Рабаш</em>. Статьи о работе в группе"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "Bx0u8nQE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 5. Рашби. Книга Зоар",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-05-29",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 5 по теме «Рашби. Книга Зоар»; лектор Рабаш. Относится к его урокам по тексту Зоара.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eOAMTbH9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 90. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-04-30",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 90 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XMXIrKAb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 144. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 144 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ulz5QEvq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 158. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 158 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eBXO1258",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 78. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 78 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xARmoaiB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 152. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 152 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "l4pBLh0g",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 81. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 81 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gHZhU1Sn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 148. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 148 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sKL9PAO3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 57. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 57 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KuunC0au",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 156. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 156 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8yj9qL1I",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Звукозапись Рабаша № 150. Ари. Древо Жизни",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "1970-01-01",
+    "original_language": "he",
+    "reason": "Звукозапись Рабаша № 150 из цикла «Ари. Древо Жизни»; лектор Рабаш.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru17",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Рабаш",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalist",
+  "weight": 94.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/persons/rabash",
+    "unresolved": "page without a search result type"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=rb_rQ6sIUZK",
+    "result_type": "sources",
+    "uid": "rQ6sIUZK",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons?source=rb_b8SHlrfH",
+    "result_type": "sources",
+    "uid": "b8SHlrfH",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_ssPpRE7p_NreYiGEg",
+    "result_type": "tags",
+    "uid": "NreYiGEg",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:39:05"
+}

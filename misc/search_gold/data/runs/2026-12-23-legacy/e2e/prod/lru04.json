@@ -1,0 +1,153 @@
+{
+ "session_id": "0c027e62f0f74cc53c34463a0c86ebed",
+ "seconds": 304.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "0c027e62f0f74cc53c34463a0c86ebed",
+  "cache_hit": false,
+  "query": "спроси каббалиста",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 34966,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "d66fNjIx",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Спроси каббалиста",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2019-03-20",
+    "reason": "Основная коллекция программы «Спроси каббалиста», точно соответствующая запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Спроси</em> <em>каббалиста</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "rariL7vy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Спроси каббалиста. \"Душа\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы",
+    "date": "2018-09-06",
+    "original_language": "he",
+    "reason": "Отдельный выпуск программы «Спроси каббалиста» с темой «Душа», ведущий Михаэль Лайтман.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Спроси</em> <em>каббалиста</em>. \"Душа\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TXrFZRBE",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Спроси каббалиста (перевод )",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2018-09-26",
+    "reason": "Версия программы «Спроси каббалиста» в переводе.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Спроси</em> <em>каббалиста</em> (перевод )"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "EkP1nc4G",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Клип из программы \"Спроси каббалиста\"",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2018-12-31",
+    "reason": "Клип из программы «Спроси каббалиста».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Клип из программы \"<em>Спроси</em> <em>каббалиста</em>\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "luDiAaPb",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Спроси каббалиста (на английском)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2011-06-26",
+    "reason": "Англоязычная версия программы «Спроси каббалиста».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Спроси</em> <em>каббалиста</em> (на английском)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "ED0hvFsU",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Спроси каббалиста (радиопередача)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2009-09-23",
+    "reason": "Радиопередача «Спроси каббалиста», относящаяся к тому же формату.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Спроси</em> <em>каббалиста</em> (радиопередача)"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lru04",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "спроси каббалиста",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "TV Program",
+  "weight": 474.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/TXrFZRBE",
+    "result_type": "collections",
+    "uid": "TXrFZRBE",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:18:50"
+}

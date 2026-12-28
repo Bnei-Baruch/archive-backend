@@ -1,0 +1,93 @@
+[
+  {
+    "stage": 1,
+    "vus": 1,
+    "seconds": 22.665417856,
+    "calls": 120,
+    "calls_per_second": 5.29440934036138,
+    "sessions_completed": 12,
+    "outcomes": {
+      "ok": 105,
+      "usage_error": 15
+    },
+    "degraded": 0,
+    "error_rate": 0,
+    "by_tool": {
+      "find_in_text": {
+        "calls": 24,
+        "outcomes": {
+          "ok": 17,
+          "usage_error": 7
+        },
+        "p50_ms": 5,
+        "p95_ms": 7,
+        "max_ms": 9,
+        "avg_bytes": 792
+      },
+      "gather": {
+        "calls": 12,
+        "outcomes": {
+          "ok": 12
+        },
+        "p50_ms": 1059,
+        "p95_ms": 1283,
+        "max_ms": 1852,
+        "avg_bytes": 32809
+      },
+      "get_lesson_outline": {
+        "calls": 24,
+        "outcomes": {
+          "ok": 24
+        },
+        "p50_ms": 2,
+        "p95_ms": 3,
+        "max_ms": 3,
+        "avg_bytes": 5286
+      },
+      "get_units": {
+        "calls": 12,
+        "outcomes": {
+          "ok": 12
+        },
+        "p50_ms": 2,
+        "p95_ms": 2,
+        "max_ms": 3,
+        "avg_bytes": 1835
+      },
+      "read_text": {
+        "calls": 24,
+        "outcomes": {
+          "ok": 16,
+          "usage_error": 8
+        },
+        "p50_ms": 3,
+        "p95_ms": 3,
+        "max_ms": 4,
+        "avg_bytes": 2837
+      },
+      "search": {
+        "calls": 12,
+        "outcomes": {
+          "ok": 12
+        },
+        "p50_ms": 480,
+        "p95_ms": 713,
+        "max_ms": 1001,
+        "avg_bytes": 6856
+      },
+      "semantic_search": {
+        "calls": 12,
+        "outcomes": {
+          "ok": 12
+        },
+        "p50_ms": 272,
+        "p95_ms": 324,
+        "max_ms": 328,
+        "avg_bytes": 22421
+      }
+    },
+    "p95_all_ms": 1059,
+    "started_at": "2026-12-21T13:25:55.566449063Z",
+    "finished_at": "2026-12-21T13:26:18.231866919Z"
+  }
+]

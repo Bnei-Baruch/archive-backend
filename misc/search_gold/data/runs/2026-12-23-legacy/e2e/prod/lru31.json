@@ -1,0 +1,537 @@
+{
+ "session_id": "d7374c2ed1bbf45c27523d6152dc5e11",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d7374c2ed1bbf45c27523d6152dc5e11",
+  "cache_hit": false,
+  "query": "утренний урок",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 60557,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "WcsBFVly",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Не пропускать утренний урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы в Пути",
+    "date": "2025-11-16",
+    "original_language": "he",
+    "reason": "Видеоурок Михаэля Лайтмана «Не пропускать утренний урок» напрямую посвящён утреннему уроку и подходит для широкой аудитории.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Не пропускать <em>утренний</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aqdVzdUD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Утренний урок в сокращённом варианте",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-01",
+    "original_language": "he",
+    "reason": "Прямое совпадение с запросом: «Утренний урок в сокращённом варианте», ежедневный урок Михаэля Лайтмана (2012).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Утренний</em> <em>урок</em> в сокращённом варианте"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kRQpQzpx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Утренний урок в сокращённом варианте",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-01-31",
+    "original_language": "he",
+    "reason": "Прямое совпадение с запросом: «Утренний урок в сокращённом варианте», урок Михаэля Лайтмана (2012).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Утренний</em> <em>урок</em> в сокращённом варианте"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0VhdI4BT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Утренний урок в сокращённом варианте",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-01-30",
+    "original_language": "he",
+    "reason": "Прямое совпадение с запросом: «Утренний урок в сокращённом варианте», урок Михаэля Лайтмана (2012).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Утренний</em> <em>урок</em> в сокращённом варианте"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4KGtfs12",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Утренний урок в сокращённом варианте",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-01-29",
+    "original_language": "he",
+    "reason": "Прямое совпадение с запросом: «Утренний урок в сокращённом варианте», урок Михаэля Лайтмана (2012).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Утренний</em> <em>урок</em> в сокращённом варианте"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HD8G3lc4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Утренний урок в сокращённом варианте",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-01-26",
+    "original_language": "he",
+    "reason": "Прямое совпадение с запросом: «Утренний урок в сокращённом варианте», урок Михаэля Лайтмана (2012).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Утренний</em> <em>урок</em> в сокращённом варианте"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pPozLI0M",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новости распространения •Утренний урок •Как пользоваться Архивом ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Строим духовное общество",
+    "date": "2023-12-17",
+    "original_language": "he",
+    "reason": "Выпуск с разделом «Утренний урок» и информацией о том, как пользоваться Архивом. Полезен для знакомства с утренним уроком, но тема вторична.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Новости распространения •<em>Утренний</em> <em>урок</em> •Как пользоваться Архивом"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xOCm1d53",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Впечатляться молитвами каббалистов",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Беседы в Пути",
+    "date": "2025-06-14",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана «Впечатляться молитвами каббалистов» содержит фрагмент о том, что значит включиться в утренний урок.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Что значит по-настоящему включиться в <em>утренний</em> <em>урок</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-259129",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Средство объединения: утренний урок",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-01-25",
+    "original_language": "ru",
+    "reason": "Запись блога «Средство объединения: утренний урок» раскрывает утренний урок как средство объединения группы.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Значит, когда на <em>утренний</em> <em>урок</em> собираются несколько тысяч человек по всему миру, происходит"
+     },
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Одним из средств объединения в группе является <em>утренний</em> <em>урок</em>."
+     },
+     {
+      "field": "title",
+      "text": "Средство объединения: <em>утренний</em> <em>урок</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7Tvh8bsn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Объединение мира в Последнем Поколении\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-03-22",
+    "original_language": "he",
+    "reason": "Ежедневный утренний урок Михаэля Лайтмана (22.03.2023) на тему «Объединение мира в Последнем Поколении».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Ежедневный</em> <em>урок</em> (Утро), 22 марта 2023 года\nЧасть 2: Объединение мира в Последнем Поколении\nЧтец: Мы читаем"
+     },
+     {
+      "field": "content.language",
+      "text": "Если он вступает в десятку – это значит, что он подписывается и <em>ежедневно</em> приходит на <em>урок</em>."
+     },
+     {
+      "field": "content",
+      "text": "Когда вы думаете о том, что вы объединены вместе в едином сердце и слушаете <em>урок</em> от Творца через учителя"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eSAOFiXv",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Предисловие к книге \"Паним Меирот у-Масбирот\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-12-31",
+    "original_language": "he",
+    "reason": "Ежедневный утренний урок Михаэля Лайтмана (31.12.2023) по предисловию Бааль Сулама к книге «Паним Меирот у-Масбирот».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Ежедневный</em> <em>урок</em> (Утро), 31 декабря 2023 года\nЧасть 3: <em>Бааль Сулам</em>."
+     },
+     {
+      "field": "content",
+      "text": "читают, пережевывают статью, которая читается на дневном уроке, Шамати, а с полдня и дальше переходят на <em>утренний</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "[<em>Бааль Сулам</em>. Предисловие к книге «Паним Меирот у-Масбирот»]\nМ. <em>Лайтман</em>: Какой язык, а?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "x5NCFMnM",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Нет никого кроме Него\", урок 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-08-23",
+    "original_language": "he",
+    "reason": "Утренний урок Михаэля Лайтмана (23.08.2019) по теме «Нет никого кроме Него», урок 3.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "он не верит, что только Творец управляет миром. (01:02:46)\nПовтор отрывка. (01:04:42)\nВопрос: Каждый <em>утренний</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>утренний</em> <em>урок</em>, 23 августа 2019 года."
+     },
+     {
+      "field": "content",
+      "text": "Чтец: Наш сегодняшний <em>урок</em> особенный: <em>рав</em> <em>Лайтман</em> проводит его из Индии."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VnNYJgoS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Построение общества будущего\", урок 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-02-26",
+    "original_language": "he",
+    "reason": "Ежедневный утренний урок №1 Михаэля Лайтмана (26.02.2019) на тему «Построение общества будущего», урок 3.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Ежедневный</em> <em>утренний</em> <em>урок</em> №1, 26 февраля 2019\nПостроение общества будущего\n\nЧтец: <em>Урок</em> на тему «Построение"
+     },
+     {
+      "field": "title",
+      "text": "<em>Урок</em> на тему \"Построение общества будущего\", <em>урок</em> 3"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Лайтман</em>: Как известно, <em>Бааль Сулам</em> на самом деле не написал полноценную статью от начала и до конца,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2gjGSdbe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Отдаю себя под воздействие окружения\" (Подготовка к конгрессу в Молдове)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-08-30",
+    "original_language": "he",
+    "reason": "Утренний урок Михаэля Лайтмана (30.08.2019) «Отдаю себя под воздействие окружения» в рамках подготовки к конгрессу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Урок</em> на тему \"Отдаю себя под воздействие окружения\" (Подготовка к конгрессу в Молдове)"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Рав</em> <em>Лайтман</em> даёт <em>урок</em> из Праги.\nМ. <em>Лайтман</em>: Я рад быть здесь, в пражской группе."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>утренний</em> <em>урок</em> 30 августа 2019 года."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eokPckdp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Важность распространения науки Каббала в мире\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-07-28",
+    "original_language": "he",
+    "reason": "Утренний урок Михаэля Лайтмана (28.07.2019) «Важность распространения науки Каббала в мире».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Чтец: <em>Урок</em> на тему «Важность распространения науки каббала народам мира»."
+     },
+     {
+      "field": "content",
+      "text": "<em>утренний</em> <em>урок</em>, 28 июля 2019 года."
+     },
+     {
+      "field": "title",
+      "text": "<em>Урок</em> на тему \"Важность распространения науки Каббала в мире\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UbmVvSJB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Как я воздействую на окружение\" (Подготовка к конгрессу в Молдове)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-08-31",
+    "original_language": "he",
+    "reason": "Утренний урок Михаэля Лайтмана (31.08.2019) «Как я воздействую на окружение» в рамках подготовки к конгрессу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Лайтман</em>: «Как я воздействую на окружение» – это тема <em>урока</em>, которую вы выбрали, и мы продолжим это."
+     },
+     {
+      "field": "title",
+      "text": "<em>Урок</em> на тему \"Как я воздействую на окружение\" (Подготовка к конгрессу в Молдове)"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Лайтман</em>: На самом деле мы можем согласиться с тем, что пишет здесь <em>Бааль Сулам</em>, потому что это логично"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "T7Sb1wJt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Открыть запертые врата\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-08-03",
+    "original_language": "he",
+    "reason": "Ежедневный утренний урок Михаэля Лайтмана (03.08.2022) «Открыть запертые врата».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Ежедневный</em> <em>урок</em> (Утро), 3 августа 2022 года\nЧасть 1: Открыть запертые врата\nЧтец: Мы с вами на <em>уроке</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Как вернуть его на <em>утренний</em> <em>урок</em>?\nМ. <em>Лайтман</em>: С любовью, с любовью."
+     },
+     {
+      "field": "content.language",
+      "text": "Часть этого происходит на <em>утреннем</em> <em>уроке</em>, часть на дневном <em>уроке</em>, и это наш путь."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "454qkqIV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Введение в науку Каббала (Птиха), пункт 12",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-03-20",
+    "original_language": "he",
+    "reason": "Утренний урок Михаэля Лайтмана (20.03.2019) по «Введению в науку Каббала (Птиха)» Бааль Сулама, пункт 12.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>утренний</em> <em>урок</em> 20 марта 2019\n<em>Бааль Сулам</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>Лайтман</em>:  Мы видим, что <em>Бааль Сулам</em> идет в другом направлении – то, что написано в каком-то месте, что"
+     },
+     {
+      "field": "content",
+      "text": "Стенограмма набрана с русского синхронного перевода, поэтому в ней возможны смысловые и стилистические ошибки\n<em>Ежедневный</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UaM5Pw4u",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Что означает, что мир создан для Торы. 3 (1990)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-06-07",
+    "original_language": "he",
+    "reason": "Утренний урок Михаэля Лайтмана (07.06.2019) по статье Рабаша «Что означает, что мир создан для Торы».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Урок</em> по статье <em>РАБАШа</em> «Что означает, что мир создан для Торы»."
+     },
+     {
+      "field": "content.language",
+      "text": "Вопрос: <em>РАБАШ</em> пишет, что: «Ради Торы создан мир».\nМ. <em>Лайтман</em>: Да, чтобы исправить."
+     },
+     {
+      "field": "content",
+      "text": "<em>утренний</em> <em>урок</em>, 07 июня 2019 года."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ef1YPBeL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Трапеза: Утренний урок по пятницам",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2015-08-28",
+    "original_language": "en",
+    "reason": "Урок Михаэля Лайтмана «Трапеза: Утренний урок по пятницам» связан с утренним уроком в определённом формате.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Трапеза: <em>Утренний</em> <em>урок</em> по пятницам"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2wqKQaG9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Утренний урок в сокращённом варианте",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-09",
+    "original_language": "he",
+    "reason": "Утренний урок Михаэля Лайтмана в сокращённом варианте, относится к нужному типу контента.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Утренний</em> <em>урок</em> в сокращённом варианте"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru31",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "утренний урок",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Morning Lesson",
+  "weight": 30.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "[Latest]https://kabbalahmedia.info/ru/lessons",
+    "unresolved": "text"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/lessons",
+    "result_type": "landing_pages",
+    "uid": "lessons",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:49:18"
+}

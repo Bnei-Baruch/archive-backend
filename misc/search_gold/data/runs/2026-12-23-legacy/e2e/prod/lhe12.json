@@ -1,0 +1,262 @@
+{
+ "session_id": "c15401828df84eae77d1deb618f07ad6",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "c15401828df84eae77d1deb618f07ad6",
+  "cache_hit": false,
+  "query": "שמעתי",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 42458,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "qMUUn22b",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "זהו ספר \"שמעתי\" של בעל הסולם, והשם בשאילתה תואם בדיוק לשם הספר.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ffEpY2Vm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן על מאמר נ\"ג, ״עניין הגבלה״, מספר ״שמעתי״",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2024-11-15",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן על מאמר נ\"ג, \"ענין הגבלה\", מתוך הספר \"שמעתי\" של בעל הסולם. זו שיחה על המאמר ולא המאמר המקורי, ולכן היא התאמה טובה אך לא מלאה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בעל הסולם, מאמר \"<em>שמעתי\"</em> נ\"ג \"ענין הגבלה\"\n\nשיחה עם הרב ד\"ר מיכאל לייטמן 15.11.24– אחרי עריכה\n\nנג."
+     },
+     {
+      "field": "title",
+      "text": "שיחה עם הרב לייטמן על מאמר נ\"ג, ״עניין הגבלה״, מספר ״<em>שמעתי</em>״"
+     },
+     {
+      "field": "content.language",
+      "text": "ענין הגבלה\n<em>שמעתי</em> עש\"ק א' סיון תש\"ג\n\n\n\"ענין הגבלה, הוא להגביל את מצבו, שבו הוא נמצא, ולא לרצות גדלות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bo9scyXJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן על מאמר כ׳, ״עניין לשמה״, מספר ״שמעתי״",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2024-11-14",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן על מאמר כ׳, \"ענין לשמה\", מתוך הספר \"שמעתי\" של בעל הסולם. זו שיחה על המאמר ולא המאמר המקורי, ולכן היא התאמה טובה אך לא מלאה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בעל הסולם, מאמר \"<em>שמעתי\"</em> כ' \"ענין לשמה\"\n\nשיחה עם הרב ד\"ר מיכאל לייטמן 14.11.24– אחרי עריכה\n\nכ."
+     },
+     {
+      "field": "content.language",
+      "text": "ענין לשמה\n<em>שמעתי</em> תש\"ה\n\n\"דענין לשמה."
+     },
+     {
+      "field": "title",
+      "text": "שיחה עם הרב לייטמן על מאמר כ׳, ״עניין לשמה״, מספר ״<em>שמעתי</em>״"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dA1wsJcr",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "קריאת מאמרי שמעתי",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2025-12-22",
+    "reason": "אוסף קריאה של מאמרי \"שמעתי\", ומתאים למי שמחפש את החומר הזה בצורת לימוד מודרכת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "קריאת מאמרי <em>שמעתי</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "WGtjOrPm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. שמעתי. סז. סור מרע - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של מאמר מתוך \"שמעתי\" של בעל הסולם (סז. סור מרע), בהכנת מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. <em>שמעתי</em>. סז. סור מרע - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cuFXlgfU",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. שמעתי. קסט. ענין צדיק גמור - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של מאמר מתוך \"שמעתי\" של בעל הסולם (קסט. ענין צדיק גמור), בהכנת מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. <em>שמעתי</em>. קסט. ענין צדיק גמור - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Hlcb9v71",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. שמעתי. סח. קשר האדם אל הספירות - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של מאמר מתוך \"שמעתי\" של בעל הסולם (סח. קשר האדם אל הספירות), בהכנת מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. <em>שמעתי</em>. סח. קשר האדם אל הספירות - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ogAG7Q0h",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. שמעתי. עד. ענין עולם שנה נפש - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של מאמר מתוך \"שמעתי\" של בעל הסולם (עד. ענין עולם שנה נפש), בהכנת מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. <em>שמעתי</em>. עד. ענין עולם שנה נפש - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pqsh4HGz",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. שמעתי. קטו. ענין דומם, צומח, חי, מדבר - קיצור ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של מאמר מתוך \"שמעתי\" של בעל הסולם (קטו. ענין דומם, צומח, חי, מדבר), בהכנת מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. <em>שמעתי</em>. קטו. ענין דומם, צומח, חי, מדבר - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VRCdWdI0",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. שמעתי. קסד. יש הפרש בין גשמיות לרוחניות - קיצור ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של מאמר מתוך \"שמעתי\" של בעל הסולם (קסד. יש הפרש בין גשמיות לרוחניות), בהכנת מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. <em>שמעתי</em>. קסד. יש הפרש בין גשמיות לרוחניות - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3ybHEzdu",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "מיכאל לייטמן > קיצורי מאמרים ומכתבים של בעל הסולם > בעל הסולם. שמעתי. לג. ענין גורלות, שהיה ביום כפורים, ואצל המן - קיצור",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קיצור של מאמר מתוך \"שמעתי\" של בעל הסולם (לג. ענין גורלות, שהיה ביום כפורים, ואצל המן), בהכנת מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מיכאל לייטמן &gt; קיצורי מאמרים ומכתבים של בעל הסולם &gt; בעל הסולם. <em>שמעתי</em>. לג. ענין גורלות, שהיה ביום כפורים, ואצל המן - קיצור"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe12",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שמעתי",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "ספר קבלה",
+  "weight": 158.25,
+  "comment": "groups - books",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?source=bs_qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:43:21"
+}

@@ -1,0 +1,176 @@
+{
+ "query": {
+  "id": "len27",
+  "kind": "legacy",
+  "language": "en",
+  "query": "kabbalah revealed",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "Kabbalah Revealed",
+  "weight": 43.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "resolved from the 2021 text expectation: TV program Kabbalah Revealed",
+    "result_type": "collections",
+    "uid": "946KH4AF",
+    "grader": "claude-from-2021-text",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.47,
+ "total": 7350,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "946KH4AF",
+   "score": 416.858,
+   "title": "Kabbalah revealed",
+   "date": "2006-08-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "posts",
+   "uid": "2-352305",
+   "score": 140.133,
+   "title": "The Wisdom of Kabbalah Is Revealed Gradually",
+   "date": "2026-11-20",
+   "group": null,
+   "passage": "( https://laitman.com/wp-content/gallery/headshots_100-300/laitman_254_02.jpg ) Rambam writes that Kabbalah … ( http://www.kabbalah.info/ ) cannot be revealed all at once.* It is revealed only gradually as people … He said: “Read from the definition of the essence of the wisdom of Kabbalah that it is the revelation"
+  },
+  {
+   "rank": 3,
+   "result_type": "posts",
+   "uid": "2-352857",
+   "score": 131.091,
+   "title": "The Essence of Kabbalah: Revealing the Oneness of the Creator",
+   "date": "2026-11-30",
+   "group": null,
+   "passage": "Why is it said that the essence of Kabbalah is the revelation of His Godliness to the creations in this … It is the only force acting in creation, which means it includes us as well. [364058] From the Daily Kabbalah … laitman_527_03.jpg ) The Oneness of the Creator ( http://laitman.com/tag/creator/ ) is what we must reveal"
+  },
+  {
+   "rank": 4,
+   "result_type": "posts",
+   "uid": "2-232775",
+   "score": 128.623,
+   "title": "Why Is Kabbalah Revealed?",
+   "date": "2021-03-05",
+   "group": null,
+   "passage": "Therefore, Kabbalah is revealed. … In order to see this in advance, Kabbalah exists. [278699] From KabTV’s “Questions about Kabbalistic … We have to reveal the upper world. Therefore, Kabbalah is revealed."
+  },
+  {
+   "rank": 5,
+   "result_type": "posts",
+   "uid": "2-260270",
+   "score": 125.731,
+   "title": "What The Science Of Kabbalah Reveals",
+   "date": "2022-04-29",
+   "group": null,
+   "passage": "laitman.com/wp-content/gallery/headshots_100-300/laitman_226.jpg ) Question:* Why do you always say that Kabbalah … Exactly in the form in which we perceive it, we also clearly perceive what Kabbalah reveals. … Since Kabbalah reveals the upper world to us and gives us the whole perspective of the transition from"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "qdXXoxiE",
+   "score": 119.228,
+   "title": "Kabbalah Revealed",
+   "date": "2003-09-16",
+   "group": null,
+   "passage": "They are studied in Kabbalah. … But, he revealed it in the form of a historical account. Then, there was the Talmud. … organ, then Kabbalah is revealed to him, otherwise, it remains concealed."
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "1s6AhgW7",
+   "score": 110.432,
+   "title": "Kabbalah revealed. Free Will. Part 1",
+   "date": "2006-08-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "posts",
+   "uid": "2-175431",
+   "score": 105.495,
+   "title": "The Time When Kabbalah Is Revealed",
+   "date": "2018-01-24",
+   "group": null,
+   "passage": "20 th century, after rapid development of science, culture, and self-consciousness, the science of Kabbalah … began to be revealed. … Then, Kabbalah was revealed. It began explaining that it had the solution to these problems."
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "CuFjxz5n",
+   "score": 102.812,
+   "title": "Kabbalah revealed. The screen",
+   "date": "2006-08-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "4hDMJFbX",
+   "score": 102.812,
+   "title": "Kabbalah revealed. Сorrecting the World",
+   "date": "2006-08-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "OdxTF0rb",
+   "score": 102.812,
+   "title": "Kabbalah revealed. Perception of reality",
+   "date": "2006-08-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "19ttSQD1",
+   "score": 102.812,
+   "title": "Kabbalah revealed. There Is none else beside him. Part 1",
+   "date": "2006-08-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "Jr7cyb4n",
+   "score": 102.812,
+   "title": "Kabbalah revealed. There Is none else beside him. Part 2",
+   "date": "2006-08-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "qnj5ZdmL",
+   "score": 102.812,
+   "title": "Kabbalah revealed. Equivalence of Form",
+   "date": "2006-08-01",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "posts",
+   "uid": "2-13759",
+   "score": 100.886,
+   "title": "Kabbalah Reveals Everything",
+   "date": "2010-08-27",
+   "group": null,
+   "passage": "*Answer:* The science of Kabbalah is a science about everything. … The method of Kabbalah includes everything that exists, leaving nothing out of its scope. … Kabbalah reveals the Creator to man."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lru10",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "вебинар",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "VwCQ0OBq",
+   "score": 0,
+   "title": "Вебинар с каббалистом, д-ром  Михаэлем Лайтманом",
+   "content_type": "VIRTUAL_LESSONS",
+   "date": null,
+   "passage": "Вебинары с каббалистом, д-ром Михаэлем Лайтманом – это простой и действенный путь к духовному развитию. Они помогают по-новому взглянуть на происходящее, осознать причину и цель существования, понять своё место в мироздании и сделать выбор, ведущий к лучшему состоянию. Перед вами – чёткая последоват"
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "virtual_lessons",
+   "score": 0,
+   "title": "landing page: virtual_lessons",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

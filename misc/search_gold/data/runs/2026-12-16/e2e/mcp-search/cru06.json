@@ -1,0 +1,15 @@
+{
+ "result": {
+  "results": []
+ },
+ "seconds": 1.21,
+ "tool": "search",
+ "arguments": {
+  "query": "как проводить выяснения в десятке и не поругаться",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

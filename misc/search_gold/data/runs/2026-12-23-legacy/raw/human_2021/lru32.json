@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lru32",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "винокур",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "rF9s8T2V",
+   "score": 0,
+   "title": "Тайны вечной книги (полные передачи)",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "\"Лишь бы не прекращалось это чудо!\" – ловил себя на мысли каждый, участвовавший в сьемках передач \"Тайны Вечной Книги\". Чудо, когда ты получаешь ответы на все свои вопросы; когда, становится ясно, для чего живешь, для чего создан весь этот мир; когда раскрывается тебе четкая, предельно ясная инструк"
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "DE7rP7vf",
+   "score": 0,
+   "title": "Последнее поколение 2015",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": null
+  }
+ ]
+}

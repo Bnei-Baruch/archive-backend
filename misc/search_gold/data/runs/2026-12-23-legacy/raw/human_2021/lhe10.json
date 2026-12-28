@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lhe10",
+  "kind": "legacy",
+  "language": "he",
+  "query": "תע\"ס",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 0,
+   "title": "בעל הסולם > תלמוד עשר הספירות",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 0,
+   "title": "בעל הסולם > תלמוד עשר הספירות",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

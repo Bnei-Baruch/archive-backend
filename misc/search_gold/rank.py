@@ -15,7 +15,8 @@ candidates the graders saw. Rankers:
   oracle     the grades themselves (upper bound)
 
 Scores are cached in <run>/rank/<ranker>.json, so a re-run only computes what is missing. Metrics: nDCG@10 (gain
-2^grade-1), share of grade-2 in the top 10 (P@10), share of grade>=1 in the top 10, per query kind and language.
+2^grade-1), share of grade-2 in the top 10 (P@10), share of grade>=1 in the top 10, MRR@10 of the first grade-2
+result and success@3 (a grade-2 result in the top 3; for navigational queries), per query kind and language.
 
   source ~/.archive-backend.env
   KMP_DUPLICATE_LIB_OK=TRUE python3 misc/search_gold/rank.py misc/search_gold/data/runs/2026-12-16
@@ -42,7 +43,8 @@ def candidate_text(c, chars=1200):
         if f and f.get("passage"):
             passage = f["passage"]
             break
-    return ("%s\n%s" % (c.get("title") or "", passage)).strip()[:chars]
+    text = ("%s\n%s" % (c.get("title") or "", passage)).strip()[:chars]
+    return text or "%s %s" % (c["result_type"], c["uid"])  # the embedding service rejects empty input
 
 
 def key(c):
@@ -148,10 +150,15 @@ def evaluate(pool, labels, scores, partial=False):
         q = e["query"]
         grades = {key(c): labels[gold.label_key(q["id"], c)]["grade"] for c in e["candidates"]}
         s = scores.get(q["id"], {})
-        ranked = sorted((k for k in grades if k in s or not partial), key=lambda k: (-(s[k]) if k in s else float("inf"), k))
+        # known results no source found (legacy.py expected: human_2021) count in the ideal only, no ranker gets them
+        found = {key(c) for c in e["candidates"] if set(c["found_by"]) - {"human_2021"}}
+        ranked = sorted((k for k in grades if k in found and (k in s or not partial)),
+                        key=lambda k: (-(s[k]) if k in s else float("inf"), k))
         top = [grades[k] for k in ranked[:10]]  # partial: a source that returned fewer than 10 gets no filler
+        first = next((i for i, g in enumerate(top) if g == 2), None)  # first result that answers the query
         rows[q["id"]] = {"ndcg": ndcg(top, list(grades.values())), "p2": sum(g == 2 for g in top) / 10,
-                         "p1": sum(g >= 1 for g in top) / 10}
+                         "p1": sum(g >= 1 for g in top) / 10, "rr": 1.0 / (first + 1) if first is not None else 0.0,
+                         "s3": 1.0 if first is not None and first < 3 else 0.0}
     return rows
 
 
@@ -200,17 +207,22 @@ def main():
 
     groups = [("all", lambda q: True), ("idea", lambda q: q["kind"] == "idea"), ("exact", lambda q: q["kind"] == "exact")]
     groups += [("idea " + l, lambda q, l=l: q["kind"] == "idea" and q["language"] == l) for l in ("he", "ru", "en", "es")]
+    groups += [("legacy", lambda q: q["kind"] == "legacy")]
+    groups += [("legacy " + l, lambda q, l=l: q["kind"] == "legacy" and q["language"] == l) for l in ("he", "ru", "en")]
     qs = {e["query"]["id"]: e["query"] for e in pool}
-    print("nDCG@10 / grade-2 in top 10 / grade>=1 in top 10")
-    print("%-12s" % "" + "".join("%-20s" % r for r in results))
-    for name, f in groups:
-        ids = [q for q in qs if f(qs[q])]
-        cells = []
-        for r, rows in results.items():
-            n = len(ids)
-            cells.append("%.2f / %.2f / %.2f" % (sum(rows[i]["ndcg"] for i in ids) / n, sum(rows[i]["p2"] for i in ids) / n,
-                                                  sum(rows[i]["p1"] for i in ids) / n))
-        print("%-12s" % ("%s(%d)" % (name, len(ids))) + "".join("%-20s" % c for c in cells))
+    tables = [("nDCG@10 / grade-2 in top 10 / grade>=1 in top 10", ("ndcg", "p2", "p1")),
+              ("MRR@10 (first grade 2) / success@3", ("rr", "s3"))]
+    for title, metrics in tables:
+        print(title)
+        print("%-12s" % "" + "".join("%-20s" % r for r in results))
+        for name, f in groups:
+            ids = [q for q in qs if f(qs[q])]
+            if not ids:
+                continue
+            cells = [" / ".join("%.2f" % (sum(rows[i][m] for i in ids) / len(ids)) for m in metrics)
+                     for rows in results.values()]
+            print("%-12s" % ("%s(%d)" % (name, len(ids))) + "".join("%-20s" % c for c in cells))
+        print()
     gold.save_json(os.path.join(rank_dir, "metrics.json"), {"at": gold.now(), "per_query": results})
 
 

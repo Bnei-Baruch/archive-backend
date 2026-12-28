@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lhe31",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אגרת נ",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "ib0w1sqv",
+   "score": 0,
+   "title": "בעל הסולם > אגרות > אגרת נ",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "cT6IAU0f",
+   "score": 0,
+   "title": "רב\"ש > אגרות > אגרת נ",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

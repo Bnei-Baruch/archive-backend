@@ -1,0 +1,163 @@
+{
+ "session_id": "57a210aa2c81fd36b8cafa9c828e05ab",
+ "seconds": 302.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "57a210aa2c81fd36b8cafa9c828e05ab",
+  "cache_hit": false,
+  "query": "542",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 63798,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "q5cL6YQL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אגו גדול והכוח המתקן",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2015-03-26",
+    "original_language": "he",
+    "reason": "קליפ מהתוכנית \"חיים חדשים\" מספר 542, התאמה ישירה למספר בשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Clip from TV Program \"A New Life No <em>542</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sEJb6DPF",
+    "origin": "original",
+    "result_type": "units",
+    "title": " לאן משה מכוון",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2015-03-26",
+    "original_language": "he",
+    "reason": "קליפ מהתוכנית \"חיים חדשים\" מספר 542, התאמה ישירה למספר בשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Clip from TV Program \"A New Life No <em>542</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GhfvfE8e",
+    "origin": "original",
+    "result_type": "units",
+    "title": " מנהיגות משה",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2015-03-26",
+    "original_language": "he",
+    "reason": "קליפ מהתוכנית \"חיים חדשים\" מספר 542, התאמה ישירה למספר בשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Clip from TV Program \"A New Life No <em>542</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "u2qaSLAb",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > שובה ישראל - ב",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "התאמה מדויקת למספר 542: זו רשומה 542 של הרב\"ש בשם \"שובה ישראל - ב\".",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>542</em>. שובה ישראל  -ב\n\"שובה ישראל עד ה' אלקיך\"."
+     },
+     {
+      "field": "title",
+      "text": "רב\"ש &gt; רשומות &gt; <em>542</em>. שובה ישראל - ב"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QxU94KkH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך יב > תיקון וגמר התיקון",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך \"זוהר לעם\" כרך יב, \"תיקון וגמר התיקון\", שבו מופיע המספר 542 בסוף קטע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ומשום זה כתוב, דַבֵּר אל אהרון אחיך, ואל יבוא בכל עת אל הקודש.\n\n<em>542</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LCmuEqAO",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך יב > תורה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך \"זוהר לעם\" כרך יב, פרק \"תורה\", שבו מופיע המספר 542 בקטע הטקסט.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(\"רשומים בסימנים של הקב\"ה ושכינתו\", משפטים)\n\nהתורה כולה היא השם הקדוש\n\n<em>542</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "ומשום זה כתוב, דַבֵּר אל אהרון אחיך, ואל יבוא בכל עת אל הקודש.\n\n<em>542</em>."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe01",
+  "kind": "legacy",
+  "language": "he",
+  "query": "542",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מספר תכנית (חיים חדשים)",
+  "weight": 1443.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/AsNLozeK",
+    "result_type": "units",
+    "uid": "AsNLozeK",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:32:46",
+ "note": "refetched after done; finished ~306 s (max-wait was 300)"
+}

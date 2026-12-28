@@ -1,0 +1,196 @@
+{
+ "session_id": "73f92a1130a07b66bfcfc4c5d179fd78",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "73f92a1130a07b66bfcfc4c5d179fd78",
+  "cache_hit": false,
+  "query": "берешит",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 53957,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "mmnCkYgm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Моисей > Тора > Берешит > Берешит",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Текст книги «Берешит» из Торы (Моисей > Тора > Берешит), точно соответствующий запросу.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "74ThCir9",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Моисей > Тора > Берешит",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел Торы «Берешит» (Моисей > Тора > Берешит), прямое совпадение с запросом.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Моисей &gt; Тора &gt; <em>Берешит</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "NslF3LJh",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 2 > Берешит - 1",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Зоар, том 2, глава «Берешит» – часть 1; источник, название которого совпадает с запросом.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "И это означает слово «вначале (<em>берешит</em>)» в отрывке «вначале (<em>берешит</em>) создал (бара) Всесильный (Элоким"
+     },
+     {
+      "field": "content",
+      "text": "Ведь о «<em>берешит</em>» сказано, что это союз, ибо в слове «<em>берешит</em> (בראשית вначале)» – те же буквы, что и в"
+     },
+     {
+      "field": "content",
+      "text": "<em>берешит</em>», и они называются «таамим».\n2."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZEPIzcHJ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 2 > Берешит - 2",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Зоар, том 2, глава «Берешит» – часть 2; продолжение главы, название которой совпадает с запросом.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Книга Зоар,\n<em>глава</em><em> Берешит</em>, часть 2\nпп. 1-448\n\nСемь чертогов Эденского сада\n\n1) Когда Творец создавал"
+     },
+     {
+      "field": "content.language",
+      "text": "И поэтому называется тайной союза, и это «бэт ב» слова «<em>берешит</em> (בראשית вначале)»."
+     },
+     {
+      "field": "content.language",
+      "text": "Высшая «бэт ב», «бэт ב» слова «<em>берешит</em> (בראשית вначале)» – это первый Храм, т.е."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QJCk8XA2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Берешит",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Тора, Недельная глава",
+    "date": "2024-10-21",
+    "original_language": "he",
+    "reason": "Точное совпадение с названием «Берешит» (единица архива, дата 2024-10-21). Тип контента в метаданных не указан, поэтому уверенности в соответствии запросу недостаточно для высокой оценки.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Берешит</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GpKjDPjJ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > В книге Зоар, Берешит",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья Бааль Сулама «В книге Зоар, Берешит» из сборника «Шамати», посвящённая тексту Зоара о Берешит.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "В книге Зоар, <em>Берешит</em>, лист 165 о тайнах Торы [сказано]: «Покровители старейшин, выпрямляющие свыше,"
+     },
+     {
+      "field": "content.language",
+      "text": "В книге Зоар, <em>Берешит</em>\nУслышано 28 марта, 1948 г."
+     },
+     {
+      "field": "title",
+      "text": "Бааль Сулам &gt; Шамати &gt; 90. В книге Зоар, <em>Берешит</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dvoIxLeD",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 9 > Новый Зоар, Берешит",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Раздел «Новый Зоар, Берешит» (том 9), относящийся к теме Берешит в Зоаре.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Рашби &gt; Зоар &gt; Том 9 &gt; Новый Зоар, <em>Берешит</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru13",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "берешит",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "old testament",
+  "weight": 151.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/NslF3LJh",
+    "result_type": "sources",
+    "uid": "NslF3LJh",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/mmnCkYgm",
+    "result_type": "sources",
+    "uid": "mmnCkYgm",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:34:00"
+}

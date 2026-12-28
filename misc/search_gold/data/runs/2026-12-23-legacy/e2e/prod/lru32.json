@@ -1,0 +1,189 @@
+{
+ "session_id": "7b00480dfec005d43e6f15045737cf39",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "7b00480dfec005d43e6f15045737cf39",
+  "cache_hit": false,
+  "query": "винокур",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43332,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "1-290356",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "ТВ программа \"Тайны вечной Книги. Пророки. Йешуа Бин Нун, ч.12\"",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-11-28",
+    "original_language": "ru",
+    "reason": "Телепрограмма «Тайны вечной Книги. Пророки. Йешуа Бин Нун, ч.12», где ведущим указан Семен Винокур. Это прямое совпадение с запросом по имени.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Йешуа Бин Нун, ч.12\"\n\nВедущий программы – Семен <em>Винокур</em>, сценарист, кинорежиссер, продюсер."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-255134",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Отрывок из аудиокниги Семена Винокура \"Каббалист\" (клип)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-11-06",
+    "original_language": "ru",
+    "reason": "Клип с отрывком из аудиокниги Семёна Винокура «Каббалист».",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4Zdb54wm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Собрание товарищей, выпуск 12",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Собрание товарищей",
+    "date": "2010-07-30",
+    "original_language": "he",
+    "reason": "Выпуск «Собрание товарищей», где Семён Винокур рассказывает о движении, объединяющем мир.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Семён <em>Винокур</em> вдохновенно рассказал о движении, объединяющем весь мир."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-14461",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Беседа с Семеном Винокуром",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2010-05-24",
+    "original_language": "ru",
+    "reason": "Беседа с режиссёром и сценаристом Семёном Винокуром, посвящённая ему самому как собеседнику.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Мой собеседник - режиссер и сценарист Семен <em>Винокур</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Lw48VD4v",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Общественное мировоззрение Бааль Сулама и идея объединения",
+    "description": "",
+    "content_type": "LECTURE",
+    "date": "2024-08-09",
+    "original_language": "he",
+    "reason": "Урок-выступление доктора Эли Винокура об общественном мировоззрении Бааль Сулама и идее объединения.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Доктор Эли <em>Винокур</em> об общественном мировоззрении Бааль Сулама и идее объединения"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hOVA54iO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Общественное мировоззрении Бааль Сулама и идея объединения",
+    "description": "",
+    "content_type": "LECTURE",
+    "date": "2024-07-26",
+    "original_language": "he",
+    "reason": "Выступление доктора Эли Винокура на ту же тему: общественное мировоззрение Бааль Сулама и идея объединения.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Доктор Эли <em>Винокур</em> об общественном мировоззрении Бааль Сулама и идее объединения"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ywjRxu3C",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Беседа Михаэля Лайтмана с кинорежиссером Семеном Винокуром, Ответы на вопросы, часть 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "program_name": "Интервью",
+    "date": "2006-11-30",
+    "original_language": "ru",
+    "reason": "Беседа Михаэля Лайтмана с кинорежиссёром Семёном Винокуром (ответы на вопросы, часть 1), прямо связанная с этим человеком.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1lTlyMRf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Интервью. Беседа Михаэля Лайтмана с кинорежиссером Семеном Винокуром, Ответы на вопросы, часть 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "program_name": "Интервью",
+    "date": "2006-12-07",
+    "original_language": "ru",
+    "reason": "Интервью Михаэля Лайтмана с Семёном Винокуром (часть 2), продолжение той же беседы.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru32",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "винокур",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Lecturer - Friend",
+  "weight": 27.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/rF9s8T2V",
+    "result_type": "collections",
+    "uid": "rF9s8T2V",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/c/DE7rP7vf",
+    "result_type": "collections",
+    "uid": "DE7rP7vf",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:54:22"
+}

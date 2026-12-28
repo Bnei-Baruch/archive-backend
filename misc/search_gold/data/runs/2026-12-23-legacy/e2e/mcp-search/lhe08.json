@@ -1,0 +1,161 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "AwGBQX2L",
+    "title": "רשב\"י > זוהר לעם",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "m3u0BC6T",
+    "title": "ספר הזוהר",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "TvjI12EN",
+    "title": "הקדמת ספר הזוהר",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-01-21",
+    "description": "",
+    "highlights": [
+     {
+      "text": "סדרת שיחות קצרה עם הרב ד\"ר מיכאל לייטמן על \"הקדמת ספר הזוהר\"."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "0YoB8sn7",
+    "title": "רשב\"י > זוהר לעם > כרך יב > ספר הזוהר",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "(\"העורב והיונה\", בהעלותך)\n\nהסודות שנגלו לחכמי זוהר\n\n159."
+     },
+     {
+      "text": "ספר הזוהר\n\nבעזרת הזוהר נצא מהגלות\n\n89. כעין זה יעשה לנסות ישראל בגאולה האחרונה."
+     },
+     {
+      "text": "(\"הסוטָה\", נשוא)\n\nהמשתדלים בספר הזוהר\n\n88. והמשכילים יזהירו כזוהר הרקיע. אלו הם בעלי קבלה."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "MjwMkWrb",
+    "title": "הקדמת ספר הזוהר (קטעים נבחרים)",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-06-04",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "MXq8Wh4v",
+    "title": "רשב\"י > זוהר לעם > כרך ב' > בראשית - א > זוהר הרקיע",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "זוהר הרקיע, הארת ג\"ר, המתגלה ע\"י שיתוף דמדה\"ר."
+     },
+     {
+      "text": "זוהר בראשית, א\"א, שממנו נאצל ישסו\"ת.\nג."
+     },
+     {
+      "text": "זוהר הרקיע השני הוא הנושא לנקודה עליונה, מפתחא. לכן נחשב ראשית לכל המוחין של זוהר הרקיע."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "43BXTx3C",
+    "title": "רשב\"י > זוהר לעם > כרך א' > הקדמת ספר הזוהר",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "KeWP6tLN",
+    "title": "רשב\"י > זוהר לעם > כרך ט' > זוהר חדש, ויירא",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "IPGwdkek",
+    "title": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, נשוא",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "fvoatVgM",
+    "title": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, חוקת",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "f8zL1Pcv",
+    "title": "רשב\"י > זוהר לעם > כרך י' > זוהר חדש, איכה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.47,
+ "tool": "search",
+ "arguments": {
+  "query": "זוהר",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

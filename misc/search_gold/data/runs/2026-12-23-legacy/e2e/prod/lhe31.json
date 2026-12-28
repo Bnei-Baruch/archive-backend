@@ -1,0 +1,187 @@
+{
+ "session_id": "3b2bc43520e716446a416d62f9685ffb",
+ "seconds": 304.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "3b2bc43520e716446a416d62f9685ffb",
+  "cache_hit": false,
+  "query": "אגרת נ",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 47935,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "cT6IAU0f",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > אגרות > אגרת נ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר של הרב\"ש: אגרת נ' מתוך קובץ האגרות. השאילתה אינה מציינת מחבר, לכן גם אגרת זו רלוונטית באותה מידה.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ib0w1sqv",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > אגרות > אגרת נ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר של בעל הסולם: אגרת נ' מתוך קובץ האגרות, וההתאמה לשאילתה מלאה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>אגרת</em> נ'\nשנת תרפ\"ז \nב\"ה א' תבוא פ\"ז לאנדאן יצ\"ו\nכבוד התלמידים ה' עליכם יחי'\nמכתבכם מפרשת שופטים קבלתי"
+     },
+     {
+      "field": "title",
+      "text": "בעל הסולם &gt; אגרות &gt; <em>אגרת</em> <em>נ</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KECYkhGn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. אגרת נ, נ''א",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-28",
+    "original_language": "he",
+    "reason": "שיעור על אגרת נ' ונ\"א מתוך כתבי רב\"ש (כרך ב', חלק אגרות). זהו שיעור על הטקסט ולא המקור עצמו, ולכן הוא התאמה חזקה אך לא מלאה לבקשה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כתבי רב\"ש\", כרך ב', חלק \"אגרות\", עמ' 1510, אגרות נ', נ\"א\n\n\nקריין: ספר \"כתבי רב\"ש\" כרך ב', חלק \"אגרות\", <em>אגרת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אגרת</em> נ'\nב\"ה יום כ\"א כסלו תש\"ך פה בני ברק יע\"א\n\n\"שלום וכל טוב סלה לידידי ..."
+     },
+     {
+      "field": "content.language",
+      "text": "קריין: אנחנו ממשיכים <em>לאגרת</em> נ\"א בכתבי רב\"ש 1511."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mGeYmgbn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. אגרת נ''ה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-05",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על אגרת נ\"ה של בעל הסולם. אינו אגרת נ' עצמה, אך עשוי לשמש הרחבה לחיפוש באגרות שמספרן מתחיל ב-נ.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>אגרת</em> נ\"ה\n\n\nקריין: ספר \"כתבי בעל סולם\", עמ' 757, <em>אגרת</em> נ\"ה."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אגרת</em> נ\"ה\nשנת תרצ\"ב (1932)\n\n\"ב\"ה ב' דר\"ח כסלו ד' תולדות תרצ\"ב פעיה\"ק ירושלים ת\"ו בב\"א\nכבוד היקר לי מכל"
+     },
+     {
+      "field": "title",
+      "text": "בעל הסולם. <em>אגרת</em> נ''ה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "yxzcjS4z",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. אגרת נ''א, ל\"ו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-29",
+    "original_language": "he",
+    "reason": "שיעור בוקר של הרב לייטמן על אגרות נ\"א ול\"ו של בעל הסולם. השיעור כולל את אגרת נ\"א, אך אינו אגרת נ' עצמה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור בוקר 29.08.24 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\nספר \"כתבי בעל הסולם\", חלק \"אגרות\", \nעמ' 750, <em>אגרת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "נ\"א, עמ' 732, <em>אגרת</em> ל\"ו\n\n\nקריין: ספר \"כתבי בעל הסולם\", עמ' 750, <em>אגרת</em> נ\"א."
+     },
+     {
+      "field": "content.language",
+      "text": "קריין: אז נעבור ל\"כתבי בעל הסולם\", עמ' 732, <em>אגרת</em> ל\"ו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hcBy8i3l",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > אגרות > אגרת נא",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מאגרות בעל הסולם, אגרת נ\"א (51). האגרת אינה אגרת נ' (50) המדויקת, אך היא סמוכה אליה ויכולה לשמש השלמה לעיון באותה סדרה.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>אגרת</em> נא\nשנת תרפ\"ז \nב\"ה יום ג' בין כסה לעשור דשנת תפר\"ח פה לונדון יצ\"ו\nכבוד ידי\"נ [ידיד נפש] הנאמנים."
+     },
+     {
+      "field": "title",
+      "text": "בעל הסולם &gt; אגרות &gt; <em>אגרת</em> נא"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe31",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אגרת נ",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "אגרות",
+  "weight": 16.4,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/ib0w1sqv",
+    "result_type": "sources",
+    "uid": "ib0w1sqv",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/cT6IAU0f",
+    "result_type": "sources",
+    "uid": "cT6IAU0f",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:13:43"
+}

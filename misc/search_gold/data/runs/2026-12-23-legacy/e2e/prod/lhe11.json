@@ -1,0 +1,333 @@
+{
+ "session_id": "27c1227127694ee34d2c7c6632561803",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "27c1227127694ee34d2c7c6632561803",
+  "cache_hit": false,
+  "query": "כנס",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 40401,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_collections"
+  ],
+  "results": [
+   {
+    "mdb_uid": "kjJg1okl",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי - מתכנסים בעשירייה  ",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2026-06-01",
+    "reason": "אוסף של כנס \"קבלה לעם\" העולמי תחת הכותרת \"מתכנסים בעשירייה\", ישירות בתחום החיפוש על כנסים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" העולמי - מתכנסים בעשירייה"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "nDiIdEiW",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי - בתפילה אחת",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2025-10-12",
+    "reason": "אוסף של כנס \"קבלה לעם\" העולמי תחת הכותרת \"בתפילה אחת\", ישירות בתחום החיפוש על כנסים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" העולמי - בתפילה אחת"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "7DPMcz0z",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי - מתחזקים בעשירייה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-09-13",
+    "reason": "אוסף של כנס \"קבלה לעם\" העולמי תחת הכותרת \"מתחזקים בעשירייה\", ישירות בתחום החיפוש על כנסים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" העולמי - מתחזקים בעשירייה"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "HtdM6foA",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי -\"מתחברים בעשירייה - נדבקים בבורא\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2026-02-26",
+    "reason": "אוסף של כנס \"קבלה לעם\" העולמי תחת הכותרת \"מתחברים בעשירייה - נדבקים בבורא\", ישירות בתחום החיפוש על כנסים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" העולמי -\"מתחברים בעשירייה - נדבקים בבורא\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "zameGCSq",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "לומדים להתאחד - קהילה עם משמעות",
+    "description": "כנס קהילת הלומדים של \"קבלה לעם\"",
+    "content_type": "CONGRESS",
+    "date": "2026-06-26",
+    "reason": "כנס קהילת הלומדים של \"קבלה לעם\" מסוג CONGRESS, והוא תואם ישירות את חיפוש הכנס.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "p7Gs3xVt",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי - מתחברים לאין עוד מלבדו",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2025-05-29",
+    "reason": "כנס \"קבלה לעם\" העולמי מסוג CONGRESS, אירוע מרכזי מסוג הכנס שהמשתמש מחפש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "4MjW0WBq",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי - מתחברים ללשמה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2025-02-25",
+    "reason": "כנס \"קבלה לעם\" העולמי מסוג CONGRESS, אירוע מרכזי מסוג הכנס שהמשתמש מחפש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "q0QxJBHV",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי - חיים בעשירייה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-01-28",
+    "reason": "כנס \"קבלה לעם\" העולמי, כותרת שמתאימה ישירות לחיפוש כנס.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" העולמי - חיים בעשירייה"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "yAJIBlTJ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי - עולים למעלה מהדעת",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-05-19",
+    "reason": "כנס \"קבלה לעם\" העולמי, כותרת שמתאימה ישירות לחיפוש כנס.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" העולמי - עולים למעלה מהדעת"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "EJss32Mt",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי -\"פותחים את הלב\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2023-10-01",
+    "reason": "כנס \"קבלה לעם\" העולמי, כותרת שמתאימה ישירות לחיפוש כנס.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" העולמי -\"פותחים את הלב\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "34alB4Jm",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" העולמי - \"נכנסים ללשמה\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-12-04",
+    "reason": "כנס \"קבלה לעם\" העולמי, כותרת שמתאימה ישירות לחיפוש כנס.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" העולמי - \"נכנסים ללשמה\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "euc0KZ7A",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס \"קבלה לעם\" האזורי - \"מעוררים מלמטה\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2026-11-03",
+    "reason": "אוסף של כנס \"קבלה לעם\" האזורי תחת הכותרת \"מעוררים מלמטה\". זהו כנס מסוג אחר (אזורי ולא עולמי), אך עדיין מתאים לחיפוש על כנסים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> \"קבלה לעם\" האזורי - \"מעוררים מלמטה\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "KgxqShon",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "\"ניסים קורים כשמתחברים\" - יום איחוד לרגל חנוכה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-12-29",
+    "reason": "יום איחוד מסוג CONGRESS לרגל חנוכה, אירוע מסוג כנס עם התכנסות של הלומדים.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "2phv3n8N",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "עולים לדרגת בינה - יום עיון על שילוב בינה מלאכותית בהפצה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-11-08",
+    "reason": "יום עיון מסוג CONGRESS, אירוע מרוכז של לימוד והתכנסות, אך לא כנס עולמי מרכזי.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "hpADVDdf",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שגרירים של חיבור 2",
+    "description": "יום הכשרה להנהגה חברתית: כלים מעשיים לחיבור והשפעה",
+    "content_type": "CONGRESS",
+    "date": "2024-08-09",
+    "reason": "יום הכשרה מסוג CONGRESS בשם \"שגרירים של חיבור\", אירוע מרוכז בעל אופי של כנס.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "Hkcr2ePo",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שגרירים של חיבור 1 ",
+    "description": "יום הכשרה להנהגה חברתית: כלים מעשיים לחיבור והשפעה",
+    "content_type": "CONGRESS",
+    "date": "2024-07-26",
+    "reason": "יום הכשרה מסוג CONGRESS בשם \"שגרירים של חיבור\", אירוע מרוכז בעל אופי של כנס.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "oYf0d7KX",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס תלמידי מאק",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2023-01-08",
+    "reason": "כנס תלמידי מאק, כנס ממוקד לקבוצת לומדים מסוימת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> תלמידי מאק"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "YJJkuvss",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס בטורקיה 2022",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-12-11",
+    "reason": "כנס בטורקיה לשנת 2022, כנס אזורי של הארגון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כנס</em> בטורקיה 2022"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe11",
+  "kind": "legacy",
+  "language": "he",
+  "query": "כנס",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "כנס",
+  "weight": 161.8,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:48:22"
+}

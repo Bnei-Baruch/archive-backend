@@ -8,6 +8,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/Bnei-Baruch/archive-backend/consts"
 	"github.com/Bnei-Baruch/archive-backend/integration"
 	llm "github.com/Bnei-Baruch/archive-backend/search/LLM"
 )
@@ -38,8 +39,30 @@ func (f *fakeSemanticSearcher) QueryGroups(ctx context.Context, collection strin
 }
 
 type fakeSemanticUnits struct {
-	units map[string]semanticSearchUnit
-	files map[string]bool
+	units  map[string]semanticSearchUnit
+	files  map[string]bool
+	posts  map[archiveBlogPostKey]archiveBlogPostMeta
+	tweets map[string]archiveTweetMeta
+}
+
+func (f *fakeSemanticUnits) LoadBlogPosts(ctx context.Context, keys []archiveBlogPostKey) (map[archiveBlogPostKey]archiveBlogPostMeta, error) {
+	out := map[archiveBlogPostKey]archiveBlogPostMeta{}
+	for _, key := range keys {
+		if post, ok := f.posts[key]; ok {
+			out[key] = post
+		}
+	}
+	return out, nil
+}
+
+func (f *fakeSemanticUnits) LoadTweets(ctx context.Context, twitterIDs []string) (map[string]archiveTweetMeta, error) {
+	out := map[string]archiveTweetMeta{}
+	for _, id := range twitterIDs {
+		if tweet, ok := f.tweets[id]; ok {
+			out[id] = tweet
+		}
+	}
+	return out, nil
 }
 
 func (f *fakeSemanticUnits) LoadPublicUnits(ctx context.Context, unitUIDs []string, language string) (map[string]semanticSearchUnit, error) {
@@ -323,5 +346,56 @@ func TestSemanticSearchDefinitionIsStrict(t *testing.T) {
 	params, ok := (&SemanticSearchTool{}).Definition().Parameters.(map[string]interface{})
 	if !ok || params["additionalProperties"] != false {
 		t.Fatalf("schema must disallow additional properties: %v", params)
+	}
+}
+
+func TestSemanticSearchBlogPostsAndTweets(t *testing.T) {
+	post := func(uid, text string, score float64) integration.VectorHit {
+		return integration.VectorHit{Score: score, Payload: map[string]interface{}{"unit_uid": uid, "file_uid": uid, "text": text, "language": "en"}}
+	}
+	searcher := &fakeSemanticSearcher{groups: []integration.VectorGroup{
+		{ID: "post:2-100", Hits: []integration.VectorHit{post("post:2-100", "a post", 0.8)}},
+		{ID: "post:2-101", Hits: []integration.VectorHit{post("post:2-101", "a filtered post", 0.79)}}, // filtered since
+		{ID: "tweet:555", Hits: []integration.VectorHit{post("tweet:555", "a tweet", 0.78)}},
+		{ID: "unitA", Hits: []integration.VectorHit{semanticHit("unitA", "fileA", "passage one", 0.7)}},
+	}}
+	tool := newTestSemanticSearchTool(searcher, &fakeSemanticEmbedder{})
+	units := tool.units.(*fakeSemanticUnits)
+	units.posts = map[archiveBlogPostKey]archiveBlogPostMeta{{BlogID: 2, WPID: 100}: {BlogID: 2, WPID: 100, BlogName: "laitman-com", Title: "Post &amp; title", PostedAt: "2020-05-01"}}
+	units.tweets = map[string]archiveTweetMeta{"555": {TwitterID: "555", Username: "laitman", TweetAt: "2021-01-02"}}
+	ctx, store, sessionID := newTestReasoningContext(t)
+
+	found, err := tool.run(ctx, semanticSearchToolArgs{Query: "q"})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(found.Results) != 3 {
+		t.Fatalf("want the post, the tweet and the unit, got %+v", found.Results)
+	}
+	p, tw := found.Results[0], found.Results[1]
+	if p.MDBUID != "2-100" || p.ResultType != consts.ES_RESULT_TYPE_BLOG_POSTS || p.ContentType != "BLOG_POST" || p.Title != "Post & title" || p.Date != "2020-05-01" || p.BlogName != "laitman-com" || p.WPID != 100 {
+		t.Fatalf("unexpected post %+v", p)
+	}
+	if tw.MDBUID != "555" || tw.ResultType != consts.ES_RESULT_TYPE_TWEETS || tw.ContentType != "R_TWEET" || tw.TwitterUsername != "laitman" {
+		t.Fatalf("unexpected tweet %+v", tw)
+	}
+	if found.Results[2].ResultType != "" || found.Results[2].MDBUID != "unitA" {
+		t.Fatalf("unexpected unit %+v", found.Results[2])
+	}
+
+	reportSemanticSearchResults(ctx, "q", found.Results)
+	session, err := store.Get(sessionID)
+	if err != nil {
+		t.Fatal(err)
+	}
+	types := map[string]string{}
+	for _, r := range session.PartialResults {
+		types[r.MDBUID] = r.ResultType
+	}
+	if types["2-100"] != consts.ES_RESULT_TYPE_BLOG_POSTS || types["555"] != consts.ES_RESULT_TYPE_TWEETS || types["unitA"] != "units" {
+		t.Fatalf("unexpected candidate pool types %v", types)
+	}
+	if ev := session.PartialLookupEvidence["2-100"]; len(ev) == 0 || ev[0].DocumentType != "blog_post" {
+		t.Fatalf("unexpected post evidence %+v", ev)
 	}
 }

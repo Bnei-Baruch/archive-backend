@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "len30",
+  "kind": "legacy",
+  "language": "en",
+  "query": "lesson",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שיעור בוקר",
+  "weight": 23.0,
+  "comment": "Chronological order of daily lessons from most recent to oldest",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons",
+    "result_type": "landing_pages",
+    "uid": "lessons",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.44,
+ "total": 55974,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "lessons",
+   "score": 3000,
+   "title": "landing page: lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "virtual_lessons",
+   "score": 1379.641,
+   "title": "landing page: virtual_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "landing_pages",
+   "uid": "women_lessons",
+   "score": 1368.28,
+   "title": "landing page: women_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "landing_pages",
+   "uid": "rabash_lessons",
+   "score": 1235.445,
+   "title": "landing page: rabash_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "rlfCtHnc",
+   "score": 94.005,
+   "title": "Rabash > Articles > Concerning Above Reason",
+   "date": null,
+   "group": null,
+   "passage": "Also, during the lesson, his body is more interested in the lessons, since otherwise he will lag behind"
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "gsibxkK4",
+   "score": 92.08,
+   "title": "Rabash > Articles > The Miracle of Hanukkah",
+   "date": null,
+   "group": null,
+   "passage": "For example, when one must rise before dawn to go to his regular lessons, as soon as he opens his eyes"
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "tbBAALn8",
+   "score": 91.441,
+   "title": "Rabash > Articles > What Is the Blessing, “Who Made a Miracle for Me in This Place,” in the Work?",
+   "date": null,
+   "group": null,
+   "passage": "there are many people sitting and learning, he receives a desire and yearning to participate in the lessons"
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "uvx3U7uZ",
+   "score": 91.237,
+   "title": "Rabash > Articles > Peace After a Dispute Is More Important than Having No Disputes At All",
+   "date": null,
+   "group": null,
+   "passage": "The lesson is that when everything we do, whether in Torah and Mitzvot or in corporeal matters, is for … The lesson is that in spirituality, since the light is the giver, in order for the abundance to be in"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "apwn7gg2",
+   "score": 90.942,
+   "title": "Rabash > Articles > What Is the Difference between the Gate of Tears and the Rest of the Gates?",
+   "date": null,
+   "group": null,
+   "passage": "The lesson is that when a person cries and his tears are over necessities, meaning that he cries out"
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "Zzcey1Vc",
+   "score": 90.773,
+   "title": "Rabash > Articles > What Is the Preparation on the Eve of Shabbat, in the Work?",
+   "date": null,
+   "group": null,
+   "passage": "Our sages said, “There is no good but the Torah,” and as it is written, “For I have given you a good lesson … The Creator is the Giver, as it is written, “I have given you a good lesson, My Torah [law]; do not leave"
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "JISUC453",
+   "score": 90.76,
+   "title": "Rabash > Articles > What Is the Meaning of Failure in the Work?",
+   "date": null,
+   "group": null,
+   "passage": "The lesson is that since a person must pray, which is the tool to receive salvation, and if a person"
+  },
+  {
+   "rank": 12,
+   "result_type": "sources",
+   "uid": "Nt2ksxxV",
+   "score": 90.73,
+   "title": "Rabash > Articles > What It Means that We Should Raise the Right Hand over the Left Hand, in the Work",
+   "date": null,
+   "group": null,
+   "passage": "The lesson is that when a person walks on one line, he suffices with whatever grip he has on the work"
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "OnWQPVvx",
+   "score": 89.93,
+   "title": "Rabash > Articles > Moses Went",
+   "date": null,
+   "group": null,
+   "passage": "The lesson is that when a person waits for the Creator to help him and says, “Now I can work, but before … Here the lesson is that since they lacked the power of above reason, called “mind,” as well as the power"
+  },
+  {
+   "rank": 14,
+   "result_type": "sources",
+   "uid": "gPa1zUoe",
+   "score": 89.851,
+   "title": "Rabash > Articles > What “Israel Do the Creator’s Will” Means in the Work",
+   "date": null,
+   "group": null,
+   "passage": "The lesson is that when a person signs up to do the holy work, which is to achieve the desire of the"
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "p9d3brlk",
+   "score": 89.825,
+   "title": "Rabash > Articles > What Are Revealed and Concealed in the Work of the Creator?",
+   "date": null,
+   "group": null,
+   "passage": "The lesson is that there is certainly a difference between one who is serving the king when he has been"
+  }
+ ]
+}

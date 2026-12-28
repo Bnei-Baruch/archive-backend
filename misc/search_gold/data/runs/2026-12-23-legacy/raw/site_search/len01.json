@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "len01",
+  "kind": "legacy",
+  "language": "en",
+  "query": "new life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים",
+  "weight": 1970.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/programs/c/zf4lLwyI",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.35,
+ "total": 7907,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "G30TMsPn",
+   "score": 212.924,
+   "title": "New Life. Excerpts",
+   "date": "2020-03-12",
+   "group": null,
+   "passage": "New Life. Excerpts"
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "zf4lLwyI",
+   "score": 170.888,
+   "title": "New Life with Kabbalist Dr. Michael Laitman",
+   "date": "2021-12-19",
+   "group": null,
+   "passage": "New Life is a series of talks with Kabbalist Dr. … society and nation can advance in better understanding our reality and how to achieve a harmonious life … New Life with Kabbalist Dr. Michael Laitman"
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "KSrUn3bZ",
+   "score": 170.585,
+   "title": "New Life",
+   "date": "2021-08-29",
+   "group": null,
+   "passage": "New Life"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "G5gpJZgJ",
+   "score": 123.541,
+   "title": "New life team",
+   "date": "2021-06-05",
+   "group": null,
+   "passage": "New life team"
+  },
+  {
+   "rank": 5,
+   "result_type": "posts",
+   "uid": "2-279659",
+   "score": 120.957,
+   "title": "The Concept of a New Life",
+   "date": "2023-04-09",
+   "group": null,
+   "passage": "700/laitman_600_01.jpg ) Question:* There is a parable in which a husband and wife move to live in a new … This seems to be our whole life. … This little parable is our whole life. *My Response:* Yes."
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "Ih55z0GX",
+   "score": 119.174,
+   "title": "Article based on \"New Life\" 20",
+   "date": "2023-11-01",
+   "group": null,
+   "passage": "Article based on \"New Life\" 20"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "iBiU6oro",
+   "score": 118.954,
+   "title": "Article based on \"New Life\" 598",
+   "date": "2023-10-11",
+   "group": null,
+   "passage": "Article based on \"New Life\" 598"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "taG3MQ9h",
+   "score": 118.954,
+   "title": "Article based on \"New Life\" 718",
+   "date": "2023-10-11",
+   "group": null,
+   "passage": "Article based on \"New Life\" 718"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "aiDOii0L",
+   "score": 118.954,
+   "title": "Article based on \"New Life\" 589",
+   "date": "2023-10-11",
+   "group": null,
+   "passage": "Article based on \"New Life\" 589"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "UZmp0X4r",
+   "score": 118.954,
+   "title": "Article based on \"New Life\" 1098",
+   "date": "2023-10-11",
+   "group": null,
+   "passage": "Article based on \"New Life\" 1098"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "KJXUcgf1",
+   "score": 118.954,
+   "title": "Article based on \"New Life\" 733",
+   "date": "2023-10-11",
+   "group": null,
+   "passage": "Article based on \"New Life\" 733"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "udRmU0uN",
+   "score": 118.954,
+   "title": "Article based on \"New Life\" 35",
+   "date": "2023-10-11",
+   "group": null,
+   "passage": "Article based on \"New Life\" 35"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "XFTHM7Yq",
+   "score": 118.933,
+   "title": "Article based on \"New Life\" 653",
+   "date": "2023-10-09",
+   "group": null,
+   "passage": "Article based on \"New Life\" 653"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "HDbxi03t",
+   "score": 118.933,
+   "title": "Article based on \"New Life\" 656",
+   "date": "2023-10-09",
+   "group": null,
+   "passage": "Article based on \"New Life\" 656"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "KIe21Y8U",
+   "score": 118.933,
+   "title": "Article based on \"New Life\" 654",
+   "date": "2023-10-09",
+   "group": null,
+   "passage": "Article based on \"New Life\" 654"
+  }
+ ]
+}

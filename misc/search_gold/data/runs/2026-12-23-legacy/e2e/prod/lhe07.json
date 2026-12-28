@@ -1,0 +1,261 @@
+{
+ "session_id": "e74cd39352141d4f86cb1318860b0cf2",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "e74cd39352141d4f86cb1318860b0cf2",
+  "cache_hit": false,
+  "query": "פסח",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 44992,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "5NtbT2nA",
+    "origin": "original",
+    "result_type": "units",
+    "title": " פסח",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "העולם",
+    "date": "2021-03-16",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן שמציג את חג הפסח בחכמת הקבלה, כולל הסבר על יציאה מהאגו ועל משמעות המאכלים והשאלות שעולות מההגדה. מתאים לקהל רחב.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "<em>פסח</em> על פי חכמת הקבלה זו יציאה מהאגו שלנו, מהטבע האנושי הנוראי שאנו נמצאים, התעלות למעלה מהאגו של האדם"
+     },
+     {
+      "field": "description.language",
+      "text": "מה משמעות המאכלים שנהוג לאכול <em>בפסח</em>, מצה,ביצה, מרור, מי מלח, ארבע כוסות יין?"
+     },
+     {
+      "field": "description",
+      "text": "<em>פסח</em> הוא חג של עתיד ולא של עבר, לא מה שקרה לפני שלושת אלפים וחמש מאות שנה ליהודים, אלא זה מה שאנחנו מקווים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "D5HYFrAi",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > ענין פסח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "רשומה של הרב\"ש בנושא \"ענין פסח\", המתמקדת במשמעות החג בהקשר הרוחני.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ומתרץ שענין פריעה, היינו אתערותא דלתתא, והגדלות דליל <em>פסח</em> היה מצד אתערותא דלעילא (הסולם בא, מט)."
+     },
+     {
+      "field": "content.language",
+      "text": "ענין <em>פסח</em>\nברחא דאלבא <em>בפסח</em> איהו נפש השכלית ליל שמורים מצה שמורה."
+     },
+     {
+      "field": "content.language",
+      "text": "ואף על פי שבליל <em>פסח</em> לא היו רק מילה ולא פריעה, וגדלות נקרא בחינת פריעה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "t1K8lcXU",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > הגדה של פסח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "הגדה של פסח מאת בעל הסולם, מקור ישיר מאת הרב הסולם שעוסק בחג הפסח עצמו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אמץ גבורותיך הפלאת <em>בפסח</em>, \nבראש כל  מועדות נשאת <em>פסח</em>, \nגלית לאזרחי חצות ליל <em>פסח</em>,  \nואמרתם  זבח <em>פסח</em>."
+     },
+     {
+      "field": "title",
+      "text": "בעל הסולם &gt; הגדה של <em>פסח</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mcJIt2Vv",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "אר\"י > שער הכוונות לפסח - קיצור > דרוש א - בענין פסח ויציאת מצרים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "דרוש מתוך שער הכוונות של האר\"י שעוסק בפסח וביציאת מצרים. מקור קבלי מרכזי אך פחות נגיש לקהל רחב.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pyJnMXn6",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ז' > בהעלותך > פסח שני",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קטע מתוך הזוהר לעם העוסק בפסח שני ובמשמעותו הקבלית, בהקשר של חג הפסח.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מצווה שיעשו <em>פסח</em> שני, על אלו שלא יכלו לעשות <em>הפסח</em> במועדו, שהיו בדרך רחוקה, או שנטמאו בטומאה אחרת."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>פסח</em> שני\n\n65. ויעשו בני ישראל את <em>הפסח</em> במועדו. מהו שכתוב, ויעשו? היה צריך לומר, ויאכלו."
+     },
+     {
+      "field": "content.language",
+      "text": "השכינה היא <em>פסח</em> ראשון, מצד הימין. כי החודש הראשון הוא קו ימין. <em>ופסח</em> שני משמאל."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dCt7kztK",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > קרבן פסח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "רשומה של הרב\"ש בנושא \"קרבן פסח\", העוסקת בהיבט הרוחני של קרבן הפסח.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וזה נקרא \"על מצות ומרורים יאכלוהו\", שהמצות ומרורים הייתה סיבת שיכלו להקריב קרבן <em>פסח</em>, שפירוש, שה' <em>פסח</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "\"<em>פסח\"</em>, נקרא שקירב אותם <em>ופסח</em> על דברים רעים שבהם, והסתכל רק על המעשים טובים שבהם."
+     },
+     {
+      "field": "content.language",
+      "text": "קרבן <em>פסח</em>\n\"על מצות ומרורים יאכלוהו\". ש\"קרבן\" נקרא התקרבות לה'."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vAlA47x2",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ז' > בהעלותך > פסח במועדו ופסח שני",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קטע מתוך הזוהר לעם העוסק בפסח במועדו ובפסח שני, המציג את החג מנקודת מבט של הזוהר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וידבר ה' אל משה במדבר סיני בשנה השנית לצאתם מארץ מצרים בחודש הראשון לאמור, ויעשו בני ישראל את <em>הפסח</em> במועדו"
+     },
+     {
+      "field": "title",
+      "text": "רשב\"י &gt; זוהר לעם &gt; כרך ז' &gt; בהעלותך &gt; <em>פסח</em> במועדו ופסח שני"
+     },
+     {
+      "field": "content.language",
+      "text": "ומשום זה הזהיר במדבר סיני, בשנה השנית, לתקן להם <em>הפסח</em> לדורי דורות.\n\n57."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "glwcL3bh",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ו' > אמור > זיווג בליל פסח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך הזוהר (רשב\"י, זוהר לעם, כרך ו') העוסק בזיווג בליל פסח. זהו מקור סמכותי לנושא, אם כי מדובר בקטע ספציפי ולא בהצגה כללית של החג.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רשב\"י &gt; זוהר לעם &gt; כרך ו' &gt; אמור &gt; זיווג בליל <em>פסח</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "הזיווג הגדול דזו\"ן בליל <em>פסח</em>, משום שציוותה התורה השבתת שׂאור ועשיית קורבן <em>פסח</em> ביום י\"ד, שלא מצאנו כזה"
+     },
+     {
+      "field": "content",
+      "text": "המלכות, הוא ביום 14, שמכשירים ומתקנים את המלכות בהשבתת שאור ועשיית הפסח, משום שבלילה של חמישה עשר, בליל <em>פסח</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe07",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פסח",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "חגים",
+  "weight": 177.75,
+  "comment": "מדור חגים groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/c/sf8vI7rz?language=he",
+    "result_type": "collections",
+    "uid": "sf8vI7rz",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/events/holidays?holidays=RWqjxgkj",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=g3ml0jum_1nyptSIo_RWqjxgkj",
+    "result_type": "tags",
+    "uid": "RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/sQLBSVm9",
+    "result_type": "units",
+    "uid": "sQLBSVm9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/zGraxAov",
+    "result_type": "units",
+    "uid": "zGraxAov",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:43:17"
+}

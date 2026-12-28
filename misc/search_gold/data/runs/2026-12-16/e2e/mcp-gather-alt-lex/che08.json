@@ -1,0 +1,298 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "XFVaVUOS",
+    "title": "להתפלל עבור החברים שיקבלו לשמה",
+    "content_type": "CLIP",
+    "date": "2021-10-16",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.731
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Vh6hfyZC",
+    "title": "סדנת חיבור - ערבות",
+    "content_type": "LESSON_PART",
+    "date": "2014-01-09",
+    "description": "",
+    "highlights": [
+     {
+      "text": "התשובה הנכונה היא להתפלל עבור החברים, אין יותר מזה."
+     },
+     {
+      "text": "איך אנחנו צריכים להתפלל עבור העולם, עבור ההפצה, עבור דבר כלשהו, מילא להתפלל עבור חברו, אנחנו אולי נחבר"
+     }
+    ],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.693
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "4-159094",
+    "title": "האם אפשר להתפלל עבור אחרים?",
+    "content_type": null,
+    "date": "2017-05-10",
+    "description": "",
+    "highlights": [
+     {
+      "text": "האם אפשרי הדבר שנתפלל עבור אחרים?"
+     }
+    ],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.668
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "b5trlQfl",
+    "title": "בעל הסולם. שמעתי, קכא. היתה כאניות סוחר",
+    "content_type": "LESSON_PART",
+    "date": "2023-12-19",
+    "description": "",
+    "highlights": [
+     {
+      "text": "שאלה: אתה אומר לנו שאנחנו צריכים לתקן את הקשרים בתוך העשירייה, גם שמעתי אותך אומר שאנחנו צריכים להתפלל"
+     },
+     {
+      "text": "איך להתפלל עבור החבר אם ההתנהגות של החבר מעצבנת אותנו?"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.662
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "a6IZx6lV",
+    "title": "סעודה",
+    "content_type": "MEAL",
+    "date": "2023-09-29",
+    "description": "",
+    "highlights": [
+     {
+      "text": "האדם בפני עצמו לא יכול לבקש מהבורא, אבל אם החברים שלו יבקשו עבורו, אז הבורא יבצע, וכך כל אחד עבור חברו"
+     },
+     {
+      "text": "לכן עלינו להתפלל עבור החברים, וכשכולם מתפללים על כולם אז הבורא מספק את הבקשה הזאת. תנסו."
+     }
+    ],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.646
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "MrJ9PXxB",
+    "title": "נדרש מכל אחד מאיתנו זה רק תפילה עבור החברים",
+    "content_type": "CLIP",
+    "date": "2017-10-02",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.642
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "odBfzyE1",
+    "title": "שיעור בנושא \"הכנה לפתיחת הלב בכנס\"",
+    "content_type": "LESSON_PART",
+    "date": "2025-02-18",
+    "description": "",
+    "highlights": [
+     {
+      "text": "חבר אחד יכול להרגיש שנמצא במצב של לילה, אחד במצב של יום. איך זה יכול לחזק את הקשר ההדדי בינינו?"
+     },
+     {
+      "text": "להתפלל, אין יותר מה לעשות. להתפלל, להודות על זה שהבורא מגלה את המצב שלו. וכך נתקדם."
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.641
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "IkOFFyjW",
+    "title": "אחד מגלה אחד",
+    "content_type": "LIKUTIM",
+    "date": "2017-05-05",
+    "description": "",
+    "highlights": [
+     {
+      "text": "אבל בתפילה על חברו הוא נענה מהר. וכל אחד חייב להתפלל בעד חברו, עד שכולם נענים."
+     },
+     {
+      "text": "(בעל הסולם."
+     }
+    ],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.633
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "OGK28fBw",
+    "title": "שיעור בנושא \"להשפיע נחת רוח לבורא\" (הכנה לכנס ערבה 2019)",
+    "content_type": "LESSON_PART",
+    "date": "2019-01-28",
+    "description": "",
+    "highlights": [
+     {
+      "text": "וכל חבר שמתחיל לדבר הוא כאילו מרחיק אותו באופן מקסימלי מהמרכז. מה יכול לעזור לנו עכשיו?"
+     },
+     {
+      "text": "קודם כל להתפלל ולהתחבר, ולהשתדל על ידי החיבור שלנו להציל את החבר מהניתוק, או מהבעיה שלו הגשמית, או מהבעיה"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.632
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "kWNytDi3",
+    "title": "זוהר לעם. כרך י\"ב, פרק \"תפילה\"",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-24",
+    "description": "",
+    "highlights": [
+     {
+      "text": "איך אני יכול להשפיע על המחויבות שלו להתפלל?"
+     },
+     {
+      "text": "איך נכון לפעול בסיטואציה כזאת?"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.625
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "497tBoHB",
+    "title": "קטע מכנס \"חרקוב 2012\": תפילה עבור חברים",
+    "content_type": "CLIP",
+    "date": "2012-08-17",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.622
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "q9mJ563E",
+    "title": "רב\"ש. רשומה 202. ענין יראה",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-14",
+    "description": "",
+    "highlights": [
+     {
+      "text": "איך להתפלל בצורה נכונה עבור החברים שתהיה להם יראה? האם להתפלל שלי תהיה יראה?"
+     },
+     {
+      "text": "תלמיד: אם אני מבין נכון, התפילה ליראה היא מתוכך? \nכן. \n\nתלמיד: היא עבורך? \nכן."
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.621
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "IxWBli37",
+    "title": "שיעור בנושא \"מנצחים את המלחמה\"",
+    "content_type": "LESSON_PART",
+    "date": "2025-06-27",
+    "description": "",
+    "highlights": [
+     {
+      "text": "תלמיד: מול כל חבר יש לי יחס באופן שאני מרגיש שאני מגיע ל'קיר' ואז אני צריך להתפלל."
+     },
+     {
+      "text": "התפילה על כל חבר בעשירייה?"
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.618
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "GyqtmEkp",
+    "title": "בעל הסולם. מאמר לסיום הזוהר",
+    "content_type": "LESSON_PART",
+    "date": "2020-02-07",
+    "description": "",
+    "highlights": [
+     {
+      "text": "כי אין לך אפשרות להתקרב לבורא, אלא אם אתה מתפלל עבור חבר."
+     },
+     {
+      "text": "תלמיד: אדם יכול להתפלל עבור חבר, כביכול גם בצורה חד צדדית. מה זה נקרא שהעבודה הזו היא הדדית?"
+     }
+    ],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.602
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "UXYE5nan",
+    "title": "שיעור 2 - ערבות בתוך העשירייה",
+    "content_type": "LESSON_PART",
+    "date": "2021-06-04",
+    "description": "",
+    "highlights": [
+     {
+      "text": "נכון."
+     },
+     {
+      "text": "אגרת מ\"ב) \n\nשאלה: עבור איזה חבר מהעשירייה אנחנו מכוונים להתפלל?\nבמה שאתה רואה שחסר לו."
+     }
+    ],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.597
+   }
+  ]
+ },
+ "seconds": 7.75,
+ "tool": "gather",
+ "arguments": {
+  "query": "איך להתפלל נכון על חבר",
+  "language": "he",
+  "size": 15,
+  "alternative_queries": [
+   "תפילה על חבר",
+   "תפילת רבים",
+   "להתפלל עבור החברים"
+  ],
+  "semantic": false
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 57
+}

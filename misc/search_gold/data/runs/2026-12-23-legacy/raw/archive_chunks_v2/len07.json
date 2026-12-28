@@ -1,0 +1,237 @@
+{
+ "query": {
+  "id": "len07",
+  "kind": "legacy",
+  "language": "en",
+  "query": "music",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מוזיקה",
+  "weight": 398.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/engkab/kabbalah-music/melodies-of-baal-hasulam",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "http://www.kabbalah.info/engkab/mmedia.htm",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?topic=VUpFlBnu_jwqdSTx0_Xq4Ixfow",
+    "result_type": "tags",
+    "uid": "Xq4Ixfow",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?topic=VUpFlBnu_jwqdSTx0_Xq4Ixfow",
+    "result_type": "tags",
+    "uid": "Xq4Ixfow",
+    "missing": false
+   },
+   {
+    "raw": "http://www.kabbalah.info/engkab/kabbalah-music/music-inspired-by-kabbalah",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.02,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "lGM47U66",
+   "score": 0.5984,
+   "title": "Lesson on the topic of \"From Love of Friends to Love of the Creator\" (14.06.2013)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2026-07-25",
+   "chunking": "paragraphs",
+   "words": 164,
+   "passage": "M. Laitman: A choir, of course. Let them start to try to feel each other. That's why I actually love Georgian choirs. Student: We actually constantly deal with choirs and bands. In terms of music, there are these forms of work that already exist. M. Laitman: Music, it's actually, it's an individual activity. So, only if it's an orchestra or a choir, but if it's just one person playing, well, maybe a quartet, but if just one playing, I don't understand how it could be integral. Student: No, the lessons of music lessons at school, educational lessons. In other words, to explain the laws of music"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "Ih1SXPXL",
+   "score": 0.5859,
+   "title": "Кризис чипов. В наручниках глобализации •Кто правит Америкой •Всемирный день здоровья. Возвращение старых болезней •Влияние музыки на здоровье",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "ru",
+   "date": "2022-04-03",
+   "chunking": "paragraphs",
+   "words": 288,
+   "passage": "М. Лайтман: Материальная. Мы не говорим о каббалистах, которые занимаются построением намерения и объединением. А воздействие музыки вообще на всех людей – физическое явление. Набором нот музыкант воздействует на слуховой аппарат человека, на его сердечный ритм и на всевозможные сокращения мышц. Это приводит к внутренней гармонизации человека, и тогда, у него возникает природная связь с другими людьми, и, в общем, с природой. Музыка очень помогает. Ведущая: Вы говорите, что та гармония, которая существует в нотах и ​​звуках, входит в человека и тем создает в нем некую гармонию? М. Лайтман: Кон"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "DdlC2Fo9",
+   "score": 0.5807,
+   "title": "Newspaper \"Kabbalah Today\" in English,  issue 21",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2009-07-23",
+   "chunking": "paragraphs",
+   "words": 267,
+   "passage": "by Beth Shillington Music can name the unnamable and communicate the unknowable – Leonard Bernstein Music expresses a wide range of emotions, feelings and ideas with varying rhythms, melodies, instruments and vocalizations. Historically, music has highlighted our celebrations with joyful passion; has intimately professed our romantic love in ballads or dejectedly bemoaned its lack; has stalwartly sent troops marching to war and bugled them into battle; music has added pomp to the circumstances requiring such grandeur; and has lamented the loss of loved ones in dirges. Music is capable of conve"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "xgbIpZB1",
+   "score": 0.5806,
+   "title": "מוזיקה רוחנית",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "he",
+   "date": "2009-08-21",
+   "chunking": "paragraphs",
+   "words": 195,
+   "passage": "זאת אומרת, במוזיקה יש מין הרמוניה שבאה מרמות מאוד גבוהות של הנשמה, ולכן אנחנו לא יכולים שלא להתפעל מזה. יש מוזיקה שיכולה להרגיע את האדם, יש מוזיקה שיכולה לעורר אותו, ויש מוזיקה שיכולה להחדיר באדם פחד. למשל האמריקאים במלחמת עיראק השתמשו במוזיקת רוק כבד, זה ידוע. זו מוסיקה שמכניסה את האדם למתח ולפחד, וכן הלאה. אנחנו יודעים שמצלילים אפשר להשתגע ואפשר ממש לרפא. יואב: בדיוק על זה אני רוצה לשאול, כי יש גם ויזואליה, שהיא כביכול הרבה יותר חזקה משמיעה. שמיעה היא כביכול משהו מופשט, איזה גלי קול שבאוויר, אתה לא רואה אותם. אבל אם זה בא בהרמוניה זה משפיע על צורת קליטה הרבה יותר עמוקה מויזואליות. יואב: לָמה"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "t72C8SyR",
+   "score": 0.5803,
+   "title": "Clip from TV Program \"Crossroads\": Moby",
+   "content_type": "CLIP",
+   "language": "en",
+   "date": "2009-05-15",
+   "chunking": "paragraphs",
+   "words": 279,
+   "passage": "www.kabbalah.info And with music, I mean music to me, what’s remarkable about music is it does not exist; you cannot touch it. You can touch a CD, you can touch…. Host: It’s not tangible in that way. Moby: There is nothing physical. The moment it’s made, it doesn’t exist anymore. And there is a lot to be learned from that: the impermanence of music, the power of music that doesn’t exist. I mean people use music at weddings; people use music in concerts; people use music to get militaries marching. I mean it’s incredibly powerful, but it doesn’t exist. And for me that’s why music often times is"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "QXiDWg0n",
+   "score": 0.5768,
+   "title": "Новая жизнь 359 - Влияние музыки на человека",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "ru",
+   "date": "2014-04-27",
+   "chunking": "paragraphs",
+   "words": 285,
+   "passage": "Наш материал – это желание насладиться, и потому музыкальные звуки действуют напрямую на наше желание, принося ему ощущение, понимание, уверенность, что эта сила воздействует гармонично, в равновесии всех частей. В ней есть нечто от высшего совершенства природы. И потому, когда я слушаю, мои внутренние сосуды перестраиваются согласно этой гармонии, и я начинаю чувствовать, что поднимаюсь над своим материалом, над всем происходящим. Музыка исправляет нас и поднимает вверх. Она способна очистить нас, настроить и направить. Я словно музыкальный инструмент, со спутанными струнами, который был неис"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "53Mkummx",
+   "score": 0.5724,
+   "title": "361",
+   "content_type": "RESEARCH_MATERIAL",
+   "language": "he",
+   "date": "2014-04-27",
+   "chunking": "paragraphs",
+   "words": 300,
+   "passage": "חומר רקע לשיחות \"חיים חדשים\", מס' 359-361 השפעתה של המוסיקה על האדם, מוסיקה מחברת לבבות, מוסיקאים והשראה מטרות: איך אפשר ליצור ולהשתמש במוסיקה בצורה נכונה שאנשים ירגישו מהו חיבור? איך ללמד חינוך אינטגראלי באמצעות המוסיקה? גם היוצר וגם המקשיבים מרגישים דברים כששומעים מוזיקה. איך אפשר להגיע להרגשה משותפת? מה המוזיקה עושה לנו ביחד? מה ההבדל בין חיבור שאנשים מרגישים עכשיו במוזיקה, הופעות וכו' לבין חיבור אינטגרלי במוזיקה? הקהל הרחב רוצה לדעת: איך להפיק ולהרוויח מהמוזיקה לקום מחר בבוקר עם שיר חדש בלב… זרימת התכנית: מהי מוזיקה ליצור מוזיקה מוזיקה על ציר הזמן תפקידה של המוזיקה בחיינו מוזיקה אינטגרלית "
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "pwp4rcia",
+   "score": 0.5721,
+   "title": "ללב היא חודרת: הפוטנציאל הרוחני של המוזיקה",
+   "content_type": "ARTICLE",
+   "language": "he",
+   "date": "2022-04-06",
+   "chunking": "paragraphs",
+   "words": 279,
+   "passage": "ללב היא חודרת: הפוטנציאל הרוחני של המוזיקה היא מרגיעה ומענגת, מפחיתה לחצים ומקלה על חרדות, מחדדת את הזיכרון, ואפילו משפרת את פעילות המערכת החיסונית ואת בריאות הלב. בין אם מדובר בהאזנה, שירה או נגינה – מוזיקה עושה לנו רק טוב על הנשמה. לא צריך מחקרים כדי להוכיח זאת, למרות שישנם רבים וטובים, מהסיבה שכל אחד חווה בצורה אישית איך צלילים שפרטו על ליבו רוממו את מצב רוחו. ההרמוניה שנוצרת מהצלילים שמופקים חודרת ללב, מביאה את האדם להרמוניה עם עצמו, ובעיקר נותנת פתח להתקשרות עם משהו מחוץ לו. בשפת הרגש שלה ובאופן תת-מודע, המוזיקה מסוגלת לעורר באדם את הרצון להתקשר עם הזולת ואפילו עם הטבע הסובב. אומנם היא לא"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "AVnYzRe1",
+   "score": 0.5714,
+   "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-09-09",
+   "chunking": "paragraphs",
+   "words": 294,
+   "passage": "The transcript has been transcribed and edited from English simultaneous interpretation, thus there may be potential semantic inaccuracies within it. Daily Lesson (Morning), August 9, 2024. Part 2: Music, Melody, and Song in the Wisdom of Kabbalah, We are reading, as a preparation for the Congress that will take place this coming Thursday and Friday, selected excerpts from the sources on the topic: Music, Playing, Singing. We are Excerpt Number Two. Baal HaSulam writes, Reading: 2. Baal HaSulam, Shamati, Article No. 50, \"Two States\" Twice The Shechina is clothed in the whole world, and then th"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "0UwmBPX6",
+   "score": 0.5712,
+   "title": "Рекордное количество беженцев в мире •Секрет идеального брака •Деколонизация слуха •Рецепт от эмоционального выгорания",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "ru",
+   "date": "2022-06-06",
+   "chunking": "paragraphs",
+   "words": 272,
+   "passage": "В музыке есть только одна проблема Ведущий: В Кембридже студентам курса под названием «Деколонизация слуха» объявили, что классическая музыка – это инструмент империализма. Моцарт, Верди преподаются в аспекте европейского империализма. Есть даже курс такой – «Музыка. Власть. Империя». Факультет музыковедения по требованию студентов вывешивает предупреждения, что некоторые темы могут задеть или оскорбить, потому что в некоторых жанрах, вроде оперы, процветают расовые стереотипы. Я, честно говоря, думал, что музыка – она над всем этим. Скажите, Вы любите классическую музыку, рэп, вы любите джаз,"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "VsNRVDan",
+   "score": 0.5702,
+   "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-09-06",
+   "chunking": "paragraphs",
+   "words": 279,
+   "passage": "M. Laitman: I don't know. I didn't understand what you said anyway. Maybe someone else has something. Maybe someone else understood, I didn't. Student: He says that there's something about music that the eternality remains in it. So what's special about music, what quality that connects us to eternality? M. Laitman: Music is an emotion that is passed to a person to hear, and that he is impressed by that. Student: Does it work in such a way, because there aren't words that define, but the music directly doesn't go through the brain, but how does…? M. Laitman: Try to ask those here who engage in"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "IaZv4U33",
+   "score": 0.5687,
+   "title": "השפעתה של המוזיקה על האדם",
+   "content_type": "ARTICLE",
+   "language": "he",
+   "date": "2022-03-07",
+   "chunking": "paragraphs",
+   "words": 398,
+   "passage": "השפעתה של המוזיקה על האדם למה מוזיקה משפיעה עלינו בעוצמה כל כך חזקה? מה ההבדל בין ראייה לבין שמיעה? מה הקשר בין ההרמוניה המוזיקלית לבין הרמוניה שבבריאה? מוזיקה היא שפה שיכולה לבטא את הרגשות הכי פנימיים ועמוקים. היא יכולה לרגש, להרים את האדם, לשנות לו את מצב הרוח ואת קווי המחשבה, לקחת אותו ממקום למקום. בשונה משפה מדוברת שעוברת דרך השכל ודורשת הפעלה של מנגנוני זיכרון והשוואה, הבנה של המילים, של הקשר ביניהן ושל משמעות הדברים, המוזיקה מיד מעלה בנו רגשות. היא לא מבקשת רשות להיכנס, אלא פשוט חודרת לתוכנו ומפעילה ישירות את מיתרי הרגש הפנימיים. אנחנו שומעים את הצלילים של המוזיקה, והרגשות שלנו מתחילים ל"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "Ckm4suO0",
+   "score": 0.5676,
+   "title": "В музыке есть только одна проблема",
+   "content_type": "CLIP",
+   "language": "ru",
+   "date": "2022-06-06",
+   "chunking": "paragraphs",
+   "words": 325,
+   "passage": "Новости с Михаэлем Лайтманом 6 июня 2022 г. В музыке есть только одна проблема Ведущий: В Кембридже студентам курса под названием «Деколонизация слуха» объявили, что классическая музыка – это инструмент империализма. Моцарт, Верди преподаются в аспекте европейского империализма. Есть даже курс такой – «Музыка. Власть. Империя». Факультет музыковедения по требованию студентов вывешивает предупреждения, что некоторые темы могут задеть или оскорбить, потому что в некоторых жанрах, вроде оперы, процветают расовые стереотипы. Я, честно говоря, думал, что музыка – она над всем этим. Скажите, Вы люби"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "2s5cegBB",
+   "score": 0.5665,
+   "title": "Мелодии высших миров. Беседа  с музыкантом Микаэлем Айрапетяном",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "ru",
+   "date": "2014-02-09",
+   "chunking": "paragraphs",
+   "words": 277,
+   "passage": "Мелодии высших миров Беседа Михаэля Лайтмана с музыкантом Микаэлем Айрапетяном 9 февраля 2014 г. Музыка, влекущая к познанию высшего мира Вопрос: Для меня \"Музыка духовных миров\" – особенный цикл. Неподражаемое духовное переживание, которое испытываешь, играя эту , можно сравнить с радугой, которая едина, но в то же время переливается оттенками разных цветов, и получается очень широкий спектр чувств, музыкальных впечатлений, переживаний. О чем эта музыка? Как она сочетается с миром и с общим духовным постижением человека? Ответ: Музыка заполняет собой весь мир. На Земле нет такого уголка, где "
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "1FscZyL9",
+   "score": 0.5649,
+   "title": "Урок 3 \"Все прегрешения покроет любовь\"",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2020-08-15",
+   "chunking": "paragraphs",
+   "words": 285,
+   "passage": "М. Лайтман: Музыка – это язык. Только язык более абстрактный, чем слова, поэтому это трогает сердце без разума, сразу чувства. Через чувства больше впечатляются, это не ограничено разумом, и в этом эффект музыки. Это особый язык, очень особенный, он существует также на всех ступенях материи – на неживом-растительном-животном – мы видим, насколько у них тоже есть язык и пение, и тем более у человека. Вопрос (Беэр Шева): Я хотел спросить то, что связано с последним отрывком. Творец слушает их речи. Что это, признак объединения, что Творец может слушать то, что они говорят? Слушать братьев, когда"
+  }
+ ]
+}

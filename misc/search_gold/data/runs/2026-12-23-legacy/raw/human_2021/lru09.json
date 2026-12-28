@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lru09",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "ТЭС",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "9xNFLSSp",
+   "score": 0,
+   "title": "Бааль Сулам > Учение десяти сфирот (ТЭС) > Том 1 > Часть 1",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "xtKmrbb9",
+   "score": 0,
+   "title": "Бааль Сулам > Учение десяти сфирот (ТЭС)",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

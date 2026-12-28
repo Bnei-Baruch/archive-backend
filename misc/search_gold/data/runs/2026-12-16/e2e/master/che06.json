@@ -1,0 +1,527 @@
+{
+ "session_id": "c9815ce1162cf0e568122179f01ca194",
+ "seconds": 26.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "c9815ce1162cf0e568122179f01ca194",
+  "cache_hit": false,
+  "query": "האם המקובל מרגיש כאב",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"המקובל מרגיש כאב\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"מקובל כאב הרגשה\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"כאב הקבלה\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11858,
+     "input_tokens": 11398,
+     "cached_input_tokens": 0,
+     "uncached_input_tokens": 4,
+     "output_tokens": 460,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5335
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"מקובל מרגיש כאב צער הסתר\",\"size\":12,\"language\":\"he\",\"filters\":{\"source\":[\"OqZMFGHu\",\"kB3eD83I\",\"xtKmrbb9\"]}}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"המקובל מרגיש כאב צער\",\"size\":12,\"language\":\"he\",\"filters\":{\"content_type\":[\"LESSON_PART\",\"LECTURE\",\"LESSONS_SERIES\",\"WOMEN_LESSON\"]}}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 37516,
+     "input_tokens": 36860,
+     "cached_input_tokens": 11394,
+     "uncached_input_tokens": 2,
+     "output_tokens": 656,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5422
+   },
+   {
+    "number": 3,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 46973,
+     "input_tokens": 46934,
+     "cached_input_tokens": 36858,
+     "uncached_input_tokens": 2,
+     "output_tokens": 39,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 749
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 129965,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "DQl9slNL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רשומה 232. ענין נתינת שוחד לסטרא אחרא",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-07-21",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על רשומה 232 של הרב\"ש שבו מופיעה השאלה ישירות: האם המקובל מרגיש כאב כשאינו משפיע לבורא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: <em>האם</em> <em>המקובל</em> ממשיך להרגיש תענוג כשהוא נותן לסטרא אחרא, או שהוא <em>מרגיש</em> <em>כאב</em> <em>אם</em> הוא לא משפיע לבורא?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אם</em> אני <em>מרגיש</em> את עצמי כעומד בפני הבורא, אז אני עושה חשבונות מאוד ברורים בשבילי או בשביל הבורא, ובצורה"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה <em>האם</em> מותר לי לדעת <em>אם</em> חברים שלי בעשירייה משלמים מעשר, או <em>האם</em> אני צריך באמונה למעלה מהדעת, להיות בטוח"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Hfk9PUNu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות קכ\"ב",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-11-07",
+    "original_language": "he",
+    "reason": "שיעור מתוך \"הקדמה לתלמוד עשר הספירות\" שעוסק בצער ובכאב של המקובל ובשאלה איך הוא חש את הכאב הזה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "איך להרגיש, איך <em>מקובל</em> <em>מרגיש</em> את <em>הכאב</em> הזה?\nנכון, זה קשה."
+     },
+     {
+      "field": "content",
+      "text": "זאת אומרת, אמנם <em>המקובל</em> בגילוי פנים, וגם במדרגה מאוד גבוהה, מצד אחר, יש בו אהבה לאלה שכרגע נמצאים במצב"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: מה אני צריך לקבל בצער של הציבור כדי שיהפוך לפעולה רוחנית ולא סתם שאני משתתף בצער, <em>בכאב</em> של מישהו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EReJq6eF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"התכללות\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-16",
+    "original_language": "he",
+    "reason": "שיעור בנושא \"התכללות\" שבו נשאלת השאלה כיצד המקובל מרגיש את צרות הכלל וכואב איתם, והרב עונה על כך ישירות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>כשהמקובל</em> <em>מרגיש</em> את הצער הזה הוא <em>מרגיש</em> אותו הצער, או שהוא <em>מרגיש</em> את הצער כבר מתורגם לצער כלפי הבורא או כלפי"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>המקובל</em> <em>מרגיש</em> את הצער כמו <em>שמרגיש</em> אותו בן אדם, <em>והמקובל</em> יודע איך האדם היה מרפא את עצמו מאותה רעדה ופחד,"
+     },
+     {
+      "field": "content",
+      "text": "תלמיד: איך <em>המקובל</em> <em>מרגיש</em> את הצרות של הכלל, איך הוא מצטער עם הציבור מבחינה רגשית, מה הקשר שלו?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jSAu064E",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות ק\"ז",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-31",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על הקדמה לתלמוד עשר הספירות (בעל הסולם), שעוסק ישירות בשאלה האם מקובל מרגיש כאב וצער, וכיצד הוא מצדיק את הבורא במכות שהוא מקבל.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: <em>כשמקובל</em> מצדיק את הבורא על מכה שהוא מקבל כרגע, מה קורה למכה, האם <em>הכאב</em>, <em>הצער</em>, מתרכך, משתנה?"
+     },
+     {
+      "field": "content.language",
+      "text": "כי הוא <em>מרגיש</em> שכתוצאה מהרשלנות שלו הוא קיבל מכות אבל הבורא משלם עבור המכות האלה שכר שהוא מעל כל <em>הצער</em> שהוא"
+     },
+     {
+      "field": "content",
+      "text": "וכשהבורא מתגלה חזרה והוא מקבל את האהבה שלו שוב הוא אומר, אם היה לי יותר <em>צער</em> הייתי <em>מרגיש</em> עוד יותר דביקות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hAaYvbLS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רשומה 60. בקשה לעזרה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-30",
+    "original_language": "he",
+    "reason": "שיעור על רשומה 60 של הרב״ש (בקשה לעזרה) שבו נדונה שאלת הצער והכאב של המקובל, והאם הוא מחכה לצער או מזמין אותו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: בלי <em>צער</em> אין תיקון. האם <em>המקובל</em> מחכה <em>שהצער</em> יגיע מעצמו, או שהוא איכשהו מזמין אותו?"
+     },
+     {
+      "field": "content.language",
+      "text": "ועליו לעשות תפילה לה', שיקח ממנו את היסורים <em>והצער</em> מה שהוא <em>מרגיש</em>, כי התפילה שבאה על ידי היסורים, היא תיקון"
+     },
+     {
+      "field": "content.language",
+      "text": "ואם הוא אומר שאינו <em>מרגיש</em> את <em>הצער</em>, נמצא שלא קיבל את העונש מה שהקדוש ברוך הוא נותן לו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-158460",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "לא להרגיש כאב",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-04-12",
+    "original_language": "he",
+    "reason": "פוסט שאלות ותשובות שעונה ישירות על השאלה כיצד מקובל מתגבר על הכאב ומנהל אותו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*שאלה:* כיצד <em>מקובל</em> מתגבר על <em>הכאב</em>?\n\n*תשובתי:* <em>מקובל</em> יכול לנהל במקצת את <em>הכאב</em>, אבל גם עד גבול מסוים."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>הכאב</em> מעסיק את כל המחשבות והרגשות שלי. ברגע <em>שהכאב</em> מופיע, כולי נשאב לתוכו. האם אפשר לא להרגיש <em>כאב</em>?"
+     },
+     {
+      "field": "content",
+      "text": "--------------------------------\n\n*תשובתי:* כמובן שאפשר להתגבר על הכאב, רק אם אתה נותן לעצמך להרגיש <em>הרגשה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PEV87rDj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות פ\"ב, שיעור 20",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-05-02",
+    "original_language": "he",
+    "reason": "שיעור מתוך \"הקדמה לתלמוד עשר הספירות\" שמתייחס ישירות לכאב של המקובל, ומבהיר שמדובר בכאב רוחני ולא פיזי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, מתי אדם <em>מרגיש</em> הסתר? הוא <em>מרגיש</em> הסתר ממשהו שהיה מזהה קודם, ועכשיו הוא <em>מרגיש</em> שזה נסתר ממנו."
+     },
+     {
+      "field": "content.language",
+      "text": "לא מדובר על <em>כאב</em> פיזי, כל <em>מקובל</em> שתדקור אותו ירגיש <em>כאב</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "כאשר מאיר לאדם קצת, הוא <em>מרגיש</em> את עצמו טוב, <em>ומרגיש</em> שהוא באמת מתקדם למשהו, לאור."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "renkETjp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו שע\"י תורה זוכה האדם לצדקה ולשלום. 3 (1986)  (מוקלט מתאריך 13.01.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-09",
+    "original_language": "he",
+    "reason": "שיעור מתוך כתבי הרב\"ש שבו מובא שגם כשאדם מרגיש כאב, הכאב מתקבל ככאב מטרתי. זהו נושא קרוב לשאלה על חוויית הכאב של המקובל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אפילו שאתה <em>מרגיש</em> <em>כאב</em>, <em>הכאב</em> <em>מקובל</em> <em>ככאב</em> מטרתי."
+     },
+     {
+      "field": "content.language",
+      "text": "הוא <em>מרגיש</em> רוחניות, הם מרגישים את הטבע, הם מרגישים כוחות כאלה עדינים בטבע שאתה לא <em>מרגיש</em>, כי הם עביות שורש"
+     },
+     {
+      "field": "content.language",
+      "text": "אז אתה מתחיל לשפוט את המצב שלך, וכשאתה מתחיל לשפוט את המצב שלך לפי נוכחות ה' בך, כשאתה <em>מרגיש</em> קשר איתו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "22OVVcP1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"לפום צערא אגרא (לפי הצער, השכר)\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-07-26",
+    "original_language": "he",
+    "reason": "שיעור על \"לפום צערא אגרא\" שבו מוזכר שמקובל מרגיש את הצער והכאב של העולם, ונוגע לנושא הכאב של המקובל בהקשר רחב יותר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור צהריים 26.07.2023 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\nערב <em>תשעה באב</em>\n\n\"לפום צערא אגרא\" (לפי <em>הצער</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: האם <em>מקובל</em> <em>מרגיש</em> את <em>הצער</em> של כל העולם. והאם הוא מכליל אותם בתוכו, כדי לתקן אותם."
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: הבורא נסתר וכשאנחנו מרגישים <em>כאב</em> <em>וצער</em> עלינו לחפש אותו אבל גם הוא נמצא <em>בכאב</em> גדול כי יש לו אהבה אין"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "M1Obo4H2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-04-03",
+    "original_language": "he",
+    "reason": "שיעור בעל הסולם שמתייחס לכאב שנובע מהריחוק מהקב\"ה ולהרגשת הכאב הפרטי והכללי, ולכן קרוב לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה הרגשת <em>הכאב</em> הפרטי בערך הרגשת <em>הכאב</em> הכללי."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content",
+      "text": "\"וזה גורם לו <em>כאב</em>, מדוע הוא לא שלם עם הקב\"ה. עד שבא לידי <em>הרגשה</em>, שממש אין לו שום חלק בקדושה.\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-96855",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שאלות ותשובות, 30.06.2013",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-08-15",
+    "original_language": "he",
+    "reason": "תשובה בשאלות ותשובות על הכאב שמרגיש מקובל, על ההבדל בין כאב אמיתי לכאב גשמי ועל ייסורי אהבה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הכאב</em> האמיתי <em>שמרגיש</em> <em>מקובל</em> נובע מתוך הכיוון שלו בחיים ונקרא \"ייסורי אהבה\"."
+     },
+     {
+      "field": "content.language",
+      "text": "*תשובה:* השימוש <em>בכאב</em> כתיקון מסתיים בכך, <em>שהכאב</em> הזה מוחלף (או ליתר דיוק שמים עליו \"מסך\") <em>בכאב</em> אחר."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>ואם</em> <em>הכאב</em> הפיסי דוחף <em>לכאב</em> הנחוץ, אז הוא משתבץ בתוך שורת האמצעים להתפתחות הרוחנית."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 96347,
+    "input_tokens": 95192,
+    "cached_input_tokens": 48252,
+    "cache_write_tokens": 46932,
+    "uncached_input_tokens": 8,
+    "output_tokens": 1155,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 8.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00048251999999999995,
+    "estimated_cache_write_cost_usd": 0.0058665,
+    "estimated_output_cost_usd": 0.0005775,
+    "estimated_cost_usd": 0.006927320000000001
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 33618,
+    "input_tokens": 29471,
+    "cached_input_tokens": 5710,
+    "cache_write_tokens": 2855,
+    "uncached_input_tokens": 20906,
+    "output_tokens": 4147,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0020906,
+    "estimated_cached_input_cost_usd": 5.71e-05,
+    "estimated_cache_write_cost_usd": 0.000356875,
+    "estimated_output_cost_usd": 0.0020735,
+    "estimated_cost_usd": 0.004578075000000001
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11173,
+     "input_tokens": 9469,
+     "cached_input_tokens": 0,
+     "cache_write_tokens": 2855,
+     "uncached_input_tokens": 6614,
+     "output_tokens": 1704,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0.125,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0006614000000000001,
+     "estimated_cached_input_cost_usd": 0,
+     "estimated_cache_write_cost_usd": 0.000356875,
+     "estimated_output_cost_usd": 0.000852,
+     "estimated_cost_usd": 0.0018702750000000002
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 12045,
+     "input_tokens": 10569,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 7714,
+     "output_tokens": 1476,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007714000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000738,
+     "estimated_cost_usd": 0.0015379500000000002
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10400,
+     "input_tokens": 9433,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 6578,
+     "output_tokens": 967,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0006578,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0004835,
+     "estimated_cost_usd": 0.00116985
+    }
+   ],
+   "rapid_gather_latency_ms": 11507,
+   "rapid_gathered_candidate_count": 46,
+   "rapid_classifier_result_count": 11,
+   "rapid_finalizer_result_count": 11,
+   "total_tokens": 129965,
+   "input_tokens": 124663,
+   "cached_input_tokens": 53962,
+   "cache_write_tokens": 49787,
+   "uncached_input_tokens": 20914,
+   "output_tokens": 5302,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0020914,
+   "estimated_cached_input_cost_usd": 0.00053962,
+   "estimated_cache_write_cost_usd": 0.006223375,
+   "estimated_output_cost_usd": 0.0026509999999999997,
+   "estimated_cost_usd": 0.011505395000000002
+  }
+ },
+ "query": {
+  "id": "che06",
+  "kind": "idea",
+  "language": "he",
+  "query": "האם המקובל מרגיש כאב",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:24:35"
+}

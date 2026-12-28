@@ -1,0 +1,13 @@
+{
+ "query": {
+  "id": "ces05",
+  "kind": "idea",
+  "language": "es",
+  "query": "cómo se llama la luz que sale de azmuto",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "source": "site_search",
+ "seconds": 0.22,
+ "total": 0,
+ "hits": []
+}

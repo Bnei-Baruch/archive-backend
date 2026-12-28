@@ -1,0 +1,52 @@
+{
+ "query": {
+  "id": "len16",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tora",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "FMekSMpp",
+   "score": 0,
+   "title": "Weekly Torah Portion",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "bvA8ZB1w",
+   "score": 0,
+   "title": "Moses > Torah",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "X6NjpGB0",
+   "score": 0,
+   "title": "The Secrets of Torah",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "mmnCkYgm",
+   "score": 0,
+   "title": "Moses > Torah > Bereshit > Bereshit",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

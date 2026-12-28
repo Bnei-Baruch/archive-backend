@@ -1,0 +1,13 @@
+{
+ "query": {
+  "id": "che03",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך לא להפוך את התפילה למכאנית",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "source": "site_search",
+ "seconds": 0.22,
+ "total": 0,
+ "hits": []
+}

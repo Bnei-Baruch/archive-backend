@@ -1,0 +1,516 @@
+{
+ "session_id": "ff215d876006f1447943cf91f951fd8f",
+ "seconds": 2.7,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "ff215d876006f1447943cf91f951fd8f",
+  "cache_hit": true,
+  "query": "אין עוד מלבדו",
+  "summary": null,
+  "reasoning_summary": null,
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 0,
+  "reasoning_iterations": 0,
+  "used_tools": [],
+  "results": [
+   {
+    "mdb_uid": "0kYpLp4k",
+    "result_type": "units",
+    "title": "אין עוד מלבדו",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מקובלים כותבים",
+    "date": "2009-01-20",
+    "original_language": "he",
+    "reason": "שיעור בשם המדויק \"אין עוד מלבדו\" בהנחיית מיכאל לייטמן, ולכן הוא מתאים לחיפוש המושג.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qo7Gndnq",
+    "result_type": "units",
+    "title": "שיעור 1 - אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-22",
+    "original_language": "he",
+    "reason": "שיעור ראשון בכנס \"מתחברים לאין עוד מלבדו\" (מאי 2025) שכותרתו זהה לביטוי המבוקש, ומוקדש לנושא עצמו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כנס \"קבלה לעם \"העולמי - מתחברים <em>לאין</em> <em>עוד</em> <em>מלבדו</em> \nמאי 2025\n\n<em>אין</em> <em>עוד</em> <em>מלבדו</em>\n\nשיעור 1\n\nשיעור 22.05.25 –"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אין</em> <em>עוד</em> <em>מלבדו</em>\nשמעתי א' יתרו תש\"ד\n\n\"הנה כתוב \"<em>אין</em> <em>עוד</em> <em>מלבדו\"</em>, שפירושו, <em>שאין</em> שום כח אחר בעולם, שיהיה לו"
+     },
+     {
+      "field": "content",
+      "text": "לכן השיעור הראשון אצלנו הוא תמיד \"<em>אין</em> <em>עוד</em> <em>מלבדו</em>\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lNFn54aM",
+    "result_type": "units",
+    "title": "שיעור 1: אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-08",
+    "original_language": "he",
+    "reason": "שיעור בכותרת \"אין עוד מלבדו\" העוסק ישירות בביטוי המבוקש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור 1: <em>אין</em> <em>עוד</em> <em>מלבדו</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rxWSMvpu",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו (מוקלט מתאריך 26.04.2011)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-10-07",
+    "original_language": "he",
+    "reason": "שיעור על המאמר \"שמעתי\" של בעל הסולם שכותרתו \"א. אין עוד מלבדו\", ומתאים ישירות לביטוי המבוקש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואתה על המצבים האלו חייב לקבוע שהוא \"טוב ומטיב\" <em>ו\"אין</em> עוד מלבדו\". \"<em>אין</em> עוד מלבדו\" נניח איכשהו."
+     },
+     {
+      "field": "content.language",
+      "text": "\"הנה כתוב \"<em>אין</em> עוד מלבדו\", שפירושו, <em>שאין</em> שום כח אחר בעולם, שיהיה לו יכולת לעשות משהו נגדו יתברך."
+     },
+     {
+      "field": "content.language",
+      "text": "להם נטייה לגלות את אותו הכוח העליון, מה שנקרא <em>שאין</em> להם \"נקודה שבלב\" <em>ואין</em> להם הרגשה שלו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hFeGidcS",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי > אין עוד מלבדו",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר מכתבי בעל הסולם, מאמר א' מתוך \"שמעתי\", והוא המקור המרכזי לביטוי \"אין עוד מלבדו\".",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cUhhyA2d",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-08-01",
+    "original_language": "he",
+    "reason": "קטעים נבחרים מהמאמר \"שמעתי\" של בעל הסולם בנושא \"אין עוד מלבדו\", עם התאמה ישירה לביטוי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"<em>אין</em> עוד מלבדו\" – קטעים נבחרים  \n\n\n  קריין: נושא השיעור שלנו היום הוא \"<em>אין</em> עוד מלבדו\", נקרא קטעים נבחרים"
+     },
+     {
+      "field": "content.language",
+      "text": "כי לפעמים <em>אין</em> כוח להצדיק את הבורא ואתה לא יודע מאיפה לקחת את הכוחות <em>ואין</em> לאן לברוח, מפני <em>ש\"אין</em> עוד מלבדו"
+     },
+     {
+      "field": "content.language",
+      "text": "\"הנה כתוב \"<em>אין</em> עוד מלבדו\", שפירושו, <em>שאין</em> שום כח אחר בעולם, שיהיה לו יכולת לעשות משהו נגדו יתברך."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aE7JIFIV",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. א. אין עוד מלבדו, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-04-27",
+    "original_language": "he",
+    "reason": "שיעור שני על המאמר \"שמעתי\" של בעל הסולם בנושא \"אין עוד מלבדו\", והכותרת והתוכן תואמים לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ולכן תכונת ההשפעה היא באמת תכונת ההשפעה הטהורה, <em>שאין</em> לי למי לפנות, <em>אין</em> לי למי לעבוד, אלא אני מעריך את"
+     },
+     {
+      "field": "content.language",
+      "text": "בעצמו, הוא עצמותו, אותו אתה לא יכול להרגיש, לתאר, <em>אין</em> לו צורה <em>ואין</em> לו שום דבר, אלא עד כמה שאתה תשתדל"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אין</em> שכינה, <em>אין</em> בורא ללא נברא, ו\"נברא\" זה נקרא מה שאנחנו מייצרים בקשר בינינו. מלכות דאצילות, נקודה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GygG8vhN",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-04-26",
+    "original_language": "he",
+    "reason": "שיעור על המאמר \"שמעתי\" של בעל הסולם שכותרתו \"א. אין עוד מלבדו\", ומתאים ישירות לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואתה על המצבים האלו חייב לקבוע שהוא \"טוב ומטיב\" <em>ו\"אין</em> עוד מלבדו\". \"<em>אין</em> עוד מלבדו\" נניח איכשהו."
+     },
+     {
+      "field": "content.language",
+      "text": "\"הנה כתוב \"<em>אין</em> עוד מלבדו\", שפירושו, <em>שאין</em> שום כח אחר בעולם, שיהיה לו יכולת לעשות משהו נגדו יתברך."
+     },
+     {
+      "field": "content.language",
+      "text": "להם נטייה לגלות את אותו הכוח העליון, מה שנקרא <em>שאין</em> להם \"נקודה שבלב\" <em>ואין</em> להם הרגשה שלו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OQYBck2B",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. א. אין עוד מלבדו, שיעור 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-04-26",
+    "original_language": "he",
+    "reason": "שיעור 1 על המאמר \"שמעתי\" של בעל הסולם שכותרתו \"א. אין עוד מלבדו\", ומתאים ישירות לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואתה על המצבים האלו חייב לקבוע שהוא \"טוב ומטיב\" <em>ו\"אין</em> עוד מלבדו\". \"<em>אין</em> עוד מלבדו\" נניח איכשהו."
+     },
+     {
+      "field": "content.language",
+      "text": "\"הנה כתוב \"<em>אין</em> עוד מלבדו\", שפירושו, <em>שאין</em> שום כח אחר בעולם, שיהיה לו יכולת לעשות משהו נגדו יתברך."
+     },
+     {
+      "field": "description.language",
+      "text": "על אדם כזה להתכלל בסביבת אנשים בעלי רצון דומה, ולהשתדל להחשיב יותר את הסביבה שלו שרוצה לגלות <em>ש\"אין</em> עוד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7GYP6dpi",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2009-01-09",
+    "original_language": "he",
+    "reason": "שיעור על המאמר \"שמעתי\" של בעל הסולם שכותרתו \"א. אין עוד מלבדו\", ומתאים ישירות לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "האדם השתלשל מדרגת <em>אין</em>-סוף עד לעולם הזה, ולכן יש בו את כל הנתונים לעלות בחזרה <em>לאין</em> סוף בכוחות עצמו ♦ הבורא"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "g4g31fRO",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן - להרחיב את הלב לבורא",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2025-05-14",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן שמרכזה הביטוי \"אין עוד מלבדו\" וההתקשרות אליו. מדובר בשיחה ולא במקור.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לחץ באמת לגלות <em>שאין</em> <em>עוד</em> <em>מלבדו</em>. \n\nשמעון: הלחץ הוא רק לבקש ממנו להגיע <em>לאין</em> <em>עוד</em> <em>מלבדו</em>?\nממי <em>עוד</em> לבקש?"
+     },
+     {
+      "field": "content.language",
+      "text": "רואי: אבל איך אתה שם ממולך את <em>אין</em> <em>עוד</em> <em>מלבדו</em> בכל החיים?\nתן דוגמאות שדרכן אתה מתקשר <em>לאין</em> <em>עוד</em> <em>מלבדו</em>."
+     },
+     {
+      "field": "content",
+      "text": "שאתה צריך להגיע באהבת חברים לזה <em>שאין</em> <em>עוד</em> <em>מלבדו</em>. \n\nמושי: זאת אומרת, אהבת חברים זה הכלי, זה אמצעי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3pKtJJWs",
+    "result_type": "units",
+    "title": "אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-06-03",
+    "original_language": "he",
+    "reason": "יחידת תוכן בשם המדויק \"אין עוד מלבדו\", ככל הנראה שיעור או הרצאה בנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>אין</em> <em>עוד</em> <em>מלבדו</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "veacxnDh",
+    "result_type": "units",
+    "title": "אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-31",
+    "original_language": "he",
+    "reason": "יחידת תוכן בשם המדויק \"אין עוד מלבדו\", ככל הנראה שיעור או הרצאה בנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>אין</em> <em>עוד</em> <em>מלבדו</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wglqlUOu",
+    "result_type": "units",
+    "title": "אין עוד מלבדו 2019",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-31",
+    "original_language": "he",
+    "reason": "שיעור בשם \"אין עוד מלבדו 2019\" בהנחיית מיכאל לייטמן, העוסק בביטוי המרכזי של החיפוש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>אין</em> <em>עוד</em> <em>מלבדו</em> 2019"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KIKnH1rE",
+    "result_type": "units",
+    "title": "אין עוד מלבדו בעשירייה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-28",
+    "original_language": "he",
+    "reason": "יחידה בשם \"אין עוד מלבדו בעשירייה\", העוסקת בביטוי בהקשר של עבודת העשירייה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>אין</em> <em>עוד</em> <em>מלבדו</em> בעשירייה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ww2ElihI",
+    "result_type": "units",
+    "title": "אין עוד מלבדו 2019",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-05-18",
+    "original_language": "he",
+    "reason": "שיעור בשם \"אין עוד מלבדו 2019\" בהנחיית מיכאל לייטמן, העוסק בביטוי המרכזי של החיפוש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>אין</em> <em>עוד</em> <em>מלבדו</em> 2019"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "RkzRq6RT",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, קכו. חכם בא לעיר",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-01-15",
+    "original_language": "he",
+    "reason": "שיעור על המאמר \"שמעתי\" קכו של בעל הסולם, ובו נדון הביטוי \"אין עוד מלבדו\" בהקשר של הפחד מהאריה בדרך.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: כתוב \"<em>אין</em> <em>עוד</em> <em>מלבדו\"</em>, אז למה אנחנו עדיין מפחדים מהאריה למרות שאנחנו יודעים <em>ש\"אין</em> <em>עוד</em> <em>מלבדו\"</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: במאמר כתוב <em>שאין</em> ארי בדרך <em>ואין</em> <em>עוד</em> <em>מלבדו</em>, כלומר <em>אין</em> שום כוח אחר <em>זולתו</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: איך העיקרון של <em>אין</em> <em>עוד</em> <em>מלבדו</em> עוזר לנו להתמודד עם הפחד מהאריה שבדרך?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KYooDrYS",
+    "result_type": "units",
+    "title": "בעל הסולם. אגרת י\"ד",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-04-26",
+    "original_language": "he",
+    "reason": "שיעור על אגרת י\"ד של בעל הסולם, שבו נדונה ביטוי \"אין עוד מלבדו\" לאורך השיעור. זהו שיעור ולא המקור עצמו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שאלה: מי שם את הנקודה הזאת בסוף שלאדם כבר <em>אין</em> ספקות אם יש או <em>אין</em> <em>עוד</em> <em>מלבדו</em>?\nהאדם עצמו."
+     },
+     {
+      "field": "content",
+      "text": "שאלה: כשאנחנו אומרים להחזיק בכל מצב באין <em>עוד</em> <em>מלבדו</em>, כל מה שאני רואה, כל מה שאני מרגיש, הכול זה \"<em>אין</em> <em>עוד</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שיבנה בתוכו מסננת, וכך יכוון את עצמו בדיוק <em>לאין</em> <em>עוד</em> <em>מלבדו</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cLiopMWW",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. קכו. חכם בא לעיר",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-06-03",
+    "original_language": "he",
+    "reason": "שיעור על המאמר \"שמעתי\" קכו של בעל הסולם, ובו מופיע וננתח הביטוי \"אין עוד מלבדו\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "כתוב <em>אין</em> <em>עוד</em> <em>מלבדו</em>, שחוץ מהבורא <em>אין</em> כוח אחר שפועל בעולם, שממלא את הכל – שנותן כוח לכל חלקי הטבע, בכל"
+     },
+     {
+      "field": "content.language",
+      "text": "כדי לגלות את הבורא, אנחנו צריכים לבנות כל פעם אמצעי כדי לגלות אותו, \"<em>אין</em> <em>עוד</em> <em>מלבדו</em>, טוב  ומיטיב\"."
+     },
+     {
+      "field": "content.language",
+      "text": "וכל הפאזל הזה שהוא בונה, הוא כדי לגלות <em>שאין</em> <em>עוד</em> <em>מלבדו</em> וטוב ומיטיב ביחס הבורא לכל הנבראים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "oDKmefGv",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > אין עוד מלבדו",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "אוסף קטעים מתוך מאמר \"שמעתי\" של בעל הסולם ומהמקורות שמביאים את הביטוי \"אין עוד מלבדו\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(בעל הסולם, \"שמעתי\", מאמר א', \"<em>אין</em> <em>עוד</em> <em>מלבדו\"</em>)\n\n14."
+     },
+     {
+      "field": "content.language",
+      "text": "(בעל הסולם, \"שמעתי\", מאמר א', \"<em>אין</em> <em>עוד</em> <em>מלבדו\"</em>)\n\n2."
+     },
+     {
+      "field": "content",
+      "text": "אתה הראת לדעת כי ה' הוא האלוהים <em>אין</em> <em>עוד</em> <em>מלבדו</em>. (דברים ד', ל\"ה)\n\n30."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OPndqRM0",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי > חכם בא לעיר",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך המאמר \"שמעתי\" של בעל הסולם (ערך קכו, \"חכם בא לעיר\") שבו מופיע הביטוי \"אין עוד מלבדו\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אזי אומרים לו: \"<em>אין</em> ארי בדרך\", היינו <em>ש\"אין</em> <em>עוד</em> <em>מלבדו\"</em> כתוב."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>ומאין</em> יהיה לו הידיעה, שהוא הולך בקדושה? אזי אומרים לו: \"החכם בביתו\", היינו \"נשמת אדם תלמדנו\"."
+     },
+     {
+      "field": "content.language",
+      "text": "כי <em>אין</em> שום כח אחר <em>זולתו</em>, בסוד \"והאלוקים עשה שיראו מלפניו\"."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe04",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אין עוד מלבדו",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "נושא בקבלה",
+  "weight": 378.25,
+  "comment": "unclear what is good",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?topic=0db5BBS3_Gvm4nh0t_zuwiS72C",
+    "result_type": "tags",
+    "uid": "zuwiS72C",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_Gvm4nh0t_zuwiS72C",
+    "result_type": "tags",
+    "uid": "zuwiS72C",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:33:11"
+}

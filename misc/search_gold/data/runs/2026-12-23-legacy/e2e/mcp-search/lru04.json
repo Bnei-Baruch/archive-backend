@@ -1,0 +1,188 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "collections",
+    "mdb_uid": "d66fNjIx",
+    "title": "Спроси каббалиста",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2019-03-20",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "TXrFZRBE",
+    "title": "Спроси каббалиста (перевод )",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2018-09-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "luDiAaPb",
+    "title": "Спроси каббалиста (на английском)",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2011-06-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "ED0hvFsU",
+    "title": "Спроси каббалиста (радиопередача)",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2009-09-23",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "2IZsVHew",
+    "title": "Спроси каббалиста (на китайском)",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2009-08-17",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "noFcjzts",
+    "title": "Спроси каббалиста (на арабском)",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2009-05-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "EkP1nc4G",
+    "title": "Клип из программы \"Спроси каббалиста\"",
+    "content_type": "CLIPS",
+    "date": "2018-12-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "jmPX5CYg",
+    "title": "Клип из радиопередачи \"Спроси каббалиста\"",
+    "content_type": "CLIPS",
+    "date": "2009-09-23",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "rariL7vy",
+    "title": "Спроси каббалиста. \"Душа\"",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2018-09-06",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "gYT07xzF",
+    "title": "Клип из программы \"Спроси каббалиста\" (на китайском)",
+    "content_type": "CLIPS",
+    "date": "2009-08-17",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "UnIxGOxg",
+    "title": "Клип из программы \"Спроси каббалиста\" (на арабском)",
+    "content_type": "CLIPS",
+    "date": "2009-05-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "VABy00w2",
+    "title": "Клип из программы \"Спроси каббалиста\" (на иврите)",
+    "content_type": "CLIPS",
+    "date": "2009-03-05",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "R6To4BKe",
+    "title": "Спроси каббалиста. Вопросы с фейсбука",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2019-03-08",
+    "description": "",
+    "highlights": [
+     {
+      "text": "практически все воротилы мирового бизнеса и политики, так или иначе, имеют еврейское происхождение, почему каббалисты"
+     },
+     {
+      "text": "И какое же отношение к ним каббалистов: как в Талмуде или нет?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "5hlCJGXs",
+    "title": "Спроси каббалиста (на английском)",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2011-06-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "HTDVYLqq",
+    "title": "Спроси каббалиста (на английском)",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2011-02-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.81,
+ "tool": "search",
+ "arguments": {
+  "query": "спроси каббалиста",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

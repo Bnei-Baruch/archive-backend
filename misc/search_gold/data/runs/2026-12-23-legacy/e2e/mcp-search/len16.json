@@ -1,0 +1,163 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "sDsGrrTH",
+    "title": "Simhat Tora",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "FCtTF3xV",
+    "title": "Unity Day Shavuot Matan Tora",
+    "content_type": "UNITY_DAY",
+    "date": "2022-05-29",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "sBarChBF",
+    "title": "Simhat Tora",
+    "content_type": "LIKUTIM",
+    "date": "2020-10-10",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "qtiVhVfQ",
+    "title": "Simhat Tora",
+    "content_type": "LIKUTIM",
+    "date": "2019-10-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "LEjW2zqR",
+    "title": "Simhat Tora",
+    "content_type": "LIKUTIM",
+    "date": "2018-10-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "RjWrC3lD",
+    "title": "Unity Day Shavuot Matan Tora",
+    "content_type": "MEAL",
+    "date": "2022-05-29",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "P9qPHGnN",
+    "title": "Unity Day Shavuot Matan Tora. Event Part",
+    "content_type": "EVENT_PART",
+    "date": "2022-05-29",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "FMekSMpp",
+    "title": "Weekly Torah Portion",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2013-07-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "KeUKm5AN",
+    "title": "Lesson on the topic of \"Simhat Tora\"",
+    "content_type": "LESSON_PART",
+    "date": "2018-10-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "BuEPxxdo",
+    "title": "Lesson on the topic of \"Simhat Tora\", lesson 1",
+    "content_type": "LESSON_PART",
+    "date": "2020-10-10",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "vhvEpoyw",
+    "title": "Lesson on the topic of \"Simhat Tora\", lesson 2",
+    "content_type": "LESSON_PART",
+    "date": "2020-10-10",
+    "description": "",
+    "highlights": [
+     {
+      "text": "We always study Rabash and Baal Hasulam so what is so special about Tora?\nR."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "TdqAQo3o",
+    "title": "Lesson on the topic \"Simhat Tora”",
+    "content_type": "LESSON_PART",
+    "date": "2015-10-04",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "cS30ZIEq",
+    "title": "Lesson on the topic of \"Simhat Tora\", lesson 2",
+    "content_type": "LESSON_PART",
+    "date": "2019-10-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.34,
+ "tool": "search",
+ "arguments": {
+  "query": "tora",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

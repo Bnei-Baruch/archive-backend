@@ -1,0 +1,186 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "9TGgp6wF",
+    "title": "A Lesson for Graduates of MAK",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "rlfCtHnc",
+    "title": "Rabash > Articles > Concerning Above Reason",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Also, during the lesson, his body is more interested in the lessons, since otherwise he will lag behind"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "gsibxkK4",
+    "title": "Rabash > Articles > The Miracle of Hanukkah",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "For example, when one must rise before dawn to go to his regular lessons, as soon as he opens his eyes"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "tbBAALn8",
+    "title": "Rabash > Articles > What Is the Blessing, “Who Made a Miracle for Me in This Place,” in the Work?",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "there are many people sitting and learning, he receives a desire and yearning to participate in the lessons"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "uvx3U7uZ",
+    "title": "Rabash > Articles > Peace After a Dispute Is More Important than Having No Disputes At All",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "The lesson is that when everything we do, whether in Torah and Mitzvot or in corporeal matters, is for"
+     },
+     {
+      "text": "The lesson is that in spirituality, since the light is the giver, in order for the abundance to be in"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "apwn7gg2",
+    "title": "Rabash > Articles > What Is the Difference between the Gate of Tears and the Rest of the Gates?",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "The lesson is that when a person cries and his tears are over necessities, meaning that he cries out"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "Zzcey1Vc",
+    "title": "Rabash > Articles > What Is the Preparation on the Eve of Shabbat, in the Work?",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Our sages said, “There is no good but the Torah,” and as it is written, “For I have given you a good lesson"
+     },
+     {
+      "text": "The Creator is the Giver, as it is written, “I have given you a good lesson, My Torah [law]; do not leave"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "JISUC453",
+    "title": "Rabash > Articles > What Is the Meaning of Failure in the Work?",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "The lesson is that since a person must pray, which is the tool to receive salvation, and if a person"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "Nt2ksxxV",
+    "title": "Rabash > Articles > What It Means that We Should Raise the Right Hand over the Left Hand, in the Work",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "The lesson is that when a person walks on one line, he suffices with whatever grip he has on the work"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "OnWQPVvx",
+    "title": "Rabash > Articles > Moses Went",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "The lesson is that when a person waits for the Creator to help him and says, “Now I can work, but before"
+     },
+     {
+      "text": "Here the lesson is that since they lacked the power of above reason, called “mind,” as well as the power"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "gPa1zUoe",
+    "title": "Rabash > Articles > What “Israel Do the Creator’s Will” Means in the Work",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "The lesson is that when a person signs up to do the holy work, which is to achieve the desire of the"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.53,
+ "tool": "search",
+ "arguments": {
+  "query": "lesson",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

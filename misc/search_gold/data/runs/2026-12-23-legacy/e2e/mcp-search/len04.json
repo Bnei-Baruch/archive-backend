@@ -1,0 +1,169 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "qMUUn22b",
+    "title": "Baal HaSulam > Shamati",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "ogAG7Q0h",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 74. World, Year, Soul (modified)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "WGtjOrPm",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 67. Depart from Evil (modified)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "cuFXlgfU",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 169. Concerning a Complete Righteous (modified)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "pqsh4HGz",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 115. Still, Vegetative, Animate, and Speaking (modified)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "Hlcb9v71",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 68. Man's Connection to the Sefirot (modified)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "VRCdWdI0",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 164. There Is a Difference between Corporeality and Spirituality (modified)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "3ybHEzdu",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 33. The Lots on Yom Kippurim and with Haman (modified)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "2-318238",
+    "title": "Feel <i>Shamati</i>",
+    "content_type": null,
+    "date": "2024-11-27",
+    "description": "",
+    "highlights": [
+     {
+      "text": "100-300/laitman_216_03.jpg ) Question:* Baal HaSulam and Rabash left us a treasure in the form of the Shamati"
+     },
+     {
+      "text": "My teacher Rabash always opened the notebook with the Shamati articles recorded in it before sleep, read"
+     },
+     {
+      "text": "And in this measure, we will feel Shamati.\n[336914]\nFrom the Daily Kabbalah Lesson 8/28/19, “Questions"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "2CPuisHd",
+    "title": "Shamati",
+    "content_type": "CLIP",
+    "date": "2025-12-22",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "xLN0ucUb",
+    "title": "Shamati",
+    "content_type": "CLIP",
+    "date": "2025-12-22",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "819jR6Wp",
+    "title": "Shamati",
+    "content_type": "CLIP",
+    "date": "2025-12-22",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "utunkmi9",
+    "title": "Shamati",
+    "content_type": "CLIP",
+    "date": "2025-12-22",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.4,
+ "tool": "search",
+ "arguments": {
+  "query": "shamati",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

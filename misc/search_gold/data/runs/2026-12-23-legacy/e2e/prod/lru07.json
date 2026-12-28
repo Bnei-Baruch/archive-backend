@@ -1,0 +1,262 @@
+{
+ "session_id": "4fb6d2e8a44ecd7b0869fa91050bd8bc",
+ "seconds": 304.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "4fb6d2e8a44ecd7b0869fa91050bd8bc",
+  "cache_hit": false,
+  "query": "Зоар ла АМ",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 110860,
+  "reasoning_iterations": 4,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "1-46774",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "О книге \"Зоар народу\"",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-06-29",
+    "original_language": "ru",
+    "reason": "Статья «О книге \"Зоар народу\"» объясняет, что это за текст: составлен из оригинала Зоара и комментария Сулам и предназначен для массового чтения.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Текст \"<em>Зоар</em> <em>народу</em>\" составной – из оригинального текста <em>книги Зоар</em> и комментария Сулам, сплетенных вместе"
+     },
+     {
+      "field": "content.language",
+      "text": "Для таких и предназначена <em>книга \"Зоар</em> <em>народу</em>\"."
+     },
+     {
+      "field": "title",
+      "text": "О книге \"<em>Зоар</em> народу\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hUtAvIuH",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Ступени возвышения. Зоар  для народа",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Ступени возвышения",
+    "date": "2010-03-03",
+    "original_language": "he",
+    "reason": "Урок «Ступени возвышения. Зоар для народа» (Михаэль Лайтман, 2010) напрямую соответствует запросу «Зоар ла АМ» («Зоар для народа»).",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Ступени возвышения. <em>Зоар</em>  для народа"
+     },
+     {
+      "field": "description.language",
+      "text": "<em>Книга Зоар</em> описывает законы развития человека, Природы, Вселенной."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TvjI12EN",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Предисловие книги Зоар ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-01-21",
+    "reason": "Коллекция уроков «Предисловие книги Зоар». Это прямая подборка материалов по тексту, который соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Предисловие книги <em>Зоар</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "iyxiwwVN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Трапеза: Книга Зоар народу",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2013-09-27",
+    "original_language": "he",
+    "reason": "Лекция Михаэля Лайтмана «Трапеза: Книга Зоар народу» напрямую посвящена книге «Зоар народу», которую ищет пользователь.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Трапеза: Книга <em>Зоар</em> народу"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "43BXTx3C",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 1 > Предисловие книги Зоар",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник «Предисловие книги Зоар» (Рашби > Зоар > Том 1). Запрос «Зоар ла-Ам» (הזוהר לעם) относится к этому предисловию Бааль Сулама, поэтому это прямое совпадение с первоисточником.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Рашби &gt; <em>Зоар</em> &gt; Том 1 &gt; Предисловие книги <em>Зоар</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qVv8LOGe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Роза ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Предисловие книги Зоар (избранные отрывки)",
+    "date": "2023-06-04",
+    "original_language": "ru",
+    "reason": "Урок Михаэля Лайтмана по тексту «Роза» из предисловия к книге Зоар. Это урок о тексте, а не сам первоисточник.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MjwMkWrb",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Предисловие книги Зоар (избранные отрывки)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-06-04",
+    "reason": "Коллекция «Предисловие книги Зоар (избранные отрывки)». Подборка отрывков того же предисловия, полезна для знакомства с темой.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Предисловие книги <em>Зоар</em> (избранные отрывки)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "N2UjoSa1",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Зоар",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-01-03",
+    "reason": "Подборка «Зоар» содержит уроки и материалы по книге Зоар, что помогает изучить её в рамках запроса.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Зоар</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "1-15738",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Беседа \"Зоар для народа\"",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2010-06-18",
+    "original_language": "ru",
+    "reason": "Запись «Беседа \"Зоар для народа\"» в рамках программы «Ступени возвышения» относится к той же теме и помогает понять, что такое «Зоар для народа».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Провел беседу \"<em>Зоар</em> для <em>народа</em>\" в рамках программы \"Ступени возвышения\"."
+     },
+     {
+      "field": "title",
+      "text": "Беседа \"<em>Зоар</em> для народа\""
+     },
+     {
+      "field": "content.language",
+      "text": "Мой собеседник - Орен Леви, главный редактор \"Каббала <em>народу</em>\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "R25HIPAm",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Зоар",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2022-12-29",
+    "reason": "Подборка «Зоар» содержит материалы по книге Зоар, которые могут быть полезны в связи с запросом о «Зоар народу».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Зоар</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "yUcfylRm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рашби > Зоар > Том 1 > Предисловие книги Зоар > Роза",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Часть источника «Предисловие книги Зоар» (раздел «Роза»). Текст относится к предисловию, но это отдельный фрагмент, а не весь источник.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru07",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Зоар ла АМ",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Zohar",
+  "weight": 311.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/sources/yUcfylRm",
+    "result_type": "sources",
+    "uid": "yUcfylRm",
+    "missing": false
+   },
+   {
+    "raw": "http://zoar-sulam-rus.org/",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:23:53"
+}

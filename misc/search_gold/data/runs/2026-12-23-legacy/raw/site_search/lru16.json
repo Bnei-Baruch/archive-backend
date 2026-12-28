@@ -1,0 +1,175 @@
+{
+ "query": {
+  "id": "lru16",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "супружество",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Integral education",
+  "weight": 102.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs?topic=VUpFlBnu_pXpozaXB_BdfLfqsa",
+    "result_type": "tags",
+    "uid": "BdfLfqsa",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.41,
+ "total": 107,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tags",
+   "uid": "rw4zkyI3",
+   "score": 272.985,
+   "title": "Каббала в нашем мире - Супружество",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "rw4zkyI3",
+   "score": 272.985,
+   "title": "Каббала в нашем мире - Супружество",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "BdfLfqsa",
+   "score": 251.367,
+   "title": "Каббала в нашем мире - Супружество - Брак",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "BdfLfqsa",
+   "score": 251.367,
+   "title": "Каббала в нашем мире - Супружество - Брак",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "ooROMWKO",
+   "score": 122.343,
+   "title": "Супружество",
+   "date": "2017-06-20",
+   "group": null,
+   "passage": "Супружество"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "sjbwnCSu",
+   "score": 108.372,
+   "title": "Супружество и любовь",
+   "date": "2019-07-02",
+   "group": null,
+   "passage": "Супружество существует с древних времен у всех народов, во всех культурах. … В прежние времена супружество вообще не связывали с любовью, а сегодня она стала главным условием для … Тема супружества интересует многих из нас."
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "OYnHnk51",
+   "score": 93.482,
+   "title": "Семинар единства: Супружество",
+   "date": "2014-01-17",
+   "group": null,
+   "passage": "Семинар единства: Супружество"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "f2BfA5ME",
+   "score": 91.142,
+   "title": "Ступени возвышения. Супружество",
+   "date": "2009-10-02",
+   "group": null,
+   "passage": "Ступени возвышения. Супружество"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "qp9J1WCz",
+   "score": 90.448,
+   "title": "Коронавирус. Супружество. Карантин – проверка на прочность",
+   "date": "2020-03-31",
+   "group": null,
+   "passage": "вместе и учатся чему-то, как и что может улучшить их жизнь, помочь им овладеть новыми горизонтами в их супружестве … Коронавирус. Супружество. Карантин – проверка на прочность"
+  },
+  {
+   "rank": 10,
+   "result_type": "posts",
+   "uid": "1-289248",
+   "score": 88.052,
+   "title": "Супружество и дети на духовном пути (клип)",
+   "date": "2021-10-30",
+   "group": null,
+   "passage": "Супружество и дети на духовном пути (клип)"
+  },
+  {
+   "rank": 11,
+   "result_type": "posts",
+   "uid": "1-6423",
+   "score": 80.83,
+   "title": "Беседа о супружестве",
+   "date": "2009-12-10",
+   "group": null,
+   "passage": "Провел беседу \"Супружество\" в рамках программы \"Ступени возвышения\"."
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "L26UTBUl",
+   "score": 71.031,
+   "title": "Супружество и дети на духовном пути",
+   "date": "2021-07-19",
+   "group": null,
+   "passage": "Супружество и дети на духовном пути Вопрос: Человеку, который находится на духовном пути, обязательно … Супружество и дети на духовном пути"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "xHxqZ83b",
+   "score": 63.664,
+   "title": "Клип \"Удачное супружество\"",
+   "date": "2007-12-17",
+   "group": null,
+   "passage": "Клип \"Удачное супружество\""
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "1-262576",
+   "score": 55.85,
+   "title": "Беседы о новой жизни, ч.1217",
+   "date": "2020-04-03",
+   "group": null,
+   "passage": "Супружество. Карантин – проверка на прочность\"."
+  },
+  {
+   "rank": 15,
+   "result_type": "posts",
+   "uid": "1-249169",
+   "score": 53.715,
+   "title": "Беседы о новой жизни, ч.1132",
+   "date": "2019-07-18",
+   "group": null,
+   "passage": "Беседа на тему \"Супружество и любовь\", в рамках ТВ программы \"Новая жизнь\"."
+  }
+ ]
+}

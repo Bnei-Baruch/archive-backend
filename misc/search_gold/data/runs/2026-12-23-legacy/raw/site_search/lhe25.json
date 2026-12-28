@@ -1,0 +1,31 @@
+{
+ "query": {
+  "id": "lhe25",
+  "kind": "legacy",
+  "language": "he",
+  "query": "01/09/2015",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "תאריך",
+  "weight": 31.5,
+  "comment": "Not showing the lessons of that day",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/c/yEmCC7kf?language=he",
+    "result_type": "collections",
+    "uid": "yEmCC7kf",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?dates=2015-09-01_2015-09-01",
+    "result_type": "landing_pages",
+    "uid": "programs",
+    "filters": "dates=2015-09-01_2015-09-01",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.27,
+ "total": 0,
+ "hits": []
+}

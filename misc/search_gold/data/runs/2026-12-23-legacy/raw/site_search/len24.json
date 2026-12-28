@@ -1,0 +1,168 @@
+{
+ "query": {
+  "id": "len24",
+  "kind": "legacy",
+  "language": "en",
+  "query": "jerusalem",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "וידאו הפצה",
+  "weight": 59.0,
+  "comment": "",
+  "expected": []
+ },
+ "source": "site_search",
+ "seconds": 0.39,
+ "total": 1535,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "UfUfNW9x",
+   "score": 206.246,
+   "title": "Rabash > Assorted Notes > 87. Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": "Jerusalem Jeru-Salem: “Fear” means a lack, which is the reason for fear. … Rabash > Assorted Notes > 87. Jerusalem"
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "2Amyg207",
+   "score": 184.075,
+   "title": "Tradition of Israel - Jewish holidays - Jerusalem Day",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "L66W53Dw",
+   "score": 181.314,
+   "title": "The Wisdom of Kabbalah - What Is Kabbalah? - Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "CE7TSAA5",
+   "score": 175.73,
+   "title": "Rashbi > Zohar for All > Vol. 6 > Tzav > Zion and Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": "Zion and Jerusalem 101) It is written, “For the Lord has chosen Zion; He has desired it for His habitation … The internality is Rachamim, Zion, and the externality is Din, Jerusalem. 102) During the Zivug of ZA … The Din is called Jerusalem, but when ZA and Malchut mate, Yesod de Malchut is called only Zion."
+  },
+  {
+   "rank": 5,
+   "result_type": "sources",
+   "uid": "B2HlM0Nm",
+   "score": 175.73,
+   "title": "Rashbi > Zohar for All > Vol. 3 > VaYeshev > Zion and Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": "Zion and Jerusalem 145) When the Creator created the world, when He emanated the Nukva, called “world … Zion and Jerusalem are both Yesod of Nukva. … Also, it is mercy with respect to Jerusalem, and Jerusalem is the exterior of Yesod of Nukva, where the"
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "wxsfveyQ",
+   "score": 175.73,
+   "title": "Rashbi > Zohar for All > Vol. 6 > Shmini > Zion and Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": "Zion and Jerusalem 11) “The Lord bless you out of Zion; and see the good of Jerusalem.” … Since Zion, the Yesod of Malchut, was filled with blessings, Jerusalem, Malchut, is blessed and there … And when Jerusalem is blessed, the whole nation is blessed. 12) “…all the days of your life,” so a bow"
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "layahYWB",
+   "score": 163.625,
+   "title": "Rashbi > Zohar for All > Vol. 7 > Bamidbar > Be Joyful with Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": "Be Joyful with Jerusalem 21) “Be joyful with Jerusalem and rejoice for her, all you who love her.” … This causes Zivug between ZA and Malchut, who are called “above” and “below.” 23) “Be joyful with Jerusalem … Rejoice for her, when Israel are in her. 24) When Jerusalem rejoices, man should rejoice, and not during"
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "jEGJees3",
+   "score": 163.625,
+   "title": "Rabash > Assorted Notes > 718. Anyone Who Mourns Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": "Anyone Who Mourns Jerusalem Shabbat Hazon [the Sabbath preceding the 9th of Av] is a preparation for … Shabbat Nachamu [the 1st Sabbath after the 9th of Av], as it is written, “Anyone who mourns Jerusalem … is rewarded with seeing the consolation of Jerusalem.”"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "OtOXu8kH",
+   "score": 163.625,
+   "title": "Rashbi > Zohar for All > Vol. 3 > VaYeshev > Jerusalem that Is Built",
+   "date": null,
+   "group": null,
+   "passage": "Jerusalem that Is Built 98) “I was glad when they said to me, ‘Let us go into the house of the Lord.’ … And then, as it is written, “Our feet are standing at your gates, O Jerusalem,” for then we will go up … Then he began and praised the Shechina and said, “Jerusalem, that is built as a city that is joined together"
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "0HDhYfMj",
+   "score": 128.279,
+   "title": "Rashbi > Zohar for All > Vol. 9 > New Zohar, Noah > On Your Walls, Jerusalem, I Have Appointed Guards",
+   "date": null,
+   "group": null,
+   "passage": "On Your Walls, Jerusalem, I Have Appointed Guards 32. … The Creator made Jerusalem above opposite Jerusalem below, and swore that He would not come there until … Israel come into Jerusalem below, as it is written, “The Holy One in your midst, and I will not enter"
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "XRfskuFr",
+   "score": 128.279,
+   "title": "Rashbi > Zohar for All > Vol. 3 > VaYechi > I Have Adjured, You, O Daughters of Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": "I Have Adjured, You, O Daughters of Jerusalem 676) “I have adjured, you, o daughters of Jerusalem.” … The daughters of Jerusalem are the souls of the righteous, who are always close to the King and alert … Jerusalem, the Nukva, stands on twelve mountains, and one who says, “On seven,” is not on the side of"
+  },
+  {
+   "rank": 12,
+   "result_type": "sources",
+   "uid": "AuJE99cn",
+   "score": 119.741,
+   "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Midrash Ruth > Whose Fire Is in Zion, and Whose Furnace Is in Jerusalem",
+   "date": null,
+   "group": null,
+   "passage": "Whose Fire Is in Zion, and Whose Furnace Is in Jerusalem 185. … “With fires,” two fires, Zion and Jerusalem, as it is written, “Says the Lord, whose fire is in Zion, … and whose furnace is in Jerusalem.” 186."
+  },
+  {
+   "rank": 13,
+   "result_type": "posts",
+   "uid": "2-330005",
+   "score": 96.554,
+   "title": "The Jerusalem Syndrome",
+   "date": "2025-07-29",
+   "group": null,
+   "passage": "It is called “The Jerusalem Syndrome.” … Could it be that Jerusalem has some kind of mysterious influence on people? … Nevertheless, the Jerusalem syndrome is a purely psychological phenomenon, completely understandable"
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "vKAioRbm",
+   "score": 95.921,
+   "title": "Lecture from the Arvut - Kulanu yahad Jerusalem congress",
+   "date": "2011-09-20",
+   "group": null,
+   "passage": "Lecture from the Arvut - Kulanu yahad Jerusalem congress"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "N8m0WGOu",
+   "score": 92.805,
+   "title": "Jerusalem",
+   "date": "2017-05-23",
+   "group": null,
+   "passage": "Jerusalem"
+  }
+ ]
+}

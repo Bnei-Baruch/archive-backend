@@ -1,0 +1,100 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "ONF8ueuk",
+    "title": "Rabash > Letters > Letter 36",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "But where there is a deficiency, there are always movements in order to seek advice how to satisfy the"
+     },
+     {
+      "text": "than this, and our sages said, “There is no cure to his plight.”"
+     },
+     {
+      "text": "The Zohar, the Tikkunim, and by our sages: There is an organ in man with which it is forbidden to work"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "BMnRtMWY",
+    "title": "Rabash. Letter 36",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-18",
+    "description": "",
+    "highlights": [
+     {
+      "text": "The Zohar, the Tikkunim, and by our sages: There is an organ in man with which it is forbidden to work"
+     },
+     {
+      "text": "This requires a lot of work and toil to overcome all the obstacles and all the alien views and thoughts"
+     },
+     {
+      "text": "What is it in our work, a situation where there is Torah but no work?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "M02RTOI7",
+    "title": "Rabash. Letter 36",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-18",
+    "description": "",
+    "highlights": [
+     {
+      "text": "This requires a lot of work and toil to overcome all the obstacles and all the alien views and thoughts"
+     },
+     {
+      "text": "of our work?"
+     },
+     {
+      "text": "What is the waste of our work today in the Ten?\nM."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "WoclWMSX",
+    "title": "Lesson on the topic of \"Pesach (Passover)\"",
+    "content_type": "LESSON_PART",
+    "date": "2021-03-17",
+    "description": "",
+    "highlights": [
+     {
+      "text": "But people come here only in order to work in our center. But it is not that we study here."
+     },
+     {
+      "text": "and this is our work."
+     },
+     {
+      "text": "In this way we need to start our work of connection and that's how we will advance."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.91,
+ "tool": "search",
+ "arguments": {
+  "query": "how to ovecome obstacles in our work",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

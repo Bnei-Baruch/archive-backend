@@ -1,0 +1,168 @@
+{
+ "query": {
+  "id": "len28",
+  "kind": "legacy",
+  "language": "en",
+  "query": "workshop",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "סדנאות",
+  "weight": 41.3,
+  "comment": "",
+  "expected": []
+ },
+ "source": "site_search",
+ "seconds": 0.34,
+ "total": 2270,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tags",
+   "uid": "JEkzGEm5",
+   "score": 162.486,
+   "title": "Special parts of lesson - Unity workshop",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "EDgaex3m",
+   "score": 95.891,
+   "title": "Workshop",
+   "date": "2022-12-03",
+   "group": null,
+   "passage": "Workshop"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "D6XD0jIc",
+   "score": 94.041,
+   "title": "Unity workshop",
+   "date": "2025-01-09",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "qgxsTVR8",
+   "score": 94.025,
+   "title": "Unity workshop",
+   "date": "2025-01-06",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "kRaTunHk",
+   "score": 93.547,
+   "title": "Unity workshop",
+   "date": "2024-10-15",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "R5vQUBtk",
+   "score": 93.535,
+   "title": "Unity workshop",
+   "date": "2024-10-13",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "NQLQ9vga",
+   "score": 93.505,
+   "title": "Unity workshop",
+   "date": "2024-10-08",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "YPhhSkzx",
+   "score": 93.499,
+   "title": "Unity workshop",
+   "date": "2024-10-07",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "MIuxtohD",
+   "score": 93.492,
+   "title": "Unity workshop",
+   "date": "2024-10-06",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "KCoWV6pt",
+   "score": 93.486,
+   "title": "Unity workshop",
+   "date": "2024-10-05",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "NiByB1LE",
+   "score": 93.462,
+   "title": "Unity workshop",
+   "date": "2024-10-01",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "D0QUlVFZ",
+   "score": 93.456,
+   "title": "Unity workshop",
+   "date": "2024-09-30",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "oKMNdgLh",
+   "score": 93.45,
+   "title": "Unity workshop",
+   "date": "2024-09-29",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "RrxPzTtL",
+   "score": 93.437,
+   "title": "Unity workshop",
+   "date": "2024-09-27",
+   "group": null,
+   "passage": "Unity workshop"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "Mqrj9FZ4",
+   "score": 93.419,
+   "title": "Unity workshop",
+   "date": "2024-09-24",
+   "group": null,
+   "passage": "Unity workshop"
+  }
+ ]
+}

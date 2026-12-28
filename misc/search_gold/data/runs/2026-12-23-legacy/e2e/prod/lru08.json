@@ -1,0 +1,263 @@
+{
+ "session_id": "13e113b1cab86218e9ff101bb6f2ebd7",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "13e113b1cab86218e9ff101bb6f2ebd7",
+  "cache_hit": false,
+  "query": "Конгресс в Москве",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 41408,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_collections"
+  ],
+  "results": [
+   {
+    "mdb_uid": "RDq99gxT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "\"Будущее в единстве мира\" Конгресс в Москве. Церемония закрытия",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2011-06-12",
+    "original_language": "ru",
+    "reason": "Материал о конгрессе в Москве «Будущее в единстве мира»: церемония закрытия (2011), лектор Михаэль Лайтман.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "\"Будущее <em>в</em> единстве мира\" <em>Конгресс</em> <em>в</em> <em>Москве</em>. Церемония закрытия"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "soGBCTAO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "\"Будущее в единстве мира\" Конгресс в Москве, Церемония открытия.",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2011-06-10",
+    "original_language": "ru",
+    "reason": "Материал о конгрессе в Москве «Будущее в единстве мира»: церемония открытия (2011), лектор Михаэль Лайтман.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "\"Будущее <em>в</em> единстве мира\" <em>Конгресс</em> <em>в</em> <em>Москве</em>, Церемония открытия."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VIppiG83",
+    "origin": "original",
+    "result_type": "units",
+    "title": "\"Новое человечество\", \r\nКонгресс в Москве, \r\nЦеремония открытия конгресса",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2006-10-27",
+    "original_language": "ru",
+    "reason": "Материал именно о конгрессе в Москве: церемония открытия конгресса «Новое человечество» (2006), лектор Михаэль Лайтман.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "\"Новое человечество\", \r\n<em>Конгресс</em> в Москве, \r\nЦеремония открытия конгресса"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FTlBLUwO",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Конгресс в Москве 2015",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2015-11-25",
+    "reason": "Коллекция «Конгресс в Москве 2015» напрямую соответствует запросу: материалы конгресса в Москве 2015 года.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Конгресс</em> <em>в</em> <em>Москве</em> 2015"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "AGInKfP4",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Конгресс в Москве 2013",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2013-12-13",
+    "reason": "Коллекция «Конгресс в Москве 2013» напрямую соответствует запросу: материалы конгресса в Москве 2013 года.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Конгресс</em> <em>в</em> <em>Москве</em> 2013"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "IxbBk6OT",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Конгресс в Москве 2011 июнь",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2011-06-12",
+    "reason": "Коллекция «Конгресс в Москве 2011 июнь» напрямую соответствует запросу: материалы июньского конгресса в Москве 2011 года.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Конгресс</em> <em>в</em> <em>Москве</em> 2011 июнь"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "ktfZXIRN",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Конгресс в Москве 2011 январь",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2011-01-18",
+    "reason": "Коллекция «Конгресс в Москве 2011 январь» напрямую соответствует запросу: материалы январского конгресса в Москве 2011 года.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Конгресс</em> <em>в</em> <em>Москве</em> 2011 январь"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "jRHpub0g",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Конгресс в Москве 2006",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2006-08-20",
+    "reason": "Коллекция «Конгресс в Москве 2006» напрямую соответствует запросу: материалы конгресса в Москве 2006 года.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Конгресс</em> <em>в</em> <em>Москве</em> 2006"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "1-46665",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Мгновения конгресса. Москва, 10-12.06.11",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2011-06-28",
+    "original_language": "ru",
+    "reason": "Статья блога «Мгновения конгресса. Москва, 10-12.06.11» описывает конгресс в Москве 2011 года.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dCoyIrJW",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Беседа о конгрессе в Москве",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-05-28",
+    "original_language": "he",
+    "reason": "Беседа Михаэля Лайтмана «Беседа о конгрессе в Москве» (2011) по теме конгресса в Москве.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Беседа о конгрессе <em>в</em> <em>Москве</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aKoKvvDw",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Беседа о конгрессе в Москве",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-04-16",
+    "original_language": "he",
+    "reason": "Беседа Михаэля Лайтмана «Беседа о конгрессе в Москве» (2011) по теме конгресса в Москве.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Беседа о конгрессе <em>в</em> <em>Москве</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1A0Wlknz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Подготовка к конгрессу в Москве\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-11-06",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана «Подготовка к конгрессу в Москве» (2015) по теме конгресса в Москве.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Урок на тему \"Подготовка к конгрессу <em>в</em> <em>Москве</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru08",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Конгресс в Москве",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Congress",
+  "weight": 256.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events?location=Russia%7CMoscow",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "filters": "location=Russia%7CMoscow",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:23:55"
+}

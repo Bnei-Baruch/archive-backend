@@ -159,7 +159,11 @@ def collect_site(queries, site, size, run):
                         if f and f not in frags:
                             frags.append(f)
                 title = s.get("title") or s.get("full_title") or clean(s.get("content"), 120)
-                hits.append({"rank": rank, "result_type": s.get("result_type"), "uid": s.get("mdb_uid"),
+                rt, uid = s.get("result_type"), s.get("mdb_uid")
+                if s.get("landing_page"):  # grammar hit: a section of the site (e.g. meals, virtual_lessons)
+                    rt, uid = "landing_pages", s["landing_page"]
+                    title = title or "landing page: " + s["landing_page"]
+                hits.append({"rank": rank, "result_type": rt, "uid": uid,
                              "score": round(h.get("_score") or 0, 3), "title": title,
                              "date": s.get("effective_date"), "group": slot.get("_type") if len(inner) > 1 or inner[0] is not slot else None,
                              "passage": clean(" … ".join(frags[:3]))})

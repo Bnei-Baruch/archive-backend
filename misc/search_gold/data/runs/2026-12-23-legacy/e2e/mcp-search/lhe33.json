@@ -1,0 +1,203 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "acMeGwUz",
+    "title": "תיאטרון",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "LuQQfJVY",
+    "title": "תיאטרון",
+    "content_type": "CLIPS",
+    "date": "2009-08-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "BXsqsNo7",
+    "title": "תיאטרון בני ברוך",
+    "content_type": "CLIPS",
+    "date": "2011-08-03",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "vXMNcijP",
+    "title": "משחק החיים. עם ישראל (סשה) דמידוב, שחקן תיאטרון וקולנוע",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2022-02-14",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "bpTqDgA9",
+    "title": "התיאטרון של החיים",
+    "content_type": "ARTICLE",
+    "date": "2022-03-21",
+    "description": "",
+    "highlights": [
+     {
+      "text": "התיאטרון של החיים\nלמה הצגת תיאטרון זו חוויה כל כך סוחפת?"
+     },
+     {
+      "text": "כשאנחנו באים לתיאטרון, אנו מכינים את עצמנו מראש להיות תחת השפעה של סביבה מלאכותית שמציגה לנו מקרה מיוחד"
+     },
+     {
+      "text": "ככלי תרבותי-חינוכי לתיאטרון יכול להיות תפקיד מהותי."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "tUjcP6Q5",
+    "title": "תיאטרון",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-11-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "kS1uefob",
+    "title": "תיאטרון רוחני",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2010-06-15",
+    "description": "",
+    "highlights": [
+     {
+      "text": "ישראל (סשה) דמידוב מארח את השחק יגאל רזניק בשיחה על תיאטרון רוחני, מה ומי נחשב למוצלח בעולם שלנו, ועל"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "zwPfS0qC",
+    "title": "הצגות תיאטרון לחיבור",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2014-08-13",
+    "description": "",
+    "highlights": [
+     {
+      "text": "מדוע הצגות תיאטרון מעוררות בנו התרגשות, למה שימשו בעבר ולמה משמשות היום ואילו הצגות נפתח לילדינו כך שדרכן"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "YoS9lHaz",
+    "title": "תיאטרון בני ברוך",
+    "content_type": "LESSON_PART",
+    "date": "2009-06-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "1UiFm7Hy",
+    "title": "תיאטרון בני ברוך",
+    "content_type": "LESSON_PART",
+    "date": "2009-05-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "946n634E",
+    "title": "תיאטרון בני ברוך",
+    "content_type": "LESSON_PART",
+    "date": "2009-05-12",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "EZIiWNda",
+    "title": "תיאטרון בני ברוך",
+    "content_type": "LESSON_PART",
+    "date": "2009-05-12",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "GlgJoAN8",
+    "title": "תיאטרון בני ברוך",
+    "content_type": "LESSON_PART",
+    "date": "2008-12-25",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "y5RlGLOo",
+    "title": "תיאטרון בני ברוך",
+    "content_type": "LESSON_PART",
+    "date": "2008-10-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "4-89297",
+    "title": "תיאטרון מחוץ לתיאטרון",
+    "content_type": null,
+    "date": "2013-04-25",
+    "description": "",
+    "highlights": [
+     {
+      "text": "אתה יכול לעשות כך, שאנשים יבואו אליך כמו לתיאטרון, שבו הם משחקים בינם לבין עצמם, בכך שיוצרים אווירה של"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.65,
+ "tool": "search",
+ "arguments": {
+  "query": "תיאטרון",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

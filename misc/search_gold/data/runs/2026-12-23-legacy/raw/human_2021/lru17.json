@@ -1,0 +1,52 @@
+{
+ "query": {
+  "id": "lru17",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Рабаш",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "rQ6sIUZK",
+   "score": 0,
+   "title": "Рабаш > Статьи",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "rQ6sIUZK",
+   "score": 0,
+   "title": "Рабаш > Статьи",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "b8SHlrfH",
+   "score": 0,
+   "title": "Рабаш > Письма",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "NreYiGEg",
+   "score": 0,
+   "title": "Наука Каббала > Великие каббалисты > Рабаш (Барух Шалом а-Леви Ашлаг)",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

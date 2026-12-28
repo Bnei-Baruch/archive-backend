@@ -1,0 +1,467 @@
+{
+ "session_id": "50c2e88fd3bfc4c584d0f55794e17e6e",
+ "seconds": 24.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "50c2e88fd3bfc4c584d0f55794e17e6e",
+  "cache_hit": false,
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים מלחמות סכסוכים\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"children wars conflicts\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים לא נשארים מחוץ למלחמה\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11830,
+     "input_tokens": 11415,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 415,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 4646
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"למה לא משאירים את הילדים מחוץ למלחמות והסכסוכים\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"Why Are Children Not Left Out of Wars and Conflicts\",\"size\":12,\"exact_phrase\":true}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"ילדים מלחמה\",\"size\":12,\"filters\":{\"person\":[\"abcdefgh\"]},\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 28359,
+     "input_tokens": 27753,
+     "cached_input_tokens": 11411,
+     "uncached_input_tokens": 2,
+     "output_tokens": 606,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5292
+   },
+   {
+    "number": 3,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 40647,
+     "input_tokens": 40424,
+     "cached_input_tokens": 27751,
+     "uncached_input_tokens": 2,
+     "output_tokens": 223,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1457
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 106665,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "9YVHr1BC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אוהל החלומות של ילדת הפליטים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2022-01-03",
+    "original_language": "he",
+    "reason": "שיעור וידאו בשם זהה לשאלה, \"Why Are Children Not Left Out of Wars and Conflicts?\", עם מיכאל לייטמן, ומתייחס ישירות לשאלה למה ילדים אינם יכולים להישאר מחוץ למלחמות ולסכסוכים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Why Are <em>Children</em> Not Left Out of <em>Wars</em> and <em>Conflicts</em>?"
+     },
+     {
+      "field": "description",
+      "text": "and “Why can we not just leave <em>children</em> out of our <em>wars</em> and <em>conflicts</em>?”"
+     },
+     {
+      "field": "description",
+      "text": "egoistic nature, which makes us each want to enjoy at the expense of others and nature, leads us into <em>conflicts</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nczOjiRl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "איך לדבר עם הילדים על מלחמה? ● איך להפציר בבורא לעזור לנו? ● על כל פשעים פשעים תכסה אהבה ● איך לעקור מהשורש את הרע בעולם ● מהי התפילה שהבורא עונה עליה?",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חדשות",
+    "date": "2022-03-03",
+    "original_language": "ru",
+    "reason": "שיעור שעוסק בדרך לדבר עם הילדים על מלחמה ובאיך לגדל ילדים בתקופה של מלחמות וסבל, בהתאם לנושא השאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "איך לדבר עם הילדים על <em>מלחמה</em>? ● איך להפציר בבורא לעזור לנו? ● על כל פשעים פשעים תכסה אהבה ● איך לעקור מהשורש את הרע בעולם ● מהי התפילה שהבורא עונה עליה?"
+     },
+     {
+      "field": "description",
+      "text": "איך לגדל <em>ילדים</em> בתקופה שבה המלחמות, הסבל והדמעות לא מפסיקים?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zDBUDgUk",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אימא, למה יש מלחמה?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2022-03-09",
+    "original_language": "he",
+    "reason": "שיעור בהנחיית מיכאל לייטמן שעוסק ישירות בשאלה של ילדים מול מלחמה, וכיצד להסביר להם את המציאות ואת משמעות המלחמה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן כל עוד <em>המלחמה</em> נמשכת ותופסת את תשומת ליבו של העולם, זו הזדמנות להסביר גם <em>לילדים</em>, בכל גיל, שכדאי לוותר"
+     },
+     {
+      "field": "content",
+      "text": "צריך להסביר להם דרך העולם שלהם: אם לכם <em>ילדים</em>, יש מקל ואת חפירה ביד, אז למבוגרים יש טנקים ופצצות."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>ילדים</em> שנקלעו <em>למלחמה</em> באוקראינה וסגורים עם הוריהם במטרו המשמש מקלט, כשברקע צופרי אזעקה וקולות נפץ חזקים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MSJc0YBs",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הילדים שלנו לא ינהלו מלחמות • איך פותרים בעיות במשפחות מעורבות? • צריך ללכת לסוף העולם במודעות • כוחה של תפילה משותפת • כיצד לשלול אנרגיה רעה • נשים והצלת העולם • האם יבוא השחר לאנושות? • נתחיל שוב מקין והבל?",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חדשות",
+    "date": "2022-03-10",
+    "original_language": "ru",
+    "reason": "שיעור שכולל התייחסות לילדים שנולדים בזמן המלחמה ולהשפעת המלחמה על הדור הצעיר, אך הנושא מופיע בין נושאים רבים נוספים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "<em>ילדים</em> שנולדים בזמן הזה, בזמן <em>המלחמה</em> - מה נרשם בהם, בצופן הגנטי שלהם, בחיים העתידיים, באופי שלהם?"
+     },
+     {
+      "field": "description.language",
+      "text": "כבר הבנו שכל השיחות מסתכמות <em>במלחמה</em>. בביתנו יש  האשמות תמידיות <em>ומלחמה\"</em>. איך לכייל כלי משפחתי מקולקל?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fsijAJ9l",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מראשית האנושות ועד המלחמה הזאת",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-11-12",
+    "original_language": "he",
+    "reason": "השיעור עוסק בשורשי המלחמות באנושות, וכולל התייחסות לשלב שבו \"ילדים טובים\" הפכו לאנשי מלחמה, מה שמתאים לשאלה על הקשר בין ילדים למלחמות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>מילדים</em> טובים שלא חוטפים, קמו אנשי <em>מלחמה</em>, נוצרו ממשלות, נערמו אבנים והתרוממו חומות."
+     },
+     {
+      "field": "content.language",
+      "text": "מאחורי ההתפצלות עומד הצורך לגדל את האנושות משלב של <em>ילדים</em> טובים שיושבים יחד סביב מדורה לבוגרים שקופצים"
+     },
+     {
+      "field": "content.language",
+      "text": "מראשית האנושות ועד <em>המלחמה</em> הזאת\nהעם היהודי הושתת בעולם כמו יסוד נוסף במערכת האנושית."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-76602",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "&quot;כדור&quot; נגד פעולות טרור ומלחמות",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-11-21",
+    "original_language": "he",
+    "reason": "רשומת בלוג שמדברת על חינוך הילדים לטוב ולאהבה לזולת מתוך התנגדות לאיבה, סכסוכים ומלחמות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אנחנו מלמדים את <em>הילדים</em> לטוב, לחום, לנכונות לעזור, לאהדה לזולת, אנחנו מגנים את האיבה <em>והסכסוכים</em> שלהם."
+     },
+     {
+      "field": "content.language",
+      "text": "בשביל מה אנחנו צריכים את <em>המלחמות</em> ואת פעולות הטרור?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-255915",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "“Why Are Children Not Left Out Of Wars And Conflicts?” (Quora)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-02-15",
+    "original_language": "en",
+    "reason": "מאמר בלוג (Quora) באותו נושא, \"Why Are Children Not Left Out Of Wars And Conflicts?\", המבוסס על אותו הסרטון ועונה על אותה שאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "( https://www.quora.com/Why-are-<em>children</em>-not-left-out-of-<em>wars</em>-and-<em>conflicts</em>/answer/Michael-Laitman-4"
+     },
+     {
+      "field": "content.language",
+      "text": "*Michael Laitman, On Quora: “ Why are <em>children</em> not left out of <em>wars</em> and <em>conflicts</em>?"
+     },
+     {
+      "field": "title",
+      "text": "“Why Are <em>Children</em> Not Left Out Of <em>Wars</em> And <em>Conflicts</em>?” (Quora)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-266589",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "“How do you explain war to a child?” (Quora)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-08-09",
+    "original_language": "en",
+    "reason": "מאמר בלוג (Quora) העוסק בהסברת מלחמה לילדים ובשאלה מדוע ילדים מעורבים בסכסוכים, ומתקשר לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "( https://www.quora.com/How-do-you-explain-<em>war</em>-to-a-child/answer/Michael-Laitman-4 ) “*\n\n<em>Children</em> can"
+     },
+     {
+      "field": "content.language",
+      "text": "They should not be told about the enemy and the hatred in the <em>conflict</em>, and who is right or wrong, as"
+     },
+     {
+      "field": "content",
+      "text": "bullying each other—then this is how they continue into their adult years, which is why we end up with <em>wars</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-257913",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "“The Scarred Children Of The War” (Linkedin)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-03-18",
+    "original_language": "en",
+    "reason": "מאמר (LinkedIn) על הילדים שנפגעו במלחמה באוקראינה, ומתייחס לפגיעה בילדים מסכסוכים ומלחמות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*My new article on Linkedin “ The Scarred <em>Children</em> of the <em>War</em> ( https://www.linkedin.com/pulse/scarred-<em>children</em>-<em>war</em>-michael-laitman"
+     },
+     {
+      "field": "content.language",
+      "text": "Today, <em>war</em> is simply redundant, and I believe that today’s <em>children</em> sense this very deeply through their"
+     },
+     {
+      "field": "content.language",
+      "text": "Therefore, I hope the lessons that the <em>children</em> of the <em>war</em> are learning through pain will sink into the"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 80836,
+    "input_tokens": 79592,
+    "cached_input_tokens": 50470,
+    "cache_write_tokens": 29114,
+    "uncached_input_tokens": 8,
+    "output_tokens": 1244,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 8.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.0005047000000000001,
+    "estimated_cache_write_cost_usd": 0.00363925,
+    "estimated_output_cost_usd": 0.0006219999999999999,
+    "estimated_cost_usd": 0.00476675
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 25829,
+    "input_tokens": 22490,
+    "cached_input_tokens": 8565,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 13925,
+    "output_tokens": 3339,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0013925,
+    "estimated_cached_input_cost_usd": 8.565e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0016695,
+    "estimated_cost_usd": 0.0031476500000000005
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 8112,
+     "input_tokens": 6950,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 4095,
+     "output_tokens": 1162,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0004095,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000581,
+     "estimated_cost_usd": 0.00101905
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11995,
+     "input_tokens": 10722,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 7867,
+     "output_tokens": 1273,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007867000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0006365,
+     "estimated_cost_usd": 0.0014517500000000001
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 5722,
+     "input_tokens": 4818,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1963,
+     "output_tokens": 904,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0001963,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000452,
+     "estimated_cost_usd": 0.00067685
+    }
+   ],
+   "rapid_gather_latency_ms": 11396,
+   "rapid_gathered_candidate_count": 36,
+   "rapid_classifier_result_count": 9,
+   "rapid_finalizer_result_count": 9,
+   "total_tokens": 106665,
+   "input_tokens": 102082,
+   "cached_input_tokens": 59035,
+   "cache_write_tokens": 29114,
+   "uncached_input_tokens": 13933,
+   "output_tokens": 4583,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0013933,
+   "estimated_cached_input_cost_usd": 0.0005903500000000001,
+   "estimated_cache_write_cost_usd": 0.00363925,
+   "estimated_output_cost_usd": 0.0022915,
+   "estimated_cost_usd": 0.0079144
+  }
+ },
+ "query": {
+  "id": "che10",
+  "kind": "idea",
+  "language": "he",
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:26:27"
+}

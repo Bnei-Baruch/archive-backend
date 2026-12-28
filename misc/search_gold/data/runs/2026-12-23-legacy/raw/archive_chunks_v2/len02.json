@@ -1,0 +1,235 @@
+{
+ "query": {
+  "id": "len02",
+  "kind": "legacy",
+  "language": "en",
+  "query": "zohar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "זוהר",
+  "weight": 1578.0,
+  "comment": "1st result: links to text of Zohar. 2nd result onward, chronological listing of Zohar lessons from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/engkab/the-zohar/study-the-zohar",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/yUcfylRm",
+    "result_type": "sources",
+    "uid": "yUcfylRm",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/programs?topic=0db5BBS3_fF9Awl9y_m3u0BC6T",
+    "result_type": "tags",
+    "uid": "m3u0BC6T",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons?source=rh_AwGBQX2L",
+    "result_type": "sources",
+    "uid": "AwGBQX2L",
+    "missing": false
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.03,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "MRiYuS0a",
+   "score": 0.5764,
+   "title": "Zohar for All. Introduction of The Book of Zohar. Who Created These, item 7",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-12-20",
+   "chunking": "paragraphs",
+   "words": 287,
+   "passage": "28. S. (01:03:42) The Zohar is this the means by which we grow stronger more and more in the quality of the Creator to benefit his creatures? R. The Zohar is a guide that helps you connect to spiritual degrees that you still do not attain and that you will begin to attain to climb. You still don't know, you still don't understand but it’s like a child. You saw how a child, a toddler climbs stairs, he sits on the next stair and then he brings him to a higher one and then a higher one and he does it with his hands and legs and with all of his body. Same with us, that is how we start. 29. S. (01:"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "wYKvS5wX",
+   "score": 0.5762,
+   "title": "Newspaper \"Kabbalah Today\" in English,  issue 24",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2009-12-07",
+   "chunking": "paragraphs",
+   "words": 184,
+   "passage": "“Zohar” in Hebrew means Splendor, Radiance, or Light. For the poet in us, the text of The Book of Zohar can be likened to a river flowing out of the Garden of Eden and through a person’s heart. Anyone who opens his heart will be washed by its waters, will be cleansed and will begin to see. We often hear that Kabbalah is The Zohar. Why? The matter is that this book was written in a very special style, which places us into a multi-dimensional space and walks us through it. While it tells us fables and stories on the outside, at the same time it gradually immerses us in a hidden reality, called t"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "u4TdgN6t",
+   "score": 0.5679,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "tr",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 73,
+   "passage": "89. Zohar'ın Sözlerini Anlamak İçin Adar 5, 15 Şubat 1948'de duydum Zohar'ın sözlerini anlamak için öncelikle Zohar'ın ne söylemek istediğini anlamalıyız. Zohar'ın ne söylemek istediğini anlamak, kişinin Tora ve Mitzvot'a [emirlere] adanmasına bağlıdır, böylece Tora ve Mitzvot ona temizlik getirecek, kişi kendini sevmekten arınacaktır. Bu nedenle kişi Tora ve Mitzvot ile meşgul olur. Ve bu ölçüde Zohar'ın söylemek istediği gerçeği anlayabiliriz. Aksi takdirde, Zohar'ın sözlerinde gerçeği gizleyen ve engelleyen Klipot [kabuklar/örtüler] ortaya çıkar."
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "oouPo0Rd",
+   "score": 0.5614,
+   "title": "Zohar for All. Introduction of The Book of Zohar. Mother Lends Her Clothes to Her Daughter, item 20",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-12-24",
+   "chunking": "paragraphs",
+   "words": 296,
+   "passage": "R. Look, the Zohar is the upper light that knows how to illuminate on us in such a manner that we advance. It’s like a teacher that relates to his class in a diverse way, some this way, some that way, here he puts pressure, here he may shout, he can explain, and here he doesn't want to explain, etc. This is how he attends to the students and to the extent I understand I also do that, and this is how it’s also from above. And that’s why the upper light works in such ways that it prepares us for more advanced degrees. S. It’s felt very much and when you’re in this elevator you feel these forces "
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "3ksxqARs",
+   "score": 0.5605,
+   "title": "Zohar for All. Introduction of The Book of Zohar. The Seventh Commandment, item 223",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2023-02-14",
+   "chunking": "paragraphs",
+   "words": 300,
+   "passage": "R. I did not understand your question. S. Is the goal of reading the Zohar to reach a state that you feel what is written in the Zohar just like you said and what does it mean to feel what i'm reading in the Zohar? It is not clear to me what does it mean to feel the Zohar? R. To feel the Zohar means to feel what is written in the book of Zohar in a lively manner just like you're reading some kind of a book and this story awakens a very clear depiction in you of what is going on. These people, those people, these are animals, these are trees and flowers no matter what you mean and you understan"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "vSiZk96u",
+   "score": 0.5584,
+   "title": "Рабаш. Что значит, что каждый, кто приносится в жертву всесожжения, мужского пола, в духовной работе. 24 (1990)",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2026-07-05",
+   "chunking": "paragraphs",
+   "words": 292,
+   "passage": "Из сказанного поймем то, что мы спрашивали – на что указывает нам то, что в Зоаре написано, что возносимая жертва всесожжения является мужской (захар), поскольку она искупает мысль, которая является мужским свойством (захар), так как мысль – это хохма (мудрость), и считается захаром, а сердце – некевой, т.е. биной (пониманием), и в этом смысл «сердце понимает». Известно изречение мудрецов «глаз видит, а сердце желает». И надо понять, на что указывает нам «глаз». Известно, что глазами называется хохма, то есть мысль. И мысль называется захар, мужское свойство. Как говорится в Зоаре, что у челов"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "ciwS1SW8",
+   "score": 0.5578,
+   "title": "Excerpts from the Daily Kabbalah Lesson",
+   "content_type": "CLIP",
+   "language": "en",
+   "date": "2009-11-19",
+   "chunking": "paragraphs",
+   "words": 300,
+   "passage": "5 Minutes of Light The Time Has Come to Open The Book of Zohar Clip of Lesson by Dr. Michael Laitman, Bnei Baruch, Israel November 19, 2009 Question: There is a similar question that comes from a couple of different people. They are asking about The Zohar: They are, basically asking, what is the meaning of The Zohar in our time? Are we in a time that obliges us to study The Zohar in order to attain spirituality? Yes! Absolutely! I've waited for it for a long time. Before, I didn't want to start that. I even said the opposite: 'Why should we do it?' and so on. There was, seemingly, a question b"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "pq9Ib6Ae",
+   "score": 0.5576,
+   "title": "Рабаш. Что означает \"каждый, кто приносится в жертву всесожжения, он мужского пола\" в духовной работе. 24 (1990)",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2023-09-06",
+   "chunking": "paragraphs",
+   "words": 292,
+   "passage": "Из сказанного поймем то, что мы спрашивали – на что указывает нам то, что в Зоаре написано, что возносимая жертва всесожжения является мужской (захар), поскольку она искупает мысль, которая является мужским свойством (захар), так как мысль – это хохма (мудрость), и считается захаром, а сердце – некевой, т.е. биной (пониманием), и в этом смысл «сердце понимает». Известно изречение мудрецов «глаз видит, а сердце желает». И надо понять, на что указывает нам «глаз». Известно, что глазами называется хохма, то есть мысль. И мысль называется захар, мужское свойство. Как говорится в Зоре, что у челове"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "Hl2p4GOa",
+   "score": 0.5565,
+   "title": "Zohar for All. Introduction of The Book of Zohar. The Donkey Driver, item 83",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2023-01-09",
+   "chunking": "paragraphs",
+   "words": 300,
+   "passage": "13. S. (54:00) We've been studying the Zohar and reading it for the past few weeks and days and we gathered today physically, here in Los Angeles and we've been feeling the Zohar a little bit different. In one way it's very heavy where it's kind of bringing us some sleepiness and some sort of heaviness between us at the same time there is an upliftment like the friend was saying this joy and gratitude at the same time. If you can elaborate on this, is it the physical connection, is it that we're all in the same intention? To make sense of the feeling if that can be done? R. It's both, I think "
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "bYafGol5",
+   "score": 0.556,
+   "title": "Excerpts from the Daily Kabbalah Lesson",
+   "content_type": "CLIP",
+   "language": "en",
+   "date": "2010-04-08",
+   "chunking": "paragraphs",
+   "words": 271,
+   "passage": "Unlocking The Zohar Excerpt from the Daily Zohar Lesson with Dr. Michael Laitman, Bnei Baruch, Israel. April 8, 2010 Mutual Zohar Effort Question: I know that I need to feel The Zohar and whatever I understand is actually just for the ego in order to cheat the body. What do I give the friends when I read The Zohar, if at all? You give your effort to the others. You also show them that you are inside and how much you want to extract everything from each and every word. If a person doesn't want to put the effort into listening and reading and everything, he is weakening the others and he'll be p"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "dm0oRSbH",
+   "score": 0.556,
+   "title": "Зоар, Берешит, глава Ноах, пункт 309",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2009-12-15",
+   "chunking": "paragraphs",
+   "words": 289,
+   "passage": "Нет! Зоар рассказывает тебе, из чего ты состоишь. У тебя нет выбора, ты должен постараться всех их найти в себе. Зоар даже не берет все то, что написано в Торе - он выбирает именно то, что нужно человеку. В Торе нет понятий \"позже\" или \"раньше\", и в совершенно ином месте ты откроешь то, что было когда-то в состоянии, называемом \"Ноах\", или ты можешь вдруг вернуться обратно, а потом продолжать дальше. Зоар – это такая общая закрытая, цельная система. Поэтому нет \"раньше\" и \"позже\" - в каком бы месте ты ни выполнял действие, он вводит в действие всю твою душу, все ее части, поскольку все десять "
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "HXFdaoEz",
+   "score": 0.5557,
+   "title": "פרסום  What the Book of Zohar Says About ",
+   "content_type": "ARTICLE",
+   "language": "fr",
+   "date": "2018-02-07",
+   "chunking": "paragraphs",
+   "words": 252,
+   "passage": "Alors, comment pouvons-nous augmenter notre sensibilité et activer « la fonction Israël » en nous ? Le Zohar n'explique pas seulement la situation, il fournit aussi le remède. Les textes du Zohar décrivent des états nobles de connexion entre nous qui élèvent l'humanité entière à la plénitude et à la perfection. Lorsque nous étudions ces textes, nous élevons notre sensibilité et activons le fait qu'Israël fonctionne en nous. Selon le Zohar, les coutumes et traditions juives que nous connaissons ne suffisent en rien à remplir notre rôle dans le monde. Il écrit de façon poignante : « Malheur à eu"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "qvM8Ps3I",
+   "score": 0.5555,
+   "title": "Если муж и жена удостоились, Шхина пребывает между ними",
+   "content_type": "LIKUTIM",
+   "language": "ru",
+   "date": "2023-11-18",
+   "chunking": "paragraphs",
+   "words": 265,
+   "passage": "11. Зоар для всех. Кдошим. Статья \"Ох, земля шумнокрылая\", пп. 23-24 «\"Когда человек называется единым? – В час, когда есть захар и нуква, и он освящается высшей святостью, и намерение его – освятиться. Смотри, в час, когда человек пребывает в едином зивуге захара и нуквы, и у него есть намерение освятиться как подобает, тогда он совершенен и называется единым без изъяна\"». «\"Поэтому человек должен порадовать свою жену в этот час, чтобы подготовить ее вместе с собой в едином желании, и должны оба вместе сосредоточиться на этом. И когда они находятся оба вместе, всё едино в теле и в душе. В душ"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "hvWnnHpg",
+   "score": 0.5554,
+   "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 1. Inner Observation. Chapter 4, item 17",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2025-08-26",
+   "chunking": "paragraphs",
+   "words": 69,
+   "passage": "M. Laitman: It will be even more, and we need to agree with that. And check and see that they don't come out of nowhere, so that gradually we'll get to know all of them and feel how we can correct them. And in the meantime, that's it. Reader: Thank you for a very special lesson. We will now read the Zohar. But before that, let's summarize the lesson."
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "Tq7sVaA2",
+   "score": 0.5527,
+   "title": "Zohar for All. Introduction of The Book of Zohar. The Donkey Driver, item 95",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2023-01-11",
+   "chunking": "paragraphs",
+   "words": 262,
+   "passage": "S. Can I ask something else? How does the Zohar influence the soul, what does it do to the soul? R. The Zohar bestows to the soul with its light and by that the will to receive begins to acquire the right direction in approaching the others and adhering to others in order to bestow and by that they resemble the Creator according to their qualities. The Creator is completely bestowing, all bestowing and the desires that adhere between themselves become stronger in the action of bestowal and then they come closer to the Creator. All the way until they reach complete adhesion. 18. S. (53:40) When"
+  }
+ ]
+}

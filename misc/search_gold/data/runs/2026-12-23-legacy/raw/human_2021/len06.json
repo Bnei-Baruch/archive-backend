@@ -1,0 +1,62 @@
+{
+ "query": {
+  "id": "len06",
+  "kind": "legacy",
+  "language": "en",
+  "query": "pticha",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 0,
+   "title": "Baal HaSulam > Prefaces > Preface to the Wisdom of Kabbalah",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 0,
+   "title": "Baal HaSulam > Prefaces > Preface to the Wisdom of Kabbalah",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "XZoflItG",
+   "score": 0,
+   "title": "Preface to the Wisdom of Kabbalah 2017",
+   "content_type": "LESSONS_SERIES",
+   "date": "2017-06-21",
+   "passage": null
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "Y4ybN1qM",
+   "score": 0,
+   "title": "General Overview of the Upper Worlds 2005",
+   "content_type": "LESSONS_SERIES",
+   "date": "2005-05-31",
+   "passage": null
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "yoLixtE4",
+   "score": 0,
+   "title": "Preface to the Wisdom of Kabbalah 2004",
+   "content_type": "LESSONS_SERIES",
+   "date": "2004-05-28",
+   "passage": null
+  }
+ ]
+}

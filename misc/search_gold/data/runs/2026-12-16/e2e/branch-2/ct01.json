@@ -1,0 +1,893 @@
+{
+ "session_id": "b0a826b38134ce25479318a666016d90",
+ "seconds": 18.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "b0a826b38134ce25479318a666016d90",
+  "cache_hit": false,
+  "query": "מהו כריתת ברית בעבודה",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"כריתת ברית בעבודה\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"כריתת ברית\",\"exact_phrase\":true,\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"מהי כריתת ברית בעבודה הרוחנית, ברית בין האדם לבורא\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 14015,
+     "input_tokens": 12841,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 1174,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 7977
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 30393,
+     "input_tokens": 30245,
+     "cached_input_tokens": 12837,
+     "uncached_input_tokens": 2,
+     "output_tokens": 148,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1209
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 79908,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "semantic_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "cQYbzWhd",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > מהו כריתת ברית בעבודה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "המאמר של הרב\"ש \"מהו כריתת ברית בעבודה\" הוא המקור הישיר לשאלת המשתמש ולכן מתאים בדיוק לבקשה.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "7PMRGhWx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו כריתת ברית בעבודה. 31 (1987)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2002-11-05",
+    "original_language": "he",
+    "reason": "שיעור בוקר על המאמר \"מהו כריתת ברית בעבודה\" של הרב\"ש, המסביר מהי כריתת ברית ומתי עושים אותה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיעור בוקר 05.11.2002 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\nספר \"כתבי רב\"ש\" כרך א',\nמאמר \"מהו כריתת ברית בעבודה\"\nקראנו את המאמר \"מהו כריתת ברית בעבודה\", כרך ג', \"שלבי הסולם\", ספר דברים, פרשת \"ניצבים\", עמוד רכ\"ז, 227.\nמהי כריתת ברית ומתי צריכים לעשות \"ברית\"? ברית זה נקרא שמעכשיו והלאה יש לנו קשר טוב, בתנאים מסוימים. אם אין תנאים, אז בשביל מה הברית, בשביל מה צריכים הסכם? זאת אומרת, כ"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "O2ZEA6Ko",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו כריתת ברית בעבודה.31 (1987) - מקוצר",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-10-17",
+    "original_language": "he",
+    "reason": "שיעור בוקר על המאמר המקוצר \"מהו כריתת ברית בעבודה\" של הרב\"ש, המסביר את מהותה של כריתת הברית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיעור בוקר 17.10.11 - הרב ד\"ר מיכאל לייטמן -  אחרי עריכה\nחלק א' - כתבי רב\"ש, כרך א', עמ' 574, \"מהו כריתת ברית בעבודה\" - מאמר מקוצר\nheb_o_rav_kitvey-rb-1987-31-kritat-brit_2011-10-17_lesson\nמהו כריתת ברית בעבודה\nמאמר מקוצר, תשמ\"ז - מאמר ל\"א, 1986/87 - מאמר 31\n\"כריתת ברית - זה תיקון. שמתוך האהבה רוצים לעשות כריתת ברית, שעכשיו זה מיותר, כיוון שאוהבים, אבל מבינים, שיכולים לבוא לשנאה. ואז כשכורת ברית עם חברים, א"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xCbbG32t",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ברית\" (הכנה לכנס ערבה 2019)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-02-03",
+    "original_language": "he",
+    "reason": "שיעור בוקר בנושא ברית, הכולל קריאה מהמאמר \"מהו כריתת ברית בעבודה\" של הרב\"ש והסבר על הנושא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "- הרב ד\"ר מיכאל לייטמן - אחרי עריכה\nהכנה לכנס המדבר 2019 \"בונים עתיד משותף\",\nשיעור 4 - ברית\nקריין: קטע מספר 6, מתוך רב\"ש א', \"מהו כריתת ברית בעבודה\".\n\"כל זמן שהאדם לא זוכה לאמונה בקביעות, מוכרח להיות עליות וירידות. והיות שיכול לבוא זמן, שאהבה שביניהם תתקרר, לכן עכשיו, בתחילת עבודתו, הוא מקבל עליו עול מלכות שמים, שיהיה בכריתת ברית, בין שהגוף יסכים להיות עובד ה', ובין שהגוף לא יסכים, הכל הוא מקבל על עצמו, שלא יהי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EVjUoAdy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 6 - ברית בעשירייה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-05-31",
+    "original_language": "he",
+    "reason": "השיעור מוקדש ישירות לשאלה מהו כריתת הברית בעבודה, ומסביר את משמעותה ואת תפקידה בתיקון העבודה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מהו ענין \"<em>כריתת</em> <em>ברית\"</em> <em>בעבודה</em>. כלומר, מה זה נותן לנו את הכריתת <em>ברית</em>, שע\"י זה יהיה לנו תיקון <em>בעבודה</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "מהו <em>כריתת</em> <em>ברית</em> <em>בעבודה</em>\n\"הכתוב אומר \"לעברך <em>בברית</em> ה' אלקיך, אשר ה' אלקיך כורת עמך היום\"."
+     },
+     {
+      "field": "content.language",
+      "text": "ובזה יש לפרש על דרך <em>העבודה</em>, שענין \"<em>כריתת</em> <em>ברית\"</em> יהיה הפירוש, כשהאדם מקבל על עצמו <em>העבודה</em>, אפילו בשלא לשמה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1aBPtTNx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הכנה לכנס בקייב 2017, שיעור בנושא \"ברית\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-03-23",
+    "original_language": "en",
+    "reason": "שיעור בוקר שקורא את המאמר \"מהו כריתת ברית בעבודה\" ומסביר מדוע כריתת הברית היא הנקודה החשובה ביותר בדרך.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "נו כאחד\"\nשאלה: אנחנו נמצאים בשיעור הכנה לכנס קבלה העולמי בקייב, \"כולנו כאחד\". אנחנו נקרא מכתבי רב\"ש כרך א' עמוד 574 את המאמר \"מהו כריתת ברית בעבודה\".\nכריתת ברית, זה הדבר הכי חשוב, הנקודה הכי חשובה בדרך שלנו, כי עד הברית אנחנו לא נכנסים למגע עם הבורא. אנחנו כביכול לא מתחייבים והוא לא מתחייב, אין בינינו קשר הדדי בעבודה הרוחנית שלנו. ואחרי שאנחנו כורתים את הברית אנחנו יכולים להיות בטוחים לפי הסימנים שאם אנחנו מקיימים, הבו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "FA4Tfiac",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו כריתת ברית בעבודה. 31 (1987)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2010-09-05",
+    "original_language": "he",
+    "reason": "שיעור בוקר של הרב לייטמן על המאמר \"מהו כריתת ברית בעבודה\" של הרב\"ש, והוא מתייחס ישירות לשאלה מהי כריתת ברית בעבודה הרוחנית.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שבכלים שלו הוא ירגיש שכדאי לעבוד ברוחניות. מהכדאיות הזאת יש לו יחס טוב ואהבה לחברים, לבורא, לכל מה ששייך לרוחניות, הוא מרגיש שיש שכר. במצב כזה כורתים ברית. מה ההתחייבות הזאת לעתיד, למה זה מחייב אותי בעתיד? ואיפה אני חותם את ההסכם הזה?\nביני לבין מי אני חותם את ההסכם הזה? ביני לבין הבורא זו בעיה גדולה, לכן בשרטוט כתבתי קבוצה. אין לי עם הבורא לכרות ברית, כי אחר כך כשאני אהיה בזמן הירידה, או בזמן השאלה, לא תהיה לי קירבה לבורא, לא תהיה לי הרגשה, זה לא"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fIKpTpOp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ערבות בדרך ללשמה",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2022-11-11",
+    "original_language": "he",
+    "reason": "שיעור העוסק במפורש בהסבר \"כריתת ברית\" בעבודה לפי מאמר הרב\"ש, ומתאים לשאלה של המשתמש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וזה נקרא \"<em>כריתת</em> <em>ברית\"</em>. \n(הרב\"ש. מאמר 31 \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em> 1987)\n\n7."
+     },
+     {
+      "field": "content.language",
+      "text": "ענין \"<em>כריתת</em> <em>ברית\"</em> יהיה הפירוש, כשהאדם מקבל על עצמו <em>העבודה</em>, אפילו בשלא לשמה, הוא צריך לכרות <em>ברית</em> עם הקב\"ה"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>וכריתת</em> <em>ברית</em> הוא, בזמן שהתחיל ללכת <em>בעבודה</em> אפילו של שלא לשמה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Fu1dvJaG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "חשיבות כריתת הברית דווקא בתחילת העבודה",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2025-01-03",
+    "original_language": "he",
+    "reason": "השיעור עוסק בחשיבות כריתת הברית דווקא בתחילת העבודה, ובכך מרחיב ישירות את הנושא שנשאל.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "חשיבות <em>כריתת</em> הברית דווקא בתחילת העבודה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "komsrDw9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כריתת ברית עם הבורא וכריתת ברית בעשירייה ",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2023-07-03",
+    "original_language": "he",
+    "reason": "השיעור עוסק ישירות בכריתת ברית עם הבורא ובכריתת ברית בעשירייה, והכותרת תואמת את שאלת המשתמש על כריתת ברית בעבודה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כריתת</em> <em>ברית</em> עם הבורא וכריתת <em>ברית</em> בעשירייה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DD8kIAmt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "לבטל את המחיצות",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2023-06-09",
+    "original_language": "he",
+    "reason": "שיעור שבו מופיע דיון על כריתת הברית עם הקב\"ה בעבודה, בהקשר של המאמר \"מהו כריתת ברית בעבודה\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "והכל הוא מכח שעשו את <em>הברית</em>.\n<em>ובעבודה</em> יהיה הפירוש, שהאדם מחויב לכרות <em>ברית</em> עם הקב\"ה."
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 31 \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em> 1987)\n\n7."
+     },
+     {
+      "field": "content.language",
+      "text": "אלא שיזכרו לעצמם את הכריתת <em>ברית</em> שעשו. ובזה תהיה האפשרות, <em>שהברית</em> לא תופר. ועוברים בינתים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "m3JuoxNX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. אתם נצבים היום כולכם. 19 (1984)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-01-25",
+    "original_language": "he",
+    "reason": "שיעור על המאמר \"אתם נצבים היום כולכם\" שמסביר את חשיבות כריתת הברית כהתחייבות גם בירידות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "זה מזרז את הזמן. ואז אפילו שאין רצון אני חייב, כי התחייבות היא מתי שאין רצון, ברית כורתים למצבים שלא רוצים לקיים את הקשר. לכן אנחנו צריכים להבין בזה, שבזמנים שאין בהם נטייה, משיכה, דחף לבצע פעולות המקדמות בדרך, הברית צריכה כאן לעבוד, דווקא בירידות, שאז האדם חייב.\nהאדם מקבל תמיכה מהסביבה, כמו שהשקיע קודם באיזו קרן כך מקבל בחזרה. ברית זה חוזה, גם בו עצמו. מתי שהוא מסוגל, בעלייה, הוא משקיע, מביא לכולם רוח טובה, חשיבות, ומתי שהוא לא מסוגל, בירידה,…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GXoDS1GU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ברית מלח",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2018-10-20",
+    "original_language": "he",
+    "reason": "שיעור על ברית מלח שמסביר את ענין כריתת הברית בעבודה ואת הקשר לאהבה ולעבודה שלא לשמה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ענין \"<em>כריתת</em> <em>ברית\"</em> יהיה הפירוש, כשהאדם מקבל על עצמו <em>העבודה</em>, אפילו בשלא לשמה, הוא צריך לכרות <em>ברית</em> עם הקב\"ה"
+     },
+     {
+      "field": "content.language",
+      "text": "וזה נקרא \"<em>כריתת</em> <em>ברית\"</em>. (רב\"ש-א'. מאמר 31 \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em> 1987)\n\n\n5."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>וכריתת</em> <em>ברית</em> הוא, בזמן שהתחיל ללכת <em>בעבודה</em> אפילו של שלא לשמה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "r74bLFNj",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > ברית",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מהקטלוג \"מתחברים אל המקור\" שמביא קטעים רבים ממאמר הרב\"ש \"מהו כריתת ברית בעבודה\" ומסביר את עניין כריתת הברית בעבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שונות &gt; מתחברים אל המקור &gt; <em>ברית</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "וזה נקרא \"<em>כריתת</em> <em>ברית\"</em>. (הרב\"ש, מאמר 31, \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em>, 1987)\n\n13."
+     },
+     {
+      "field": "content.language",
+      "text": "(הרב\"ש, מאמר 31, \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em>, 1987)\n\n7. כתוב \"כיתרון האור מתוך החושך\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "P6GAXcTp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס באודסה, יום א', אירוע 5, שיעור מס' 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-10-16",
+    "original_language": "en",
+    "reason": "שיעור מכנס באודסה שמדבר על כריתת הברית בעבודה כתיקון העיקרי של הרצון, בהתייחס למאמר של הרב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ה מקום שבו אני אוגר, יחד עם החברים, את השפעת הבורא עלינו, ואז אנחנו מממשים את זה.\nולכן הרב\"ש כותב לנו, במאמר על כריתת הברית, \"מה זאת אומרת לכרות את הברית בעבודה\", שכריתת הברית זה התיקון העיקרי של הרצון שלנו. וזה מתרחש כאשר מכירים בהכרחיות של האהבה ההדדית, הכרחיות, כי אחרת לא ניתן להתקדם, אתה לא תוכל, אתה לא תהייה במגע עם הבורא, כי לבד אתה לא נֶפח שאתה יכול לקבל ממנו משהו ולהגיב. ואז האגירה והנתינה הזאת יהיו תנועות החיים בתוכך, חיים ר…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "b7MHynR1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ברית מלח\" (הכנה לכנס וירטואלי 2018)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-12-13",
+    "original_language": "he",
+    "reason": "שיעור בנושא ברית מלח שכולל קטע מתוך המאמר \"מהו כריתת ברית בעבודה\" של הרב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "לרוחניות, או שאני לבד או שאני כלול מעשירייה. אז מה מפריע לי להיות כלול מהם וכבר ממש לעבור ממצב למצב?\n*\nקריין: קטע מספר 2, מתוך רב\"ש א', \"מהו כריתת ברית בעבודה\".\n\"כל זמן שהאדם לא זוכה לאמונה בקביעות, מוכרח להיות עליות וירידות. והיות שיכול לבוא זמן, שאהבה שביניהם תתקרר, לכן עכשיו, בתחילת עבודתו, הוא מקבל עליו עול מלכות שמים, שיהיה בכריתת ברית, בין שהגוף יסכים להיות עובד ה', ובין שהגוף לא יסכים, הכל הוא מקבל על עצמו, שלא יהי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-67163",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שיעור על כתבי הרב&quot;ש, 27.07.12",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2012-07-29",
+    "original_language": "he",
+    "reason": "שיעור על כתבי הרב\"ש שמפנה במפורש למאמר \"מהו כריתת ברית בעבודה\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*כתבי הרב\"ש* , כרך א' (עמ' 574), \" *שלבי הסולם\"* , שנת 1987 (תשמ\"ז), מאמר ל\"א \" *<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Bw4JTXBP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כריתת ברית",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2020-07-27",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן שעוסק בכריתת ברית, בהתאם לשאלה על המושג.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כריתת</em> <em>ברית</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Xmqv4zw2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"כריתת ברית\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-07-27",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן בנושא כריתת ברית, המסביר את משמעותה ותועלתה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שענין <em>כריתת</em> <em>ברית</em>, פירוש אאמו\"ר זצ\"ל, שבזמן ששני אנשים רואים, שהם אוהבים זה את זה, אז הם כורתים <em>ברית</em> ביניהם"
+     },
+     {
+      "field": "content.language",
+      "text": "אז הוא זוכה <em>לכריתת</em> <em>ברית</em>, כנ\"ל. זאת אומרת, שהקשר נשאר לתמידות, משום שה' כרת <em>ברית</em> עמו לנצחיות.\"."
+     },
+     {
+      "field": "content",
+      "text": "זאת אומרת, מה הם מרויחים בזה שעשו ענין של <em>כריתת</em> <em>ברית</em>. אם זה סתם טקס או שזה לאיזו תועלת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Q0HTgOfi",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס \"קבלה לעם\" הוירטואלי 2018, שיעור מס' 3 בנושא \"ברית מלח\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-10-20",
+    "original_language": "ru",
+    "reason": "שיעור מכנס וירטואלי הדן בכריתת ברית כהתחייבות לשמירת האיחוד ולעבודה הרוחנית בלי תלות ברצון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ות הפירוד יופיעו כל אחד מאיתנו ישתדל להתעלות מעליהם. וכך בשימור הברית הזאת אנחנו נשמור על האיחוד ונגיד למטרה\".\n\"\"כריתת ברית\" הכוונה שכאשר האדם מקבל על עצמו את העבודה הרוחנית, עבודה של התגבורת על האגו, הוא מבין שהאגו מתגבר בשביל להעלות את האדם מעל עצמו. אז האדם צריך לכרות את הברית עם הקדוש ברוך הוא, לא עם החברים בקבוצה אלא גם עם הבורא, שיעבוד אותו בין שיש לו חשק ובין שאין לו חשק, כלומר בשביל לעבוד עבודה רוחנית בלי תלות ברצון, יש א…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "inh1EU3A",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. אתם נצבים היום כולכם. 19 (1984)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-11-24",
+    "original_language": "he",
+    "reason": "שיעור על המאמר \"אתם נצבים היום כולכם\" הדן בכריתת ברית כחוזה לעתיד ובבניית האהבה מחדש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "בזמן שכל אחד היה עושה טובות כל אחד להשני. ועכשיו, שנתקלקלה האהבה, נמשך מזה, שאין כוחות, שמי שהוא יכול לעשות משהו לטובת הזולת.\nואם הם כן רוצים לעשות משהו לטובת חבירו, אז הם צריכים להסתכל על כריתת ברית שהיתה להם אז, ומזה הם צריכים לבנות מחדש את האהבה. היינו כמו שהאדם שעשה חוזה עם חבירו, אז החוזה מקשר אותם, שלא יוכלו להתפרד אחד מהשני.\nהיוצא מזה הוא, כנ\"ל \"אתם נצבים היום כולכם\". היינו שחושב פרטים, היינו \"ראשיכם, שבטיכם, זקניכם, ושוטר…"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "BHxzK4NB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כריתת ברית עם הבורא וכריתת ברית עם החברים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2025-01-03",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על כריתת ברית עם הבורא ועם החברים, המתייחס ישירות לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>כריתת</em> <em>ברית</em> עם הבורא וכריתת <em>ברית</em> עם החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "c8Ufpra7",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כריתת ברית בעשירייה",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2026-01-16",
+    "original_language": "he",
+    "reason": "ליקוטי מקובלים בנושא כריתת ברית בעשירייה, המציגים מקורות על הנושא מנקודת מבט של עבודה בקבוצה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ליקוטי מקובלים בנושא: <em>כריתת</em> <em>ברית</em> בעשירייה\n\n1."
+     },
+     {
+      "field": "content.language",
+      "text": "ענין <em>ברית</em> הוא כנגד השכל. כי בזמן שהאחד לוקח דברים טובים מחברו, הם צריכים לעשות <em>כריתת</em> <em>ברית</em>."
+     },
+     {
+      "field": "content",
+      "text": "ענין <em>כריתת</em> <em>ברית</em> צריכים דווקא בעת שכל אחד ואחד יש לו טענות ותביעות על השני, ויכול אז להיות בחינת רוגז"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8SncGPLY",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > אתם נצבים היום כולכם",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מכתבי הרב\"ש במאמר \"אתם נצבים היום כולכם\" המדבר על כריתת ברית ועל משמעותה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שענין <em>כריתת</em> <em>ברית</em>, פירוש אאמו\"ר זצ\"ל, שבזמן ששני אנשים רואים, שהם אוהבים זה את זה, אז הם כורתים <em>ברית</em> ביניהם"
+     },
+     {
+      "field": "content.language",
+      "text": "אז הוא זוכה <em>לכריתת</em> <em>ברית</em>, כנ\"ל. זאת אומרת, שהקשר נשאר לתמידות, משום שה' כרת <em>ברית</em> עמו לנצחיות."
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, מה הם מרויחים בזה שעשו ענין של <em>כריתת</em> <em>ברית</em>. אם זה סתם טקס או שזה לאיזו תועלת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9fK7yD4N",
+    "origin": "original",
+    "result_type": "units",
+    "title": "פרשת השבוע \"נצבים\"",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2019-09-27",
+    "original_language": "he",
+    "reason": "שיעור פרשת השבוע שמצטט את מאמר הרב\"ש \"מהו כריתת ברית בעבודה\" ומדבר על הברית בעבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מאמר 31 \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em> 1987)\n\n\nכט,כח הַנִּסְתָּרֹת--לַיהוָה, אֱלֹהֵינוּ; וְהַנִּגְלֹת לָנוּ"
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 31 \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em> 1987)\n\n9. כתוב \"את אשר ישנו פה עמנו, עמד היום לפני ה'\"."
+     },
+     {
+      "field": "content.language",
+      "text": "והכל הוא מכח שעשו את <em>הברית</em>. <em>ובעבודה</em> יהיה הפירוש, שהאדם מחויב לכרות <em>ברית</em> עם הקב\"ה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aaZnD638",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בונים חסרון משותף",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2019-02-16",
+    "original_language": "he",
+    "reason": "שיעור שמביא את הרעיון של כריתת ברית בתחילת העבודה במסגרת הרב\"ש, ומפנה למאמר 31.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אלא אני אלך למעלה מהדעת, על סמך שקבלתי על עצמי בעת <em>כריתת</em> <em>ברית</em> בתחילת <em>העבודה</em>. (רב\"ש - א'."
+     },
+     {
+      "field": "content.language",
+      "text": "ענין <em>כריתת</em> <em>ברית</em> צריכים דווקא בעת שכל אחד ואחד יש לו טענות ותביעות על השני, ויכול אז להיות בחינת רוגז"
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 31 \"<em>מהו</em> <em>כריתת</em> <em>ברית</em> <em>בעבודה\"</em> 1987) \n\n7."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5AjQJhWd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 6 - כריתת ברית בעשירייה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-02-21",
+    "original_language": "he",
+    "reason": "שיעור מספר 6 בנושא כריתת ברית בעשירייה, המתאים לשאלה על המשמעות של הברית בעבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור 6 - <em>כריתת</em> <em>ברית</em> בעשירייה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cVnwhXZS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי > על כל קרבנך תקריב מלח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מדברי בעל הסולם על \"ברית מלח\" ועל כך שכריתת הברית נעשית בזמן האהבה כדי לשמור עליה בעתיד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"על כל קרבנך תקריב מלח\", שפירושו \"<em>ברית</em> מלח\". שענין <em>ברית</em> הוא כנגד השכל."
+     },
+     {
+      "field": "content.language",
+      "text": "אבל יחד אנו רואים, שדוקא בזמן שהאהבה פועלת, אז מדרך העולם הוא לעשות <em>כריתת</em> <em>ברית</em>."
+     },
+     {
+      "field": "content",
+      "text": "העולם הוא, כי כששני אנשים עושים טובות אחד להשני, בטח בזמן שאהבה פועלת בין שניהם, לא צריכים אז לכריתת <em>ברית</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-131464",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שיעורים על כתבי הרב&quot;ש 12.12.14",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-12-18",
+    "original_language": "he",
+    "reason": "שיעור על כתבי הרב\"ש הכולל הפניה למאמר \"מהו כריתת ברית בעבודה\".",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>כריתת</em> <em>ברית</em> <em>בעבודה</em>* \"\n\nלצפייה/האזנה: WMV וידאו | MP3 אודיו | MP4 וידאו להורדה: WMV וידאו | MP3 אודיו"
+     },
+     {
+      "field": "content.language",
+      "text": "MP4 וידאו \" *כתבי הרב\"ש* \", *כרך א'* (עמ' 574), מאמרי \" *שלבי הסולם* \", שנת 1987 (תשמ\"ז), מאמר ל\"א \" *<em>מהו</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "וידאו\n\n\" *כתבי הרב\"ש* \", *כרך ב'* (עמ' 1013), מאמרי \" *שלבי הסולם* \", שנת 1990 (תש\"ן), מאמר י\"א \" *<em>מהו</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MgRU4h23",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > ברית מלח",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מכתבי הרב\"ש על ברית מלח, הכולל התייחסות לכריתת ברית בין חברים ולעצה להזכיר אותה בעת רוגז.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ענין <em>כריתת</em> <em>ברית</em> צריכים דווקא בעת שכל אחד ואחד יש לו טענות ותביעות על השני, ויכול אז להיות בחינת רוגז"
+     },
+     {
+      "field": "content.language",
+      "text": "שזה כלל, שבכל עת שיעלה על מי שהוא רצון וחשק לפגוע בשני, אז יש להם עצה להזכיר את <em>כריתת</em> <em>הברית</em> שעשו ביניהם"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>ברית</em> מלח\nל' שבט תשי\"ט בסעודת גמר כריכת חלק שישי, טבריה\n\"על כל קרבנך תקריב מלח\", שהוא ענין <em>ברית</em> מלח, שענין"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 44408,
+    "input_tokens": 43086,
+    "cached_input_tokens": 25587,
+    "cache_write_tokens": 17493,
+    "uncached_input_tokens": 6,
+    "output_tokens": 1322,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00025587,
+    "estimated_cache_write_cost_usd": 0.002186625,
+    "estimated_output_cost_usd": 0.0006609999999999999,
+    "estimated_cost_usd": 0.0031040950000000003
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 35500,
+    "input_tokens": 32206,
+    "cached_input_tokens": 13464,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 18742,
+    "output_tokens": 3294,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0018742000000000003,
+    "estimated_cached_input_cost_usd": 0.00013464000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.001647,
+    "estimated_cost_usd": 0.0036558400000000005
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11166,
+     "input_tokens": 10100,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 6734,
+     "output_tokens": 1066,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0006734000000000001,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000533,
+     "estimated_cost_usd": 0.0012400600000000003
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 15933,
+     "input_tokens": 14027,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10661,
+     "output_tokens": 1906,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0010661000000000002,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000953,
+     "estimated_cost_usd": 0.0020527600000000003
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 3688,
+     "input_tokens": 3570,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 204,
+     "output_tokens": 118,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 2.04e-05,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 5.9e-05,
+     "estimated_cost_usd": 0.00011306
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 4713,
+     "input_tokens": 4509,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1143,
+     "output_tokens": 204,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00011430000000000001,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000102,
+     "estimated_cost_usd": 0.00024996
+    }
+   ],
+   "rapid_gather_latency_ms": 9186,
+   "rapid_gathered_candidate_count": 34,
+   "rapid_classifier_result_count": 30,
+   "rapid_finalizer_result_count": 30,
+   "total_tokens": 79908,
+   "input_tokens": 75292,
+   "cached_input_tokens": 39051,
+   "cache_write_tokens": 17493,
+   "uncached_input_tokens": 18748,
+   "output_tokens": 4616,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0018748000000000003,
+   "estimated_cached_input_cost_usd": 0.00039051000000000005,
+   "estimated_cache_write_cost_usd": 0.002186625,
+   "estimated_output_cost_usd": 0.002308,
+   "estimated_cost_usd": 0.006759935000000001
+  }
+ },
+ "query": {
+  "id": "ct01",
+  "kind": "exact",
+  "language": "he",
+  "query": "מהו כריתת ברית בעבודה",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:22:50"
+}

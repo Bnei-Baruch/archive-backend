@@ -1,0 +1,187 @@
+{
+ "query": {
+  "id": "lhe04",
+  "kind": "legacy",
+  "language": "he",
+  "query": "אין עוד מלבדו",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "נושא בקבלה",
+  "weight": 378.25,
+  "comment": "unclear what is good",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources/hFeGidcS",
+    "result_type": "sources",
+    "uid": "hFeGidcS",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons?topic=0db5BBS3_Gvm4nh0t_zuwiS72C",
+    "result_type": "tags",
+    "uid": "zuwiS72C",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_Gvm4nh0t_zuwiS72C",
+    "result_type": "tags",
+    "uid": "zuwiS72C",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.57,
+ "total": 6907,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "hFeGidcS",
+   "score": 3000,
+   "title": "בעל הסולם > שמעתי > א. אין עוד מלבדו",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "hFeGidcS",
+   "score": 2940,
+   "title": "בעל הסולם > שמעתי > א. אין עוד מלבדו",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "0kYpLp4k",
+   "score": 2881.2,
+   "title": "אין עוד מלבדו",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "zuwiS72C",
+   "score": 1236.701,
+   "title": "חכמת הקבלה - עבודה רוחנית - אין עוד מלבדו",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "zuwiS72C",
+   "score": 1236.701,
+   "title": "חכמת הקבלה - עבודה רוחנית - אין עוד מלבדו",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "oRGw05DI",
+   "score": 926.501,
+   "title": "אין עוד מלבדו 2019",
+   "date": "2025-05-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "Jpihr0M5",
+   "score": 906.402,
+   "title": "שיעור 1: אין עוד מלבדו",
+   "date": "2025-05-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "9XUxjb6o",
+   "score": 887.03,
+   "title": "שיעור 4: אין עוד מלבדו בעשירייה",
+   "date": "2025-05-28",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "oDKmefGv",
+   "score": 864.53,
+   "title": "שונות > מתחברים אל המקור > אין עוד מלבדו",
+   "date": null,
+   "group": null,
+   "passage": "אין עוד מלבדו 1. … (בעל הסולם, \"שמעתי\", מאמר א', \"אין עוד מלבדו\") 2. … מסתמא, הוא בכדי שיוכל להתגבר ולומר \"אין עוד מלבדו\"."
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "h8nZ0zsS",
+   "score": 754.415,
+   "title": "מתחזקים באין עוד מלבדו 2/2023",
+   "date": "2023-02-15",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "td1BnZpy",
+   "score": 725.058,
+   "title": "אין עוד מלבדו",
+   "date": "2018-02-21",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "74gtVzYR",
+   "score": 676.094,
+   "title": "חיים במציאות של \"אין עוד מלבדו\"",
+   "date": "2018-01-09",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "ZXFhALqn",
+   "score": 668.248,
+   "title": "בונים חברה רוחנית: עשרה צעדים לחיזוק העשיריות והכנה לכנס \"מתחברים לאין עוד מלבדו\"",
+   "date": "2025-05-11",
+   "group": null,
+   "passage": "בונים חברה רוחנית: עשרה צעדים לחיזוק העשיריות והכנה לכנס \"מתחברים לאין עוד מלבדו\""
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "3pKtJJWs",
+   "score": 521.205,
+   "title": "אין עוד מלבדו",
+   "date": "2025-06-03",
+   "group": null,
+   "passage": "אין עוד מלבדו"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "veacxnDh",
+   "score": 521.131,
+   "title": "אין עוד מלבדו",
+   "date": "2025-05-31",
+   "group": null,
+   "passage": "אין עוד מלבדו"
+  }
+ ]
+}

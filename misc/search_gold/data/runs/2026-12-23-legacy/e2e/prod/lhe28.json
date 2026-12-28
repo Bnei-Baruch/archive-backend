@@ -1,0 +1,386 @@
+{
+ "session_id": "9df9ebabb7aa71e798f8caf84291dbea",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "9df9ebabb7aa71e798f8caf84291dbea",
+  "cache_hit": false,
+  "query": "קבוצה צעירה",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 51307,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "ePIfDMgb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן - קהילת הצעירים יוצאת לדרך",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2026-08-10",
+    "original_language": "he",
+    "reason": "שיחה עם ד\"ר מיכאל לייטמן שכותרתה מתייחסת ישירות ל\"הקבוצה הצעירה\", ולכן היא התאמה חזקה לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Conversations With Kabbalist Dr. Michael Laitman - The <em>young</em> <em>group</em> is getting started"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dhwDY32y",
+    "origin": "original",
+    "result_type": "units",
+    "title": "פגישה  של קבוצה צעירה עם מיכאל לייטמן",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות",
+    "date": "2016-01-12",
+    "original_language": "en",
+    "reason": "פגישה של הרב מיכאל לייטמן עם קבוצה צעירה, מתאימה ישירות לביטוי שחיפשת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "פגישה  של <em>קבוצה</em> <em>צעירה</em> עם מיכאל לייטמן"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uARzDpuO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור עם קבוצה צעירה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2014-12-30",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן עם הקבוצה הצעירה, והכותרת מתאימה ישירות לביטוי שחיפשת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור עם <em>קבוצה</em> <em>צעירה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "oWHzVG8J",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור עם קבוצה צעירה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "program_name": "שיחות קודמות",
+    "date": "2004-11-30",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן עם הקבוצה הצעירה, והכותרת מתאימה ישירות לביטוי שחיפשת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור עם <em>קבוצה</em> <em>צעירה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "d3Eftkia",
+    "origin": "original",
+    "result_type": "units",
+    "title": "תפיסת המציאות",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2003-12-17",
+    "original_language": "he",
+    "reason": "שיעור שכותרתו \"השיעור עם קבוצה צעירה\" ומתאים במלואו לביטוי המבוקש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "The Lesson with a \"<em>young</em>\" <em>Group</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MndDj67s",
+    "origin": "original",
+    "result_type": "units",
+    "title": "על כנס קבוצה צעירה באיטליה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחת עבודה",
+    "date": "2020-01-12",
+    "original_language": "he",
+    "reason": "יחידה על כנס של הקבוצה הצעירה באיטליה, עם הרב מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "על כנס <em>קבוצה</em> <em>צעירה</em> באיטליה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PCqnHA75",
+    "origin": "original",
+    "result_type": "units",
+    "title": "פנייה לקבוצה צעירה איטליה",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-05-12",
+    "original_language": "he",
+    "reason": "פנייה של הרב מיכאל לייטמן לקבוצה הצעירה באיטליה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "פנייה לקבוצה <em>צעירה</em> איטליה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "C2580rAX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שאלות של תלמידי הקבוצה הצעירה באירופה",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2021-01-12",
+    "original_language": "he",
+    "reason": "שאלות של תלמידי הקבוצה הצעירה באירופה, עם הרב מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "QHA1NxAL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מדריכים לקבוצה הצעירה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות",
+    "date": "2014-07-22",
+    "original_language": "en",
+    "reason": "יחידה שעוסקת במדריכים לקבוצה הצעירה, עם הרב מיכאל לייטמן.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MHidSxsS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך ב'. חלק ו', אות ו'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-11-13",
+    "original_language": "he",
+    "reason": "שיעור על תלמוד עשר הספירות של בעל הסולם הכולל שאלה ישירה של \"קבוצה צעירה\" על הגישה הנכונה ללימוד.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: אנחנו <em>קבוצה</em> <em>צעירה</em> ויש לנו רצון להתחבר עם החומר, איזו גישה צריכה להיות לנו בזמן השיעור כדי שהמילים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-154242",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "פגישה של קבוצה צעירה, 12.01.2016",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-01-12",
+    "original_language": "he",
+    "reason": "פוסט בבלוג על פגישה של קבוצה צעירה עם הרב מיכאל לייטמן בתוכנית הטלוויזיה 'שיחות', עם אפשרות לצפייה והאזנה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>צעירה</em> עם הרב מיכאל לייטמן, 12.01.2016 (לצפיה, האזנה, הורדה).\n---------------------------------------"
+     },
+     {
+      "field": "content.language",
+      "text": "-----------------------------------------------------------------\nתוכנית טלוויזיה \"שיחות\": פגישה של <em>קבוצה</em>"
+     },
+     {
+      "field": "title",
+      "text": "פגישה של <em>קבוצה</em> <em>צעירה</em>, 12.01.2016"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nwxOQtfL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מה לדרוש מאסיפת חברים. 30 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-05-28",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש שבו מופיעה שאלה על הקבוצה הצעירה ועל הדרך להתייחס אליה בזמן הכנס.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בקשר לשאלה מה לעשות בכנס, אני חושב שבזמן הכנס אין בכלל הבדל, בין <em>הקבוצה</em> <em>הצעירה</em> <em>והקבוצה</em> הותיקה."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>קבוצה</em> <em>צעירה</em> צריכה טיפול מיוחד <em>שהקבוצה</em> הרגילה גם צריכה, אבל איכשהו יש לה."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>הקבוצה</em> <em>הצעירה</em> הווירטואלית צריכה עוד יותר טיפול, כדי לדלג על המרחק."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cv59rVWF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. בענין כבוד אב. 5 (1986)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-08-14",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש שבו נדונה הקבוצה הצעירה, השילוב שלה והפרדה בינה לבין הקבוצה הבוגרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הקבוצה</em> קיימת בתוך <em>הקבוצה</em>, אבל היא מנותקת ממנה, זאת אומרת אין שום רצון באמת לקחת את <em>הקבוצה</em> <em>הצעירה</em> עכשיו"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: נאמרו פה הרבה זוויות לגבי <em>הקבוצה</em> <em>הצעירה</em> והשילוב שלה."
+     },
+     {
+      "field": "content.language",
+      "text": "הם העבירו שיש באמת הפרדה בין <em>הקבוצה</em> הבוגרת <em>לקבוצה</em> <em>הצעירה</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "igUWoCl8",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה על הקבוצה הצעירה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "program_name": "שיחות קודמות",
+    "date": "2010-06-11",
+    "original_language": "he",
+    "reason": "שיחה של הרב מיכאל לייטמן על הקבוצה הצעירה.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ISbDqyyK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הקבוצה הצעירה  05-01-04",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "program_name": "שיחות קודמות",
+    "date": "2005-01-04",
+    "original_language": "he",
+    "reason": "שיחה של הרב מיכאל לייטמן עם הקבוצה הצעירה.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aiR4x4ZP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור עם קבוצה צעירה \"גילוי חכמת הקבלה בימינו\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "program_name": "שיחות קודמות",
+    "date": "2004-11-16",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן עם הקבוצה הצעירה בנושא 'גילוי חכמת הקבלה בימינו'.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור עם <em>קבוצה</em> <em>צעירה</em> \"גילוי חכמת הקבלה בימינו\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-274688",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "How Can One Become a Member of a Kabbalistic Group?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-01-11",
+    "original_language": "en",
+    "reason": "מאמר המסביר מהי \"הקבוצה הצעירה\" ואיך מתקבלים אליה לאחר סיום הקמפוס.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "After he graduates from the campus, he becomes a member of what is called the <em>young</em> <em>group</em>—<em>young</em> not by"
+     },
+     {
+      "field": "content",
+      "text": "Comment:* There is a strange postulate in the classification of cults: “You must become a member of the <em>group</em>"
+     },
+     {
+      "field": "content",
+      "text": "In our community, before joining a <em>group</em> a person studies on campus for at least six months, participates"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe28",
+  "kind": "legacy",
+  "language": "he",
+  "query": "קבוצה צעירה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "קבוצה מהכלי",
+  "weight": 29.6,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/dhwDY32y?language=he",
+    "result_type": "units",
+    "uid": "dhwDY32y",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:03:39"
+}

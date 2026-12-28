@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "len27",
+  "kind": "legacy",
+  "language": "en",
+  "query": "kabbalah revealed",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "946KH4AF",
+   "score": 0,
+   "title": "Kabbalah revealed",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": null
+  }
+ ]
+}

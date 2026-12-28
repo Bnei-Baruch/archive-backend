@@ -5,6 +5,7 @@ import (
 	"database/sql"
 	"encoding/json"
 	"fmt"
+	"html"
 	"log"
 	"regexp"
 	"strings"
@@ -56,7 +57,16 @@ type SemanticSearchVectorSearcher interface {
 type semanticSearchUnitLoader interface {
 	LoadPublicUnits(ctx context.Context, unitUIDs []string, language string) (map[string]semanticSearchUnit, error)
 	LoadPublicFiles(ctx context.Context, fileUIDs []string) (map[string]bool, error)
+	LoadBlogPosts(ctx context.Context, keys []archiveBlogPostKey) (map[archiveBlogPostKey]archiveBlogPostMeta, error)
+	LoadTweets(ctx context.Context, twitterIDs []string) (map[string]archiveTweetMeta, error)
 }
+
+// Blog posts and tweets are indexed with the doc ids of vectorindex ("post:{blog_id}-{wp_id}", "tweet:{id}") as
+// their unit_uid; the results carry Elasticsearch's ids and result types, as the candidate pool knows them.
+const (
+	semanticSearchPostPrefix  = "post:"
+	semanticSearchTweetPrefix = "tweet:"
+)
 
 type semanticSearchUnit struct {
 	UID              string
@@ -110,16 +120,26 @@ type semanticSearchToolPassage struct {
 	EndSeconds     *float64 `json:"end_seconds,omitempty"`
 	ChapterType    string   `json:"chapter_type,omitempty"`
 	Speaker        string   `json:"speaker,omitempty"`
+	// Segment fields of lessons cut by meaning (archive-stt), for the public tool only.
+	SegmentTitle    string   `json:"-"`
+	Context         string   `json:"-"`
+	AnnotationKinds []string `json:"-"`
+	ReplayOf        []string `json:"-"`
 }
 
 type semanticSearchToolUnit struct {
 	MDBUID           string                      `json:"mdb_uid"`
+	ResultType       string                      `json:"result_type,omitempty"` // posts or tweets (Elasticsearch result types); empty: a content unit
 	Title            string                      `json:"title"`
 	ContentType      string                      `json:"content_type,omitempty"`
 	Date             string                      `json:"date,omitempty"`
 	OriginalLanguage string                      `json:"original_language,omitempty"`
 	Score            float64                     `json:"score"`
 	Passages         []semanticSearchToolPassage `json:"passages"`
+	// For the public tool's links.
+	BlogName        string `json:"-"`
+	WPID            int64  `json:"-"`
+	TwitterUsername string `json:"-"`
 }
 
 type semanticSearchToolResult struct {
@@ -136,7 +156,7 @@ type semanticSearchToolResult struct {
 func (t *SemanticSearchTool) Definition() llm.ReasoningToolDefinition {
 	return llm.ReasoningToolDefinition{
 		Name:        semanticSearchToolName,
-		Description: "Search lesson transcripts and texts by meaning (vector search over passages). Returns content units with the matching passages.",
+		Description: "Search lesson transcripts, texts, blog posts and tweets by meaning (vector search over passages). Returns content units, blog posts and tweets with the matching passages.",
 		Parameters: map[string]interface{}{
 			"type": "object",
 			"properties": map[string]interface{}{
@@ -150,7 +170,7 @@ func (t *SemanticSearchTool) Definition() llm.ReasoningToolDefinition {
 				},
 				"content_types": map[string]interface{}{
 					"type":        "array",
-					"description": "Optional content types to restrict to, e.g. LESSON_PART, SOURCE, VIDEO_PROGRAM_CHAPTER, ARTICLE, LIKUTIM, KITEI_MAKOR. Omit to search all indexed types.",
+					"description": "Optional content types to restrict to, e.g. LESSON_PART, SOURCE, VIDEO_PROGRAM_CHAPTER, ARTICLE, LIKUTIM, KITEI_MAKOR, BLOG_POST, R_TWEET. Omit to search all indexed types.",
 					"items":       map[string]interface{}{"type": "string"},
 				},
 				"collection_uid": map[string]interface{}{
@@ -194,13 +214,17 @@ What is indexed: passages of about 300 words (consecutive paragraphs) from the p
 - LESSON_PART transcripts (most of the index), lesson-like types (VIRTUAL_LESSON, WOMEN_LESSON, LECTURE, MEAL,
   FRIENDS_GATHERING, EVENT_PART, FULL_LESSON), VIDEO_PROGRAM_CHAPTER, CLIP;
 - SOURCE (texts of Baal HaSulam, Rabash and others), ARTICLE, RESEARCH_MATERIAL;
-- excerpt collections LIKUTIM, KITEI_MAKOR, KTAIM_NIVCHARIM: they quote the same source passages many times.
+- excerpt collections LIKUTIM, KITEI_MAKOR, KTAIM_NIVCHARIM: they quote the same source passages many times;
+- Hebrew lessons without a transcript, from their recognized speech (cut by meaning);
+- blog posts of Dr. Laitman (content type BLOG_POST; ru, en, es, he) and his tweets (R_TWEET; one short passage
+  each). Their results have result_type "posts" or "tweets" and the same mdb_uid as in elasticsearch_search.
 Every language version of a unit is indexed separately: mostly he, ru, en, then de, es, ua, fr, it, tr, pt.
 Without language a query can return translations (including machine translations of old lessons) instead of
 the original; pass language when the user's language or the lesson's original language matters.
-Not indexed: songs, books, blog posts, units without a text file, and lessons published after the last index
-build (the index can lag behind the archive by days or weeks).
-Returned data: results[] — one entry per content unit, best first: mdb_uid, title, content_type, date, score
+Not indexed: songs, books, units without a text file (other than the Hebrew lessons above), and content
+published after the last index build (the index can lag behind the archive by days or weeks).
+Returned data: results[] — one entry per content unit, blog post or tweet, best first: mdb_uid, result_type (posts,
+tweets; absent for content units), title, content_type, date, score
 (cosine similarity, higher is closer; compare only within one call) and passages[] — the best matching text with its
 paragraph range (and, for lessons with speaker markup, start/end seconds, chapter type and speaker). Units that
 repeat a passage already shown (the same quote in several excerpt collections, or a re-broadcast of an older
@@ -209,25 +233,41 @@ An empty or weak result does not mean the archive has nothing — check with ela
 }
 
 func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMessage) (string, error) {
-	if t.embedder == nil || t.searcher == nil || t.units == nil {
-		return "", fmt.Errorf("semantic_search: tool is not configured")
-	}
 	args := semanticSearchToolArgs{}
 	if len(arguments) > 0 {
 		if err := json.Unmarshal(arguments, &args); err != nil {
 			return "", llm.NewRecoverableToolError(semanticSearchToolName, fmt.Sprintf("arguments must be valid JSON: %v", err), `Call semantic_search with a JSON object, for example {"query":"how to overcome laziness in spiritual work","size":10}.`)
 		}
 	}
+	result, err := t.run(ctx, args)
+	if err != nil {
+		return "", err
+	}
+	if result.Error != "" {
+		result.Guidance = semanticSearchUnavailableGuidance
+	} else {
+		reportSemanticSearchResults(ctx, result.Query, result.Results)
+	}
+	return marshalToolResult(result)
+}
+
+// run embeds the query, queries the vector store, and keeps the public units in the searcher's order without
+// repeated passages. A failing embedding service or vector store is a result with Error set (details are logged),
+// not an error: callers add their own guidance.
+func (t *SemanticSearchTool) run(ctx context.Context, args semanticSearchToolArgs) (semanticSearchToolResult, error) {
+	if t.embedder == nil || t.searcher == nil || t.units == nil {
+		return semanticSearchToolResult{}, fmt.Errorf("semantic_search: tool is not configured")
+	}
 	queryText := strings.TrimSpace(args.Query)
 	if queryText == "" {
-		return "", llm.NewRecoverableToolError(semanticSearchToolName, "query is required", "Describe what to find in natural language in the query field.")
+		return semanticSearchToolResult{}, llm.NewRecoverableToolError(semanticSearchToolName, "query is required", "Describe what to find in natural language in the query field.")
 	}
 	if utf8.RuneCountInString(queryText) > semanticSearchMaxQueryRunes {
-		return "", llm.NewRecoverableToolError(semanticSearchToolName, fmt.Sprintf("query is longer than %d characters", semanticSearchMaxQueryRunes), "Shorten the query to the essential idea.")
+		return semanticSearchToolResult{}, llm.NewRecoverableToolError(semanticSearchToolName, fmt.Sprintf("query is longer than %d characters", semanticSearchMaxQueryRunes), "Shorten the query to the essential idea.")
 	}
 	filters, err := normalizeSemanticSearchFilters(args)
 	if err != nil {
-		return "", err
+		return semanticSearchToolResult{}, err
 	}
 	size := args.Size
 	if size <= 0 {
@@ -242,15 +282,16 @@ func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMess
 	started := time.Now()
 	vectors, model, err := t.embedder.Embed(ctx, []string{queryText})
 	if ctx.Err() != nil {
-		return "", ctx.Err()
+		return result, ctx.Err()
 	}
 	if err == nil && (len(vectors) != 1 || len(vectors[0]) == 0) {
 		err = fmt.Errorf("expected one query vector, got %d", len(vectors))
 	}
 	if err != nil {
-		return semanticSearchUnavailable(ctx, result, "embedding", err)
+		return semanticSearchUnavailable(ctx, result, "embedding", err), nil
 	}
 	embedLatency := time.Since(started)
+	llm.RecordStage(ctx, "semantic.embed", embedLatency)
 
 	started = time.Now()
 	groups, err := t.searcher.QueryGroups(ctx, t.collection, integration.VectorQuery{
@@ -267,37 +308,37 @@ func (t *SemanticSearchTool) Execute(ctx context.Context, arguments json.RawMess
 		GroupSize: semanticSearchPassagesPerUnit,
 	})
 	if ctx.Err() != nil {
-		return "", ctx.Err()
+		return result, ctx.Err()
 	}
 	if err != nil {
-		return semanticSearchUnavailable(ctx, result, "vector query", err)
+		return semanticSearchUnavailable(ctx, result, "vector query", err), nil
 	}
 	queryLatency := time.Since(started)
+	llm.RecordStage(ctx, "semantic.qdrant", queryLatency)
 
+	started = time.Now()
 	units, removed, err := t.loadAccessibleUnits(ctx, groups, normalizePostgreSQLToolLanguage(args.Language))
+	llm.StageSince(ctx, "semantic.access_sql", started)
 	if err != nil {
 		if ctx.Err() != nil {
-			return "", ctx.Err()
+			return result, ctx.Err()
 		}
-		return "", fmt.Errorf("semantic_search: access check: %w", err)
+		return result, fmt.Errorf("semantic_search: access check: %w", err)
 	}
 	units, duplicates := dropSemanticSearchDuplicates(units, size)
 	result.Results = units
 	result.OmittedDuplicates = duplicates
 	llm.LogIfDeb(ctx, "semantic_search: completed model=%q groups=%d returned=%d removed_unavailable=%d omitted_duplicates=%d embed_ms=%d query_ms=%d",
 		model, len(groups), len(units), removed, duplicates, embedLatency.Milliseconds(), queryLatency.Milliseconds())
-
-	reportSemanticSearchResults(ctx, queryText, units)
-	return marshalToolResult(result)
+	return result, nil
 }
 
-func semanticSearchUnavailable(ctx context.Context, result semanticSearchToolResult, stage string, err error) (string, error) {
+func semanticSearchUnavailable(ctx context.Context, result semanticSearchToolResult, stage string, err error) semanticSearchToolResult {
 	// Upstream details go to logs only; the model gets a short, actionable message.
 	log.Printf("semantic_search: %s failed: %v", stage, err)
 	llm.LogIfDeb(ctx, "semantic_search: %s failed: %v", stage, err)
 	result.Error = fmt.Sprintf("semantic search %s failed", stage)
-	result.Guidance = semanticSearchUnavailableGuidance
-	return marshalToolResult(result)
+	return result
 }
 
 func normalizeSemanticSearchFilters(args semanticSearchToolArgs) (semanticSearchToolFilters, error) {
@@ -342,33 +383,56 @@ func normalizeSemanticSearchFilters(args semanticSearchToolArgs) (semanticSearch
 }
 
 // loadAccessibleUnits keeps only units (and the files their passages came from) that are public and published
-// right now, and builds the model-facing results in the searcher's order.
+// right now, and blog posts and tweets the site still shows, and builds the model-facing results in the searcher's
+// order.
 func (t *SemanticSearchTool) loadAccessibleUnits(ctx context.Context, groups []integration.VectorGroup, language string) ([]semanticSearchToolUnit, int, error) {
-	unitUIDs := []string{}
-	fileUIDs := []string{}
-	seenUnits, seenFiles := map[string]bool{}, map[string]bool{}
+	unitUIDs, fileUIDs, tweetIDs := []string{}, []string{}, []string{}
+	postKeys := []archiveBlogPostKey{}
+	seenUIDs, seenFiles := map[string]bool{}, map[string]bool{}
 	for _, group := range groups {
 		for _, hit := range group.Hits {
-			if uid := payloadString(hit.Payload, "unit_uid"); uid != "" && !seenUnits[uid] {
-				seenUnits[uid] = true
-				unitUIDs = append(unitUIDs, uid)
+			uid := payloadString(hit.Payload, "unit_uid")
+			post, tweet := strings.HasPrefix(uid, semanticSearchPostPrefix), strings.HasPrefix(uid, semanticSearchTweetPrefix)
+			if file := payloadString(hit.Payload, "file_uid"); file != "" && !post && !tweet && !seenFiles[file] {
+				seenFiles[file] = true
+				fileUIDs = append(fileUIDs, file)
 			}
-			if uid := payloadString(hit.Payload, "file_uid"); uid != "" && !seenFiles[uid] {
-				seenFiles[uid] = true
-				fileUIDs = append(fileUIDs, uid)
+			if uid == "" || seenUIDs[uid] {
+				continue
+			}
+			seenUIDs[uid] = true
+			switch {
+			case post:
+				if key, ok := parseArchiveBlogPostID(strings.TrimPrefix(uid, semanticSearchPostPrefix)); ok {
+					postKeys = append(postKeys, key)
+				}
+			case tweet:
+				tweetIDs = append(tweetIDs, strings.TrimPrefix(uid, semanticSearchTweetPrefix))
+			default:
+				unitUIDs = append(unitUIDs, uid)
 			}
 		}
 	}
-	if len(unitUIDs) == 0 {
-		return []semanticSearchToolUnit{}, 0, nil
+	units, files := map[string]semanticSearchUnit{}, map[string]bool{}
+	posts, tweets := map[archiveBlogPostKey]archiveBlogPostMeta{}, map[string]archiveTweetMeta{}
+	var err error
+	if len(unitUIDs) > 0 {
+		if units, err = t.units.LoadPublicUnits(ctx, unitUIDs, language); err != nil {
+			return nil, 0, err
+		}
 	}
-	units, err := t.units.LoadPublicUnits(ctx, unitUIDs, language)
-	if err != nil {
-		return nil, 0, err
-	}
-	files := map[string]bool{}
 	if len(fileUIDs) > 0 {
 		if files, err = t.units.LoadPublicFiles(ctx, fileUIDs); err != nil {
+			return nil, 0, err
+		}
+	}
+	if len(postKeys) > 0 {
+		if posts, err = t.units.LoadBlogPosts(ctx, postKeys); err != nil {
+			return nil, 0, err
+		}
+	}
+	if len(tweetIDs) > 0 {
+		if tweets, err = t.units.LoadTweets(ctx, tweetIDs); err != nil {
 			return nil, 0, err
 		}
 	}
@@ -378,39 +442,38 @@ func (t *SemanticSearchTool) loadAccessibleUnits(ctx context.Context, groups []i
 	for _, group := range groups {
 		var out *semanticSearchToolUnit
 		for _, hit := range group.Hits {
-			unitUID := payloadString(hit.Payload, "unit_uid")
-			unit, ok := units[unitUID]
+			head, ok := semanticSearchResultHead(payloadString(hit.Payload, "unit_uid"), units, posts, tweets)
 			if !ok {
 				continue
 			}
 			// A passage from a file that is no longer public must not be shown even if the unit is.
-			if fileUID := payloadString(hit.Payload, "file_uid"); fileUID != "" && !files[fileUID] {
-				continue
+			if head.ResultType == "" {
+				if fileUID := payloadString(hit.Payload, "file_uid"); fileUID != "" && !files[fileUID] {
+					continue
+				}
 			}
 			text := strings.TrimSpace(payloadString(hit.Payload, "text"))
 			if text == "" {
 				continue
 			}
 			if out == nil {
-				out = &semanticSearchToolUnit{
-					MDBUID:           unit.UID,
-					Title:            unit.Name,
-					ContentType:      unit.ContentType,
-					Date:             normalizeSemanticSearchDate(unit.FilmDate),
-					OriginalLanguage: unit.OriginalLanguage,
-					Score:            hit.Score,
-				}
+				head.Score = hit.Score
+				out = &head
 			}
 			out.Passages = append(out.Passages, semanticSearchToolPassage{
-				Text:           text,
-				Score:          hit.Score,
-				Language:       payloadString(hit.Payload, "language"),
-				ParagraphStart: payloadInt(hit.Payload, "p_start"),
-				ParagraphEnd:   payloadInt(hit.Payload, "p_end"),
-				StartSeconds:   payloadFloat(hit.Payload, "start"),
-				EndSeconds:     payloadFloat(hit.Payload, "end"),
-				ChapterType:    payloadString(hit.Payload, "chapter_type"),
-				Speaker:        payloadString(hit.Payload, "speaker"),
+				Text:            text,
+				Score:           hit.Score,
+				Language:        payloadString(hit.Payload, "language"),
+				ParagraphStart:  payloadInt(hit.Payload, "p_start"),
+				ParagraphEnd:    payloadInt(hit.Payload, "p_end"),
+				StartSeconds:    payloadFloat(hit.Payload, "start"),
+				EndSeconds:      payloadFloat(hit.Payload, "end"),
+				ChapterType:     payloadString(hit.Payload, "chapter_type"),
+				Speaker:         payloadString(hit.Payload, "speaker"),
+				SegmentTitle:    payloadString(hit.Payload, "segment_title"),
+				Context:         payloadString(hit.Payload, "context"),
+				AnnotationKinds: payloadStrings(hit.Payload, "annotation_kinds"),
+				ReplayOf:        payloadStrings(hit.Payload, "replay_of"),
 			})
 		}
 		if out == nil {
@@ -420,6 +483,36 @@ func (t *SemanticSearchTool) loadAccessibleUnits(ctx context.Context, groups []i
 		results = append(results, *out)
 	}
 	return results, removed, nil
+}
+
+// semanticSearchResultHead is a result's identity and metadata from MDB; false when it is not public any more.
+func semanticSearchResultHead(uid string, units map[string]semanticSearchUnit, posts map[archiveBlogPostKey]archiveBlogPostMeta, tweets map[string]archiveTweetMeta) (semanticSearchToolUnit, bool) {
+	switch {
+	case strings.HasPrefix(uid, semanticSearchPostPrefix):
+		id := strings.TrimPrefix(uid, semanticSearchPostPrefix)
+		key, ok := parseArchiveBlogPostID(id)
+		post, found := posts[key]
+		if !ok || !found {
+			return semanticSearchToolUnit{}, false
+		}
+		return semanticSearchToolUnit{MDBUID: id, ResultType: consts.ES_RESULT_TYPE_BLOG_POSTS, Title: html.UnescapeString(post.Title),
+			ContentType: consts.CT_BLOG_POST, Date: post.PostedAt, BlogName: post.BlogName, WPID: post.WPID}, true
+	case strings.HasPrefix(uid, semanticSearchTweetPrefix):
+		id := strings.TrimPrefix(uid, semanticSearchTweetPrefix)
+		tweet, found := tweets[id]
+		if !found {
+			return semanticSearchToolUnit{}, false
+		}
+		return semanticSearchToolUnit{MDBUID: id, ResultType: consts.ES_RESULT_TYPE_TWEETS, ContentType: consts.SCT_TWEET,
+			Date: tweet.TweetAt, TwitterUsername: tweet.Username}, true
+	default:
+		unit, ok := units[uid]
+		if !ok {
+			return semanticSearchToolUnit{}, false
+		}
+		return semanticSearchToolUnit{MDBUID: unit.UID, Title: unit.Name, ContentType: unit.ContentType,
+			Date: normalizeSemanticSearchDate(unit.FilmDate), OriginalLanguage: unit.OriginalLanguage}, true
+	}
 }
 
 // dropSemanticSearchDuplicates keeps at most size units, skipping units whose best passage repeats a passage of a
@@ -504,10 +597,14 @@ func reportSemanticSearchResults(ctx context.Context, query string, units []sema
 	partial := make([]llm.ReasoningSearchResult, 0, len(units))
 	signals := []llm.ReasoningProgressResultSignal{}
 	for _, unit := range units {
+		resultType := unit.ResultType
+		if resultType == "" {
+			resultType = consts.ES_RESULT_TYPE_UNITS
+		}
 		partial = append(partial, llm.ReasoningSearchResult{
 			MDBUID:           unit.MDBUID,
 			Origin:           llm.ReasoningSearchResultOriginOriginal,
-			ResultType:       consts.ES_RESULT_TYPE_UNITS,
+			ResultType:       resultType,
 			Title:            unit.Title,
 			ContentType:      unit.ContentType,
 			Date:             unit.Date,
@@ -525,11 +622,18 @@ func reportSemanticSearchResults(ctx context.Context, query string, units []sema
 		if len(passages) > semanticSearchEvidencePassages {
 			passages = passages[:semanticSearchEvidencePassages]
 		}
+		documentType := "content_unit"
+		switch unit.ResultType {
+		case consts.ES_RESULT_TYPE_BLOG_POSTS:
+			documentType = "blog_post"
+		case consts.ES_RESULT_TYPE_TWEETS:
+			documentType = "tweet"
+		}
 		evidence := make([]llm.ReasoningSearchResultEvidence, 0, len(passages))
 		for _, passage := range passages {
 			evidence = append(evidence, llm.ReasoningSearchResultEvidence{
 				ToolName:     semanticSearchToolName,
-				DocumentType: "content_unit",
+				DocumentType: documentType,
 				DocumentID:   unit.MDBUID,
 				Query:        query,
 				Content:      truncateRunes(passage.Text, semanticSearchMaxEvidenceRunes),
@@ -543,6 +647,8 @@ func semanticSearchResultCategory(contentType string) string {
 	switch {
 	case contentType == consts.CT_SOURCE:
 		return "source"
+	case contentType == consts.CT_BLOG_POST:
+		return "text"
 	case elasticsearchSearchIsLessonContentType(contentType):
 		return "lesson"
 	case elasticsearchSearchIsProgramContentType(contentType):
@@ -593,6 +699,17 @@ func payloadString(payload map[string]interface{}, key string) string {
 		return strings.TrimSpace(value)
 	}
 	return ""
+}
+
+func payloadStrings(payload map[string]interface{}, key string) []string {
+	values, _ := payload[key].([]interface{})
+	var ret []string
+	for _, value := range values {
+		if s, ok := value.(string); ok && strings.TrimSpace(s) != "" {
+			ret = append(ret, strings.TrimSpace(s))
+		}
+	}
+	return ret
 }
 
 func payloadFloat(payload map[string]interface{}, key string) *float64 {
@@ -686,6 +803,20 @@ func (l *sqlSemanticSearchUnitLoader) LoadPublicUnits(ctx context.Context, unitU
 		units[unit.UID] = unit
 	}
 	return units, rows.Err()
+}
+
+func (l *sqlSemanticSearchUnitLoader) LoadBlogPosts(ctx context.Context, keys []archiveBlogPostKey) (map[archiveBlogPostKey]archiveBlogPostMeta, error) {
+	if l.db == nil {
+		return nil, fmt.Errorf("db is nil")
+	}
+	return loadArchiveBlogPosts(ctx, l.db, keys, false)
+}
+
+func (l *sqlSemanticSearchUnitLoader) LoadTweets(ctx context.Context, twitterIDs []string) (map[string]archiveTweetMeta, error) {
+	if l.db == nil {
+		return nil, fmt.Errorf("db is nil")
+	}
+	return loadArchiveTweets(ctx, l.db, twitterIDs)
 }
 
 func (l *sqlSemanticSearchUnitLoader) LoadPublicFiles(ctx context.Context, fileUIDs []string) (map[string]bool, error) {

@@ -1,0 +1,216 @@
+{
+ "session_id": "4a118a403734faa8fded7daf3836b0c9",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "4a118a403734faa8fded7daf3836b0c9",
+  "cache_hit": false,
+  "query": "Радио-версия блога Михаэля Лайтмана",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 95724,
+  "reasoning_iterations": 4,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "ZIZaqsCg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Встречи с каббалой. Радио Чикаго",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Интервью",
+    "date": "2020-01-29",
+    "original_language": "ru",
+    "reason": "Радиопрограмма Михаэля Лайтмана «Встречи с каббалой» на радио Чикаго. Это радиоформат его материалов, но не версия блога.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Встречи с каббалой. <em>Радио</em> Чикаго"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zZWgNxkO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Радио-программа \"Открываем Зоар\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "",
+    "original_language": "ru",
+    "reason": "Радиопрограмма Михаэля Лайтмана «Открываем Зоар». Это радиоформат его материалов, но не версия блога.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Радио</em>-программа \"Открываем Зоар\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jEw6DIhR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Интервью на радио 103FM ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Радио 103 FM",
+    "date": "2015-04-16",
+    "original_language": "en",
+    "reason": "Интервью Михаэля Лайтмана на радио 103FM (2015). Радиоматериал автора, но не блог.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Интервью на <em>радио</em> 103FM"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4Zd7nIMz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Интервью на радио 103FM ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Радио 103 FM",
+    "date": "2015-03-08",
+    "original_language": "en",
+    "reason": "Интервью Михаэля Лайтмана на радио 103FM (2015). Радиоматериал автора, но не блог.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Интервью на <em>радио</em> 103FM"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gcdMhYT6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Интервью на радио 103FM ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Радио 103 FM",
+    "date": "2015-02-01",
+    "original_language": "en",
+    "reason": "Интервью Михаэля Лайтмана на радио 103FM (2015) о цели жизни и книге Зоар. Радиоматериал автора, но не блог.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "Как понять, что человек живёт в этом мире <em>ради</em> высокой цели? В чём нам может помочь книга Зоар?"
+     },
+     {
+      "field": "content.language",
+      "text": "Из программы на <em>радио</em> канале 103FM\n\n1 февраля 2015 г."
+     },
+     {
+      "field": "content.language",
+      "text": "ты войти сюда без знания, так вернись второй раз в мир\"… \nОтсюда ясно, что человек живет в этом мире <em>ради</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "D1sdGcAZ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Интервью на радио 103FM",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Радио 103 FM",
+    "date": "2015-01-25",
+    "original_language": "en",
+    "reason": "Интервью Михаэля Лайтмана на радио 103FM (2015). Радиоматериал автора, но не блог.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Интервью на <em>радио</em> 103FM"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9MhSOZ0w",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Интервью на радио 103FM ",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Радио 103 FM",
+    "date": "2015-01-18",
+    "original_language": "en",
+    "reason": "Интервью Михаэля Лайтмана на радио 103FM (2015) о причинах жизни в этом мире. Радиоматериал автора, но не блог.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Из передачи на <em>радио</em> 103FM\n\n18 января 2015 г.\n\nПочему мы живем в этом мире?"
+     },
+     {
+      "field": "content",
+      "text": "чуть больше – видим на более далекие расстояния, слышим в других диапазонах волн, например, с помощью <em>радио</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "И тогда мы можем ответить на вопрос: откуда, почему и для чего, <em>ради</em> какой  высшая сила создала нас,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lytlByCS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Интервью на радио 103FM",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Радио 103 FM",
+    "date": "2015-01-11",
+    "original_language": "en",
+    "reason": "Интервью Михаэля Лайтмана на радио 103FM (2015). Радиоматериал автора, но не блог.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Интервью на <em>радио</em> 103FM"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru14",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Радио-версия блога Михаэля Лайтмана",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Radio",
+  "weight": 142.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://www.laitman.ru/topics/radio-versiya-bloga",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:29:00"
+}

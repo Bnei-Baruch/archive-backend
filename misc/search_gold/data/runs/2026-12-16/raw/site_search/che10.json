@@ -1,0 +1,13 @@
+{
+ "query": {
+  "id": "che10",
+  "kind": "idea",
+  "language": "he",
+  "query": "מדוע ילדים לא נותרים מחוץ למלחמות וסכסוכים",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "source": "site_search",
+ "seconds": 0.22,
+ "total": 0,
+ "hits": []
+}

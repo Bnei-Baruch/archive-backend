@@ -1,0 +1,403 @@
+{
+ "session_id": "21bfd6ba00aaec01aa0517083a60e12e",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "21bfd6ba00aaec01aa0517083a60e12e",
+  "cache_hit": false,
+  "query": "דרורי",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 72628,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "cpM8qBIL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ציון יום השנה להסתלקותו של הרב\"ש\"  (מוקלט מתאריך 12.09.2021)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-09-27",
+    "original_language": "he",
+    "reason": "שיעור ביום ההסתלקות של הרב\"ש שבו מוזכר הרב דרורי שהגיע לקבוצה ודיבר בפני החברים, ולכן יש בו התייחסות ישירה אליו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: בשבוע שעבר צפיתי בקליפ מהארכיון, שבו חבר שלך, הרב <em>דרורי</em>, הגיע לקבוצה ודיבר בפני החברים ואני זוכר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "APP0Mlc3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ציון יום השנה להסתלקותו של הרב\"ש\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-09-12",
+    "original_language": "he",
+    "reason": "שיעור ביום ההסתלקות של הרב\"ש שבו מוזכר הרב דרורי שהגיע לקבוצה ודיבר בפני החברים, ולכן יש בו התייחסות ישירה אליו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: בשבוע שעבר צפיתי בקליפ מהארכיון, שבו חבר שלך, הרב <em>דרורי</em>, הגיע לקבוצה ודיבר בפני החברים ואני זוכר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "G6kYJ3dr",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"יום השנה להסתלקותו של הרב\"ש\", שיעור 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-09-22",
+    "original_language": "he",
+    "reason": "השיעור מזכיר במפורש את יוסף דרורי, תלמיד הרב\"ש, בהקשר של זיכרון ויום ההסתלקות של הרב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "היה שם חבר טוב שלנו, תלמיד של <em>הרב\"ש</em>, <em>יוסף</em> <em>דרורי</em> זכרו לברכה, והוא היה מכין לנו שם כל מיני דברים."
+     },
+     {
+      "field": "content",
+      "text": "זה היה <em>הרב</em> שלו. שאותו ניגון שאנחנו שרים לפעמים זה מאותו <em>הרב</em>.\n\nתלמיד: פוריסוב?"
+     },
+     {
+      "field": "content",
+      "text": "שיעור בוקר 22.09.2020- <em>הרב</em> ד\"ר מיכאל לייטמן - אחרי עריכה\n\nקטעים נבחרים לציון יום השנה להסתלקותו של"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DHn001JO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"יום השנה להסתלקותו של הרב\"ש\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-09-14",
+    "original_language": "he",
+    "reason": "שיעור לציון יום ההסתלקות של הרב\"ש שמזכיר את יוסף דרורי כחבר בקבוצה הקטנה של הרב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיעור בוקר 14.09.18 - <em>הרב</em> ד\"ר מיכאל לייטמן – אחרי עריכה\n\nציטוטים נבחרים לציון יום השנה להסתלקותו של"
+     },
+     {
+      "field": "content.language",
+      "text": "(<em>בעל הסולם</em>, אגרת ל\"ח) \n<em>בעל הסולם</em> דרש ממנו שיקבל סמיכה, זאת אומרת יעבור מבחן של <em>רב</em> בשני המחנות, מחנה אחד"
+     },
+     {
+      "field": "content.language",
+      "text": "לי הייתה קבוצה קטנה, יוסי, ג'רמי, מילר, <em>יוסף</em> <em>דרורי</em>, יחסית קבוצה של חזקים נניח."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mgLQmqkl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ישיבת חברים העולמית (עם רב דרורי)",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2005-09-04",
+    "original_language": "he",
+    "reason": "שיעור ישיבת חברים בשם \"עם רב דרורי\", ולכן הוא מתייחס ישירות לרב יוסף דרורי, אם כי אינו מוקדש לתרומתו לקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "ישיבת חברים העולמית (עם רב <em>דרורי</em>)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YIsddrZG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"נאמנים לדרך: ממשיכים בעקבות המורים שלנו\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-16",
+    "original_language": "he",
+    "reason": "שיעור שבו מוזכר הרב יוסף דרורי בהקשר של שיחה על חברים, אך ההתייחסות אליו אינה המרכז.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: פעם הבאת לנו לשיחה את הרב יוסף <em>דרורי</em>, והוא אמר בדיוק את זה, שאם אתה לא אוהב את החברים, אתה לא"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "l6HuLThG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"שבועות\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-06-08",
+    "original_language": "he",
+    "reason": "שיעור על שבועות שבו מוזכר יוסף דרורי בהקשר אישי, ללא התמקדות בדמותו.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: יוסף <em>דרורי</em>.\n<em>דרורי</em> שאיחר לסעודה?\n\nתלמיד: אולי <em>דרורי</em> סיפר."
+     },
+     {
+      "field": "content.language",
+      "text": "אולי <em>דרורי</em> בעצמו סיפר את זה, אבל אני לא."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "SQoNHpMO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. פתיחה לחכמת הקבלה, אות נ''ג",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-09-28",
+    "original_language": "he",
+    "reason": "שיעור על פתיחה לחכמת הקבלה שמזכיר את יוסף דרורי בין התלמידים שלמדו אצל הרב\"ש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור ערב 28.09.19 - <em>הרב</em> ד\"ר <em>מיכאל לייטמן</em> - אחרי עריכה\n\n<em>בעל הסולם</em>, עמ' 176 \"פתיחה לחכמת הקבלה\", אות"
+     },
+     {
+      "field": "content.language",
+      "text": "לפני אנשים שהם כמוני, שם <em>יוסף</em> <em>דרורי</em>, יצחק מילר, כל האנשים שהם כמוני, עוד יותר ממני למדנו אצל <em>רב\"ש</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "נ\"ג - נ\"ד\n\n\nקריין: כתבי <em>בעל הסולם</em> עמוד 176 \"פתיחה לחכמת הקבלה\" אות נ\"ג."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PkeNxh19",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"פסח\", חלק ב",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-04-05",
+    "original_language": "he",
+    "reason": "שיעור על פסח שמזכיר את דרורי בין החברים שהיו בקבוצה בימי הרב\"ש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור 05.04.2018 - <em>הרב</em> ד\"ר <em>מיכאל לייטמן</em> - אחרי עריכה\n \n\"חג פסח\" – 2\n\n\nשאלה: איך אני יכול להאריך את"
+     },
+     {
+      "field": "content.language",
+      "text": "היו מילר, ג'רמי, יוסי זכרונו לברכה, אני, <em>דרורי</em> וקוריל זכרונו לברכה, שנפטר לפני שבועיים, שלושה."
+     },
+     {
+      "field": "content.language",
+      "text": "גם <em>בעל הסולם</em> כותב שאסור לנו להיכנס לתכונות של אף אחד, ההיפך, אנחנו צריכים לכבד את הייחודיות שבכל אחד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "funFeb9P",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות, חלק א', הסתכלות פנימית, שיעור 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-11-30",
+    "original_language": "he",
+    "reason": "שיעור מתוך תלמוד עשר הספירות שבו נזכר סרטון והרצאה של הרב דרורי, אך הוא אינו הנושא המרכזי.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: ראיתי סרטון עם הרב <em>דרורי</em>, הייתה פה הרצאה לפני כמה שנים. \n<em>דרורי</em> שלנו?\n\nתלמיד: כן."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "E23a6L0C",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוהר לעם. כרך י\"ב, פרק \"הטבע\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2017-04-19",
+    "original_language": "he",
+    "reason": "שיעור מתוך זוהר לעם שבו מסופר על דרורי וביקורים עם הרב\"ש בטבריה, כזיכרון אישי.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כשהיינו מגיעים לטבריה, מי שזוכר את <em>דרורי</em> שהיה אצלנו, גר אצלו אבא של אשתו, והבית שהיינו בו עם הרב\"ש כשהיינו"
+     },
+     {
+      "field": "content.language",
+      "text": "פעם באנו לשם <em>ודרורי</em> אמר \"הוא נפטר\" ואז ישנתי באותו חדר לבד."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XyodBZ4g",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרצאה בבית \"קבלה לעם\" בנושא \"הכנס הראשון שלי\"",
+    "description": "",
+    "content_type": "LECTURE",
+    "date": "2011-11-29",
+    "original_language": "he",
+    "reason": "הרצאה שבה מסופר על הרב דרורי ועל שבת שהייתה בטבריה עם הרב\"ש.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: לפני כמה שנים היה פה הרב <em>דרורי</em>, שסיפר על שבת שהיתה לכם בטבריה."
+     },
+     {
+      "field": "content.language",
+      "text": "לי ולחברי <em>דרורי</em> היו לנו לילות יפים מאוד בטבריה, הוא אני ורב\"ש היינו במה שהיינו, אך אני לא יכול לספר על"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0IFJSYh2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"סדר ישיבת חברים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-10-30",
+    "original_language": "he",
+    "reason": "שיעור על סדר ישיבת חברים שבו מוזכר דרורי בטבריה, בהקשר אישי.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אנחנו לפעמים היינו קצת פורצים בכל זאת, כי אם היינו באים <em>לדרורי</em> לטבריה, אז הוא היה עושה לנו דגים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "H1gSAO30",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"עבודה במצבים רוחניים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-06-23",
+    "original_language": "he",
+    "reason": "שיעור על עבודה במצבים רוחניים שבו מוזכר יוסף דרורי כחלק מקבוצה קטנה של תלמידים.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "סיפרתי לכם פעם על הקבוצה הקטנה שלנו, יוסף <em>דרורי</em> ז\"ל, יצחק מילר, ג'רמי, יוסי ז\"ל, ועוד שניים."
+     },
+     {
+      "field": "content.language",
+      "text": "יוסי <em>דרורי</em> עבד שם בתחנת טלפונים, אנחנו מתקשרים אליו ושואלים, \"מה נשמע?\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "BfQQiH1C",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שפחה כי תירש גבירתה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-08-12",
+    "original_language": "he",
+    "reason": "שיעור מתוך בעל הסולם שבו מוזכר דרורי מטבריה כאחד החברים שהגיעו לאירוע.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "באו חברים מכל הארץ, כמו <em>דרורי</em> מטבריה, ויותר רחוק משם, מגבול הצפון, ומדימונה רפאל דוביק היה מגיע, ועוד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "o7br9ZOS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו תורה ומלאכה בדרך ה'. 12 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2010-04-23",
+    "original_language": "he",
+    "reason": "שיעור על תקופת הרב\"ש שמזכיר את יוסף דרורי כחבר בקבוצה הקטנה שלמדה אצלו.",
+    "relevance": "can_be_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "למרות שהיתה קבוצה קטנה, יוסי ג'רמי זכרונו לברכה, מילר, אני, <em>יוסף</em> <em>דרורי</em>, שלמה זוהשינסקי, החתן של <em>הרב\"ש</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "כמה שאני מכיר היום את מי שלומד פה ושם, הם לא בעלי שיטה, אני בעד כל דבר שלומדים, אם פותחים את מאמרי <em>בעל הסולם</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>בעל הסולם</em> אומר לנו שצריכים לבנות מערכת כזאת, רק שזה לאנושות המתקדמת, אמנם החברה אולי קטנה, אבל רוב חבריה"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe32",
+  "kind": "legacy",
+  "language": "he",
+  "query": "דרורי",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "אורח",
+  "weight": 14.0,
+  "comment": "no uid",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/events/cu/mgLQmqkl?language=he",
+    "result_type": "units",
+    "uid": "mgLQmqkl",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:08:43"
+}

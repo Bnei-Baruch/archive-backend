@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lru01",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "введение в науку каббала",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 0,
+   "title": "Бааль Сулам > Предисловия > Введение в науку Каббала (Птиха)",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "kB3eD83I",
+   "score": 0,
+   "title": "Бааль Сулам > Предисловия > Введение в науку Каббала (Птиха)",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

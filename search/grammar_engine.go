@@ -46,7 +46,7 @@ func (e *ESEngine) SuggestGrammars(query *Query) (map[string][]VariablesByPhrase
 				grammarSuggest, err := grammar.SuggestGrammar(query, e.TokensCache, e.cache)
 				elapsed := time.Since(start)
 				if elapsed > 10*time.Millisecond {
-					fmt.Printf("%s-%s - %s\n", language, grammarKey, elapsed.String())
+					log.Debugf("%s-%s - %s", language, grammarKey, elapsed.String())
 				}
 				if err != nil {
 					return nil, err
@@ -146,7 +146,7 @@ func (g *Grammar) SearchGrammar(query *Query, tc *TokensCache, cm cache.CacheMan
 		}
 		if !common {
 			// No matching filter found, should not trigger intent.
-			log.Infof("No common filters for intent %s: %+v vs %+v", g.Intent, query.Filters, g.Filters)
+			log.Debugf("No common filters for intent %s: %+v vs %+v", g.Intent, query.Filters, g.Filters)
 			return nil, nil
 		}
 	}

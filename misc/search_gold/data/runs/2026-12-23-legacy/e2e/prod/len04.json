@@ -1,0 +1,350 @@
+{
+ "session_id": "d5e649145f2c7f1e3411a24b635f3df6",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "d5e649145f2c7f1e3411a24b635f3df6",
+  "cache_hit": false,
+  "query": "shamati",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 43913,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "qMUUn22b",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "This is the root source item for Baal HaSulam's Shamati, the book the query asks for.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dA1wsJcr",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Shamati",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2025-12-22",
+    "reason": "A collection titled 'Shamati' that groups related materials on the book, useful for broader study.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Shamati</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "WGtjOrPm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 67. Depart from Evil (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A summary of Shamati article 67 ('Depart from Evil') by Baal HaSulam, drawn from the Shamati writings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. <em>Shamati</em> 67. Depart from Evil (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ogAG7Q0h",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 74. World, Year, Soul (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A summary of Shamati article 74 ('World, Year, Soul') by Baal HaSulam, drawn from the Shamati writings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. <em>Shamati</em> 74. World, Year, Soul (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cuFXlgfU",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 169. Concerning a Complete Righteous (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A summary of Shamati article 169 ('Concerning a Complete Righteous') by Baal HaSulam, drawn from the Shamati writings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. <em>Shamati</em> 169. Concerning a Complete Righteous (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Hlcb9v71",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 68. Man's Connection to the Sefirot (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A summary of Shamati article 68 ('Man's Connection to the Sefirot') by Baal HaSulam, drawn from the Shamati writings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. <em>Shamati</em> 68. Man's Connection to the Sefirot (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pqsh4HGz",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 115. Still, Vegetative, Animate, and Speaking (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A summary of Shamati article 115 ('Still, Vegetative, Animate, and Speaking') by Baal HaSulam, drawn from the Shamati writings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. <em>Shamati</em> 115. Still, Vegetative, Animate, and Speaking (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VRCdWdI0",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 164. There Is a Difference between Corporeality and Spirituality (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A summary of Shamati article 164 ('There Is a Difference between Corporeality and Spirituality') by Baal HaSulam, drawn from the Shamati writings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. <em>Shamati</em> 164. There Is a Difference between Corporeality and Spirituality (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3ybHEzdu",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Shamati 33. The Lots on Yom Kippurim and with Haman (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "A summary of Shamati article 33 ('The Lots on Yom Kippurim and with Haman') by Baal HaSulam, drawn from the Shamati writings.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. <em>Shamati</em> 33. The Lots on Yom Kippurim and with Haman (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rKYq43C2",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > And They Sewed Fig Leaves",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Article from Baal HaSulam's Shamati collection (item 39, 'And They Sewed Fig Leaves'), matching the requested source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Shamati</em> &gt; 39. And They Sewed Fig Leaves"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "av4R4Ve6",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > And You Shall Take You the Fruit of a Citrus Tree",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Article from Baal HaSulam's Shamati collection (item 102, 'And You Shall Take You the Fruit of a Citrus Tree'), matching the requested source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Shamati</em> &gt; 102. And You Shall Take You the Fruit of a Citrus Tree"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Kq35tLjM",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Devotion",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Article from Baal HaSulam's Shamati collection (item 219, 'Devotion'), matching the requested source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Shamati</em> &gt; 219. Devotion"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xJQWcmc3",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Suffering",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Article from Baal HaSulam's Shamati collection (item 220, 'Suffering'), matching the requested source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Shamati</em> &gt; 220. Suffering"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zZOOI09z",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Atonements",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Article from Baal HaSulam's Shamati collection (item 177, 'Atonements'), matching the requested source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Shamati</em> &gt; 177. Atonements"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bZVcZYjT",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Labor",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Article from Baal HaSulam's Shamati collection (item 208, 'Labor'), matching the requested source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Shamati</em> &gt; 208. Labor"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qxtEj1Ii",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Concealment",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Article from Baal HaSulam's Shamati collection (item 174, 'Concealment'), matching the requested source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Shamati</em> &gt; 174. Concealment"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JB67bfDs",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Shamati > Honor",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Article from Baal HaSulam's Shamati collection (item 181, 'Honor'), matching the requested source.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; <em>Shamati</em> &gt; 181. Honor"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len04",
+  "kind": "legacy",
+  "language": "en",
+  "query": "shamati",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "שמעתי",
+  "weight": 967.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_qMUUn22b",
+    "result_type": "sources",
+    "uid": "qMUUn22b",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:04:26"
+}

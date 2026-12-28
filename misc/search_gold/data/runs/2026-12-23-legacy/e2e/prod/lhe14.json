@@ -1,0 +1,569 @@
+{
+ "session_id": "56b5991e79c6ef9925525941ef1d2f5b",
+ "seconds": 304.2,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "56b5991e79c6ef9925525941ef1d2f5b",
+  "cache_hit": false,
+  "query": "שירים",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 94519,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_collections"
+  ],
+  "results": [
+   {
+    "mdb_uid": "9iaTQNsd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מוזיקה מבית \"קבלה לעם\". עם מיטב המוזיקאים, המלחינים והיוצרים מבית \"קבלה לעם\" - מוטי מור, ז'ק דוייב, דני וסיון ויצפלד",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2023-01-06",
+    "original_language": "he",
+    "reason": "תוכנית על מוזיקה וניגונים מבית קבלה לעם, כולל דיון ביצירת שירים וניגוני בעל הסולם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "<em>בעל</em> <em>הסולם</em>\" ועוד; תיאור שיתופי פעולה חוצי יבשות ושפות בכתיבת <em>שירים</em> והלחנה בין מוזיקאים לומדי חכמת הקבלה"
+     },
+     {
+      "field": "description.language",
+      "text": "דוכין ועוד; סיפורו של דני וייצפלד - תיאור דרכו מקריירה בינלאומית למוזיקה קבלית, פרויקט \"<em>ניגוני</em> <em>בעל</em> <em>הסולם\"</em>"
+     },
+     {
+      "field": "description.language",
+      "text": "בשיחה: סיפור דרכם של אורחי התוכנית ליצירת <em>מוזיקה</em> <em>קבלית</em>; שיתוף בחוויות יצירה עם מוזיקאים ידועים כגון ארקדי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8zefuDZd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן - ניגון מתוך הלב",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2025-02-15",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן על ניגוני הלב ועל ההבדל בין שירים רגילים לשירים של מקובלים כמו בעל הסולם והרב\"ש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שמעון: מה ההבדל בין <em>שירים</em> שבעולם הזה <em>לשירים</em> של מקובלים כמו <em>בעל</em> <em>הסולם</em>, רב\"ש? \nיש הבדל, אתה רואה."
+     },
+     {
+      "field": "content.language",
+      "text": "דודי: <em>כשבעל</em> <em>הסולם</em> כתב את <em>הניגונים</em> שלו בתקופה הקצרה בלונדון, האם זה משהו שהתנגן בתוכו והוא הוציא את זה"
+     },
+     {
+      "field": "content.language",
+      "text": "אילן: האם אפשר להגיד <em>שניגוני</em> הלב הם מחשבה שיוצאת ומקבלת ביטוי דרך הניגון הפנימי?\nאני לא יודע."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jlacdRyO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אוסף שירים וקליפים מהכנסים ",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2020-09-18",
+    "original_language": "he",
+    "reason": "אוסף שירים וקליפים מהכנסים, וזו התאמה ישירה לחיפוש שירים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "אוסף <em>שירים</em> וקליפים מהכנסים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kYxkMRWO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שורש רוחני לשירים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2010-02-11",
+    "original_language": "he",
+    "reason": "שיעור שכותרתו \"שורש רוחני לשירים\" ועוסק ישירות בנושא השירים.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Z7NdB3k4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שירים מהמקורות",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2026-02-20",
+    "original_language": "he",
+    "reason": "יחידת תוכן בשם \"שירים מהמקורות\" מתאימה ישירות לחיפוש המילה \"שירים\" ומרכזת שירים מתוך המקורות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>שירים</em> מהמקורות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Wf6hSJ3m",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שירים - כנס \"קבלה לעם\" העולמי - \"מתחברים ללשמה\" 2025",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "2025-02-20",
+    "reason": "אוסף שירים מכנס \"קבלה לעם\" העולמי 2025 - התאמה ישירה לחיפוש שירים.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "BXHikr5F",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שירים משיעור הבוקר",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "2024-03-29",
+    "reason": "אוסף שירים משיעור הבוקר - שירים מהשיעור היומי, התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "KazQDx3r",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שירים - כנס \"קבלה לעם\" העולמי - \"רק החברים\"",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "2022-05-01",
+    "reason": "אוסף שירים מכנס \"קבלה לעם\" העולמי \"רק החברים\" - התאמה ישירה לחיפוש שירים.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "uN3ZT2Xr",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שירים - כנס \"קבלה לעם\" העולמי 2020",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "2020-02-27",
+    "reason": "אוסף שירים מכנס \"קבלה לעם\" העולמי 2020 - התאמה ישירה לחיפוש שירים.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "smsNxE2W",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שירים -  כנס \"קבלה לעם\" העולמי 2019",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "2019-02-21",
+    "reason": "אוסף שירים מכנס \"קבלה לעם\" העולמי 2019 - התאמה ישירה לחיפוש שירים.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "1ewJk98b",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שירים -  כנס \"קבלה לעם\" העולמי 2018",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "2018-02-22",
+    "reason": "אוסף שירים מכנס \"קבלה לעם\" העולמי 2018 - התאמה ישירה לחיפוש שירים.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "3vGTixhx",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "ניגוני בעל הסולם",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "",
+    "reason": "אוסף ניגוני בעל הסולם - שירים וניגונים של בעל הסולם, התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "AVqz6BS4",
+    "origin": "original",
+    "result_type": "units",
+    "title": " ערב תרבות בגני התערוכה – ת\"א, שירים בביצוע חברי בני-ברוך",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2005-12-22",
+    "original_language": "he",
+    "reason": "ערב תרבות בגני התערוכה עם שירים בביצוע חברי בני ברוך.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "ערב תרבות בגני התערוכה – ת\"א, <em>שירים</em> בביצוע חברי בני-ברוך"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YC77JayQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ללכת אחרי הבורא במדבר\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-02-03",
+    "original_language": "he",
+    "reason": "שיעור שמדבר על השירים שנשירם בשיעורים ובכנס, כולל שירי בעל הסולם והמקורות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "של שירי אקפלה, <em>שירים</em> שנהגנו לשיר בלי כלי נגינה, כמו <em>ניגוני</em> <em>בעל</em> <em>הסולם</em>, <em>שירים</em> מהמקורות, מתהילים."
+     },
+     {
+      "field": "content",
+      "text": "של השירים שאנחנו שרים בשיעורים, תהיה בכנס להקה ואנחנו ננגן יחד, והפלייליסט הנוסף הוא של שירי אקפלה, <em>שירים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "פלייליסט אחד הוא של <em>השירים</em> שאנחנו שרים בשיעורים, תהיה בכנס להקה ואנחנו ננגן יחד, והפלייליסט הנוסף הוא"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YpC9zZ02",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"העבודה באמונה למעלה מהדעת\", שיעור 5",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-05-29",
+    "original_language": "he",
+    "reason": "שיעור שעוסק בשירים ובניגונים של בעל הסולם ורב\"ש ובחשיבותם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אני לא פוסל חס ושלום <em>שירים</em> שחברים מלחינים, אבל שלא נשכח את <em>הניגונים</em> <em>והשירים</em> של <em>בעל</em> <em>הסולם</em> ורב\"ש, הם עיקר"
+     },
+     {
+      "field": "content.language",
+      "text": "*\n\nקריין: קטע מספר 10, מתוך \"כתבי <em>בעל</em> <em>הסולם\"</em>, \"מאמרי שמעתי\", מאמר ט\"ז, \"מהו יום ה' וליל ה', בעבודה\"."
+     },
+     {
+      "field": "content.language",
+      "text": "יש כאלה <em>שירים</em>, יש <em>ניגונים</em> של <em>בעל</em> <em>הסולם</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1VvhRAJu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הכנה לשיעור",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-07-30",
+    "original_language": "he",
+    "reason": "הכנה לשיעור שמדברת על השירים והניגונים של בעל הסולם ואופן השירה בהם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\nהכנה לשיעור\n\nאתם שרים כמו בגלות, כל השירים ככה, כל הניגונים של <em>בעל</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שיעור בוקר 30.07.2019 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\nהכנה לשיעור\n\nאתם שרים כמו בגלות, כל <em>השירים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "ככה, כל <em>הניגונים</em> של <em>בעל</em> <em>הסולם</em> צריכים להיות כאלו, בהתרוממות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "djiJ6CQo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה: שירים של החברים",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2015-05-22",
+    "original_language": "he",
+    "reason": "שיעור \"סעודה: שירים של החברים\" בהגשת מיכאל לייטמן - עוסק בשירים של החברים, התאמה טובה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "סעודה: <em>שירים</em> של החברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "v81j5gPG",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ערב תרבות - כנס ברזיל - ריקוד של \nחיבור",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2012-05-05",
+    "original_language": "he",
+    "reason": "ערב תרבות בכנס ברזיל עם שירים וריקודים של חברים מהכלי העולמי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "<em>שירים</em> וריקודים עם חברים מכל הכלי העולמי בערב התרבות בכנס ברזיל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "k7TfJXH0",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"שאלות על הפצה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-09-16",
+    "original_language": "he",
+    "reason": "שיעור שעוסק בשאלה מהם הניגונים של בעל הסולם ובהפצתם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: אז מה זה <em>הניגונים</em> של <em>בעל</em> <em>הסולם</em>?\n<em>הניגונים</em> של <em>בעל</em> <em>הסולם</em>, יש בהם סיפור מאד פשוט."
+     },
+     {
+      "field": "content.language",
+      "text": "את כל <em>הניגונים</em> <em>בעל</em> <em>הסולם</em> כתב תוך שלושה חודשים. ממש כך."
+     },
+     {
+      "field": "content",
+      "text": "דווקא העסק שלנו נקרא אמנות, בחכמת הקבלה, <em>בעל</em> <em>הסולם</em> מסביר בהקדמה לתע\"ס ש\"תורתו אומנותו\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZbOJedvx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תורת הקבלה ומהותה, שיעור 11",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-09-20",
+    "original_language": "he",
+    "reason": "שיעור על תורת הקבלה שמתייחס לניגונים ולשירים שכתב בעל הסולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: למה לפעמים מקובלים משתמשים בשפות האלה בשביל עצמם, למשל <em>בעל</em> <em>הסולם</em> כתב מוזיקה <em>וניגונים</em>?"
+     },
+     {
+      "field": "content",
+      "text": "שיעור בוקר  20.09.2015  - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\nספר \"כתבי <em>בעל</em> <em>הסולם</em>\", עמ' 28, מאמר: \""
+     },
+     {
+      "field": "content.language",
+      "text": "זה ברור, <em>בעל</em> <em>הסולם</em> גם כותב <em>על</em> כך בכמה מקומות, חכמת הקבלה וחכמות חיצוניות, וכן הלאה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "OLh4zCFz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס קבלה העולמי - יחד מעל לזמן ומקום",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2010-11-11",
+    "original_language": "he",
+    "reason": "ערב התרבות שנעל את כנס הקבלה העולמי 2010 עם שירים של הרכבים ואמנים מרחבי העולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "ערב התרבות שנועל את כנס הקבלה העולמי 2010 ,<em>שירים</em> מרגשים של הרכבים ואמנים מכל רחבי העולם, בניצוחם והנחייתם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bFQEck5m",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שירים - ערב איחוד \"יוצאים ממצרים\"",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "2022-04-10",
+    "reason": "אוסף שירים מערב האיחוד \"יוצאים ממצרים\" - שירים מאירוע קבוצתי, התאמה טובה.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "rlxLoazD",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "ניגון בוקר",
+    "description": "",
+    "content_type": "SONGS",
+    "date": "2011-11-11",
+    "reason": "אוסף ניגון בוקר - ניגון מהתוכן המוזיקלי של הארכיון, התאמה טובה לחיפוש שירים.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "vjQcKTJ4",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שיר מהמקור",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2015-06-12",
+    "reason": "אוסף \"שיר מהמקור\" - לפי הכותרת עוסק בשירים, התאמה אפשרית לחיפוש.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "gs6beWg1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סעודה: שירים,והתפעלות של כל החברים אחרי הכנס",
+    "description": "",
+    "content_type": "MEAL",
+    "date": "2014-02-07",
+    "original_language": "en",
+    "reason": "שירים והתפעלות של החברים בסעודה אחרי הכנס, כלומר שירה באירוע של הקהילה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "סעודה: <em>שירים</em>,והתפעלות של כל החברים אחרי הכנס"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "M2oIWvwz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ערב התרבות ביום הראשון של הכנס",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2011-04-01",
+    "original_language": "en",
+    "reason": "ערב התרבות ביום הראשון של הכנס, עם קליפים ושירים של קבוצות וחברים מהעולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "קליפים <em>ושירים</em> של קבוצות וחברים מכל העולם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kzhM2p2p",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > פרי חכם - שיחות > נעימות השירים והנגינה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של בעל הסולם בשם \"נעימות השירים והנגינה\" עוסק בשירים ובניגון, ולכן הוא קשור לחיפוש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "נעימות <em>השירים</em> והנגינה\nעניין הניגון הוא הממוצע בין הרוחניים והגשמיים, פירוש, כל מה שנתפס במח הדמיון, וכל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "qaNEHQvj",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > שירי בעל הסולם > שיר קודש",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "\"שיר קודש\" משירי בעל הסולם - שיר מכתביו של בעל הסולם, רלוונטי לחיפוש שירים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>שיר</em> קודש\n\nאלקי נשמה שנתת בי טהורה\nהפחתה באפי והיתי לנפש חיה\nמה נפלאתה אבהתך לחמדה והאורה\nנבלו שפתותי"
+     },
+     {
+      "field": "title",
+      "text": "בעל הסולם &gt; שירי בעל הסולם &gt; <em>שיר</em> קודש"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe14",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שירים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מוזיקה",
+  "weight": 100.5,
+  "comment": "נשמר כשיעור?",
+  "expected": [
+   {
+    "raw": "No music section",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:53:26"
+}

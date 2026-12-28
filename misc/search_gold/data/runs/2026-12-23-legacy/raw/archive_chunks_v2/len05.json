@@ -1,0 +1,243 @@
+{
+ "query": {
+  "id": "len05",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tes",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "תע\"ס",
+  "weight": 676.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9",
+    "result_type": "sources",
+    "uid": "xtKmrbb9",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_L2jMWyce_OqZMFGHu",
+    "result_type": "sources",
+    "uid": "OqZMFGHu",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_xtKmrbb9_e2jgBKLL",
+    "result_type": "sources",
+    "uid": "e2jgBKLL",
+    "missing": false
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.02,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "W8aPkS8P",
+   "score": 0.5801,
+   "title": "Lesson on the topic of \"Reinforcing Ourselves with There Is None Else Besides Him\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2021-04-10",
+   "chunking": "paragraphs",
+   "words": 427,
+   "passage": "R. There is no doubt that TES, study of the Ten Sefirot is an essential book. I'm talking about the original TES of Baal Hasulam without any other additions. This original text is sufficient for us. We don’t need the additional material with questions and so on. We need to be able to read TES, like reading an article, like I read in an article about the force of reception, the force bestowal, the remoteness of the Kli, the reception of the light. All the things that are written there we need to see behind these technical words what is actually being said, that I'll see these as a spiritual psy"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "eVMu5Qdg",
+   "score": 0.5645,
+   "title": "Lesson on the topic of \"Intention Before Studying The Study of the Ten Sefirot\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-11-07",
+   "chunking": "paragraphs",
+   "words": 313,
+   "passage": "12. S. (39:20 ) When we read TES there's a desire to belong to the upper system that we read about, how does a person relate himself to what is written? R. By studying and constantly wanting to belong to and by that he draws the upper light that arranges him and corrects him. S. Is it true to search myself within the writing's who is the I in it? R. No, don't get into philosophies this is very far from spirituality even though we don't know what that is. S. The minimal association to the text? R. No, just do what the Kabbalists tell you and use your intellect less. Excerpt number 3 (40:20) “ W"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "AmTV9Nck",
+   "score": 0.5621,
+   "title": "Rabash. What Are Torah and Work in the Way of the Creator?. 12 (1988)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2020-10-23",
+   "chunking": "paragraphs",
+   "words": 293,
+   "passage": "R. To be as a single entity aim towards the Creator one heart and towards the Creator and do it for a minute or two quietly in silence, with that intention. 33. S. (1:10:01) In our ten we had a brief discussion yesterday that we should focus on the intention during study of TES, although the engage in the study and the problem itself is compounded as we do not have the text in front of us, is it therefore sufficient to just being a prayer while reading TES even though we cannot hear the words feel the word see the words? R. We have the entirety of the TES in our archive, we studied many of its"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "CjNQiPqo",
+   "score": 0.5604,
+   "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 1, chapter 1, item 1",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2020-10-24",
+   "chunking": "paragraphs",
+   "words": 249,
+   "passage": "S. Hello everyone, first of all to say the meeting we did is not what we did yesterday, yesterday we checked opposite all of the languages to see what parts of TES are translated because the complaints from you yesterday and the lesson was that friends don't have the text when we study Part 8 so when we checked with Russian and English and Spanish, in Russian and English there is the first part all the way to part 7 that is translated and the other parts we have only segments that are translated we can't study them in full. Also in Spanish there is only in our observation translated from the f"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "z4wpSA5I",
+   "score": 0.5597,
+   "title": "Baal HaSulam. The Arvut (Mutual Guarantee)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-05-27",
+   "chunking": "paragraphs",
+   "words": 107,
+   "passage": "41. R. (01:17:02) I need TES because I hear from all kinds of places that I am neglecting it. No, I am not neglecting it. How can we study TES in a practical way if we are not yet in the force of bestowal? We read there about the restriction, the screen, the reflected light, the direct light, the clothing of lights. We don't yet have from the connection between us, from the created being, from the ten Sefirot, we don't have a response towards the Creator that we can learn in the form of Sephirot. Well let's hope that nonetheless, the study will help us, please."
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "hMOWpJbd",
+   "score": 0.5589,
+   "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 1, Table of Questions for Topics",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2021-05-31",
+   "chunking": "paragraphs",
+   "words": 256,
+   "passage": "Morning Lesson May 31, Transcription TES: Baal HaSulam. \"Study of the Ten Sefirot\" (TES). Vol. 1. Part 1. Histaklut Pnimit [Inner Observation]. #61 (\"From which time is it regarded as an emanated being?”) 26. R. (01:19) We want to bring the study of TES closer and the articles, the excerpts that we read for us to also see in TES this book that is as if dry how he actually speaks in it emotionally, awakening and stirring up our emotions within us and for us to feel in it more and more as an article and not as a technical book. 27. S. (01:59) When we had the preparation in the lesson for the stu"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "XUzA9qb5",
+   "score": 0.5559,
+   "title": "Lesson on the topic of \"Perception of Reality\", lesson 1",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2021-05-13",
+   "chunking": "paragraphs",
+   "words": 270,
+   "passage": "R. We are advancing towards the study of TES and the perception of reality that we are studying today. Should they specifically and how to approach TES correctly, because what are we studying for? It is all in order to change our perception of reality so we will see the true world which is the Creator who is dwelling in the whole of reality and this is how we want to discover Him through our efforts and by that we learn the whole of reality which is really the study TES. How do we correct our vessels gradually, restriction upon restriction, screen and upon screen, all of these spiritual action"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "CfrJH71w",
+   "score": 0.5543,
+   "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 1, chapter 1, item 1",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2022-04-26",
+   "chunking": "paragraphs",
+   "words": 115,
+   "passage": "R. Doesn't matter what we understand and what we don’t, what is important is our tendency to connect upon TES, we want TES as a means, as a force that will help us to be more connected between us. That in the connection between us all of the spirituality will be revealed. TES does not show spirituality to us. Our relation to the results of the study leads us to the connection between us and then in the connection between us we discover spirituality. Let's leave it this way, in the meantime we don't forget to advance to the Congress and in the middle of the day during the day we will meet, good"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "JswXQAnb",
+   "score": 0.5513,
+   "title": "Lesson on the topic of \"To Bestow Contentment to the Creator\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2021-05-30",
+   "chunking": "paragraphs",
+   "words": 269,
+   "passage": "R. There is no problem that you don't have a deficiency to understand TES because we're not talking about understanding it intellectually. We are talking about using TES to draw the light that reforms, the upper force that corrects our vessels, and then by studying TES, when we already have the vessels, then we draw the upper light, but in a different way, where it shows us how to use these vessels that it has installed in us. Then we learn TES in order to realize these actions that we learn about in the right way, the spiritual way. In studying TES, it explains to us about spiritual actions, "
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "x9RDqOyF",
+   "score": 0.5485,
+   "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 4, chapter 2, item 10",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2021-02-04",
+   "chunking": "paragraphs",
+   "words": 257,
+   "passage": "59. S. (28:02) What is the study of TES, it is a connection of a spiritual pipeline? R. I don't know, studying TES is a means to draw the light that reforms that will connect between us and bring us closer to a spiritual action, it will bring us a spiritual force. I don't know what to say, that we will have a desire to bestow to the Creator, that we will think in such a way that what is important for me is to ascribe myself to the upper force. That is called to reach devotion. That is very important. 60. S. (29:14) The upcoming congress is reflected light that we bestow to the Creator? R. The "
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "aNry6tOs",
+   "score": 0.5472,
+   "title": "Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 3, Histaklut Pnimit, chapter 9, item 1",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2021-01-14",
+   "chunking": "paragraphs",
+   "words": 219,
+   "passage": "45. S. (13:29) What should we do and what shouldn't we do when we study TES for it to be an aid and not an obstacle in the work? R. What I recommend you should read what Rabash writes, truly, everyday you should try to read even two articles: one in the morning and one in the evening, simply to wash yourself with the articles by Rabash. This is what I recommend. If it is hard for you to do two articles because some articles are very long then one article, read it in parts even if you forget what you read a few hours ago, you can keep on going so you always have the possibility to keep on going"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "kmzjLSwR",
+   "score": 0.5457,
+   "title": "Baal HaSulam. Letter 61",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2020-10-22",
+   "chunking": "paragraphs",
+   "words": 266,
+   "passage": "S. Lately it seems that we did some experiments studying the Torah, TES. R. I also have TES before me now, I also want to do it, it's too bad you can't see how many scribbles I have here in TES, how many pages that I glued in, entire notebooks, not that I am disparaging it, God forbid, but when a person needs to expand his vessels of faith. S. So like we started studying the Torah, how do we relate to things that we start and stop? R. We didn't stop, we also had in our program today to continue learning the Torah but what can I do with such smart people like you when you're asking what about t"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "Wc4Gjouy",
+   "score": 0.5441,
+   "title": "Recording of Rabash. Baal HaSulam. Study of the Ten Sefirot. Vol. 2. Part 5, item 46",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2026-04-27",
+   "chunking": "paragraphs",
+   "words": 77,
+   "passage": "The transcript has been transcribed and edited from English simultaneous interpretation, thus there may be potential semantic inaccuracies within it. Daily Morning Lesson: April 27, 2026 Part 2: TES Lesson With RABASH Baal HaSulam. Study of the Ten Sefirot. Vol. 2. Part 5 Reader: We will go into a TES lesson with Rabash. Before that, we'll watch a clip with Rav that will prepare us for the special relation we should have to the TES study. Please."
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "g5AxtxlZ",
+   "score": 0.544,
+   "title": "Lesson on the topic of \"On the Verge of Lishma\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-10-28",
+   "chunking": "paragraphs",
+   "words": 109,
+   "passage": "M. Laitman: He will connect. Student: Are there other actions to draw the light or is that the action that I learn with the friends before the text, and try, let's say TES, specifically or Zohar? M. Laitman: Yes. Student: That is the action? M. Laitman: Yes. Student: So that's what we're asking, we don't do a lot of such actions. We do many other actions. M. Laitman: It's enough. Student: Meaning, it's enough what we're doing for us. M. Laitman: Is that okay? Nice. What's happening next? Reader: We're going to move to the study between the friends and we'll read TES, the Study of the Ten Sefir"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "Tg8tCqFF",
+   "score": 0.544,
+   "title": "Recording of Rabash. Baal HaSulam. Study of the Ten Sefirot. Vol. 1. Part 1. Table of  of Answersfor the Meaning of the Words, item 51",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2026-01-06",
+   "chunking": "paragraphs",
+   "words": 91,
+   "passage": "The transcript has been transcribed and edited from English simultaneous interpretation, thus there may be potential semantic inaccuracies within it. Daily Morning Lesson: January 5, 2026 Part 2: LESSONS OF THE RABASH ON TES Baal HaSulam. \"Study of the Ten Sefirot\" (TES). Vol. 1. Part 4. \"Table of Answers for the Meaning of the Words\". #51 Reader: We will study now from TES with Rabash, we're going to be reading from the Study of the Ten Sefirot, Volume 1, Part 4. We are in the questions and answers. Question 51, please."
+  }
+ ]
+}

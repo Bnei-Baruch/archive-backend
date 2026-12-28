@@ -1,0 +1,687 @@
+{
+ "session_id": "ff36ea434517c1935b40f9b7f4fde406",
+ "seconds": 26.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "ff36ea434517c1935b40f9b7f4fde406",
+  "cache_hit": false,
+  "query": "אמונה למעלה מהדעת – לפני או אחרי המחסום?",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"אמונה למעלה מהדעת\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"אמונה למעלה מהדעת לפני המחסום אחרי המחסום\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"אמונה למעלה מהדעת\",\"exact_phrase\":true,\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 12006,
+     "input_tokens": 11411,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 595,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 6683
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 46717,
+     "input_tokens": 46495,
+     "cached_input_tokens": 11407,
+     "uncached_input_tokens": 2,
+     "output_tokens": 222,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1952
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 90087,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "renkETjp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו שע\"י תורה זוכה האדם לצדקה ולשלום. 3 (1986)  (מוקלט מתאריך 13.01.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-09",
+    "original_language": "he",
+    "reason": "אותו שיעור של הרב מיכאל לייטמן על קטע מכתבי הרב\"ש, בגרסה מוקלטת נוספת, ובו הדיון הישיר על אמונה למעלה מהדעת לפני ואחרי המחסום.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אני לא יודע איך להסביר <em>למעלה</em> <em>מהדעת</em> <em>לפני</em> <em>מחסום</em>. נגיד שאתה מקבל את זה <em>למעלה</em> <em>מהדעת</em> <em>לפני</em> <em>מחסום</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד:  <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em> מה ההבדל בין <em>אחרי</em> <em>מחסום</em> <em>ללפני</em> <em>מחסום</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: <em>אחרי</em> <em>המחסום</em>.\n<em>אחרי</em> <em>המחסום</em>. <em>אחרי</em> <em>המחסום</em> הוא גם מתגלה כפועל רע, ואתה צריך להצדיק אותו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ewt9pZfe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"אמונה למעלה מהדעת\", שיעור 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-09-06",
+    "original_language": "he",
+    "reason": "שיעור בוקר מוקדש לנושא \"אמונה למעלה מהדעת\", וכולל שאלות על הקשר בין הנושא למחסום ולשלבים שלפניו ואחריו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ערב ראש השנה תשפ\"ב\n\nשיעור בוקר 06.09.21 – הרב ד\"ר מיכאל לייטמן – <em>אחרי</em> עריכה\n\n<em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> - קטעים"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: שמעתי אותך אומר לחבר <em>לפני</em> כמה דקות, <em>שאמונה</em> <em>למעלה</em> <em>מהדעת</em> זה ברגע שהמילוי בהשפעה הופך יותר חשוב עבורי"
+     },
+     {
+      "field": "content.language",
+      "text": "אפשר להגיד שבושה היא תוצאה, אבל לא <em>מאמונה</em> <em>למעלה</em> <em>מהדעת</em>, אפילו קצת <em>לפני</em> זה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-1803",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "אמונה למעלה מהדעת – לפני או אחרי המחסום?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-07-27",
+    "original_language": "he",
+    "reason": "פוסט שעונה ישירות על השאלה בכותרת: האם אמונה למעלה מהדעת מופיעה לפני המחסום או אחריו, ומסביר שהיא מופיעה אחרי המחסום.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אבל אני בכלל לא יכול להבין, האם האדם זקוק <em>לאמונה</em> <em>למעלה</em> <em>מהדעת</em> כדי לעבור את <em>המחסום</em> <em>או</em> שיתנו לו אותה כשיופיע"
+     },
+     {
+      "field": "content",
+      "text": "<em>לפני</em> <em>המחסום</em> – אנחנו מנסים לרכוש <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> (גילוי הבורא, תחושתו, תחושה בתוכנו של תכונת הנתינה"
+     },
+     {
+      "field": "title",
+      "text": "<em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> – <em>לפני</em> <em>או</em> <em>אחרי</em> <em>המחסום</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "iO5ateSm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו שע\"י תורה זוכה האדם לצדקה ולשלום. 3 (1986)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2002-01-13",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן על קטע מכתבי הרב\"ש, שבו עולה ישירות השאלה על ההבדל בין \"לפני המחסום\" ל\"אחרי המחסום\" בהקשר של אמונה למעלה מהדעת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד:  <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em> מה ההבדל בין <em>אחרי</em> <em>מחסום</em> <em>ללפני</em> <em>מחסום</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "אני לא יודע איך להסביר <em>למעלה</em> <em>מהדעת</em> <em>לפני</em> <em>מחסום</em>. נגיד שאתה מקבל את זה <em>למעלה</em> <em>מהדעת</em> <em>לפני</em> <em>מחסום</em>."
+     },
+     {
+      "field": "content",
+      "text": "תלמיד: <em>אחרי</em> <em>המחסום</em>.\n<em>אחרי</em> <em>המחסום</em>. <em>אחרי</em> <em>המחסום</em> הוא גם מתגלה כפועל רע, ואתה צריך להצדיק אותו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "cJ3g6hmj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. קיח. להבין ענין ברכים אשר כרעו לבעל",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2008-05-27",
+    "original_language": "he",
+    "reason": "שיעור בכתבי בעל הסולם שבו מופיעים במפורש הביטויים \"אמונה למעלה מהדעת\" ו\"לפני המחסום\" / \"אחרי המחסום\", והוא עוסק בהבדל בין ההתנהלות לפני המחסום לבין ההתנהלות אחריו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאדם כבר נמצא ב\"בינה\", ולא בהכנה <em>לפני</em> <em>המחסום</em>, אלא <em>אחרי</em> <em>המחסום</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "כי אין לו מסך להתגבר מעל הרצון שלו, וללכת <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>. \"והוא רק מקבל מבעלה."
+     },
+     {
+      "field": "content.language",
+      "text": "שהאדם \"מקבל על מנת להשפיע\", שמסוגל לבצע זאת, ויכול ללכת <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5NGYEYC9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו למעלה מהדעת, בעבודה. 6 (1989)  (מוקלט מתאריך 05.09.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-10",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש על \"מהו למעלה מהדעת בעבודה\" (שיעור 6), שבו נידונה השימוש באמונה לפני ואחרי המחסום.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זה נקרא שאני מגלה אותו בחוש השישי <em>או</em> בכוח <em>האמונה</em>, <em>או</em> <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>. מה זה בכוח <em>האמונה</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> זה ממש <em>למעלה</em> <em>מהדעת</em>. אף פעם היא לא תהיה מורגשת בתוך <em>הדעת</em>."
+     },
+     {
+      "field": "content",
+      "text": "תלמיד: האם <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> זה אמצעי זמני בלבד כדי להגיע לגילוי הבורא,  ולפיכך אין לו שימוש <em>אחרי</em> שעוברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rr8AC9qj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות. כרך א'. חלק ב'. הסתכלות פנימית. פרק ב', אות י\"ד (מוקלט מתאריך 29.11.2007)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-11-05",
+    "original_language": "he",
+    "reason": "שיעור על תלמוד עשר הספירות של בעל הסולם שמתייחס לאחרי המחסום ולאמונה למעלה מהדעת, ומספק רקע מקור לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זה לא זיווג דהכאה, הוא משתתף בהכאה, הוא עובד נגד הרצון שלו <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>, אבל אין כאן זיווג עדיין"
+     },
+     {
+      "field": "content",
+      "text": "<em>אחרי</em> <em>המחסום</em> גם אין זיווג דהכאה, <em>אחרי</em> <em>המחסום</em> אדם נמצא עדיין בשכר ועונש, הוא רוכש כלים דהשפעה."
+     },
+     {
+      "field": "content",
+      "text": "גם <em>אחרי</em> <em>המחסום</em> אין זיווג דהכאה, כל שכן <em>לפני</em> <em>המחסום</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LtHm1YqT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו לא תוסיף ולא תגרע בעבודה. 28 (1987)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-08-13",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש שעוסק בהבדל בין מה שצריך לעשות לפני המחסום לבין מה שעושים אחריו, וכולל התייחסות לאמונה למעלה מהדעת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: מה צריכים לעשות <em>אחרי</em> <em>המחסום</em> ומה צריכים לעשות <em>לפני</em>?\nאז <em>לפני</em> <em>המחסום</em> אנחנו עושים כאילו משחק."
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: האם להתחבר לקו ימין זה נקרא \"<em>למעלה</em> <em>מהדעת\"</em> ולהתחבר לקו שמאל זה נקרא \"בתוך <em>הדעת\"</em> <em>או</em> \"למטה <em>מהדעת\"</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "אני אמרתי ש\"ימין\" זה נקרא <em>למעלה</em> <em>מהדעת</em>, <em>למעלה</em> מההכרה, <em>למעלה</em> מההשגה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kBVFI8Wa",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו השגחתו יתברך היא בהסתר ובנגלה. 28 (1988) (מוקלט מתאריך 08.05.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-01-25",
+    "original_language": "he",
+    "reason": "שיעור בכתבי הרב\"ש שמדבר על מעבר המחסום ועל ההליכה \"באמונה למעלה מהדעת\" לאחר המחסום, ומתייחס גם להבדל שבין מצב לפני המחסום לאחריו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זה נקרא שבונה את <em>הדעת</em> שלו <em>למעלה</em>, הולך <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>, וכך יותר ויותר נדבק בבורא."
+     },
+     {
+      "field": "content.language",
+      "text": "להידבק למרות הרצון לקבל, על <em>פני</em> הרצון לקבל, \"<em>למעלה</em> <em>מהדעת\"</em> מה שאנחנו אומרים, בכוונה על מנת להשפיע."
+     },
+     {
+      "field": "content.language",
+      "text": "זה נקרא שאנחנו עוברים <em>מחסום</em> בנקודה שבלב, <em>ואחרי</em> <em>המחסום</em> כל עוד לא נדבק בו, על <em>פני</em> כל הרצון לקבל."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "M9hXftSO",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"אמונה למעלה מהדעת\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-06",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן בנושא \"אמונה למעלה מהדעת\" עם קטעים נבחרים מהמקורות, שעשוי לכלול את ההסבר הנדרש על השלבים סביב המחסום.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיעור בוקר 06.12.22 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n<em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> – קטעים נבחרים מן המקורות"
+     },
+     {
+      "field": "content",
+      "text": "קריין: שיעור בנושא - <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em>, קטעים נבחרים מן המקורות, מקטע מס' 77."
+     },
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"<em>אמונה</em> <em>למעלה</em> <em>מהדעת</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5I13SgEA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"אמונה למעלה מהדעת\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-05",
+    "original_language": "he",
+    "reason": "שיעור בנושא \"אמונה למעלה מהדעת\" שבו נדונים ההבדלים בין אמונה עיוורת לאמונה למעלה מהדעת, קרוב לשאלת ההבחנה סביב המחסום.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כאן השאלה, מה ההבדל בין <em>אמונה</em> עיוורת <em>לאמונה</em> <em>למעלה</em> <em>מהדעת</em>?"
+     },
+     {
+      "field": "content",
+      "text": "<em>אמונה</em> עיוורת כמו שאתם אומרים, אני לא יודע בדיוק למה אתם מתכוונים, אבל זו לא <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>ובאמונה</em> <em>למעלה</em> <em>מהדעת</em>, זאת אומרת שהוא מעדיף להיות בכוח הבינה, בכוח ההשפעה, <em>למעלה</em> מכוח הקבלה, אז הוא עולה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "D5S28cVW",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. חשיבותה של תפילת רבים. 7 (1986)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-05-14",
+    "original_language": "he",
+    "reason": "שיעור בכתבי הרב\"ש העוסק באמונה למעלה מהדעת ובהבחנה בין שלבי ההכנה והפעולה, אך הנושא של לפני ואחרי המחסום מופיע בו פחות ישירות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "\"לשמוע בקול דברו\", כן, זה כבר שאתה נמצא <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>, בדרגת הבינה, באור החסדים שממלא את הרצון לקבל"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אחרי</em> שאתה מכין את עצמך, ומשתדל לעשות פעולות השפעה, למרות שאתה לא נמצא בהם, זה נקרא שאתה הולך <em>באמונה</em> <em>למעלה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת הם יודעים ומבינים, אבל גם ההבנה הזאת היא <em>למעלה</em> מהאגו, היא <em>בלמעלה</em> <em>מהדעת</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-3530",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מה זה &quot;אמונה למעלה מהדעת&quot;?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-02-21",
+    "original_language": "he",
+    "reason": "פוסט שמסביר מהי אמונה למעלה מהדעת, והנושא קשור ישירות לשאלה על מיקומה ביחס למחסום.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>למעלה</em> <em>מהדעת\"</em> – למטה <em>ולמעלה</em> <em>ממחסום</em>\n<em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> – <em>לפני</em> <em>או</em> <em>אחרי</em> <em>המחסום</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "*תשובה:* <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> – היא כשהכוונה \"להשפיע ולאהוב\" היא מעל (לפי החשיבות) הכוונה \"למען עצמי\"."
+     },
+     {
+      "field": "content.language",
+      "text": "*שאלה:* בזמן האחרון אני לא מצליח להבין מה זה \"<em>אמונה</em> <em>למעלה</em> <em>מהדעת\"</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vPzBxVUt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו למעלה מהדעת, בעבודה. 6 (1989)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2003-09-05",
+    "original_language": "he",
+    "reason": "שיעור נוסף על אותו נושא של הרב\"ש, \"מהו למעלה מהדעת בעבודה\", עם דיון על אמונה לפני ואחרי המחסום.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זה נקרא שאני מגלה אותו בחוש השישי <em>או</em> בכוח <em>האמונה</em>, <em>או</em> <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>. מה זה בכוח <em>האמונה</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> זה ממש <em>למעלה</em> <em>מהדעת</em>. אף פעם היא לא תהיה מורגשת בתוך <em>הדעת</em>."
+     },
+     {
+      "field": "content",
+      "text": "תלמיד: האם <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em> זה אמצעי זמני בלבד כדי להגיע לגילוי הבורא,  ולפיכך אין לו שימוש <em>אחרי</em> שעוברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6Ql7kSPp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. תלמוד עשר הספירות, חלק ב'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-11-29",
+    "original_language": "he",
+    "reason": "שיעור על תלמוד עשר הספירות של בעל הסולם, חלק ב', שמתייחס לאחרי המחסום ולאמונה למעלה מהדעת, ומספק רקע מקור לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זה לא זיווג דהכאה, הוא משתתף בהכאה, הוא עובד נגד הרצון שלו <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>, אבל אין כאן זיווג עדיין"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אחרי</em> <em>המחסום</em> גם אין זיווג דהכאה, <em>אחרי</em> <em>המחסום</em> אדם נמצא עדיין בשכר ועונש, הוא רוכש כלים דהשפעה."
+     },
+     {
+      "field": "content.language",
+      "text": "גם <em>אחרי</em> <em>המחסום</em> אין זיווג דהכאה, כל שכן <em>לפני</em> <em>המחסום</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JOVyzhgF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו לא תוסיף ולא תגרע בעבודה. 28 (1987)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2002-08-18",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש על אותו נושא (\"לא תוסיף ולא תגרע\"), שדן באמונה למעלה מהדעת ובהבדל בין לפני המחסום לאחריו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: האם להתחבר לקו ימין זה נקרא \"<em>למעלה</em> <em>מהדעת\"</em> ולהתחבר לקו שמאל זה נקרא \"בתוך <em>הדעת\"</em> <em>או</em> \"למטה <em>מהדעת\"</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: מה צריכים לעשות <em>אחרי</em> <em>המחסום</em> ומה צריכים לעשות <em>לפני</em>?\nאז <em>לפני</em> <em>המחסום</em> אנחנו עושים כאילו משחק."
+     },
+     {
+      "field": "content.language",
+      "text": "אני אמרתי ש\"ימין\" זה נקרא <em>למעלה</em> <em>מהדעת</em>, <em>למעלה</em> מההכרה, <em>למעלה</em> מההשגה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2WwnhIpw",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > אמונה למעלה מהדעת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קובץ ציטוטים מהמקורות בנושא \"אמונה למעלה מהדעת\" בפרק \"מתחברים אל המקור\", המרכז קטעים רלוונטיים לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שונות &gt; מתחברים אל המקור &gt; <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "דווקא <em>באמונה</em> <em>למעלה</em> <em>מהדעת</em>, אפילו שיתנו לו <em>דעת</em> איך לראות את גדלות ה' בתוך <em>הדעת</em>, הוא בוחר יותר <em>באמונה</em> <em>למעלה</em>"
+     },
+     {
+      "field": "content",
+      "text": "הוא הולך עם בחינת <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em>, שבו בעת שבחר בו לחבר, הוא כבר מסתכל עליו <em>למעלה</em> <em>מהדעת</em>.\nב."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "G90nGFuD",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > אמונה למעלה מהדעת",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של הרב\"ש בשם \"אמונה למעלה מהדעת\" במקור הכתוב, המתאים לנושא השאלה ומספק מקור ישיר לדיון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>אמונה</em> <em>למעלה</em> <em>מהדעת</em>\nדוגמא, למטה מטבור דא\"ק, למדנו שיש שם עשר ספירות דסיומא."
+     },
+     {
+      "field": "title",
+      "text": "רב\"ש &gt; רשומות &gt; 101. <em>אמונה</em> <em>למעלה</em> <em>מהדעת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 58723,
+    "input_tokens": 57906,
+    "cached_input_tokens": 22715,
+    "cache_write_tokens": 35185,
+    "uncached_input_tokens": 6,
+    "output_tokens": 817,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00022715000000000002,
+    "estimated_cache_write_cost_usd": 0.004398125,
+    "estimated_output_cost_usd": 0.0004085,
+    "estimated_cost_usd": 0.005034375
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 31364,
+    "input_tokens": 26856,
+    "cached_input_tokens": 8565,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 18291,
+    "output_tokens": 4508,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0018291000000000004,
+    "estimated_cached_input_cost_usd": 8.565e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.002254,
+    "estimated_cost_usd": 0.00416875
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11741,
+     "input_tokens": 10108,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 7253,
+     "output_tokens": 1633,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007253000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0008165,
+     "estimated_cost_usd": 0.00157035
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 13544,
+     "input_tokens": 11434,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 8579,
+     "output_tokens": 2110,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0008579000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.001055,
+     "estimated_cost_usd": 0.00194145
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 6079,
+     "input_tokens": 5314,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 2459,
+     "output_tokens": 765,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0002459,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0003825,
+     "estimated_cost_usd": 0.00065695
+    }
+   ],
+   "rapid_gather_latency_ms": 8635,
+   "rapid_gathered_candidate_count": 32,
+   "rapid_classifier_result_count": 18,
+   "rapid_finalizer_result_count": 18,
+   "total_tokens": 90087,
+   "input_tokens": 84762,
+   "cached_input_tokens": 31280,
+   "cache_write_tokens": 35185,
+   "uncached_input_tokens": 18297,
+   "output_tokens": 5325,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0018297000000000003,
+   "estimated_cached_input_cost_usd": 0.0003128,
+   "estimated_cache_write_cost_usd": 0.004398125,
+   "estimated_output_cost_usd": 0.0026625,
+   "estimated_cost_usd": 0.009203125
+  }
+ },
+ "query": {
+  "id": "che07",
+  "kind": "idea",
+  "language": "he",
+  "query": "אמונה למעלה מהדעת – לפני או אחרי המחסום?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:25:01"
+}

@@ -1,0 +1,763 @@
+{
+ "session_id": "b392f94992243f0d6ec4663607c53e68",
+ "seconds": 28.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "b392f94992243f0d6ec4663607c53e68",
+  "cache_hit": false,
+  "query": "איך לנהל מחלוקת",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"איך לנהל מחלוקת\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"מחלוקת\",\"size\":12,\"language\":\"he\",\"filters\":{\"content_type\":[\"LECTURE\",\"LESSONS_SERIES\",\"LESSON_PART\",\"WOMEN_LESSON\",\"CLIP\",\"ARTICLE\",\"VIDEO_PROGRAM_CHAPTER\"]}}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"how to manage a dispute conflict Kabbalah\",\"size\":12,\"language\":\"en\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"מחלוקת בין החברים\",\"size\":12,\"language\":\"he\",\"filters\":{\"source\":[\"bs\",\"rb\"]}}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 12118,
+     "input_tokens": 11396,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 722,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 7567
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 43237,
+     "input_tokens": 43196,
+     "cached_input_tokens": 11392,
+     "uncached_input_tokens": 2,
+     "output_tokens": 41,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 887
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 84503,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "L9pAFpXu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "איך לנהל מחלוקת",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2002-07-23",
+    "original_language": "he",
+    "reason": "שיעור בשם \"איך לנהל מחלוקת\" של מיכאל לייטמן, שהכותרת שלו זהה לשאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>איך</em> <em>לנהל</em> <em>מחלוקת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "RyEQpfGn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-09-02",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על \"מחלוקת לשם שמיים\" שעוסק בשאלה כיצד לנהל מחלוקת לשם שמיים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"<em>מחלוקת</em> לשם שמיים\""
+     },
+     {
+      "field": "content.language",
+      "text": "<em>איך</em> במצב הזה <em>לנהל</em> <em>מחלוקת</em> שתהיה לשם שמיים?\nאני לא יודע. מה זה שייך לרב?"
+     },
+     {
+      "field": "content.language",
+      "text": "בלי <em>מחלוקת</em> אי אפשר, אז <em>איך</em> להעביר את כל המחלוקות <em>למחלוקת</em> הנכונה, זאת השאלה, ואת זה אנחנו עוד צריכים ללמוד"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "iARn3B5a",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מה מכריע מחלוקת?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-09-08",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן שעוסק ישירות בשאלה מה מכריע מחלוקת ואיך להתייחס אליה, ולכן הוא מתאים מאוד לשאלת הניהול.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מובן מכאן שאסור למחוק את <em>המחלוקת</em>, כי היא מנוע ההתפתחות שלנו ולא לחינם נבראנו בעלי נטייה <em>למחלוקת</em>, אבל"
+     },
+     {
+      "field": "content.language",
+      "text": "מה מכריע <em>מחלוקת</em>?\nמי כמונו יודע להיכנס למחלוקות שבדרך כלל אין לנו מושג איך לצאת מהן."
+     },
+     {
+      "field": "content.language",
+      "text": "כלומר היחס שלנו <em>למחלוקת</em> הוא שצריך להשתנות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MMoTK7X7",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-09-03",
+    "original_language": "he",
+    "reason": "שיעור בנושא \"מחלוקת לשם שמיים\" שמסביר את ההבדל בין מחלוקת שלשם שמיים לבין מחלוקת שאינה כזו, וכולל התייחסות למחלוקת בעשירייה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"<em>מחלוקת</em> לשם שמיים\""
+     },
+     {
+      "field": "content.language",
+      "text": "וסוג שני זו <em>מחלוקת</em> שהיא לשם שמים, וזו כבר <em>מחלוקת</em> עם הבורא והיא מבורכת, דרכה אנחנו מגיעים לשלמות."
+     },
+     {
+      "field": "content.language",
+      "text": "ואז אפשר באמת להתחיל לעבוד על <em>מחלוקת</em> שלשמה באנו ללמוד את חכמת הקבלה, <em>מחלוקת</em> שהיא לשם שמים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "meMD2Kdt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-09-01",
+    "original_language": "he",
+    "reason": "שיעור צהריים בנושא \"מחלוקת לשם שמיים\" עם קטעים נבחרים מן המקורות, כולל שאלות על טיפול במחלוקת בתוך העשירייה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור צהריים 01.09.23 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n<em>מחלוקת</em> לשם שמיים – קטעים נבחרים מן המקורות"
+     },
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"<em>מחלוקת</em> לשם שמיים\""
+     },
+     {
+      "field": "content.language",
+      "text": "קריין: שיעור בנושא - \"<em>מחלוקת</em> לשם שמים\", קטעים נבחרים מן המקורות, קטע מספר 7."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uDZ88Veo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-08-31",
+    "original_language": "he",
+    "reason": "שיעור בנושא \"מחלוקת לשם שמיים\" שעוסק בדרך העבודה על מחלוקת, כולל הבחנה בין מחלוקת פנימית לבין מחלוקת בעשירייה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"<em>מחלוקת</em> לשם שמיים\""
+     },
+     {
+      "field": "content.language",
+      "text": "היום אנחנו ממשיכים בנושא \"<em>מחלוקת</em> לשם שמים\", מה בדיוק קורה לנו <em>במחלוקת</em> הזאת, למה דווקא על ידי <em>מחלוקת</em>,"
+     },
+     {
+      "field": "content.language",
+      "text": "שיעור צהריים 31.08.2023 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\"<em>מחלוקת</em> לשם שמים\" – קטעים נבחרים מן המקורות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fiEYjDN0",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\", שיעור 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-12-18",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על \"מחלוקת לשם שמיים\" הכולל שאלות על אופן ניהול מחלוקת, ולכן מתאים לנושא השאילתה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ודאי, כל אחד חושב בצורה אחרת <em>איך</em> אפשר להתקדם, <em>איך</em> אפשר להתחבר, כן. מה זה <em>מחלוקת</em> לשם שמיים?"
+     },
+     {
+      "field": "content",
+      "text": "שאלה: <em>איך</em> <em>לנהל</em> <em>מחלוקת</em> לשם שמיים?\nכל מה שמתגלה אני רוצה לקבל כדי לבנות את הקו האמצעי."
+     },
+     {
+      "field": "title",
+      "text": "שיעור בנושא \"<em>מחלוקת</em> לשם שמיים\", שיעור 1"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tQs2TtJL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו שלום שלום לרחוק ולקרוב, בעבודה. 36 (1991)  (מוקלט מתאריך 23.07.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-04-29",
+    "original_language": "he",
+    "reason": "שיעור של רב\"ש (מוקלט על ידי מיכאל לייטמן) שבו מופיעה השאלה \"איך לנהל מחלוקת\" והדיון על מחלוקת בונה ועל ניהולה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: <em>איך</em> <em>לנהל</em> <em>מחלוקת</em>?\nאני אמרתי <em>איך</em> <em>לנהל</em> <em>מחלוקת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "ואז לפני <em>מחלוקת</em> ואחרי <em>מחלוקת</em> יש לי הבדל בקשר עימו, הרווחתי קשר יתר."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>מחלוקת</em> חיובית היא בונה, כמו שכתוב \"סתירת זקנים בניין\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "l9yLsRHi",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. שלום אחר מחלוקת יותר חשוב משאין מחלוקת כלל. 23 (1987)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-04-28",
+    "original_language": "he",
+    "reason": "יחידה מתוך מאמרו של רב\"ש \"שלום אחר מחלוקת\", המתאימה לשאלה על ניהול מחלוקת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. שלום אחר <em>מחלוקת</em> יותר חשוב משאין <em>מחלוקת</em> כלל. 23 (1987)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Iht70fgN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. שלום אחר מחלוקת יותר חשוב משאין מחלוקת כלל. 23 (1987)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-04-27",
+    "original_language": "he",
+    "reason": "יחידה נוספת מתוך מאמרו של רב\"ש \"שלום אחר מחלוקת\" העוסקת בהתמודדות עם מחלוקת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. שלום אחר <em>מחלוקת</em> יותר חשוב משאין <em>מחלוקת</em> כלל. 23 (1987)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5gATfaSP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-08-30",
+    "original_language": "he",
+    "reason": "שיעור בנושא מחלוקת לשם שמיים שמתבסס על מאמר רב\"ש \"שלום אחר מחלוקת\" ועוסק ביחס הנכון למחלוקת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מאמר 23 \"שלום אחר <em>מחלוקת</em> יותר חשוב משאין <em>מחלוקת</em> כלל\" 1987)\n\nשאלה: אם חומר הבריאה, החומר שממנו נבראנו,"
+     },
+     {
+      "field": "content.language",
+      "text": "כלומר <em>המחלוקת</em> היא לא הבעיה, הבעיה היא איך אנחנו מתייחסים <em>למחלוקת</em> ולאיזה סוג <em>מחלוקת</em>."
+     },
+     {
+      "field": "content",
+      "text": "המקורות\n\n\nקריין: שיעור בנושא - \"<em>מחלוקת</em> לשם שמים\", קטעים נבחרים מן המקורות, קטע מספר 5."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "75DRUGxF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"מחלוקת לשם שמיים\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-08-29",
+    "original_language": "he",
+    "reason": "שיעור בנושא מחלוקת לשם שמיים שמבחין בין סוגי מחלוקת ומציע דרך לזהות מחלוקת בין חברים בעשירייה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "איזו היא <em>מחלוקת</em> שהיא לשם שמים? זו <em>מחלוקת</em> הלל ושמאי. ושאינה לשם שמים? זו <em>מחלוקת</em> קֹרַח וכל עדתו.\""
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: איך אנחנו מזהים <em>שמחלוקת</em> בין חברות בעשירייה זו <em>מחלוקת</em> לשם שמים?"
+     },
+     {
+      "field": "content.language",
+      "text": "(אבות ה', י\"ז) \nזה לא כל כך אומר לנו מהי <em>מחלוקת</em> לשם שמים ומהי <em>מחלוקת</em> לא לשם שמים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "8hnVTXoK",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. שלום אחר מחלוקת יותר חשוב משאין מחלוקת כלל. 23 (1987) (מוקלט מתאריך 05.05.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-04-28",
+    "original_language": "he",
+    "reason": "שיעור מוקלט על מאמר רב\"ש \"שלום אחר מחלוקת\", העוסק במעבר דרך מחלוקת ובהכרה בה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מיכאל לייטמן - אחרי עריכה\n\nשיעור מוקלט מתאריך 05.05.2003\n\n\nספר \"כתבי רב\"ש\", כרך א', \nמאמר \"שלום אחר <em>מחלוקת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "זה מה שהוא כותב כאן במאמר, שלום אחר <em>מחלוקת</em> ולפני <em>מחלוקת</em>. איך אתה עובר <em>מחלוקת</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "יותר חשוב משאין <em>מחלוקת</em> כלל\"\n\n\nשמענו את החלק השלישי של המאמר \"שלום אחר <em>מחלוקת</em> שהוא יותר טוב משלום לפני"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "KDaFAFG4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. אהבת חברים - א. 3 (1984)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-03-21",
+    "original_language": "he",
+    "reason": "שיעור רב\"ש על אהבת חברים שמתייחס למחלוקת בין החברים ולדרך לטפל בה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "כי זאת תכונה שהיא הפוכה מהחיבור <em>בין</em> <em>החברים</em>, ואנחנו חייבים לגלות כמה אנחנו הפוכים מהמצב שבו היינו צריכים"
+     },
+     {
+      "field": "content.language",
+      "text": "זה היסוד של כל <em>מחלוקת</em> שיש <em>בין</em> <em>החברים</em>. אז מה אני ממליץ?"
+     },
+     {
+      "field": "content.language",
+      "text": "אהבת <em>חברים</em> זה אותו הכוח שאדם מקבל בהליכה <em>בין</em> המדרגות ועל ידו הוא מתקדם, עולה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "V7qr2Kgo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. מאמר החירות",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-04-18",
+    "original_language": "he",
+    "reason": "שיעור על מאמר החירות של בעל הסולם שמתייחס למחלוקת לשם שמיים ולמחלוקת בתוך העשירייה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: האם <em>המחלוקת</em> בתוך העשירייה היא <em>בין</em> שמאל לימין, <em>בין</em> הודיה לבורא <em>לבין</em> הכרת הרע? אפשר לומר כך?"
+     },
+     {
+      "field": "content",
+      "text": "שאלה: מתוארת <em>מחלוקת</em> לשם שמיים של בית הלל ובית שמאי, <em>מחלוקת</em> <em>בין</em> שמאל וימין, ואני רואה שגם בעשירייה אם"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמידה: מה ההבדל <em>בין</em> <em>מחלוקת</em> אגואיסטית <em>לבין</em> <em>מחלוקת</em> לשם שמיים?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "AekfS2oe",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. אגרת י\"ח",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-06-04",
+    "original_language": "he",
+    "reason": "אגרת של רב\"ש העוסקת במחלוקת בין חברים ובנזק שהיא גורמת, ומתאימה להבנת הדרך לנהל אותה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: אז בעצם ההכרעה היא לא בגלל הסבל שלו, אלא בגלל שהוא רואה את הנזק <em>שהמחלוקת</em> הזאת עושה <em>בין</em> <em>החברים</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: אבל ממש לפני כן הוא נמצא <em>במחלוקת</em> מאוד קשה <em>בין</em> הרצון להשפיע, לרצון לקבל, ואף אחד לא שלם, וזה סבל"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: רב\"ש מדבר פה גם על <em>מחלוקת</em> שיש באדם, בלב האדם, <em>בין</em> הרצון לקבל, ורצונות הפוכים, ושהרצונות מתבלבלים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "eDMogIzJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו שלום שלום לרחוק ולקרוב, בעבודה. 36 (1991)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-01-06",
+    "original_language": "he",
+    "reason": "שיעור על מאמר של הרב״ש שעוסק במחלוקת בין אנשים ובין האדם לבורא, כולל מחלוקת בתוך העשירייה בין החברים ושאלה כיצד להתייחס למחלוקת. הקטעים מציגים את המחלוקת כאמצעי להגיע לחיבור.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "נגיד בעשירייה <em>בין</em> <em>החברים</em>, יש <em>מחלוקת</em> מאוד ברורה <em>בין</em> האדם לבורא, במציאות שהבורא כביכול מסדר."
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: כשמתגלה <em>מחלוקת</em> אמיתית כזו על הבשר, לא דבר קטן, אנחנו רואים את זה בכל מיני צורות, אם זה <em>בין</em> <em>חברים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "כל ניגוד <em>בין</em> אנשים מביא לבסוף לחיבור.\n\nתלמיד: האם אנחנו צריכים לאהוב <em>מחלוקת</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0EptiTDL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לספר הזוהר, אות ח'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-28",
+    "original_language": "he",
+    "reason": "שיעור על הקדמה לספר הזוהר של בעל הסולם, שבו נדונים שמירה על המחלוקת בין החברים, בדיקה עצמית לגבי החברים, והחיבור ביניהם כשיש הבדל. הקטעים מתייחסים ישירות להתמודדות עם מחלוקת בחברה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: למדנו שצריכים לשמור על <em>המחלוקת</em>, שזה העיקר <em>בין</em> החכמים, <em>בין</em> <em>החברים</em>, ועל הייחודיות של כל אחד."
+     },
+     {
+      "field": "content",
+      "text": "ואם יש איזה הבדל, היינו <em>מחלוקת</em>, אז אנחנו צריכים לבדוק במה היא בדיוק, באיזה תכונות, באיזה מידות, ולעשות"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: זה מרגיש כאילו יש שתי תפילות, <em>בין</em> הפכיות הצורה לשינוי הצורה, <em>ובין</em> שינוי הצורה להשתוות הצורה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JZDQpvrm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. אגרת מ'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-01-08",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על אגרת מ' שעוסק במחלוקת ובשנאה בין חברים ובאופן ההתמודדות איתן.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: ואם כבר התגלתה שנאה <em>בין</em> חבר לחבר.\n<em>בין</em> <em>חברים</em>.\nתלמיד: כן.\nשניים.\nתלמיד: <em>בין</em> שניים, כן.\nכן."
+     },
+     {
+      "field": "content.language",
+      "text": "אני הולך ומסתובב עם זה, <em>בין</em> אם זה כלפי מנהל המפעל המסכן שכל הזמן יש כלפיו הרבה אהבה, <em>בין</em> אם זה כלפי <em>החברים</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "כי <em>מחלוקת</em> <em>בין</em> <em>חברים</em>, הוא אמר לו ככה, הוא עשה לו ככה, הם שונאים אחד את השני, סתם שנאה גשמית."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ofTF9nDJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב\"ש. מהו שלום שלום לרחוק ולקרוב, בעבודה. 36 (1991)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2002-07-23",
+    "original_language": "he",
+    "reason": "שיעור רב\"ש עם מיכאל לייטמן מאותו מקור, הכולל דיון על ניהול מחלוקת ועל מחלוקת בונה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: <em>איך</em> <em>לנהל</em> <em>מחלוקת</em>?\nאני אמרתי <em>איך</em> <em>לנהל</em> <em>מחלוקת</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "ואז לפני <em>מחלוקת</em> ואחרי <em>מחלוקת</em> יש לי הבדל בקשר עימו, הרווחתי קשר יתר."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>מחלוקת</em> חיובית היא בונה, כמו שכתוב \"סתירת זקנים בניין\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TqccJHlg",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "מחלוקת לשם שמיים",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2023-09-03",
+    "reason": "אוסף תכנים בנושא \"מחלוקת לשם שמיים\" המרכז שיעורים וחומרים על הנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>מחלוקת</em> לשם שמיים"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "f6a5Mg0r",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "רב\"ש. שלום אחר מחלוקת יותר חשוב משאין מחלוקת כלל. 23 (1987)",
+    "description": "",
+    "content_type": "LESSONS_SERIES",
+    "date": "2026-04-28",
+    "reason": "אוסף הכולל את מאמרו של רב\"ש \"שלום אחר מחלוקת יותר חשוב משאין מחלוקת כלל\", שעוסק בדרך הנכונה להתמודד עם מחלוקת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "רב\"ש. שלום אחר <em>מחלוקת</em> יותר חשוב משאין <em>מחלוקת</em> כלל. 23 (1987)"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 55355,
+    "input_tokens": 54592,
+    "cached_input_tokens": 22700,
+    "cache_write_tokens": 31886,
+    "uncached_input_tokens": 6,
+    "output_tokens": 763,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.000227,
+    "estimated_cache_write_cost_usd": 0.00398575,
+    "estimated_output_cost_usd": 0.0003815,
+    "estimated_cost_usd": 0.004594849999999999
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 29148,
+    "input_tokens": 24376,
+    "cached_input_tokens": 8565,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 15811,
+    "output_tokens": 4772,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0015811,
+    "estimated_cached_input_cost_usd": 8.565e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.002386,
+    "estimated_cost_usd": 0.00405275
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 8751,
+     "input_tokens": 7184,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 4329,
+     "output_tokens": 1567,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00043290000000000006,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0007835,
+     "estimated_cost_usd": 0.00124495
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 15573,
+     "input_tokens": 13020,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10165,
+     "output_tokens": 2553,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0010165,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0012765,
+     "estimated_cost_usd": 0.0023215500000000003
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 4824,
+     "input_tokens": 4172,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1317,
+     "output_tokens": 652,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00013170000000000003,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000326,
+     "estimated_cost_usd": 0.00048625000000000003
+    }
+   ],
+   "rapid_gather_latency_ms": 8455,
+   "rapid_gathered_candidate_count": 34,
+   "rapid_classifier_result_count": 22,
+   "rapid_finalizer_result_count": 22,
+   "total_tokens": 84503,
+   "input_tokens": 78968,
+   "cached_input_tokens": 31265,
+   "cache_write_tokens": 31886,
+   "uncached_input_tokens": 15817,
+   "output_tokens": 5535,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0015817,
+   "estimated_cached_input_cost_usd": 0.00031265,
+   "estimated_cache_write_cost_usd": 0.00398575,
+   "estimated_output_cost_usd": 0.0027675,
+   "estimated_cost_usd": 0.008647599999999998
+  }
+ },
+ "query": {
+  "id": "che04",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך לנהל מחלוקת",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:30:52"
+}

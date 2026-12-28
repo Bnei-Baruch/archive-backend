@@ -1,0 +1,595 @@
+{
+ "session_id": "1c9e539974bf89ca337fb32570637217",
+ "seconds": 22.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "1c9e539974bf89ca337fb32570637217",
+  "cache_hit": false,
+  "query": "מהו ההבדל בין חוק למשפט, בעבודה",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"חוק ומשפט בעבודה\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"הבדל בין חוק למשפט\",\"size\":12}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"ההבדל בין חוק למשפט בעבודה הרוחנית\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"חוק ומשפט\",\"filters\":{\"content_type\":[\"SOURCE\",\"LIKUTIM\"]},\"size\":12}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13706,
+     "input_tokens": 12849,
+     "cached_input_tokens": 12750,
+     "uncached_input_tokens": 4,
+     "output_tokens": 857,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 6558
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 34357,
+     "input_tokens": 34197,
+     "cached_input_tokens": 12845,
+     "uncached_input_tokens": 2,
+     "output_tokens": 160,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1434
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 83972,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "semantic_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "TpCRaC3k",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > מהו ההבדל בין חוק למשפט, בעבודה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "המאמר של רב\"ש בשם \"מהו ההבדל בין חוק למשפט, בעבודה\" מתאים בדיוק לשאלה ולמקור המבוקש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gsYomvaN",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו ההבדל בין חוק למשפט, בעבודה. 26 (1988)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-09-05",
+    "original_language": "he",
+    "reason": "שיעור בוקר של הרב מיכאל לייטמן על המאמר של רב\"ש \"מהו ההבדל בין חוק למשפט, בעבודה\", והוא מתאים בדיוק לשאלת המשתמש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיעור בוקר 05.09.23 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\nספר \"כתבי רב\"ש\" כרך א', עמ' 725 ,\nמאמר: \"מהו ההבדל בין חוק למשפט, בעבודה\"\nקריין: ספר \"כתבי רב\"ש\" כרך א', עמ' 725, מאמר \"מהו ההבדל בין חוק למשפט, בעבודה\" הוא מופיע\".\nמהו ההבדל בין חוק למשפט, בעבודה\nתשמ\"ח - מאמר כ\"ו\n1987/88 - מאמר 26\n\"ידוע, ש\"חוק\" נקרא בלי שכל, היינו למעלה מהדעת. זאת אומרת, מבחינת השכל אין מה ל"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fkzQcjOC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו ההבדל בין חוק למשפט, בעבודה. 26 (1988)  (מוקלט מתאריך 28.02.2003)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-04-17",
+    "original_language": "he",
+    "reason": "שיעור בוקר על המאמר \"מהו ההבדל בין חוק למשפט, בעבודה\" של רב\"ש, עם הסבר על שני המצבים בעבודה, ומתאים ישירות לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "יעור בוקר 17.04.2026 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\nשיעור מוקלט מתאריך 28.02.2003\nספר \"כתבי רב\"ש\", כרך א', עמ' 725,\n\"מהו ההבדל בין חוק למשפט, בעבודה\"\n\"שלבי הסולם\" כרך ה', עמוד קצ\"ו.\nרב\"ש מתאר כאן שני מצבים שיש בעבודה שלנו. במצב ראשון זה חוק שמתחילים מתנאים שבלעדיהם אי אפשר להיכנס לרוחניות. זה מה שנקרא \"מצווה\", \"אמונה\", \"צדקה\", \"מלכות שמיים\", שמקבלים את זה &amp;#3"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "A51KiFh5",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > ואתה ישראל",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מרב\"ש שבו נדון ההבדל בין חוק למשפט, והוא מציין שהחוק הוא אמונה למעלה מהדעת והמשפט הוא גילוי, בהתאם לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "עד כמה שאפשר צריך האדם להשתדל להבין את התורה שנתן ה' לו, ובאם הוא רואה שלא <em>מבין</em> את דברי תורה, אז הוא"
+     },
+     {
+      "field": "content.language",
+      "text": "וזה נקרא <em>משפט</em>, <em>שמשפט</em> הוא גילוי, ואסור לגרוע ממנו אלא להרבות דעת תורה."
+     },
+     {
+      "field": "content.language",
+      "text": "יש להבין, מה זה <em>חוק</em> ומה זה <em>משפט</em>. והכתוב מדייק, \"לא תוסיפו.. ולא תגרעו.."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TdwyY9Pj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "למעלה  מהדעת",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מקובלים כותבים",
+    "date": "2015-01-09",
+    "original_language": "en",
+    "reason": "שיעור של מיכael לייטמן שבו נלמד המאמר \"מהו ההבדל בין חוק ומשפט\" של רב\"ש, וההסבר על החוק למעלה מהדעת ועל ההבדל בין תורה למצווה תואמים בדיוק את השאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בן ציון: הרב\"ש מביא לנו דוגמה לפאת השדה במאמר \"מהו <em>ההבדל</em> <em>בין</em> <em>חוק</em> <em>ומשפט\"</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "וזה נקרא בחינת \"<em>חוק\"</em>. מהו <em>החוק</em> הזה שנקרא \"למעלה מהדעת\"?"
+     },
+     {
+      "field": "content.language",
+      "text": "בן ציון: הרב\"ש ממשיך ואומר לנו \"מה שאין כן בחינת תורה, שהיא שייכת לט' ראשונות, היא בחינת <em>משפט</em>, שזה שייך"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "gCman0H8",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > רכוש הפרטי של אדם מהו",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מרב\"ש שבו מוסבר ההבדל בין בחינת \"חוק\" ל\"משפט\", כולל חוק כמעלה מהדעת, ולכן הוא מתאים ישירות לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אמר, <em>ההבדל</em> <em>בין</em> \"נקבים\" ל\"חלולים\" הוא, שנקב צריכים לסתום, אבל חלל צריך להישאר חלל."
+     },
+     {
+      "field": "content.language",
+      "text": "חידוש הבריאה הוא הרצון לקבל, כמו שכתוב (תע\"ס, הסתכלות פנימית חלק א'), \"שרצונו להטיב לנבראיו, שהוא הקשר <em>בין</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "פירוש הדברים, היות שיש בחינת \"<em>חוק\"</em> <em>ו\"משפט\"</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Tc7MYMhL",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > חוק ומשפט - א",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מרשומות רב\"ש על \"חוק ומשפט\", ישירות על המושגים שבשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>חוק</em> <em>ומשפט</em> - א\n\"באין מליץ יושר מול מגיד פשע תגיד ליעקב דבר <em>חוק</em> <em>ומשפט\"</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "\"דבר <em>חוק\"</em>, <em>שחוק</em> הוא ממנו יתברך, שלא ידח ממנו נדח, אם כן הפחות שבפחותים גם יתקרב לה'."
+     },
+     {
+      "field": "content",
+      "text": "יש לשאול, מהו המשמעות של דבר <em>חוק</em> <em>ומשפט</em>, שאנו מבקשים ממנו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "tg0P0421",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > מהו שחוק ומשפט הוא השם של הקב\"ה, בעבודה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר מקור של רב\"ש שמסביר את המושגים חוק ומשפט בעבודה, ישירות לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אולם ענין מה שאומר \"<em>חוק</em> היא המלכות, <em>משפט</em> הוא ז\"א\", וזה הכלל של שם הקדוש, משום \"<em>שחוק</em> <em>ומשפט\"</em> הוא השם של"
+     },
+     {
+      "field": "content",
+      "text": "ובהאמור יש לפרש מה ששאלנו, מה שאומר ש\"חוק <em>ומשפט</em> הוא השם של הקב\"ה\", הלא הם ב' שמות, ז\"א ומלכות, שהוא <em>חוק</em>"
+     },
+     {
+      "field": "content",
+      "text": "נמצא, שהפירוש של \"ועשיתם אותם\", הכוונה היא לעשות את היחוד הזה של ז\"א ומלכות, הנקרא \"<em>חוק</em> <em>ומשפט</em>\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "W35qTCya",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אתם עשיתם אותי",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2026-01-16",
+    "original_language": "he",
+    "reason": "שיעור שבו מוסבר היחוד של חוק ומשפט כזו",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "נמצא, שהפירוש של \"ועשיתם אותם\", הכוונה היא לעשות את היחוד הזה של ז\"א ומלכות, הנקרא \"<em>חוק</em> <em>ומשפט\"</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 30 \"מהו <em>שחוק</em> <em>ומשפט</em> הוא השם של הקב\"ה, <em>בעבודה\"</em> 1990)\n\n4."
+     },
+     {
+      "field": "content.language",
+      "text": "ועל כן ועשיתם אותם <em>לחוק</em> <em>ומשפט</em>, שהם ז\"א ומלכות\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fGUFoCVr",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אתם עשיתם אותי",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2021-06-12",
+    "original_language": "he",
+    "reason": "שיעור שבו מוסבר היחוד של חוק ומשפט ומופיע מאמר \"מהו שחוק ומשפט הוא השם של הקב\"ה, בעבודה\", ולכן הוא קשור לנושא השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מאמר 30 \"מהו <em>שחוק</em> <em>ומשפט</em> הוא השם של הקב\"ה, <em>בעבודה\"</em> 1990)\n\n4."
+     },
+     {
+      "field": "content.language",
+      "text": "נמצא, שהפירוש של \"ועשיתם אותם\", הכוונה היא לעשות את היחוד הזה של ז\"א ומלכות, הנקרא \"<em>חוק</em> <em>ומשפט\"</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 47 \"מהו שהימין והשמאל הם בסתירה, <em>בעבודה\"</em> 1991)\n\n9."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CM2Zcg00",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רכוש הפרטי של אדם מהו. 20 (1987)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-12-01",
+    "original_language": "he",
+    "reason": "שיעור על מאמר רב\"ש \"רכוש הפרטי של אדם מהו\" שבו נדון ההבדל בין חוק למשפט ובין נקב לחלל, ולכן הוא קשור לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אמר, <em>ההבדל</em> <em>בין</em> \"נקבים\" ל\"חלולים\" הוא, שנקב צריכים לסתום, אבל חלל צריך להישאר חלל."
+     },
+     {
+      "field": "content.language",
+      "text": "והכלי דהשפעה מוכן לנו <em>בין</em> במוחא <em>ובין</em> בליבא. וזהו מסיבת, שהבורא נתן לנו כלי לקבל."
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: לא כל כך ברור מה <em>ההבדל</em> <em>בין</em> נקב וחלל."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "t2wppUk3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"אושפיזין דוד – ספירת מלכות\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-10-09",
+    "original_language": "he",
+    "reason": "שיעור שמתייחס למאמר \"מהו שחוק ומשפט הוא השם של הקב\"ה, בעבודה\" ולכן עוסק בנושא החוק והמשפט.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מאמר 30 \"מהו <em>שחוק</em> <em>ומשפט</em> הוא השם של הקב\"ה, <em>בעבודה\"</em> 1990)\nזאת אומרת, זאת ה\"מלכות\", רצון לקבל שהפוך מהבורא"
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 30 \"מהו <em>שחוק</em> <em>ומשפט</em> הוא השם של הקב\"ה, <em>בעבודה\"</em> 1990)\nזה מראה לנו משהו. בבקשה. עוד פעם."
+     },
+     {
+      "field": "content.language",
+      "text": "קריין: שוב קטע מס' 7 מתוך מאמר \"מהו <em>שחוק</em> <em>ומשפט</em> הוא השם של הקב\"ה, <em>בעבודה\"</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mMyHf5Cc",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > חוק ומשפט - ב",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מרשומות רב\"ש על \"חוק ומשפט\" כבחינת אמונה ותורה, קשור ישירות למושגים שבשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זה ידוע, שיש בחינת <em>חוק</em> <em>ומשפט</em>, הנקרא בחינת אמונה ובחינת תורה."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>חוק</em> <em>ומשפט</em> - ב\n\"אם בחקותי תלכו ומשפטי תשמורו\". ומקשים, מהו לשון הכפל."
+     },
+     {
+      "field": "content.language",
+      "text": "\"אם בחקתי תלכו\", היינו שיקבלו עליכם את <em>החוק</em>, אז \"משפטי תשמורו\", מלשון \"ואביו שמר את הדבר\"."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fRIgyRPA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שאלות ותשובות בדרך הרוחנית",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2024-08-21",
+    "original_language": "he",
+    "reason": "שיעור/יחידה מתוך \"שאלות ותשובות בדרך הרוחנית\" שמזכירה את המאמר \"מהו ההבדל בין חוק למשפט, בעבודה\" בהקשר של השאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "מאמר 26 \"<em>מהו</em> <em>ההבדל</em> <em>בין</em> <em>חוק</em> <em>למשפט</em>, <em>בעבודה\"</em> 1988)\n\n13."
+     },
+     {
+      "field": "content.language",
+      "text": "מתי האדם שואל שאלות, בזמן שהוא נמצא בחסרון, הוא שואל שאלות, מדוע הוא צריך לסבול מזה שאין לו מה שהוא <em>מבין</em>"
+     },
+     {
+      "field": "content",
+      "text": "מאמר 16 \"בכדי לדעת שה' הוא אלקים, צריכים ל\"השבות אל לבבך\" <em>בעבודה</em>\" 1991)\n\n6."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "h6dZnpEq",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > מהי מלחמת הרשות, בעבודה - א",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של רב\"ש העוסק בעבודה הרוחנית, באמונה ובהבחנה בין מצוות לרוחניות, וקשור לנושא החוק והמשפט בעבודה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ברוחניות יש ענין של אמונה. כלומר שהאדם צריך להאמין בשכר ועונש. ובמקום שצריכים להאמין, כבר אין הגוף מסכים. היות שהרצון לקבל לעצמו, הוא נהנה בזמן שהוא מבין ורואה את הכדאיות שבדבר. מה שאין כן שאומרים לו, שהוא יאמין, כבר מתחיל את העבודה בכבידות. וזהו לפי הכלל \"אין ספק מוציא מידי ודאי\". כלומר, שהיגיעה, הוא רואה, שבודאי הוא צריך לוותר על המנוחה והשכר אצלו בספק.\nאי לזאת, גם השלא לשמה כבר קשה לעבוד, מסיבת שהוא צריך מקודם לקבל על עצמו בחינת אמונה"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 48063,
+    "input_tokens": 47046,
+    "cached_input_tokens": 25595,
+    "cache_write_tokens": 21445,
+    "uncached_input_tokens": 6,
+    "output_tokens": 1017,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00025595,
+    "estimated_cache_write_cost_usd": 0.0026806250000000003,
+    "estimated_output_cost_usd": 0.0005085000000000001,
+    "estimated_cost_usd": 0.0034456750000000005
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 35909,
+    "input_tokens": 32520,
+    "cached_input_tokens": 13464,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 19056,
+    "output_tokens": 3389,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0019056,
+    "estimated_cached_input_cost_usd": 0.00013464000000000003,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0016944999999999998,
+    "estimated_cost_usd": 0.0037347400000000003
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 5408,
+     "input_tokens": 5068,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 1702,
+     "output_tokens": 340,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00017020000000000002,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.00017,
+     "estimated_cost_usd": 0.00037386000000000006
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 15642,
+     "input_tokens": 13893,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10527,
+     "output_tokens": 1749,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0010527,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0008745,
+     "estimated_cost_usd": 0.00196086
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 4384,
+     "input_tokens": 4063,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 697,
+     "output_tokens": 321,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 6.97e-05,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0001605,
+     "estimated_cost_usd": 0.00026386
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 10475,
+     "input_tokens": 9496,
+     "cached_input_tokens": 3366,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 6130,
+     "output_tokens": 979,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.000613,
+     "estimated_cached_input_cost_usd": 3.3660000000000006e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0004895,
+     "estimated_cost_usd": 0.0011361600000000002
+    }
+   ],
+   "rapid_gather_latency_ms": 7992,
+   "rapid_gathered_candidate_count": 37,
+   "rapid_classifier_result_count": 15,
+   "rapid_finalizer_result_count": 15,
+   "total_tokens": 83972,
+   "input_tokens": 79566,
+   "cached_input_tokens": 39059,
+   "cache_write_tokens": 21445,
+   "uncached_input_tokens": 19062,
+   "output_tokens": 4406,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0019061999999999998,
+   "estimated_cached_input_cost_usd": 0.00039059,
+   "estimated_cache_write_cost_usd": 0.0026806250000000003,
+   "estimated_output_cost_usd": 0.002203,
+   "estimated_cost_usd": 0.007180415000000001
+  }
+ },
+ "query": {
+  "id": "ct02",
+  "kind": "exact",
+  "language": "he",
+  "query": "מהו ההבדל בין חוק למשפט, בעבודה",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:16:33"
+}

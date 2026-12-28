@@ -1,0 +1,42 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "0AkqBlz8",
+    "title": "Clip - LC",
+    "content_type": "CLIP",
+    "date": "2010-11-24",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "2-19279",
+    "title": "Urgent Call To Inner Work",
+    "content_type": null,
+    "date": "2011-03-10",
+    "description": "",
+    "highlights": [
+     {
+      "text": "utm_source=lc-special&utm_medium=email&utm_campaign=Kabtv ).*\n\nI will guide a special *Question & Answer"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.28,
+ "tool": "search",
+ "arguments": {
+  "query": "lc",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

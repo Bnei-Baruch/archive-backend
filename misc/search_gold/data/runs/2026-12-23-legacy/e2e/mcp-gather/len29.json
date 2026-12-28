@@ -1,0 +1,211 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "8xYDIj5M",
+    "title": "Tony Kosinec, One Kli",
+    "content_type": "LESSON_PART",
+    "date": "2011-12-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.725
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "MwIKPX1m",
+    "title": "Live Q&A with Tony Kosinec",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2022-08-21",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.713
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "JuklEhkq",
+    "title": "Live Q&A with Tony Kosinec",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2022-07-18",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.713
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Mr2GC1cy",
+    "title": "Live Q&A With Tony Kosinec",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2022-12-04",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.709
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Yuabv6gj",
+    "title": "Live Q&A With Tony Kosinec",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2022-09-25",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.709
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Rucr76tm",
+    "title": "Tony Kosinec, Whose Love",
+    "content_type": "LESSON_PART",
+    "date": "2011-12-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.68
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "W9EmghQ8",
+    "title": "Tony Kosinec, Marriage",
+    "content_type": "LESSON_PART",
+    "date": "2011-12-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.659
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "B1nZ6vXs",
+    "title": "Live Q&A with Tony Kosinec on July 17, 2022",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2022-07-17",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.642
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "N690JKb9",
+    "title": "Tony Kosinec, All Things Come From G-d",
+    "content_type": "LESSON_PART",
+    "date": "2011-12-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.608
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "zcNToz4c",
+    "title": "Tony Kosinec, The King's Song",
+    "content_type": "LESSON_PART",
+    "date": "2011-12-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.605
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "R0xbKqJF",
+    "title": "Tony Kosinec, The Song We Long to Sing",
+    "content_type": "LESSON_PART",
+    "date": "2011-12-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.598
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "VE1YQHr9",
+    "title": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2023-02-13",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.57
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "pVETyzlK",
+    "title": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2023-01-08",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.57
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "vx5eqSwi",
+    "title": "Live Q&A with Tony Kosinec - Kabbalah Explained Simply",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2022-10-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.57
+   },
+   {
+    "result_type": "tweets",
+    "mdb_uid": "957346058635546624",
+    "title": null,
+    "content_type": null,
+    "date": "2018-01-27",
+    "description": "RT @Kabbalahinfo: LIVE Q&A with TONY KOSINEC this SUNDAY\nAsk A Question - Get it Answered Live!\nThis Sunday, Jan 28th - 8PM ET/ 7PM CT/ 5PM…",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.484
+   }
+  ]
+ },
+ "seconds": 1.59,
+ "tool": "gather",
+ "arguments": {
+  "query": "kosinec",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 35
+}

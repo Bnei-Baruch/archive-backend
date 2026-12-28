@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "len15",
+  "kind": "legacy",
+  "language": "en",
+  "query": "webinar",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "VwCQ0OBq",
+   "score": 0,
+   "title": "Webinar with Dr. Michael Laitman",
+   "content_type": "VIRTUAL_LESSONS",
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "virtual_lessons",
+   "score": 0,
+   "title": "landing page: virtual_lessons",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

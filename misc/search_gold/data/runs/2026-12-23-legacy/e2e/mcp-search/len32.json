@@ -1,0 +1,38 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "wROY9qAA",
+    "title": "A TV Program \"Marshmelo.\" Laughing Together - 2",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2008-10-06",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "K9r5x5WS",
+    "title": "A TV Program \"Marshmelo.\" Laughing Together - 1",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2008-10-06",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.4,
+ "tool": "search",
+ "arguments": {
+  "query": "marshmelo",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "len12",
+  "kind": "legacy",
+  "language": "en",
+  "query": "rabash",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "b8SHlrfH",
+   "score": 0,
+   "title": "Rabash > Letters",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "rQ6sIUZK",
+   "score": 0,
+   "title": "Rabash > Articles",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

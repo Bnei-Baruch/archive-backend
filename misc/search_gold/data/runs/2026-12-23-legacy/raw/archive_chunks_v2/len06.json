@@ -1,0 +1,243 @@
+{
+ "query": {
+  "id": "len06",
+  "kind": "legacy",
+  "language": "en",
+  "query": "pticha",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מאמר בקבלה",
+  "weight": 536.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/sources/kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons?source=bs_L2jMWyce_kB3eD83I",
+    "result_type": "sources",
+    "uid": "kB3eD83I",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/XZoflItG",
+    "result_type": "collections",
+    "uid": "XZoflItG",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/Y4ybN1qM",
+    "result_type": "collections",
+    "uid": "Y4ybN1qM",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/en/lessons/series/c/yoLixtE4",
+    "result_type": "collections",
+    "uid": "yoLixtE4",
+    "missing": false
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.02,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "Rkz0aORj",
+   "score": 0.4725,
+   "title": "Бааль Сулам. Шамати, 54. Цель работы - 1",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2021-11-09",
+   "chunking": "paragraphs",
+   "words": 189,
+   "passage": "М. Лайтман: Я думаю, что лучше всего, что человек, когда он просыпается к духовной работе (это может у него быть в течение дня, в течение рабочего дня, ночью, утром, вечером, – зависит от того, в каком месте земного шара он находится), он должен начать свою подготовку к уроку с того, что он обращается к Творцу, обращается к группе, соединяется с ними, вместе с ними приходит в нескольких предложениях к Творцу. И снова я говорю: из пяти предложений – три предложения обращены к «между нами», как мы сами объединяемся между собой. А два предложения (последних) уже обращены к Творцу. Мы просим у Нег"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "paH7drV5",
+   "score": 0.4627,
+   "title": "Rabash. Concerning Yenika [Suckling] and Ibur [Impregnation]. 31 (1986)",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-05-15",
+   "chunking": "paragraphs",
+   "words": 90,
+   "passage": "Reader: (02:25:25) We're going to hear PT 27, please? Question (Petah Tikva Center): (02:25:43) We're PT 27, and number 7 in Moscow, in the World Convention we’re responsible for the preparation for lesson number 4. The topic of the lesson is joy from faith above reason. Together, we did the work every day, we're meeting, reading articles, and building content. We're going to ask now from the friends from Moscow to share about the work we did together. Reader: (02:33:18) Thank you, friends. We'll conclude with a song. Song: (02:33:23)"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "SZEJ6pUJ",
+   "score": 0.4598,
+   "title": "בעל הסולם. תלמוד עשר הספירות, חלק ב'",
+   "content_type": "LESSON_PART",
+   "language": "de",
+   "date": "2007-12-18",
+   "chunking": "paragraphs",
+   "words": 287,
+   "passage": "Das Or Nefesh, das niedrigste von allen, steigt also vom Kli Bina in das Kli SA ab, das jetzt das gröbste ist und in dem sich der Massach von Bchina Gimel befindet. Und das Or Ruach, das sich in Chochma befindet, steigt nun zu Bina ab, und das Or Neshama, das sich in Keter befindet, steigt zu Chochma ab. Und das Or Chaja, das wichtigste von allen, kleidet sich in das Kli de Keter. Ja. Vorleser: Punkt 91. Wenn Yechida erworben wird, wird es in Keter eingekleidet. Dann steigt Chaja zu Chochma ab, Neshama zu Bina, Ruach zu SA und Nefesh zu Malchut. 91. Als der Massach die Awiut von Bchina Dalet e"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "QwkVtKZz",
+   "score": 0.4567,
+   "title": "Урок 2 \"Объединяемся как один человек в одном сердце\"",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2023-09-30",
+   "chunking": "paragraphs",
+   "words": 296,
+   "passage": "Ученик: Спасибо. Да, можно добавку? А Вы какие-то… у Вас были потом перерывы? Вот Вы читали Птиху, Вы выходили вместе покурить, постоять или что-то, что без книг, без всего? Или у вас в свое время не было таких перерывов? М. Лайтман: Перерывов не было, кроме, если туалет (это же необходимо) и перекурить, – мы курили все, но урок был всего час. Так что терпели. Ученик: Спасибо. Вопрос (Петах-Тиква-Центр, Москва): На предыдущем уроке была такая бесконечная радость оттого, что мы вместе. Это все покрывало, что бы ни происходило, это было святостью. Сейчас я смотрю, половину товарищей просто выклю"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "M07beI2F",
+   "score": 0.4492,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "de",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 235,
+   "passage": "Dies verursachte die Zerstörung von zwei Tempeln, und diese Tränen werden nicht vom Gesicht von Nukwa abgewischt, außer wenn der Tod für immer verschluckt wird – wenn die Sünde des Baumes der Erkenntnis vollkommen korrigiert ist, da Pesha – Tod – für immer korrigiert sein wird. Zu dieser Zeit werden GaR von Mochin de Chaja leuchten, gemeint sind innere Chochma und Bina, und daraus folgt, dass der Ewige, Gott, die Träne abgewischt hat. Er sagte zu ihr: „Du bist anmutig, aber Pesha ist im Verborgenen in dich eingeschrieben. Obwohl es durch Ima in dir Pdut gibt, durch die du der Welt Erlösung bri"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "tIr9fbnb",
+   "score": 0.4486,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 262,
+   "passage": "845) Under the appointee Dumah stands the appointee Pitut, with a thousand and tens of thousands under him, poised to lure people in. He is the one with the soul, inciting her to look and examine what she mustn’t—several fornications and several infidelities. And all those angels with him are all with her, walking before her and forcing her to turn her eyes to look at what she mustn’t. 846) Pitut is an evil mediator who incites to all the evils. He stands on the grave when the body is sentenced and breaks its eyes because it earned them while the body was in this world, and they are his. Those"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "oFDvZarW",
+   "score": 0.4486,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 262,
+   "passage": "845) Under the appointee Dumah stands the appointee Pitut, with a thousand and tens of thousands under him, poised to lure people in. He is the one with the soul, inciting her to look and examine what she mustn’t—several fornications and several infidelities. And all those angels with him are all with her, walking before her and forcing her to turn her eyes to look at what she mustn’t. 846) Pitut is an evil mediator who incites to all the evils. He stands on the grave when the body is sentenced and breaks its eyes because it earned them while the body was in this world, and they are his. Those"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "7EIFQu4h",
+   "score": 0.4486,
+   "title": "Рабаш. Пойдем к фараону - 2. 13 (1986)",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2024-04-10",
+   "chunking": "paragraphs",
+   "words": 300,
+   "passage": "М. Лайтман: А какая молитва может быть не ради тебя самого? Ну, помогите, помогите ему. У тебя есть ответ? Петах-Тиква-Центр: Когда я раскрываю эгоистическое желание в себе, я обращаю его к товарищу, и я поднимаю к Творцу вместо товарища, и я ставлю товарища вместо себя. Но всякий раз, все больше и больше, все быстрее и быстрее, я прихожу… Я слышал от Вас, что нам нужно заботиться об исправлении товарища. М. Лайтман: Так. Ученик: Я каждый раз раскрываю, что товарищ не нуждается в исправлении, что я – это тот, который нуждается в исправлении. Так просить о товарище, это лишь механизм? Не просит"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "pkuJxwVH",
+   "score": 0.4477,
+   "title": "Бааль Сулам. Шамати, 19. Что значит, что Творец ненавидит тела, в работе, урок 3",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2021-10-13",
+   "chunking": "paragraphs",
+   "words": 140,
+   "passage": "М. Лайтман: Даже если вы отклоняетесь в каком-то месте, и какие-то группы поступают так, или иначе, неважно – это все равно опыт. Но напрямую? Где вы видели, что так написано? Написано, что группа должна молиться о товарище, у которого есть проблема. Ну, двое, трое, я не знаю. (01:45:54) Чтец: Нет, ни два-три. Мы взяли с урока упражнение, что вся десятка думает об одном человеке в течение целого дня, а затем, на следующий день о другом человеке. И так мы привыкнем думать о товарищах. М. Лайтман: А, ну это нормально. Нормально. Продолжайте. Чтец: Ну, может, вы хотите что-то уточнить? М. Лайтман"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "iTvctEUB",
+   "score": 0.446,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 299,
+   "passage": "488) Sometimes, a prayer is rejected because that man went after the Sitra Achra and was defiled. The appointee in the Sitra Achra takes that prayer, and then the Sitra Achra stands and mentions the man’s iniquities before the Creator, slandering him above. For this reason, when the prayers and souls rise, they all rise and stand before that first palace, and that appointee stands by the door of the palace, letting the souls and prayers inside, or rejecting them. 489) Above the door of the palace is another door, which the Creator dug out of Dinim de Miftacha, as it is written, “The well that "
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "dfTnsEOI",
+   "score": 0.4455,
+   "title": "mlt_o_rav_2018-12-03_kitei-makor_holidays-hanuka_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2018-12-03",
+   "chunking": "paragraphs",
+   "words": 221,
+   "passage": "15) Rabash. art. 5, “El asunto de las malicias que se convierten en mèritos” se asemeja a la llama prendida de la mecha, que el pensamiento extraño se considera asunto de Ptilà (mecha), que uno quiere descalificar su trabajo. Es decir que el pensamiento extraño le da a entender que por parte del intelecto y la razón no tiene què hacer en la labor del Creador. Al aceptar el pensamiento extraño y decir que no quiere dar ningún pretexto, sino que todo lo que la razón dice es cierto pero uno va por el camino de la fe que es por encima de la razón. Resulta que la llama de la fe se prende a la mecha"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "Au2Ro6rX",
+   "score": 0.4455,
+   "title": "mlt_o_rav_2018-12-04_kitei-makor_holidays-hanuka_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2018-12-04",
+   "chunking": "paragraphs",
+   "words": 221,
+   "passage": "15) Rabash. art. 5, “El asunto de las malicias que se convierten en mèritos” se asemeja a la llama prendida de la mecha, que el pensamiento extraño se considera asunto de Ptilà (mecha), que uno quiere descalificar su trabajo. Es decir que el pensamiento extraño le da a entender que por parte del intelecto y la razón no tiene què hacer en la labor del Creador. Al aceptar el pensamiento extraño y decir que no quiere dar ningún pretexto, sino que todo lo que la razón dice es cierto pero uno va por el camino de la fe que es por encima de la razón. Resulta que la llama de la fe se prende a la mecha"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "V5k6amAB",
+   "score": 0.4455,
+   "title": "mlt_o_rav_2018-12-06_kitei-makor_holidays-hanuka_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2018-12-06",
+   "chunking": "paragraphs",
+   "words": 221,
+   "passage": "15) Rabash. art. 5, “El asunto de las malicias que se convierten en mèritos” se asemeja a la llama prendida de la mecha, que el pensamiento extraño se considera asunto de Ptilà (mecha), que uno quiere descalificar su trabajo. Es decir que el pensamiento extraño le da a entender que por parte del intelecto y la razón no tiene què hacer en la labor del Creador. Al aceptar el pensamiento extraño y decir que no quiere dar ningún pretexto, sino que todo lo que la razón dice es cierto pero uno va por el camino de la fe que es por encima de la razón. Resulta que la llama de la fe se prende a la mecha"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "zFCc2Jfh",
+   "score": 0.4455,
+   "title": "Janucá",
+   "content_type": "LIKUTIM",
+   "language": "es",
+   "date": "2018-12-02",
+   "chunking": "paragraphs",
+   "words": 221,
+   "passage": "15) Rabash. art. 5, “El asunto de las malicias que se convierten en mèritos” se asemeja a la llama prendida de la mecha, que el pensamiento extraño se considera asunto de Ptilà (mecha), que uno quiere descalificar su trabajo. Es decir que el pensamiento extraño le da a entender que por parte del intelecto y la razón no tiene què hacer en la labor del Creador. Al aceptar el pensamiento extraño y decir que no quiere dar ningún pretexto, sino que todo lo que la razón dice es cierto pero uno va por el camino de la fe que es por encima de la razón. Resulta que la llama de la fe se prende a la mecha"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "CEQdeLDQ",
+   "score": 0.4455,
+   "title": "mlt_o_rav_2018-12-05_kitei-makor_holidays-hanuka_n1_p1",
+   "content_type": "KITEI_MAKOR",
+   "language": "es",
+   "date": "2018-12-05",
+   "chunking": "paragraphs",
+   "words": 221,
+   "passage": "15) Rabash. art. 5, “El asunto de las malicias que se convierten en mèritos” se asemeja a la llama prendida de la mecha, que el pensamiento extraño se considera asunto de Ptilà (mecha), que uno quiere descalificar su trabajo. Es decir que el pensamiento extraño le da a entender que por parte del intelecto y la razón no tiene què hacer en la labor del Creador. Al aceptar el pensamiento extraño y decir que no quiere dar ningún pretexto, sino que todo lo que la razón dice es cierto pero uno va por el camino de la fe que es por encima de la razón. Resulta que la llama de la fe se prende a la mecha"
+  }
+ ]
+}

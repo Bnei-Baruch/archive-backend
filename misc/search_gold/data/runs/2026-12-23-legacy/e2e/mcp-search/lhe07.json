@@ -1,0 +1,218 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "RWqjxgkj",
+    "title": "פסח",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "mcJIt2Vv",
+    "title": "אר\"י > שער הכוונות לפסח - קיצור > דרוש א - בענין פסח ויציאת מצרים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "38uamvNv",
+    "title": "פסח 2026",
+    "content_type": "HOLIDAY",
+    "date": "2026-04-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "EdWb7H1g",
+    "title": "פסח 2025",
+    "content_type": "HOLIDAY",
+    "date": "2025-04-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "ZziuOpqE",
+    "title": "קורבן פסח",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "D5HYFrAi",
+    "title": "רב\"ש > רשומות > 918. ענין פסח",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "ענין פסח\nברחא דאלבא בפסח איהו נפש השכלית ליל שמורים מצה שמורה."
+     },
+     {
+      "text": "ואף על פי שבליל פסח לא היו רק מילה ולא פריעה, וגדלות נקרא בחינת פריעה."
+     },
+     {
+      "text": "ואיך אפשר להיות בחינת גדלות בליל פסח."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "dCt7kztK",
+    "title": "רב\"ש > רשומות > 929. קרבן פסח",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "קרבן פסח\n\"על מצות ומרורים יאכלוהו\". ש\"קרבן\" נקרא התקרבות לה'."
+     },
+     {
+      "text": "\"פסח\", נקרא שקירב אותם ופסח על דברים רעים שבהם, והסתכל רק על המעשים טובים שבהם."
+     },
+     {
+      "text": "וזה גרם להם לידי קרבן פסח, שה' קירב אותם."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "pyJnMXn6",
+    "title": "רשב\"י > זוהר לעם > כרך ז' > בהעלותך > פסח שני",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "פסח שני\n\n65. ויעשו בני ישראל את הפסח במועדו. מהו שכתוב, ויעשו? היה צריך לומר, ויאכלו."
+     },
+     {
+      "text": "ועל זה מביאים פסח שני.\n\n74. מצווה לשחוט הפסח בזמנו."
+     },
+     {
+      "text": "והמצווה שאחריה, פסח ראשון ופסח שני, לאכול אותם כמשפטם."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "vAlA47x2",
+    "title": "רשב\"י > זוהר לעם > כרך ז' > בהעלותך > פסח במועדו ופסח שני",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "פסח במועדו ופסח שני\n\n56."
+     },
+     {
+      "text": "וידבר ה' אל משה במדבר סיני בשנה השנית לצאתם מארץ מצרים בחודש הראשון לאמור, ויעשו בני ישראל את הפסח במועדו"
+     },
+     {
+      "text": "מהו הטעם, שהקב\"ה הזהיר את בני ישראל במדבר סיני על הפסח? והרי כבר נאמר להם במצרים."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "ydMTRnMV",
+    "title": "רשב\"י > זוהר לעם > כרך ח' > כי תצא > פסח חמץ ומצה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "פסח חמץ ומצה\n\n134."
+     },
+     {
+      "text": "פסח הוא זרוע ימין, אברהם, חסד, כסף מזוקק. מי שמערב בו עופרת, משקר בו."
+     },
+     {
+      "text": "כלים של חג הפסח, בזמן ששולט עליהם ליל שימורים, השכינה, כולם צריכים להיות שמורים, שיהיו שמורים מחמץ ומשׂאור"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "8jLgeaUT",
+    "title": "רשב\"י > זוהר לעם > כרך ו' > אמור > הלל בימי פסח",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "הלל בימי פסח\n\n137. כתוב, שבעת ימים שׂאור לא יימצא בבתיכם. והשמחה היא כל השבעה."
+     },
+     {
+      "text": "ולמה אינם אומרים הלל שלם כל שבעת הימים של פסח, כמו בסוכות, שאומרים שמונה ימים הלל בשלמות השמחה בכל יום"
+     },
+     {
+      "text": "אבל אח\"כ, בכל ימי פסח, אע\"פ שכל שבע המדרגות חג\"ת נהי\"מ מאירים בשבעה ימי הפסח, עד עתה עוד לא נקשרו בהם"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "glwcL3bh",
+    "title": "רשב\"י > זוהר לעם > כרך ו' > אמור > זיווג בליל פסח",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "זיווג בליל פסח\n\n132."
+     },
+     {
+      "text": "כלומר, שיש זיווג ז\"א ומלכות בליל פסח בתכלית השלמות, עד שאין בה מיעוט."
+     },
+     {
+      "text": "הזיווג הגדול דזו\"ן בליל פסח, משום שציוותה התורה השבתת שׂאור ועשיית קורבן פסח ביום י\"ד, שלא מצאנו כזה"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.49,
+ "tool": "search",
+ "arguments": {
+  "query": "פסח",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

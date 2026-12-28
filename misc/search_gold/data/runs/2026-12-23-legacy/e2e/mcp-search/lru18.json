@@ -1,0 +1,174 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "RWqjxgkj",
+    "title": "Песах",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "3Y2Hrv3U",
+    "title": "Рашби > Зоар > Том 11 > Песах",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "38uamvNv",
+    "title": "Песах 2026",
+    "content_type": "HOLIDAY",
+    "date": "2026-04-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "EdWb7H1g",
+    "title": "Песах 2025",
+    "content_type": "HOLIDAY",
+    "date": "2025-04-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "pyJnMXn6",
+    "title": "Рашби > Зоар > Том 7 > Беалотха > Второй Песах",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Второй Песах\n\n65) «\"Пусть совершают сыны Исраэля Песах в срок\"."
+     },
+     {
+      "text": "Но \"это несравнимо с тем, кто принимает Песах в срок. В чем причина?"
+     },
+     {
+      "text": "А тот, кто принимает Песах по истечении срока, опускается сверху вниз."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "VTh4GHZb",
+    "title": "Рашби > Зоар > Том 7 > Пинхас > Праздник Песах",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Праздник Песах\n\n703) «„А в первый месяц”. Спрашивает: „Что значит – первый?”"
+     },
+     {
+      "text": "(До сих пор Раайа меэмана)\n\n721) «Рабби Хия провозгласил: „В четырнадцатый день месяца – Песах Творцу"
+     },
+     {
+      "text": "„Поэтому тому, кто ест хамец в Песах, она”, эта некева, „приближает смерть его, и пусть знает, что он"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "vAlA47x2",
+    "title": "Рашби > Зоар > Том 7 > Беалотха > Песах в назначенное время и второй Песах",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Песах в назначенное время и второй Песах\n\n56) «\"И говорил Творец, обращаясь к Моше в пустыне Синай, во"
+     },
+     {
+      "text": "И отвечает: \"Но это было во второй год, и Исраэль думали, что Песах действует только в Египте."
+     },
+     {
+      "text": "\"Именно поэтому\" предостерег \"в пустыне Синай, во второй год, установить им Песах во все поколения\"»."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "ydMTRnMV",
+    "title": "Рашби > Зоар > Том 8 > Ки тецэ > Песах, квасное, опресноки",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Песах, квасное, опресноки\n\n134) «„Верный пастырь, келим (посуда) праздника Песах, – когда господствует"
+     },
+     {
+      "text": "никто посторонний не должен есть святое”; „а посторонний, приблизившийся, умерщвлен будет”».\n\n135) «„Песах"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "6IV7PkkL",
+    "title": "Света Песаха",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "J33av520",
+    "title": "Египетское изгнание",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "pbz1cNf7",
+    "title": "Рабаш > Статьи > Что означает, что для того, кто был в дальнем пути, Песах откладывается на второй Песах, в духовной работе",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.46,
+ "tool": "search",
+ "arguments": {
+  "query": "песах",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

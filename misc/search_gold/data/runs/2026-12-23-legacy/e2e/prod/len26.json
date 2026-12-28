@@ -1,0 +1,226 @@
+{
+ "session_id": "81b5817513a4a3be597ab65c3f11178d",
+ "seconds": 1104.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "81b5817513a4a3be597ab65c3f11178d",
+  "cache_hit": false,
+  "query": "pdf",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 33293,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "2-192",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "New Book in Turkish",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-03-28",
+    "original_language": "en",
+    "reason": "Blog post announcing a new Turkish book, with a direct link to download the English 'From Chaos to Harmony' as a PDF eBook.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "* Download <em>PDF</em> eBook of the English “From Chaos to Harmony”"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-5440",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Kabbalah Today &#8211; Issue 21",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-07-29",
+    "original_language": "en",
+    "reason": "Kabbalah Today Issue 21 post, which offers a PDF version.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": ".*\n\nKT_21_200709.indd\n\n<em>PDF</em> Version\n\nWord Version"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-1554",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Kabbalah Today, Issue 16",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-10-07",
+    "original_language": "en",
+    "reason": "Announcement of Kabbalah Today Issue 16, which includes a PDF version of the publication.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*\n\nKabbalah Today Issue 16\n\n<em>PDF</em> Version"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-2146",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Kabbalah Today &#8211; Issue #17",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-12-10",
+    "original_language": "en",
+    "reason": "Announcement of Kabbalah Today Issue #17, with a PDF version linked.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": ") of the Kabbalah Today ( http://www.kabtoday.com/ ) publication is now available:*\n\nkt17_255x200\n\n<em>PDF</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-7168",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Issue #23 Of The Kabbalah Today Publication Is Now Available",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-11-12",
+    "original_language": "en",
+    "reason": "Announcement of Kabbalah Today Issue #23, with a link to the PDF.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "epaper/8532 ) of Kabbalah Today ( http://kabtoday.com/ ) has just been released:*\n\nKT_23.indd\n\nGo to <em>PDF</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-7930",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Issue #24 Of Kabbalah Today",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-12-09",
+    "original_language": "en",
+    "reason": "Announcement of Kabbalah Today Issue #24, with a link to the PDF.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "of the Kabbalah Today ( http://www.kabtoday.com/ ) publication has just been released:*\n\nkt24\n\nGo to <em>PDF</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-2144",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "&#8220;Kabbalah Today&#8221; &#8211; Issue #18",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-12-11",
+    "original_language": "en",
+    "reason": "Announcement of Kabbalah Today Issue #18, with a PDF version linked.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Kabbalah Today ( http://www.kabtoday.com/ ) publication is now available:*\n\neng_2008-12-08_bb-newspaper_w\n\n<em>PDF</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-5825",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Issue 22 Of Kabbalah Today Is Now Available",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-09-04",
+    "original_language": "en",
+    "reason": "Announcement of Kabbalah Today Issue 22, with a PDF version linked.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "*The 22nd issue of Kabbalah Today ( http://www.kabtoday.com/ ) has been released:\n*\n\n**\n\n*<em>PDF</em> Version"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-2295",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Sixth Issue Of “The Voice Of Kabbalah” Publication In Spanish",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-12-26",
+    "original_language": "en",
+    "reason": "Post on the sixth issue of 'The Voice of Kabbalah' in Spanish, with a direct PDF file link.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "The Voice of Kabbalah ( http://files.kab.co.il/files/spa_2008-12-22_newspaper_la-voz-de-la-cabala-06.<em>pdf</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-2793",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Kabbalah Today &#8211; Issue 20",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2009-02-10",
+    "original_language": "en",
+    "reason": "Announcement of Kabbalah Today Issue 20, with a PDF version linked.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "epaper/8403 ) of the publication Kabbalah Today ( http://www.kabtoday.com/ ) is now available:*\n\n**\n\n*<em>PDF</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len26",
+  "kind": "legacy",
+  "language": "en",
+  "query": "pdf",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "פורמט",
+  "weight": 45.7,
+  "comment": "",
+  "expected": []
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T15:04:22"
+}

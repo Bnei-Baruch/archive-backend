@@ -1,0 +1,168 @@
+{
+ "query": {
+  "id": "len26",
+  "kind": "legacy",
+  "language": "en",
+  "query": "pdf",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "פורמט",
+  "weight": 45.7,
+  "comment": "",
+  "expected": []
+ },
+ "source": "site_search",
+ "seconds": 0.3,
+ "total": 45,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "posts",
+   "uid": "2-162780",
+   "score": 55.645,
+   "title": "Articles In The Ukrainian Newspaper “Evreiskie Vesti” (Jewish News)",
+   "date": "2017-04-15",
+   "group": null,
+   "passage": "Ukrainian newspaper “Evreiskie Vesti” (Jewish News) published my article ( http://jadvis.org.ua/images/pdf … /visti_03_17.pdf ) about the World Kabbalah Convention that took place in Tel Aviv, Israel February 21"
+  },
+  {
+   "rank": 2,
+   "result_type": "posts",
+   "uid": "2-5440",
+   "score": 45.283,
+   "title": "Kabbalah Today – Issue 21",
+   "date": "2009-07-29",
+   "group": null,
+   "passage": ".* KT_21_200709.indd PDF Version Word Version"
+  },
+  {
+   "rank": 3,
+   "result_type": "tweets",
+   "uid": "1195413024",
+   "score": 45.069,
+   "title": "Kabbalah Today - Issue 20: The 20th issue of the publication Kabbalah Today is now available: PDF Version Word .. http:/",
+   "date": "2009-02-10",
+   "group": "tweets_many",
+   "passage": "Kabbalah Today - Issue 20: The 20th issue of the publication Kabbalah Today is now available: PDF Version Word .. http://tinyurl.com/ajletn"
+  },
+  {
+   "rank": 4,
+   "result_type": "posts",
+   "uid": "2-1554",
+   "score": 44.978,
+   "title": "Kabbalah Today, Issue 16",
+   "date": "2008-10-07",
+   "group": null,
+   "passage": "* Kabbalah Today Issue 16 PDF Version"
+  },
+  {
+   "rank": 5,
+   "result_type": "posts",
+   "uid": "2-2146",
+   "score": 44.915,
+   "title": "Kabbalah Today – Issue #17",
+   "date": "2008-12-10",
+   "group": null,
+   "passage": ") of the Kabbalah Today ( http://www.kabtoday.com/ ) publication is now available:* kt17_255x200 PDF"
+  },
+  {
+   "rank": 6,
+   "result_type": "posts",
+   "uid": "2-7168",
+   "score": 44.836,
+   "title": "Issue #23 Of The Kabbalah Today Publication Is Now Available",
+   "date": "2009-11-12",
+   "group": null,
+   "passage": "epaper/8532 ) of Kabbalah Today ( http://kabtoday.com/ ) has just been released:* KT_23.indd Go to PDF"
+  },
+  {
+   "rank": 7,
+   "result_type": "posts",
+   "uid": "2-7930",
+   "score": 44.807,
+   "title": "Issue #24 Of Kabbalah Today",
+   "date": "2009-12-09",
+   "group": null,
+   "passage": "of the Kabbalah Today ( http://www.kabtoday.com/ ) publication has just been released:* kt24 Go to PDF"
+  },
+  {
+   "rank": 8,
+   "result_type": "posts",
+   "uid": "2-2144",
+   "score": 44.771,
+   "title": "“Kabbalah Today” – Issue #18",
+   "date": "2008-12-11",
+   "group": null,
+   "passage": "Kabbalah Today ( http://www.kabtoday.com/ ) publication is now available:* eng_2008-12-08_bb-newspaper_w PDF"
+  },
+  {
+   "rank": 9,
+   "result_type": "posts",
+   "uid": "2-5825",
+   "score": 44.641,
+   "title": "Issue 22 Of Kabbalah Today Is Now Available",
+   "date": "2009-09-04",
+   "group": null,
+   "passage": "*The 22nd issue of Kabbalah Today ( http://www.kabtoday.com/ ) has been released: * ** *PDF Version"
+  },
+  {
+   "rank": 10,
+   "result_type": "posts",
+   "uid": "2-2295",
+   "score": 44.631,
+   "title": "The Sixth Issue Of “The Voice Of Kabbalah” Publication In Spanish",
+   "date": "2008-12-26",
+   "group": null,
+   "passage": "The Voice of Kabbalah ( http://files.kab.co.il/files/spa_2008-12-22_newspaper_la-voz-de-la-cabala-06.pdf"
+  },
+  {
+   "rank": 11,
+   "result_type": "posts",
+   "uid": "2-2793",
+   "score": 44.32,
+   "title": "Kabbalah Today – Issue 20",
+   "date": "2009-02-10",
+   "group": null,
+   "passage": "epaper/8403 ) of the publication Kabbalah Today ( http://www.kabtoday.com/ ) is now available:* ** *PDF"
+  },
+  {
+   "rank": 12,
+   "result_type": "posts",
+   "uid": "2-192",
+   "score": 44.21,
+   "title": "New Book in Turkish",
+   "date": "2008-03-28",
+   "group": null,
+   "passage": "* Download PDF eBook of the English “From Chaos to Harmony”"
+  },
+  {
+   "rank": 13,
+   "result_type": "posts",
+   "uid": "2-4482",
+   "score": 43.578,
+   "title": "Issue #7 Of “The Voice Of Kabbalah” Publication In Spanish",
+   "date": "2009-05-19",
+   "group": null,
+   "passage": "The Voice of Kabbalah ( http://files.kab.co.il/files/spa_2009-05-03_newspaper_la-voz-de-la-cabala-07.pdf"
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "2-243322",
+   "score": 43.155,
+   "title": "What Separates Us From Happiness?",
+   "date": "2021-08-24",
+   "group": null,
+   "passage": "www.ipsos.com/sites/default/files/ct/news/documents/2021-07/What%20Worries%20the%20World%20July%202021.pdf"
+  },
+  {
+   "rank": 15,
+   "result_type": "posts",
+   "uid": "2-319",
+   "score": 41.216,
+   "title": "How Much Time Per Day Is Needed to Attain Spirituality?",
+   "date": "2008-05-04",
+   "group": null,
+   "passage": "from the chapter “Proper Study” in the book The Path of Kabbalah: Revealing the Hidden Wisdom ( Free PDF"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "pU2YajQU",
+    "title": "Почему не работают молитвы",
+    "content_type": "CLIP",
+    "date": "2022-12-15",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0",
+     "1"
+    ],
+    "similarity": 0.996
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-347652",
+    "title": "Почему не работают молитвы",
+    "content_type": null,
+    "date": "2025-08-28",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0",
+     "1"
+    ],
+    "similarity": 0.996
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-347561",
+    "title": "Почему не работают молитвы (клип)",
+    "content_type": null,
+    "date": "2025-08-26",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0",
+     "1"
+    ],
+    "similarity": 0.921
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "aGPI9u56",
+    "title": "Почему молитва называется работой?",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-05-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.734
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-317883",
+    "title": "Работать над молитвой",
+    "content_type": null,
+    "date": "2023-09-14",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.671
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-227024",
+    "title": "Отвечает ли Творец на молитвы?",
+    "content_type": null,
+    "date": "2018-05-24",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0",
+     "2"
+    ],
+    "similarity": 0.638
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "vQPE5MjV",
+    "title": "Сила молитвы",
+    "content_type": "LIKUTIM",
+    "date": "2025-10-04",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.633
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-333121",
+    "title": "Молитва нищего",
+    "content_type": null,
+    "date": "2024-08-12",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.59
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "j0SilgPE",
+    "title": "Молитва многих",
+    "content_type": "LIKUTIM",
+    "date": "2019-05-04",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.571
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "U8pL6Luv",
+    "title": "Молитва",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-06-11",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.569
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "0nZpYzNj",
+    "title": "Рабаш > Статьи > Кто является причиной молитвы",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2",
+     "3"
+    ],
+    "similarity": 0.568
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "LivJYSPb",
+    "title": "Совершенная молитва",
+    "content_type": "LIKUTIM",
+    "date": "2025-10-04",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.558
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "0ggzZW8B",
+    "title": "Молитва – это вся жизнь",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2025-07-05",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.543
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "RKirgcZE",
+    "title": "Молитва многих для раскрытия Одного",
+    "content_type": "LIKUTIM",
+    "date": "2025-05-06",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.533
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-188414",
+    "title": "Молитва каббалистов",
+    "content_type": null,
+    "date": "2016-06-21",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.53
+   }
+  ]
+ },
+ "seconds": 12.99,
+ "tool": "gather",
+ "arguments": {
+  "query": "почему не работают молитвы",
+  "language": "ru",
+  "size": 15,
+  "alternative_queries": [
+   "молитва не работает",
+   "почему Творец не отвечает на молитву",
+   "ответ на молитву"
+  ],
+  "semantic": false
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 49
+}

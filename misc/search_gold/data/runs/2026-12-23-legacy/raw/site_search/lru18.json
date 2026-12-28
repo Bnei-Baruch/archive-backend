@@ -1,0 +1,182 @@
+{
+ "query": {
+  "id": "lru18",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "песах",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Holidays",
+  "weight": 86.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events/holidays?holidays=RWqjxgkj",
+    "result_type": "landing_pages",
+    "uid": "holidays",
+    "filters": "holidays=RWqjxgkj",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs?topic=g3ml0jum_1nyptSIo_RWqjxgkj",
+    "result_type": "tags",
+    "uid": "RWqjxgkj",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.38,
+ "total": 1508,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "holidays",
+   "score": 3000,
+   "title": "landing page: holidays",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "3Y2Hrv3U",
+   "score": 3000,
+   "title": "Рашби > Зоар > Том 11 > Песах",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "3Y2Hrv3U",
+   "score": 2940,
+   "title": "Рашби > Зоар > Том 11 > Песах",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "38uamvNv",
+   "score": 1172.127,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "EdWb7H1g",
+   "score": 1160.406,
+   "title": "",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "zxWHpUXv",
+   "score": 180.71,
+   "title": "Песах",
+   "date": "2026-04-08",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "a0K75AVw",
+   "score": 168.66,
+   "title": "Песах",
+   "date": "2023-04-12",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 8,
+   "result_type": "tags",
+   "uid": "RWqjxgkj",
+   "score": 154.5,
+   "title": "Традиция Израиля - Праздники Израиля - Песах",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "tags",
+   "uid": "RWqjxgkj",
+   "score": 154.5,
+   "title": "Традиция Израиля - Праздники Израиля - Песах",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 10,
+   "result_type": "sources",
+   "uid": "VTh4GHZb",
+   "score": 147.185,
+   "title": "Рашби > Зоар > Том 7 > Пинхас > Праздник Песах",
+   "date": null,
+   "group": null,
+   "passage": "Праздник Песах 703) «„А в первый месяц”. Спрашивает: „Что значит – первый?” … (До сих пор Раайа меэмана) 721) «Рабби Хия провозгласил: „В четырнадцатый день месяца – Песах Творцу … „Поэтому тому, кто ест хамец в Песах, она”, эта некева, „приближает смерть его, и пусть знает, что он"
+  },
+  {
+   "rank": 11,
+   "result_type": "sources",
+   "uid": "pyJnMXn6",
+   "score": 147.185,
+   "title": "Рашби > Зоар > Том 7 > Беалотха > Второй Песах",
+   "date": null,
+   "group": null,
+   "passage": "Второй Песах 65) «\"Пусть совершают сыны Исраэля Песах в срок\". … Но \"это несравнимо с тем, кто принимает Песах в срок. В чем причина? … А тот, кто принимает Песах по истечении срока, опускается сверху вниз."
+  },
+  {
+   "rank": 12,
+   "result_type": "sources",
+   "uid": "vAlA47x2",
+   "score": 140.584,
+   "title": "Рашби > Зоар > Том 7 > Беалотха > Песах в назначенное время и второй Песах",
+   "date": null,
+   "group": null,
+   "passage": "Песах в назначенное время и второй Песах 56) «\"И говорил Творец, обращаясь к Моше в пустыне Синай, во … И отвечает: \"Но это было во второй год, и Исраэль думали, что Песах действует только в Египте. … \"Именно поэтому\" предостерег \"в пустыне Синай, во второй год, установить им Песах во все поколения\"»."
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "ydMTRnMV",
+   "score": 134.096,
+   "title": "Рашби > Зоар > Том 8 > Ки тецэ > Песах, квасное, опресноки",
+   "date": null,
+   "group": null,
+   "passage": "Песах, квасное, опресноки 134) «„Верный пастырь, келим (посуда) праздника Песах, – когда господствует … никто посторонний не должен есть святое”; „а посторонний, приблизившийся, умерщвлен будет”». 135) «„Песах … Рашби > Зоар > Том 8 > Ки тецэ > Песах, квасное, опресноки"
+  },
+  {
+   "rank": 14,
+   "result_type": "sources",
+   "uid": "6gw77tds",
+   "score": 123.146,
+   "title": "Бааль Сулам > Шамати > 141. По поводу праздника Песах",
+   "date": null,
+   "group": null,
+   "passage": "По поводу праздника Песах Услышано Праздник Песах указывает на мохин де-хая. … Бааль Сулам > Шамати > 141. По поводу праздника Песах"
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "pbz1cNf7",
+   "score": 122.584,
+   "title": "Рабаш > Статьи > Что означает, что для того, кто был в дальнем пути, Песах откладывается на второй Песах, в духовной работе",
+   "date": null,
+   "group": null,
+   "passage": "Рабаш > Статьи > Что означает, что для того, кто был в дальнем пути, Песах откладывается на второй Песах, в духовной работе"
+  }
+ ]
+}

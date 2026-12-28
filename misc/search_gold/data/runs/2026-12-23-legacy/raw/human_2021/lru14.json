@@ -1,0 +1,11 @@
+{
+ "query": {
+  "id": "lru14",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "Радио-версия блога Михаэля Лайтмана",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": []
+}

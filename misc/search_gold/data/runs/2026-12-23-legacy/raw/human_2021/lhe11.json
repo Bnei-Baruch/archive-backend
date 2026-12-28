@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lhe11",
+  "kind": "legacy",
+  "language": "he",
+  "query": "כנס",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 0,
+   "title": "landing page: conventions",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

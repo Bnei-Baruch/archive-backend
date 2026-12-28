@@ -64,10 +64,11 @@ def run_one(base, q, deb, max_wait):
 
 
 QUERIES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "queries.json")
+QUERIES_PATH = None  # --queries, e.g. data/queries_legacy.json
 
 
 def load_queries():
-    d = json.load(open(QUERIES, encoding="utf-8"))
+    d = json.load(open(QUERIES_PATH or QUERIES, encoding="utf-8"))
     return d["queries"] if isinstance(d, dict) else d
 
 
@@ -156,6 +157,8 @@ def add_passages(rows, collection="archive_chunks_v2"):
 def cmd_score(a):
     labels = gold.load_labels(gold.DEFAULT_LABELS)
     per_name = shown(a.run)
+    if a.names:
+        per_name = {k: v for k, v in per_name.items() if k in a.names.split(",")}
     qids = sorted(set.intersection(*[set(v) for v in per_name.values()])) if per_name else []
     print("queries in every run: %s" % ",".join(qids))
     print("%-12s %7s %6s %6s %6s %8s %8s" % ("run", "nDCG10", "P2@10", "P1@10", "shown", "ungraded", "seconds"))
@@ -194,7 +197,12 @@ def main():
     t.add_argument("--depth", type=int, default=10)
     s = sub.add_parser("score")
     s.add_argument("run")
+    s.add_argument("--names", default="", help="comma-separated e2e/<name> runs to compare (default: all)")
+    for sp in (r, t, s):
+        sp.add_argument("--queries", help="query file (default data/queries.json)")
     a = p.parse_args()
+    global QUERIES_PATH
+    QUERIES_PATH = a.queries
     {"run": cmd_run, "todo": cmd_todo, "score": cmd_score}[a.cmd](a)
 
 

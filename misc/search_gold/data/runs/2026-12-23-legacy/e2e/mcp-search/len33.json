@@ -1,0 +1,177 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "sources",
+    "mdb_uid": "ZUAiL2wT",
+    "title": "שונות > תהילים > תהילים פרק א",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "O4R8TF2s",
+    "title": "Baal HaSulam > A Sage’s Fruit - Talks (heb) > A Psalm of Asaph",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "fQl2m75K",
+    "title": "Psalms",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "NlESBGzL",
+    "title": "Various > Psalms - Tehilim",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "fkhnCgy3",
+    "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Ki Tisa > Explaining the Psalm “The Heavens Tell”",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "Explaining the Psalm “The Heavens Tell”\n56. “The heavens tell the glory of God.” “Heavens” is ZA."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "mVOa4vZh",
+    "title": "Michael Laitman > Summaries of Psalms (rus)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "XmZdDMdS",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Summaries of Psalms (rus)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "c1z8fUea",
+    "title": "Rashbi > Zohar for All > Vol. 5 > Truma [Donation] > A Psalm, a Song for the Sabbath Day",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "A Psalm, a Song for the Sabbath Day\n214) “A psalm, a song for the Sabbath day.”"
+     },
+     {
+      "text": "This is “A psalm, a song.”"
+     },
+     {
+      "text": "This is why it is written, “A psalm, a song for the Sabbath day,” when Malchut praises ZA, who is called"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "TdxXtcqf",
+    "title": "Michael Laitman > Summaries of Psalms for Twitter (rus)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "uspRWF11",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Summaries of Psalms for Twitter (rus)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "PW905OyJ",
+    "title": "Baal HaSulam > Shamati > 101. A Commentary on the Psalm, “For the Winner over Roses”",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "4J0HCOhJ",
+    "title": "Psalms",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2010-04-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "LcvoBxcv",
+    "title": "Baal HaSulam > Poems of Baal HaSulam > A Psalm – His Foundation Is in the Mountains of Holiness",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [
+     {
+      "text": "A Psalm – His Foundation Is in the Mountains of Holiness\nThe light of Atzilut is sublime and pure\nIt"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.35,
+ "tool": "search",
+ "arguments": {
+  "query": "psalm",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

@@ -1,0 +1,42 @@
+{
+ "query": {
+  "id": "lhe09",
+  "kind": "legacy",
+  "language": "he",
+  "query": "פרשת השבוע",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "FMekSMpp",
+   "score": 0,
+   "title": "פרשת השבוע",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "פירושים מרתקים על פרשות השבוע, על הקשרן לחיים של כל אחד ואחד ועל השינוי שהלימוד שלהן מחולל באדם."
+  },
+  {
+   "rank": 2,
+   "result_type": "collections",
+   "uid": "yGQYLsbV",
+   "score": 0,
+   "title": "פרשת השבוע (עם שמואל וילוז'ני)",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "פירושים מרתקים על פרשות השבוע, על הקשרן לחיים של כל אחד ואחד ועל השינוי שהלימוד שלהן מחולל באדם. שיחות מיוחדות עם הרב ד\"ר מיכאל לייטמן ושמואל וילוז'ני"
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "4D87X3Oo",
+   "score": 0,
+   "title": "פרשת השבוע (עם גיל קופטש)",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "גיל קופטש משוחח עם הרב לייטמן על פרשת השבוע ומגלה את המשמעות הפנימית המסתתרת מאחורי הסיפורים המוכרים. בשיחה משולבים קטעים נבחרים מספר הזוהר"
+  }
+ ]
+}

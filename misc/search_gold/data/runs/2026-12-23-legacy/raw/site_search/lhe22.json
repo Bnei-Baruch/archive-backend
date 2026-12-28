@@ -1,0 +1,173 @@
+{
+ "query": {
+  "id": "lhe22",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הפצה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "הפצה",
+  "weight": 39.33333333,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "group the dissemination lessons/lectures",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.34,
+ "total": 10603,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tags",
+   "uid": "9gyhmpjt",
+   "score": 837.917,
+   "title": "חכמת הקבלה - מהי קבלה - הפצת חכמת הקבלה",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "9gyhmpjt",
+   "score": 837.917,
+   "title": "חכמת הקבלה - מהי קבלה - הפצת חכמת הקבלה",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "PGWxQW0w",
+   "score": 826.451,
+   "title": "חכמת החיבור - נשים - הפצה לנשים",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "1NxJ60lo",
+   "score": 560.368,
+   "title": "שונות > מתחברים אל המקור > חשיבות הפצת חכמת הקבלה",
+   "date": null,
+   "group": null,
+   "passage": "חשיבות הפצת חכמת הקבלה 1."
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "8NCoFu0Q",
+   "score": 551.931,
+   "title": "מפגש הפצה ארצי: המקובלים - דוגמה והשראה להפצת חכמת הקבלה",
+   "date": "2022-08-18",
+   "group": null,
+   "passage": "מפגש הפצה ארצי: המקובלים - דוגמה והשראה להפצת חכמת הקבלה"
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "YvPKKaEd",
+   "score": 504.614,
+   "title": "חובת הפצת חכמת הקבלה לרבים",
+   "date": "2020-06-18",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "collections",
+   "uid": "FTflQfDk",
+   "score": 494.651,
+   "title": "כנס הפצה: טקס פרסי ״הדור האחרון״ להפצת חכמת הקבלה",
+   "date": "2022-01-27",
+   "group": null,
+   "passage": "כנס הפצה: טקס פרסי ״הדור האחרון״ להפצת חכמת הקבלה"
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "SDIcTG3Z",
+   "score": 485.816,
+   "title": "חשיבות הפצת חכמת הקבלה לעולם ",
+   "date": "2019-07-28",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 9,
+   "result_type": "collections",
+   "uid": "hmDBXsF4",
+   "score": 468.676,
+   "title": "כרטיס לרוחניות. כנס הפצה",
+   "date": "2022-06-26",
+   "group": null,
+   "passage": "כרטיס לרוחניות. כנס הפצה"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "4r9IYtE2",
+   "score": 435.934,
+   "title": "כנס הפצה וירטואלי \"הדור האחרון\"",
+   "date": "2021-03-14",
+   "group": null,
+   "passage": "כנס הפצה וירטואלי \"הדור האחרון\""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "S23CM8uZ",
+   "score": 428.86,
+   "title": "כוח ההפצה הפנימית של העשירייה",
+   "date": "2024-08-30",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "collections",
+   "uid": "9qyIVuKw",
+   "score": 420.327,
+   "title": "כנס הפצה: ״להפיץ או לא להפיץ? זאת השאלה!״",
+   "date": "2021-08-01",
+   "group": null,
+   "passage": "כנס הפצה: ״להפיץ או לא להפיץ? זאת השאלה!״"
+  },
+  {
+   "rank": 13,
+   "result_type": "collections",
+   "uid": "ZyMLp9Pb",
+   "score": 396.207,
+   "title": "מחלקות הפצה",
+   "date": "2022-08-27",
+   "group": null,
+   "passage": "מחלקות הפצה"
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "quEpDLnL",
+   "score": 375.178,
+   "title": "אירוע חיבור והפצה \"מפיצים למחר טוב יותר\"",
+   "date": "2023-03-31",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 15,
+   "result_type": "collections",
+   "uid": "2phv3n8N",
+   "score": 348.571,
+   "title": "עולים לדרגת בינה - יום עיון על שילוב בינה מלאכותית בהפצה",
+   "date": "2024-11-08",
+   "group": null,
+   "passage": ""
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "query": {
+  "id": "lhe23",
+  "kind": "legacy",
+  "language": "he",
+  "query": "חיים חדשים זוגיות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": []
+}

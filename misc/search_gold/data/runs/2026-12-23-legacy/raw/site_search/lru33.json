@@ -1,0 +1,176 @@
+{
+ "query": {
+  "id": "lru33",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "сочи",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Group from world KLI",
+  "weight": 23.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/events?location=Russia%7CSochi",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "filters": "location=Russia%7CSochi",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.27,
+ "total": 869,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 3000,
+   "title": "landing page: conventions",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "conventions",
+   "score": 1449.614,
+   "title": "landing page: conventions",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "collections",
+   "uid": "Awad7tR0",
+   "score": 130.843,
+   "title": "Конгресс в Сочи 2014 август",
+   "date": "2014-08-25",
+   "group": null,
+   "passage": "Конгресс в Сочи 2014 август"
+  },
+  {
+   "rank": 4,
+   "result_type": "collections",
+   "uid": "ebVfipJT",
+   "score": 91.433,
+   "title": "Конгресс в Сочи 2014 июль",
+   "date": "2014-07-14",
+   "group": null,
+   "passage": "Конгресс в Сочи 2014 июль"
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "AzdRGW6L",
+   "score": 91.311,
+   "title": "Конгресс в Сочи 2014 июнь",
+   "date": "2014-06-10",
+   "group": null,
+   "passage": "Конгресс в Сочи 2014 июнь"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "CG8SBL8A",
+   "score": 82.57,
+   "title": "Конгресс в Сочи. Беседа по итогам работы в Сочи",
+   "date": "2014-06-09",
+   "group": null,
+   "passage": "Конгресс в Сочи. Беседа по итогам работы в Сочи"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "GXZmv0in",
+   "score": 73.089,
+   "title": "Трапеза: Объединение,которое было в Сочи.",
+   "date": "2014-08-29",
+   "group": null,
+   "passage": "Трапеза: Объединение,которое было в Сочи."
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "9EybNmN8",
+   "score": 71.964,
+   "title": "Конгресс в Сочи. Урок 3",
+   "date": "2014-08-25",
+   "group": null,
+   "passage": "Конгресс в Сочи. Урок 3"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "Qty4cy5x",
+   "score": 71.964,
+   "title": "Конгресс в Сочи. Урок 4",
+   "date": "2014-08-25",
+   "group": null,
+   "passage": "Конгресс в Сочи. Урок 4"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "a5Dn9gPK",
+   "score": 71.964,
+   "title": "Конгресс в Сочи. Урок 2",
+   "date": "2014-08-25",
+   "group": null,
+   "passage": "Конгресс в Сочи. Урок 2"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "dunByMxn",
+   "score": 71.961,
+   "title": "Конгресс в Сочи. Урок 1",
+   "date": "2014-08-24",
+   "group": null,
+   "passage": "Конгресс в Сочи. Урок 1"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "O9CPmVOW",
+   "score": 71.744,
+   "title": "Конгресс в Сочи. Урок 3",
+   "date": "2014-06-10",
+   "group": null,
+   "passage": "Конгресс в Сочи. Урок 3"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "YBLRUA3V",
+   "score": 71.744,
+   "title": "Конгресс в Сочи. Урок 2",
+   "date": "2014-06-10",
+   "group": null,
+   "passage": "Конгресс в Сочи. Урок 2"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "jXnKXbRv",
+   "score": 71.741,
+   "title": "Конгресс в Сочи. Трапеза 4",
+   "date": "2014-06-09",
+   "group": null,
+   "passage": "Конгресс в Сочи. Трапеза 4"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "rYOPjPpQ",
+   "score": 71.741,
+   "title": "Конгресс в Сочи. Трапеза 1",
+   "date": "2014-06-09",
+   "group": null,
+   "passage": "Конгресс в Сочи. Трапеза 1"
+  }
+ ]
+}

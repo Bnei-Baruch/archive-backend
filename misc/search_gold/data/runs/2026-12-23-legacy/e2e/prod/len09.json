@@ -1,0 +1,226 @@
+{
+ "session_id": "e136f839f02b0dcabd8b7b2075dfe4cc",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "e136f839f02b0dcabd8b7b2075dfe4cc",
+  "cache_hit": false,
+  "query": "arvut",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 34089,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "WplihQSr",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Mutual guarantee (Arvut)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Basic concepts and terms in  Kabbalah",
+    "date": "2022-07-17",
+    "original_language": "he",
+    "reason": "Unit titled \"Mutual guarantee (Arvut)\" by Michael Laitman directly explains the term, giving an accessible introduction for a broad audience.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Mutual guarantee (<em>Arvut</em>)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "itcVAcFn",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > Articles > The Arvut (Mutual Guarantee)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam's article \"The Arvut (Mutual Guarantee)\" is the direct primary source on the term and matches the query exactly.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Baal HaSulam &gt; Articles &gt; The <em>Arvut</em> (Mutual Guarantee)"
+     },
+     {
+      "field": "content.language",
+      "text": "This is to speak of the <em>Arvut</em> [mutual guarantee], when all of Israel became responsible for one another"
+     },
+     {
+      "field": "content.language",
+      "text": "On the positive side, if they keep the <em>Arvut</em> to the point that each one cares and satisfies the needs"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-328337",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Thirst for Arvut",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-05-31",
+    "original_language": "en",
+    "reason": "Blog post \"Thirst for Arvut\" discusses the concept directly in a question-and-answer format.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Thirst for <em>Arvut</em>"
+     },
+     {
+      "field": "content",
+      "text": "*Answer:* In myself and in the group there is no power to accept this force called <em>Arvut</em>."
+     },
+     {
+      "field": "content",
+      "text": "*Question:* Does <em>Arvut</em> mean that we are guarantors for one another through the Creator ?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-327918",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Thinking about Arvut",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-05-21",
+    "original_language": "en",
+    "reason": "Blog post \"Thinking about Arvut\" discusses the concept directly, including its role in the group.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Thinking about <em>Arvut</em>"
+     },
+     {
+      "field": "content",
+      "text": "spoke about those who have studied Kabbalah for many years and still don’t hear that the main thing is <em>Arvut</em>"
+     },
+     {
+      "field": "content",
+      "text": "If our direction, like a team, is the necessity of <em>Arvut</em> , then there can be no one extra inside: either"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WRdWlcuV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Arvut In The Ten",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-09-24",
+    "original_language": "he",
+    "reason": "Unit \"Arvut In The Ten\" applies the concept of Arvut to the group practice of connection, a closely related lesson.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Arvut</em> In The Ten"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YtJx4Tii",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Various > Connecting to the Source > Arvut",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Source entry titled \"Arvut\" under Connecting to the Source, a direct match for the term in the source collection.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Various &gt; Connecting to the Source &gt; <em>Arvut</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6zlJ4KJH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. The Arvut (modified)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Summary of Baal HaSulam's writing on The Arvut (modified), a direct source-based treatment of the term.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. The <em>Arvut</em> (modified)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "IILb9nI3",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. The Giving of the Torah. The Arvut (modified) (3)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Summary of Baal HaSulam's \"The Giving of the Torah\" section on The Arvut (modified), covering the term in its original context.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Michael Laitman &gt; Summaries of articles and letters of Baal HaSulam &gt; Baal HaSulam. The Giving of the Torah. The <em>Arvut</em> (modified) (3)"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "len09",
+  "kind": "legacy",
+  "language": "en",
+  "query": "arvut",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נושא בקבלה",
+  "weight": 328.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/itcVAcFn",
+    "result_type": "sources",
+    "uid": "itcVAcFn",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_qMeV5M3Y_itcVAcFn",
+    "result_type": "sources",
+    "uid": "itcVAcFn",
+    "missing": false
+   },
+   {
+    "raw": "Excerpts on topic: Arvut",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:04:32"
+}

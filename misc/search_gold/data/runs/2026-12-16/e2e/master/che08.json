@@ -1,0 +1,908 @@
+{
+ "session_id": "8d99a41eac4af9def2985c28bf475d6e",
+ "seconds": 30.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "8d99a41eac4af9def2985c28bf475d6e",
+  "cache_hit": false,
+  "query": "איך להתפלל נכון על חבר",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"להתפלל על חבר\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"prayer for a friend\",\"size\":12,\"language\":\"en\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"תפילה על החבר\",\"size\":12,\"language\":\"he\",\"filters\":{\"content_type\":[\"SOURCE\",\"ARTICLE\"]}}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11886,
+     "input_tokens": 11398,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 488,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 6166
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 51169,
+     "input_tokens": 51118,
+     "cached_input_tokens": 11394,
+     "uncached_input_tokens": 2,
+     "output_tokens": 51,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 924
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 105337,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "QcspKW3K",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן - רק להגיע לתפילה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2023-05-24",
+    "original_language": "he",
+    "reason": "שיחה עם הרב לייטמן שעוסקת ישירות באיך להתפלל על החבר ואיך לפתח את היכולת להיות בתפילה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "איך אתה מפתח את היכולת הזאת <em>להתפלל</em> <em>על</em> <em>החבר</em>, להיות <em>בתפילה</em>, איך לפתח את זה?\nזה הרגל."
+     },
+     {
+      "field": "content.language",
+      "text": "כשאתה חושב <em>על</em> <em>החבר</em>, אתה חושב קודם כל <em>על</em> מטרת הבריאה, אחר כך <em>על</em> המרכיבים שלה, ואז איך <em>לחבר</em> את כולם לבורא"
+     },
+     {
+      "field": "content.language",
+      "text": "רואי: אבל לגבי היכולת להיות <em>בתפילה</em>, אני פשוט רואה שהמון זמן בחיים עובר, ואין <em>תפילה</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "o2eVmlpS",
+    "origin": "original",
+    "result_type": "units",
+    "title": "להיות צינור ללב החבר",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2022-09-17",
+    "original_language": "he",
+    "reason": "ליקוטי מקובלים בנושא להיות צינור ללב החבר, הכולל ציטוטים ממקורות כמו בעל הסולם על כך שהמתפלל על חברו נענה תחילה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "(<em>בעל</em> הסולם. \"הקדמה לספר פנים מאירות ומסבירות\", אות כ\"ב)\n\n2. המתפלל <em>על</em> חברו הוא נענה תחילה."
+     },
+     {
+      "field": "content.language",
+      "text": "ליקוטי מקובלים בנושא: להיות צינור ללב <em>החבר</em>\n\n1."
+     },
+     {
+      "field": "content.language",
+      "text": "אבל <em>על</em> חבירו הוא נענה מהרה, וכל אחד יש לו <em>להתפלל</em> בעד חבירו, ונמצא זה פועל לזה חפצו וזה לזה, עד שכולם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HuP7rYUd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 5 - תפילה בעשירייה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-11",
+    "original_language": "he",
+    "reason": "שיעור על תפילה בעשירייה, הכולל שאלה ישירה על אופן התפילה הנכון על החבר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: אז <em>איך</em> אדם מודד את <em>התפילה</em> שלו? <em>איך</em> הוא  יודע עכשיו אם הוא <em>בתפילה</em>, לא <em>תפילה</em>, ואם זה <em>נכון</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>איך</em> <em>להתפלל</em> <em>נכון</em> <em>על</em> גשמיות <em>החבר</em> כדי שזאת תהיה <em>תפילה</em> אמיתית?"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמידה: <em>איך</em> להתנהל בעשירייה עם הקושי <em>להתפלל</em> בכוונה, כשהגוף והדעת מתנגדים <em>לתפילה</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "b5trlQfl",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, קכא. היתה כאניות סוחר",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-12-19",
+    "original_language": "he",
+    "reason": "בעל הסולם, שיעור שעוסק ישירות בשאלה כיצד להתפלל עבור החבר גם כשההתנהגות שלו מעצבנת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>איך</em> <em>להתפלל</em> עבור <em>החבר</em> אם ההתנהגות של <em>החבר</em> מעצבנת אותנו?"
+     },
+     {
+      "field": "content.language",
+      "text": "זה מצוין שההתנהגות של <em>החבר</em> מעצבנת אתכם, כי יש לכם עבור מה <em>להתפלל</em>, מה לבקש מהבורא."
+     },
+     {
+      "field": "content",
+      "text": "שאלה: במאמר נאמר שהאדם נמצא בשפלות, משה בשפלות, ובעל הסולם כותב <em>על</em>  ברכה וזיכוך, וזה לא כל כך ברור <em>איך</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "UXYE5nan",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 2 - ערבות בתוך העשירייה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-06-04",
+    "original_language": "he",
+    "reason": "שיעור על ערבות בתוך העשירייה שעוסק ישירות בשאלה כיצד להתפלל עבור החבר ולא על עצמו.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "זה יותר <em>נכון</em> מלבקש <em>על</em> התיקון של הקלקול שלי?\nלא. אני צריך <em>להתפלל</em> עבור <em>החבר</em> ולא <em>על</em> עצמי."
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: מהי העדות לכך, שכשאני מתפלל אבין <em>שנכון</em> יותר <em>להתפלל</em> <em>על</em> החברים ולא <em>על</em> עצמי, מה נותן לי את ההבנה הזאת"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: כשאני רואה <em>שהחבר</em> ויתר <em>על</em> כל מיני דברים ברוחניות, ויתר <em>על</em> הפצה נניח, האם אני יכול <em>להתפלל</em> <em>על</em> דברים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-294031",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "In Prayer for a Friend",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2023-11-10",
+    "original_language": "en",
+    "reason": "מאמר ישיר בשם \"תפילה לחבר\" שעוסק בשאלה כיצד להתפלל על חבר, כולל השאלות והתשובות על המשמעות והכוונה של התפילה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Such <em>a</em> <em>prayer</em> does not necessarily have to be in joy, although <em>prayer</em> <em>for</em> <em>a</em> sick person still includes"
+     },
+     {
+      "field": "content",
+      "text": "*Answer:* It goes without saying that we pray <em>for</em> <em>a</em> <em>friend</em> because by doing it we want to transfer our"
+     },
+     {
+      "field": "content.language",
+      "text": "://laitman.com/wp-content/gallery/interview-mode500-700/Laitman_507_03.jpg ) Question:* Praying for <em>friends</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-314539",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Prayer for the Friend",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-09-24",
+    "original_language": "en",
+    "reason": "מאמר \"תפילה לחבר\" שעוסק בדרך התפילה על חבר, במשמעות הרוחנית שלה ובקשר בינה לבין בושה והחסרון האישי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "His <em>Friend</em>”\n\nRelated Material:\nNever Ask <em>for</em> Yourself\nIn <em>Prayer</em> <em>for</em> <em>a</em> <em>Friend</em>\nThe One Who Prays <em>For</em> His"
+     },
+     {
+      "field": "content.language",
+      "text": "”\n\nRelated Material:\nNever Ask for Yourself\nIn <em>Prayer</em> for a <em>Friend</em>\nThe One Who Prays For His <em>Friend</em> Receives"
+     },
+     {
+      "field": "content",
+      "text": "<em>a</em> <em>friend</em> receives an answer first (Rabash, Assorted Notes , 454, “ He Who Prays <em>for</em> His <em>Friend</em> ( https"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sTDlN8kg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "תפילת רבים",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2023-07-02",
+    "original_language": "he",
+    "reason": "ליקוטי מקובלים על תפילת רבים, הכולל מקורות על כך שהמתפלל על חברו נענה תחילה ועל חשיבות התפילה עבור הכלל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ליקוטי מקובלים בנושא: <em>תפילת רבים</em>\n\n1."
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 7 \"חשיבותה של <em>תפילת רבים\"</em> 1986)\n\n2."
+     },
+     {
+      "field": "content",
+      "text": "אסור ליחיד לצאת מהכלל, ולבקש <em>על</em> עצמו, אפילו לעשות נחת רוח ליוצרו, זולת <em>על</em> הכלל כולו. [...]"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "iglvhogQ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "לעורר את העשירייה לבורא",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2025-12-31",
+    "original_language": "he",
+    "reason": "ליקוטי מקובלים על עירור העשירייה לבורא, הכולל את הכלל שהמתפלל על חברו נענה תחילה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "פירוש, כי האדם המתפלל <em>על</em> חברו נעשה צינור ההשפעה, להשפיע לחברו, <em>שעל</em> ידו הולכת השפע <em>ובעל</em> כורחו הוא נענה"
+     },
+     {
+      "field": "content.language",
+      "text": "אנחנו נתאספנו כאן, לתת יסוד <em>על</em> בנין חברה, לכל אלה המעונינים ללכת בדרכו ובשיטתו של <em>בעל</em> הסולם זצ\"ל, שהיא"
+     },
+     {
+      "field": "content.language",
+      "text": "היוצא מזה, עליך לעורר לב החברים עד שתהא השלהבת עולה מאליה, כמו שאמרו חז\"ל <em>על</em> \"בהעלותך את הנרות\", <em>ועל</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0TXLKxmm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "תפילה מתוך עשירייה",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2026-01-16",
+    "original_language": "he",
+    "reason": "ליקוטי מקולים על תפילה מתוך עשירייה, שעוסק בתפילת רבים ובתפילה עבור החברה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "בית <em>התפילה</em> נקרא בית הכנסת <em>על</em> ששם מתכנסים כל הנפשות <em>על</em> ידי <em>התפילה</em> שמתפללין שם."
+     },
+     {
+      "field": "content.language",
+      "text": "וזה סוד <em>תפילה</em> בציבור, שאסור ליחיד לצאת מהכלל, ולבקש <em>על</em> עצמו, אפילו לעשות נחת רוח ליוצרו, זולת <em>על</em> הכלל"
+     },
+     {
+      "field": "content.language",
+      "text": "ליקוטי מקובלים בנושא: <em>תפילה</em> מתוך עשירייה\n\n1."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rci4WP0I",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מתפילת העשירייה לתפילה של העשירייה עבור העולם",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2020-08-15",
+    "original_language": "he",
+    "reason": "שיעור על המעבר מתפילת העשירייה לתפילה עבור העולם, שמביא את הכלל על המתפלל על חברו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "עניין \"<em>תפילת רבים\"</em> פירש אאמו\"ר זצ\"ל, מה שהאדם מתפלל עבור הרבים, זה נקרא <em>תפילת רבים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן כשהוא מתפלל עבור הכלל, נמצא <em>שעל</em> ידי <em>התפילה</em> הזו, הוא עוסק בבחינת השפעה."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן כשבא <em>להתפלל</em> ויש לו מגע עם הבורא יתברך, אזי הגם שהוא בעצמו אינו חולה עכשיו, אבל <em>על</em> בני דורו הוא יכול"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "j0SilgPE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "תפילת רבים",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2019-05-04",
+    "original_language": "he",
+    "reason": "מאמר על תפילת רבים שמביא את הכלל שכל אחד צריך להתפלל בעד חברו ושהמתפלל על חברו נענה תחילה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וכל אחד יש לו <em>להתפלל</em> בעד חבירו ונמצא זה פועל לזה חפצו וזה לזה, עד שכולם נענים."
+     },
+     {
+      "field": "content.language",
+      "text": "האדם יש לו <em>להתפלל</em> תמיד בעד חבירו, שלעצמו אין יכול לפעול כל כך, שאין חבוש מתיר עצמו מבית האסורים, אבל"
+     },
+     {
+      "field": "content.language",
+      "text": "וזה <em>תפילה</em> בציבור ובבית הכנסת דווקא, ששם מתכנסים ומתאחדים הנפשות, וזה הוא שלמות <em>התפילה</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "q9mJ563E",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רשומה 202. ענין יראה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-14",
+    "original_language": "he",
+    "reason": "רב\"ש, שיעור שעוסק בתפילה עבור החברים ובשאלה כיצד להתפלל עליהם בצורה נכונה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>איך</em> <em>להתפלל</em> בצורה נכונה עבור החברים שתהיה להם יראה? האם <em>להתפלל</em> שלי תהיה יראה?"
+     },
+     {
+      "field": "content.language",
+      "text": "אתה לא יכול <em>להתפלל</em> עבור <em>החבר</em> מתוך הכלים שלו, רק מתוך הכלים שלך."
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: אם אני מבין <em>נכון</em>, <em>התפילה</em> ליראה היא מתוכך? \nכן. \n\nתלמיד: היא עבורך? \nכן."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "s4LiShw6",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כל תפילות העולם - קטעים נבחרים מתוך \"זוהר לעם\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-01-14",
+    "original_language": "he",
+    "reason": "קטעים נבחרים מזוהר לעם העוסקים בתפילה, כולל איך להתפלל ואיך לבקש עבור החברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "הבורא הוא שצריך ללמד אותנו את <em>התפילה</em> <em>איך</em> לבקש, <em>איך</em> <em>להתפלל</em>, <em>איך</em> להגיע למצב שאנחנו נמצאים מולו ומבקשים."
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: בשיעור הקודם <em>על</em> <em>התפילה</em> <em>חבר</em> ביקש המלצה <em>איך</em> לחדש את <em>התפילה</em> בעשירייה, והמלצת לו לחפש קטעים מהסידור"
+     },
+     {
+      "field": "content",
+      "text": "שאלה: <em>איך</em> <em>חבר</em> יכול לבקש בצורה המועילה ביותר <em>על</em> כל 15 החברים בעשירייה שלו אם העיניים אומרות דבר אחד והלב"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2aKpcCv9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ערבות בדרך ללשמה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-12-31",
+    "original_language": "he",
+    "reason": "שיעור על ערבות שעוסק בתפילה עבור החבר ובשאלה כיצד לדעת אם מתפללים נכון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: האם יש דרגת חיבור כזו שבה אדם יכול להרגיש מה חסר <em>בתפילה</em> של <em>החבר</em>?\nכן.\n\nתלמיד: <em>איך</em> מגיעים לזה?"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: לא מובן לי <em>איך</em> אני מסתכל <em>על</em> <em>החבר</em> שלי ורואה בו אלוהות, את הבורא, <em>ואיך</em> אני מתיימר לחתום עליו שאני"
+     },
+     {
+      "field": "content.language",
+      "text": "אבל אתה בונה <em>על</em> זה משהו.  \n\nתלמיד: אני ממשיך <em>להתפלל</em>. אבל <em>איך</em> אני יודע אם אני מתפלל <em>נכון</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wLDjIrSm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות קל\"ב",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-11-13",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על הקדמה לתלמוד עשר הספירות, שעוסק בשאלה איך להתפלל על החבר בעשירייה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וגם אני שומע כל הזמן שנכון <em>להתפלל</em> <em>על</em> <em>החבר</em> ואז יוצא שקל לשים את עצמי בפוזיציה שמבקש <em>על</em> החברים שישיגו,"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: ובעשירייה אם אנחנו רוצים <em>להתפלל</em>, אם <em>חבר</em> בא ומדבר <em>על</em> מה שמפריע לו להתקדם, זה דבר שנכון לעשות, או"
+     },
+     {
+      "field": "content.language",
+      "text": "אם אני מזהה אצל <em>חבר</em> התנהגות שבעיניים שלי מפריעה לו להתקדם, זה נקרא שאני צריך <em>להתפלל</em> <em>על</em> הדבר הזה?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "84BlFwmZ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "כנס המדבר 2019 \"בונים חסרון משותף\", שיעור מס' 3 \"ערבות\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-02-15",
+    "original_language": "he",
+    "reason": "שיעור מכנס המדבר 2019 על ערבות, שמסביר את הכוונה בתפילה עבור החבר ואת ההבדל בינה לבין בקשה עבור עצמי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>תפילה</em>. אני מבקש שאני לא אבקש עבור עצמי. \n\n*\n\nלא לבקש עבור החברים, אלא לבקש שאני לא אבקש עבור עצמי."
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת <em>להתפלל</em> אני יכול רק עבור <em>החבר</em>, וזה כבר לא נקרא \"<em>חבר\"</em> זה נקרא \"אני\"."
+     },
+     {
+      "field": "content.language",
+      "text": "תחברו <em>תפילה</em>. תעשו, תחזרו <em>על</em> זה.\n\n*\n\nקריין: קטע מס' 7 מתוך מאמר \"הערבות\", אות י\"ז, של <em>בעל</em> הסולם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lFxIIpvZ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. צז. ענין פסולת גורן ויקב",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2016-10-16",
+    "original_language": "he",
+    "reason": "בעל הסולם, שיעור העוסק בתפילה נכונה ובשאלה על מה להתפלל בנוגע לחסרון של החבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לא, אתה לא יודע <em>על</em> מה <em>להתפלל</em> לא רק <em>איך</em> <em>להתפלל</em>.\n\nתלמיד: <em>נכון</em>, אז <em>איך</em> יודעים <em>על</em> מה <em>להתפלל</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "\"ענין פסולת גורן ויקב\"\n\n\nשאלה: רק כדי לחדד את נושא <em>התפילה</em>. הכיוון של <em>התפילה</em> ברור, החיסרון של <em>החבר</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "בגלל זה אולי יש לנו חוסר הצלחה כי אני עדיין לא יודע <em>איך</em> <em>להתפלל</em> <em>נכון</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "shcIDg1H",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. קיד. ענין תפילה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2006-11-28",
+    "original_language": "he",
+    "reason": "שיעור של בעל הסולם מתוך \"שמאטי\" בנושא התפילה, שמסביר את עבודת התפילה ואת הצורך בהשלמת החסר לפני הבורא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "It is the request <em>for</em> this lack, <em>for</em> the AHP of the Upper One, and to see his whole world as <em>a</em> good Upper"
+     },
+     {
+      "field": "content",
+      "text": "Here it seems that the Light that Reforms reaches vessels that are not ready <em>for</em> it but ask <em>for</em> <em>a</em> little"
+     },
+     {
+      "field": "content.language",
+      "text": "standing in the middle of the desert and cry, but the prayer is meticulous work with the study, with the <em>friends</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-315894",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Does Everything Really Depend on Me?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-10-15",
+    "original_language": "en",
+    "reason": "מאמר שעוסק בשאלה כיצד לדעת שהתפילה שלי נכונה, במיוחד בתפילה על בריאות של חבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "<em>Prayer</em> of Many”\n\nRelated Material:\nIn <em>Prayer</em> <em>for</em> <em>a</em> <em>Friend</em>\nThe Work Of The Creator’s Intermediary\nDoes"
+     },
+     {
+      "field": "content.language",
+      "text": "of Many”\n\nRelated Material:\nIn <em>Prayer</em> for a <em>Friend</em>\nThe Work Of The Creator’s Intermediary\nDoes The Creator"
+     },
+     {
+      "field": "content.language",
+      "text": "laitman.com/wp-content/gallery/interview-mode500-700/laitman_625_02.jpg ) Question:* How can I verify that my <em>prayer</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-320154",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Highest Reward",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-12-23",
+    "original_language": "en",
+    "reason": "מאמר שעוסק בתפילה על חבר ובהשפעתה על האדם, ומציג אותה כתגמול הגבוה ביותר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Set on the Earth”\n\nRelated Material:\nNever Ask for Yourself\nEverything Is Achieved By The Power Of <em>Prayer</em>"
+     },
+     {
+      "field": "content",
+      "text": "Engaging in <em>prayer</em> <em>for</em> <em>a</em> <em>friend</em> feels like the highest reward."
+     },
+     {
+      "field": "content",
+      "text": "However, my ego puts up <em>a</em> wall in front of me that prevents me from entering this <em>prayer</em>, and it insists"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-312919",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Prayer that is Accepted First",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-08-27",
+    "original_language": "en",
+    "reason": "מאמר בבלוג על תפילת העני ועל התפילה שמתקבלת תחילה, בשאלות ותשובות נגישות בנושא התפילה על חבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": ":\nThe <em>Prayer</em> Of The Poor\nIn <em>Prayer</em> for a <em>Friend</em>\nWhat <em>Prayer</em> Does The Creator Answer?"
+     },
+     {
+      "field": "content.language",
+      "text": "That is why it is written that the most important <em>prayer</em> is the <em>prayer</em> of the poor who feels he has nothing"
+     },
+     {
+      "field": "content",
+      "text": "*Answer:* <em>A</em> plea is probably much harder than <em>prayer</em> because it is an urgent request coming from the"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-331553",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "At the Center of the Desire for the Creator",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2025-08-02",
+    "original_language": "en",
+    "reason": "מאמר בבלוג על מרכז הרצון לבורא, שעוסק במי שמתפלל על חברו ובמשמעות התפילה עבור החבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "If <em>a</em> person who prays <em>for</em> <em>a</em> <em>friend</em> sees that the <em>friend</em> receives but he himself does not, does that indicate"
+     },
+     {
+      "field": "content",
+      "text": "*Answer:* If <em>a</em> person sees that the <em>friend</em> is investing <em>a</em> lot of energy, participating in all the actions"
+     },
+     {
+      "field": "content.language",
+      "text": "gallery/interview-mode500-700/laitman_527.jpg ) Question:* There is a saying: “One who prays for one’s <em>friend</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-310422",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Ask and Act!",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-07-19",
+    "original_language": "en",
+    "reason": "מאמר בבלוג על בקשה עבור החברים ועל התפילה בשיעור עם העשירייה, בהקשר של התפילה עבור חבר.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Convention”\n\nRelated Material:\nHow Can I Ask <em>for</em> Others\nIn <em>Prayer</em> <em>for</em> <em>a</em> <em>Friend</em>\nAsk <em>For</em> Others"
+     },
+     {
+      "field": "content.language",
+      "text": "Kabbalah Lesson 2/23/20, “Preparation for Convention”\n\nRelated Material:\nHow Can I Ask for Others\nIn <em>Prayer</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "I understand that during the lesson I should pray for my <em>friends</em> to be able to bestow to them."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ib0w1sqv",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > אגרות > אגרת נ",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "אגרת של בעל הסולם שבה הוא מורה לתלמידיו שעליהם להתפלל על חבר שנמצא במצב קשה, וזהו מקור סמכותי בנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "והגם שהיצה\"ר [שהיצר הרע] מראה לכם מִטָּתוֹ של אותו <em>חבר</em>, כלומר, שמעשיו רעים וחטאים להשי\"ת, היה עליכם <em>להתפלל</em>"
+     },
+     {
+      "field": "content",
+      "text": "כמו\"כ [כמו כן] דברי התורה שאמרתי, ושאותו <em>החבר</em> עדיין לא שמע אותם מפי, אין לדבר אודותם, ויש להבליעו בְּהַשְׂכֵּל"
+     },
+     {
+      "field": "content.language",
+      "text": "גם אין לכם להסתכל כלל וכלל אם אני מְרָחֵק בַּפֶּה ממש לאיזה <em>חבר</em>... ותדונו אותו לכף זכות, באמת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HnW0CM9V",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים > החסרון העקרי שעליו להתפלל, מהו",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר מרב\"ש על החסרון העיקרי שעליו להתפלל, שעוסק באופן התפילה וכיצד מתפללים נכון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ומשום זה <em>על</em> האדם שהולך <em>להתפלל</em> <em>על</em> רוחניות, עליו <em>להתפלל</em> <em>על</em> הכלי, שה' יתן לו כלי, שירצה להשפיע להבורא."
+     },
+     {
+      "field": "content",
+      "text": "מה שאין כן בזמן שאנו צריכים <em>להתפלל</em> <em>על</em> רוחניות, שה' ימלא את חסרונותינו, כי החסרון <em>על</em> רוחניות תהיה הסיבה"
+     },
+     {
+      "field": "content.language",
+      "text": "היוצא מהנ\"ל, החסרון אמיתי, <em>שעל</em> האדם <em>להתפלל</em> לה', צריך להיות <em>על</em> הכלי."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 63055,
+    "input_tokens": 62516,
+    "cached_input_tokens": 22702,
+    "cache_write_tokens": 39808,
+    "uncached_input_tokens": 6,
+    "output_tokens": 539,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00022701999999999998,
+    "estimated_cache_write_cost_usd": 0.004976,
+    "estimated_output_cost_usd": 0.0002695,
+    "estimated_cost_usd": 0.005473120000000001
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 42282,
+    "input_tokens": 36784,
+    "cached_input_tokens": 8565,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 28219,
+    "output_tokens": 5498,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0028219000000000004,
+    "estimated_cached_input_cost_usd": 8.565e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0027489999999999997,
+    "estimated_cost_usd": 0.00565655
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 12845,
+     "input_tokens": 11149,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 8294,
+     "output_tokens": 1696,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0008294000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000848,
+     "estimated_cost_usd": 0.0017059500000000001
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 15338,
+     "input_tokens": 13775,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 10920,
+     "output_tokens": 1563,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.001092,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0007815,
+     "estimated_cost_usd": 0.0019020500000000002
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 14099,
+     "input_tokens": 11860,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 9005,
+     "output_tokens": 2239,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0009005,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0011195,
+     "estimated_cost_usd": 0.00204855
+    }
+   ],
+   "rapid_gather_latency_ms": 7091,
+   "rapid_gathered_candidate_count": 47,
+   "rapid_classifier_result_count": 26,
+   "rapid_finalizer_result_count": 26,
+   "total_tokens": 105337,
+   "input_tokens": 99300,
+   "cached_input_tokens": 31267,
+   "cache_write_tokens": 39808,
+   "uncached_input_tokens": 28225,
+   "output_tokens": 6037,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0028225000000000004,
+   "estimated_cached_input_cost_usd": 0.00031266999999999997,
+   "estimated_cache_write_cost_usd": 0.004976,
+   "estimated_output_cost_usd": 0.0030184999999999995,
+   "estimated_cost_usd": 0.011129670000000001
+  }
+ },
+ "query": {
+  "id": "che08",
+  "kind": "idea",
+  "language": "he",
+  "query": "איך להתפלל נכון על חבר",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:25:32"
+}

@@ -1,0 +1,586 @@
+{
+ "session_id": "1096308b41e0a594fa092deaccacfb38",
+ "seconds": 304.5,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "1096308b41e0a594fa092deaccacfb38",
+  "cache_hit": false,
+  "query": "הנקודה שבלב",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 82844,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "4fWUXA74",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הנקודה שבלב",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מושגי יסוד בחכמת הקבלה",
+    "date": "2022-02-06",
+    "original_language": "he",
+    "reason": "שיעור בשם \"הנקודה שבלב\" עם הרב ד\"ר מיכאל לייטמן, שמציג את המושג בצורה נגישה לקהל רחב.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "היא קשורה <em>לנקודה</em> <em>שבלב</em>?\nהיא העיקר. <em>הנקודה</em> <em>שבלב</em> היא <em>הנקודה</em> הפנימית של <em>הלב</em> שמפעילה את <em>הלב</em>."
+     },
+     {
+      "field": "description.language",
+      "text": "מהם התנאים הנדרשים לפיתוח של <em>הנקודה</em> <em>שבלב</em>? שיחה עם הרב ד\"ר מיכאל לייטמן"
+     },
+     {
+      "field": "description.language",
+      "text": "<em>הנקודה</em> <em>שבלב</em> היא <em>הנקודה</em> הפנימית של <em>הלב</em>, הרצון הפנימי לדעת בשביל מה אני חי, זוהי תחילת הנשמה, \"חלק אלוה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "LgReKU7O",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הנקודה שבלב",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "העולם",
+    "date": "2021-06-08",
+    "original_language": "he",
+    "reason": "שיעור בשם \"הנקודה שבלב\" עם הרב ד\"ר מיכאל לייטמן, העוסק בהתעוררות הנקודה ובתנאים לפיתוחה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "למה במקורות הקבלה מתארים את <em>הנקודה</em> <em>שבלב</em> <em>כנקודה</em> שחורה?"
+     },
+     {
+      "field": "description.language",
+      "text": "שאלות נבחרות מתוך הפרק: האם <em>הנקודה</em> <em>שבלב</em> תתעורר אצל כל אדם בסופו של דבר?"
+     },
+     {
+      "field": "description.language",
+      "text": "האם אצל המקובלים <em>הנקודה</em> <em>שבלב</em> מתעוררת בשונה משאר האנשים?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VERqyPSA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, קצט. לכל איש ישראל",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-03-03",
+    "original_language": "he",
+    "reason": "שיעור יומי של מיכאל לייטמן על המאמר \"לכל איש ישראל\" של בעל הסולם, שעוסק ישירות בנקודה שבלב ובהבדל בינה לבין הלב.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "לכן בעל הסולם אומר \"לכל איש ישראל יש <em>נקודה</em> פנימית <em>שבלב</em>,\" כלומר תלוי באדם אם יש לו את זה או לא, האם הוא"
+     },
+     {
+      "field": "content",
+      "text": "לכל איש ישראל\nשמעתי ג' דחוה\"מ\n\n\"לכל איש ישראל יש <em>נקודה</em> פנימית <em>שבלב</em>, שהיא בחינת אמונה פשוטה."
+     },
+     {
+      "field": "content.language",
+      "text": "אם כך \"לכל איש ישראל יש <em>נקודה</em> פנימית <em>שבלב</em>, שהיא בחינת אמונה פשוטה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "D7vCxLJz",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, קנג. המחשבה היא תולדה מהרצון",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-06-24",
+    "original_language": "he",
+    "reason": "שיעור יומי של הרב לייטמן על כתבי בעל הסולם, שבו מוסבר ישירות מהי \"נקודה שבלב\" כרצון הראשוני לתפקיד רוחני גבוה, ומופיעים בו קטעי הגדרה ברורים למונח.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "רק <em>לב</em> אלה סתם רצונות של האדם, אבל <em>נקודה</em> <em>שבלב</em> זה הרצון לתפקיד רוחני גבוה, מה שכל אדם צריך להרגיש ולהשיג"
+     },
+     {
+      "field": "content.language",
+      "text": "ולא חשוב עם איזה רצון קטן הוא נולד, אם יש לו לפחות רצון קטן, אצלנו זה נקרא \"<em>נקודה</em> <em>שבלב\"</em>, אז אפשר להגדיל"
+     },
+     {
+      "field": "content.language",
+      "text": ", אבל ישנם רק יחידים בכל דור ודור שמגלים את זה, עד שזה יגמר בגמר התיקון, שכולם ירגישו את <em>הנקודה</em> <em>שבלב</em>,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GJAVjA98",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "שונות > מתחברים אל המקור > התעוררות הנקודה שבלב",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר בשם \"התעוררות הנקודה שבלב\" המסביר את המושג ומציג את הגדרתו מתוך כתבי הקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "התעוררות <em>הנקודה</em> <em>שבלב</em>\n1. לכל איש ישראל יש <em>נקודה</em> פנימית <em>שבלב</em>, שהיא בחינת אמונה פשוטה."
+     },
+     {
+      "field": "title",
+      "text": "שונות &gt; מתחברים אל המקור &gt; התעוררות <em>הנקודה</em> <em>שבלב</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שלכל אדם יש <em>נקודה</em> <em>שבלב</em>, אלא שהיא לא מאירה, שהיא כמו <em>נקודה</em> שחורה, כי <em>הנקודה</em> <em>שבלב</em> היא בחינת נפש דקדושה,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "u6ZtDqx2",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > נקודה שבלב",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר מכתבי הרב\"ש, מאמר 940 בשם \"נקודה שבלב\", ולכן הוא התאמה חזקה למושג המבוקש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "הכוונה על <em>הנקודה</em> <em>שבלב</em>, שצריך להיות מקום מקדש, שאור ה' ישכון בתוכה, כמו שכתוב \"ושכנתי בתוכם\"."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>נקודה</em> <em>שבלב</em>\nכשנחרב בית המקדש כתיב \"ועשו לי מקדש ושכנתי בתוכם\"."
+     },
+     {
+      "field": "title",
+      "text": "רב\"ש &gt; רשומות &gt; 940. נקודה <em>שבלב</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XzkCbPBH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי > לכל איש ישראל",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר מכתבי בעל הסולם (שמעתי, קצט), ובו המשפט \"לכל איש ישראל יש נקודה פנימית שבלב\" שמגדיר את המושג.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "לכל איש ישראל\nשמעתי ג' דחוה\"מ\n\nלכל איש ישראל יש <em>נקודה</em> פנימית <em>שבלב</em>, שהיא בחינת אמונה פשוטה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wEBY4Pvy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, קנג. המחשבה היא תולדה מהרצון  (מוקלט מתאריך 24.06.2022)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-31",
+    "original_language": "he",
+    "reason": "שיעור יומי שמסביר שנקודה שבלב היא שורש הרצון הנכון לתפקיד רוחני גבוה, ושכל אדם יכול לפתח אותה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "רק <em>לב</em> אלה סתם רצונות של האדם, אבל <em>נקודה</em> <em>שבלב</em> זה הרצון לתפקיד רוחני גבוה, מה שכל אדם צריך להרגיש ולהשיג"
+     },
+     {
+      "field": "content.language",
+      "text": "אם יש לאדם שורש של הרצון הנכון, זה נקרא <em>נקודה</em> <em>שבלב</em>, אז האדם יכול לפתח אותו."
+     },
+     {
+      "field": "content.language",
+      "text": "לכן אנחנו שקיבלנו <em>נקודה</em> <em>שבלב</em>, נמצאים בקבוצה מיוחדת שפועלת לקירוב הלבבות, לחיבור בין בני האדם, להחזיר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rxWSMvpu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו (מוקלט מתאריך 26.04.2011)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-10-07",
+    "original_language": "he",
+    "reason": "שיעור יומי על \"אין עוד מלבדו\" שמתייחס להבדל בין אנשים שיש להם נקודה שבלב לבין אלה שאין להם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: אם אתה יכול לעשות סיכום של מה זה \"אין עוד מלבדו\" ואיך משיגים אותו מבחינת אלה שיש להם <em>נקודה</em> <em>שבלב</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה:  האם הבקשה מתבטאת אצל אנשים ללא <em>נקודה</em> <em>שבלב</em>? \nלא. אין להם את מי לבקש."
+     },
+     {
+      "field": "content.language",
+      "text": "האדם שאין לו <em>נקודה</em> <em>שבלב</em> אף פעם לא יכול להתרשם מזה ולהבין שיש כאן משהו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sknZavBu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, צח. רוחניות נקרא, מה שלא יתבטל לעולם  (מוקלט מתאריך 08.12.2021)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-09-20",
+    "original_language": "he",
+    "reason": "שיעור יומי שמתאר את הנקודה שבלב כמקור ההתפתחות של כל אדם עד גמר התיקון ודן בהרחבתה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכל אחד יש כלי משלו והרצון שיש לכל אחד זה רצון אישי, אינדיבידואלי שכך הוא מתפתח <em>מהנקודה</em> <em>שבלב</em> עד גמר התיקון"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: איזו דרגת חיבור מייצגת <em>הנקודה</em> <em>שבלב</em>?\nכל דרגות החיבור יוצאות <em>מהנקודה</em> <em>שבלב</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "כל העבודה שלנו היא להרחיב את <em>הנקודה</em> <em>שבלב</em>, כדי שהיא תשלוט על <em>הלב</em>, על כל הרצונות, ותיתן לכל הרצונות שלנו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-178543",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "התעוררות הנקודה שבלב",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-02-18",
+    "original_language": "he",
+    "reason": "רשומה בשם \"התעוררות הנקודה שבלב\" הכוללת שאלות ותשובות על זיהוי הנקודה והתעוררותה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "התעוררות <em>הנקודה</em> <em>שבלב</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "הפנימי, הריקנות וההרגשה שיש לחיים יותר להציע לי מביאה אותי ללימוד חכמת הקבלה, זה סימן שהתעוררה בי \"<em>הנקודה</em>"
+     },
+     {
+      "field": "content",
+      "text": "בחיים, הוא חי בצורה נורמלית בגשמיות, ובכל זאת הוא מרגיש שאין לו בשביל מה לחיות, זה סימן שיש לו נקודה <em>שבלב</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-178545",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מהי &quot;הנקודה שבלב&quot;?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2022-02-18",
+    "original_language": "he",
+    "reason": "רשומה מתוך שאלות ותשובות בשם \"מהי הנקודה שבלב?\" המסבירה את המושג בצורה נגישה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*שאלה: ננסה להגדיר את המושג \"<em>נקודה</em> <em>שבלב\"</em>, מהי בעצם \"<em>הנקודה</em> <em>שבלב\"</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "*\n---------------------------------------------------------\n\n*תשובתי:* \"<em>הנקודה</em> <em>שבלב\"</em> זו <em>הנקודה</em> הפנימית"
+     },
+     {
+      "field": "content",
+      "text": "בחכמת הקבלה <em>הנקודה</em> <em>שבלב</em> היא תחילת הנשמה.\n\n*מתוך התוכנית \"מושגי יסוד בחכמת הקבלה\", 6.2.2022*"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-167696",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "&quot;הנקודה שבלב&quot;",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-09-17",
+    "original_language": "he",
+    "reason": "רשומה בשם \"הנקודה שבלב\" המסבירה את המושג ואת הקשר שלו להתפתחות האור העליון.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חכמת הקבלה מסבירה לנו כיצד לפתח את <em>הנקודה</em> <em>שבלב</em>, הדרך לא קלה כי <em>הנקודה</em> <em>שבלב</em> מתפתחת בהשפעת האגו ומתוך התגברות"
+     },
+     {
+      "field": "content.language",
+      "text": "\"<em>הנקודה</em> <em>שבלב\"</em> שאותה צריך לגלות, מהווה את תחילת תכונת האור העליון, הטבע העליון."
+     },
+     {
+      "field": "content.language",
+      "text": "בכל אחד מאתנו קיים ניצוץ, הוא נקרא \"חלקיק של אור\", או \"ניצוץ\", או \" <em>הנקודה</em> <em>שבלב</em> \" שנמצאת  בטבע האגואיסטי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HqpXNPNj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, יט. מהו, שהקב\"ה שונא את הגופים, בעבודה, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-10-12",
+    "original_language": "he",
+    "reason": "שיעור יומי שמתאר את הנקודה שבלב כחלק א-לוה ממעל שבתוך האדם ואת התעוררותה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הלב</em> בעצמו זה הרצון של האדם. אבל <em>הנקודה</em> <em>שבלב</em>, אם ישנה בתוך <em>הלב</em>, היא כבר מושכת את האדם לבורא."
+     },
+     {
+      "field": "content.language",
+      "text": "עד <em>שהלב</em> מתחיל להתרחב, ואז אני מרגיש גם <em>בלב</em> וגם <em>בנקודה</em> <em>שבלב</em> את המצב הזה, ובו אני מרגיש את המציאות הרוחנית"
+     },
+     {
+      "field": "content.language",
+      "text": "ומצד שני, יש בתוך האדם <em>נקודה</em> <em>שבלב</em>, שזה חלק א-לוה ממעל."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6noYh5GX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. קעה. והיה כי ירחק ממך",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-06-24",
+    "original_language": "he",
+    "reason": "שיעור יומי שמסביר את הקשר בין הנקודה שבלב לקנאה ברוחניות ולמאבק בשיטה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>מהנקודה</em> <em>שבלב</em>. \nאם אין לי <em>נקודה</em> <em>שבלב</em> אני לא אקנא ברוחניות שיש באדם."
+     },
+     {
+      "field": "description.language",
+      "text": "הוא מתחיל לשנוא את השיטה, וכאן המאבק; הרבה בורחים, וישנם כאלה שנשארים – מגדילים את <em>הנקודה</em> <em>שבלב</em> על ידי"
+     },
+     {
+      "field": "description",
+      "text": "<em>שבלב</em> הוא מתחיל לקנא בהם • לאדם שיש <em>נקודה</em> <em>שבלב</em> יש יסוד לקנא באנשים שהם נמצאים בתכונת ההשפעה • בהתחלה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Vd5BG2sg",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. ט. מהו, ג' דברים שמרחיבים דעתו של אדם, בעבודה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-01-23",
+    "original_language": "he",
+    "reason": "שיעור של הרב לייטמן על כתבי בעל הסולם שעוסק במונח \"הנקודה שבלב\" כניצוץ מהאור החוזר ומקשר אותו לתהליך ההתפתחות הרוחנית. זהו שיעור על הנושא ולא מקור ישיר, ולכן הוא רלוונטי אך לא בהתאמה מלאה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הנקודה</em> <em>שבלב</em> שמתעוררת באדם זה ניצוץ קטן מהאור החוזר הכללי שהיה בזמן השבירה של האדם הראשון."
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: זו <em>הנקודה</em> <em>שבלב</em> שאנחנו מרגישים?\nלא, לא, לא. מה שייכת <em>הנקודה</em> <em>שבלב</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>הנקודה</em> <em>שבלב</em> זאת <em>נקודה</em> מהמסך. היה אדם הראשון, זה הכלי, אדם הראשון, אדם (ראו שרטוט מס' 2)."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0ET4S2q1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. לג. ענין גורלות, שהיה ביום כפורים, ואצל המן, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2006-08-14",
+    "original_language": "he",
+    "reason": "שיעור יומי שמסביר שחכמת הקבלה מיועדת למי שיש לו נקודה שבלב, ושמי שאין לו עדיין נקודה כזו עובד בדרך אחרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "חכמת הקבלה היא לאלו שיש להם <em>נקודה</em> <em>שבלב</em>, והיהדות היא לאלו שאין להם עדיין <em>נקודה</em> <em>שבלב</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "הוא מעלה את <em>הנקודה</em> <em>שבלב</em> למעלה, אבל למטה מהדעת הוא עובד כשאין לו <em>נקודה</em> <em>שבלב</em>, וזו עבודה שמקובלים קבעו והכינו"
+     },
+     {
+      "field": "content",
+      "text": "מי שאין לו <em>נקודה</em> <em>שבלב</em> לא צריך לראות את זה, לא צריך לקרוא את זה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "YqiQb4JA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. ד. מהו סיבת הכבידות, שהאדם מרגיש בבטול לה', בעבודה, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2006-06-27",
+    "original_language": "he",
+    "reason": "שיעור יומי שמסביר מהי הנקודה שבלב כרצון להשתוקק לבורא, ומבחין בינה לבין הלב.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אבל זה לא הולך בצורה כזאת, כי מאיפה הוא מגדיל את <em>הנקודה</em> <em>שבלב</em>? <em>הנקודה</em> <em>שבלב</em> היא רק <em>נקודה</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, להגדיל את <em>הנקודה</em> <em>שבלב</em>, משורש הנשמה, <em>מהנקודה</em> <em>שבלב</em>, מהניצוץ, שאז מכך יהיה לו הכלי של הנשמה."
+     },
+     {
+      "field": "content.language",
+      "text": "ויש את מה שנקרא \"<em>נקודה</em> <em>שבלב\"</em>, <em>נקודה</em> שהיא השתוקקות למשהו שהוא לא נודע, לבורא, שזה נקרא \"חלק אלוה ממעל\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JZkZxLgv",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "הנקודה שבלב",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2018-02-27",
+    "reason": "אוסף תכנים בשם \"הנקודה שבלב\" הכולל שיעורים ותוכניות העוסקים במושג.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>הנקודה</em> <em>שבלב</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "jH7L4M0C",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "הרצאות במרכז \"נקודה שבלב\"",
+    "description": "",
+    "content_type": "LECTURE_SERIES",
+    "date": "2006-07-24",
+    "reason": "אוסף הרצאות במרכז בשם \"נקודה שבלב\", המתאים למי שמחפש הסברים על המושג.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "הרצאות במרכז \"נקודה <em>שבלב</em>\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "gvL9RKSn",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > טנת\"א",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מאמר של הרב\"ש (טנת\"א) שבו מופיע הדיון במושג \"נקודה שבלב\" כחלק מההסבר על הנפש הדקדושה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "טנת\"א\n\n\"טעמים\", היינו מי שרוצה לטעום טעם בחיים, אז הוא צריך לשים <em>לב</em> <em>לנקודה</em> <em>שבלב</em> שלו."
+     },
+     {
+      "field": "content.language",
+      "text": "שלכל אדם יש <em>נקודה</em> <em>שבלב</em>, אלא שהיא לא מאירה, שהיא כמו <em>נקודה</em> שחורה."
+     },
+     {
+      "field": "content.language",
+      "text": "כי <em>הנקודה</em> <em>שבלב</em> היא בחינת נפש דקדושה, שטבעה הוא כלי דהשפעה."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe30",
+  "kind": "legacy",
+  "language": "he",
+  "query": "הנקודה שבלב",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "ספר הפצה",
+  "weight": 16.5,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/JZkZxLgv",
+    "result_type": "collections",
+    "uid": "JZkZxLgv",
+    "missing": false
+   },
+   {
+    "raw": "http://66books.co.il/shop/%D7%94%D7%A0%D7%A7%D7%95%D7%93%D7%94-%D7%A9%D7%91%D7%9C%D7%91/",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:08:42"
+}

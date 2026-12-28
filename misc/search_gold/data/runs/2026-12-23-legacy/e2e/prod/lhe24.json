@@ -1,0 +1,256 @@
+{
+ "session_id": "17ebad04875a3a77aad070db312a313f",
+ "seconds": 304.1,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "17ebad04875a3a77aad070db312a313f",
+  "cache_hit": false,
+  "query": "סדנה",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 35212,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "EDgaex3m",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סדנה ",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-03",
+    "original_language": "he",
+    "reason": "יחידה בכותרת מדויקת \"סדנה\", ולכן היא התאמה ישירה למונח החיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סדנה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZuVl7YLj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"סדנה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-02-16",
+    "original_language": "he",
+    "reason": "שיעור בוקר של הרב מיכאל לייטמן בנושא \"סדנה על סדנה\", שעוסק ישירות במושג הסדנה בעשירייה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור בוקר 16.02.2018 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\nשיעור בנושא \"<em>סדנה</em> על <em>סדנה\"</em>\n\nאותה רוח שהייתה"
+     },
+     {
+      "field": "content.language",
+      "text": "קריין: שיעור בנושא \"<em>סדנה</em> על <em>סדנה\"</em>, עיקרון מספר 8, ציטוט 19, מתוך רב\"ש א' \"בענין אהבת חברים\"."
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 2 \"בענין אהבת חברים\" 1984)\n\n<em>סדנה</em>\n\nזה טוב אם יש אהבה, אבל אם אין ואפילו ישנה דחייה, מה אנחנו עושים"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "z89vnjBV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"סדנה\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2018-02-16",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן בנושא \"סדנה על סדנה\", שמסביר את מושג הסדנה בעשירייה ומצטט מכתבי רב\"ש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כתוב שהנושא הוא <em>סדנה</em> על <em>סדנה</em>. \n\nתלמיד: נכון. יש פה עקרונות שנלקחו מכתבי מקור."
+     },
+     {
+      "field": "content.language",
+      "text": "והנושא השני להיום לפי התכנית שלנו, יש לנו תכנית שאנחנו רוצים לעבור, זה העשירייה, <em>סדנה</em> על <em>סדנה</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "למה <em>סדנה</em>? <em>סדנה</em> זה נקרא מאמץ משותף בהתכללות בינינו, כדי לגלות \"אין עוד מלבדו\", זאת בעצם <em>הסדנה</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Ho8VcveE",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סדנה 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-11",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סדנה 1\", חלק מסדרת הסדנאות ולכן קשורה ישירות לחיפוש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סדנה</em> 1"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "dz1Uy2vo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סדנה 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-12-04",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סדנה 3\", חלק מסדרת הסדנאות ולכן קשורה ישירות לחיפוש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סדנה</em> 3"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "nDtpH1PR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סדנה 2",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-12-03",
+    "original_language": "he",
+    "reason": "יחידה בשם \"סדנה 2\", חלק מסדרת הסדנאות ולכן קשורה ישירות לחיפוש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סדנה</em> 2"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "wJaxz5y2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים. סדנה",
+    "description": "",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2020-11-07",
+    "original_language": "he",
+    "reason": "שיעור נשים בשם \"סדנה\", המתייחס למושג הסדנה בלימוד הנשים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור נשים. <em>סדנה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Xroib57g",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים. סדנה",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-10-31",
+    "original_language": "he",
+    "reason": "שיעור נשים בשם \"סדנה\", המתייחס למושג הסדנה בלימוד הנשים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור נשים. <em>סדנה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "s4kIpN49",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים. סדנה",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-09-05",
+    "original_language": "he",
+    "reason": "שיעור נשים בשם \"סדנה\", המתייחס למושג הסדנה בלימוד הנשים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור נשים. <em>סדנה</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rQHCCHUB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סדנא בנושא \"קשר בין העשיריות בכלי העולמי\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-11-12",
+    "original_language": "he",
+    "reason": "סדנא בנושא \"קשר בין העשיריות בכלי העולמי\", שעוסקת בפעילות הסדנה בין העשיריות.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "JUuj1bI3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "סדנה של הכלי העולמי",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2022-01-07",
+    "original_language": "ru",
+    "reason": "יחידה בשם \"סדנה של הכלי העולמי\", המתייחסת לסדנה בהקשר של הכלי העולמי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>סדנה</em> של הכלי העולמי"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe24",
+  "kind": "legacy",
+  "language": "he",
+  "query": "סדנה",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "סדנאות",
+  "weight": 31.5,
+  "comment": "",
+  "expected": []
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:58:35"
+}

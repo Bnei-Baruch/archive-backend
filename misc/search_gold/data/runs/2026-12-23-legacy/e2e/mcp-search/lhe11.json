@@ -1,0 +1,137 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "JkMUT06L",
+    "title": "כנס קבלה",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "dYoiyjCM",
+    "title": "סיכום כנס",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "jTy3Lcwp",
+    "title": "מתכוננים לכנס",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2013-12-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "wBP3zP0S",
+    "title": "כנס הזוהר העולמי 2014",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-12-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "cfYFQziZ",
+    "title": "קמפוס ברוסיה",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-12-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "W0BIVvQ0",
+    "title": "כנס בולגריה",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2013-10-27",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ZW34wKQJ",
+    "title": "הינה זה מתחיל",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2011-12-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "dvsuMQcC",
+    "title": "האירוע הגדול מכולם",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2011-11-29",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "fn2LquQv",
+    "title": "רגעי שיא",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2011-11-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "BjDxgXzc",
+    "title": "ההכנות ברשת",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2011-11-24",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "9eNdPAQU",
+    "title": "מכל הבחינות",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2011-11-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.55,
+ "tool": "search",
+ "arguments": {
+  "query": "כנס",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

@@ -1,0 +1,901 @@
+{
+ "session_id": "ffaa8dd540f41f69b67581612ee26d52",
+ "seconds": 36.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "ffaa8dd540f41f69b67581612ee26d52",
+  "cache_hit": false,
+  "query": "האם המקובל מרגיש כאב",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"המקובל מרגיש כאב\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"מקובל כאב הרגשת הכאב\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"does the kabbalist feel pain\",\"size\":12,\"language\":\"en\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11937,
+     "input_tokens": 11398,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 539,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5849
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"מקובל הרגשת כאב הצער\",\"size\":12,\"language\":\"he\",\"filters\":{\"source\":[\"bs\"]}}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 46378,
+     "input_tokens": 46095,
+     "cached_input_tokens": 11394,
+     "uncached_input_tokens": 2,
+     "output_tokens": 283,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 2484
+   },
+   {
+    "number": 3,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 60229,
+     "input_tokens": 60214,
+     "cached_input_tokens": 46093,
+     "uncached_input_tokens": 2,
+     "output_tokens": 15,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 569
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 159178,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "DQl9slNL",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. רשומה 232. ענין נתינת שוחד לסטרא אחרא",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-07-21",
+    "original_language": "he",
+    "reason": "שיעור של לייטמן על רב\"ש שבו מופיעה השאלה ישירות: האם המקובל מרגיש כאב אם אינו משפיע לבורא, ונדון בה מצבו של המקובל מול הסטרא אחרא.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: <em>האם</em> <em>המקובל</em> ממשיך להרגיש תענוג כשהוא נותן לסטרא אחרא, או שהוא <em>מרגיש</em> <em>כאב</em> <em>אם</em> הוא לא משפיע לבורא?"
+     },
+     {
+      "field": "content.language",
+      "text": "זה תלוי איך האדם <em>מרגיש</em> את זה, עד כמה הוא עומד מול הפיתיון, הדרישות של הסטרא אחרא, ועד כמה יכול להתמודד"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אם</em> אני <em>מרגיש</em> את עצמי כעומד בפני הבורא, אז אני עושה חשבונות מאוד ברורים בשבילי או בשביל הבורא, ובצורה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "EReJq6eF",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"התכללות\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-16",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן שבו נדון ישירות איך המקובל מרגיש את הצער והכאב של הציבור.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>המקובל</em> <em>מרגיש</em> את הצער כמו <em>שמרגיש</em> אותו בן אדם, <em>והמקובל</em> יודע איך האדם היה מרפא את עצמו מאותה רעדה ופחד,"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>כשהמקובל</em> <em>מרגיש</em> את הצער הזה הוא <em>מרגיש</em> אותו הצער, או שהוא <em>מרגיש</em> את הצער כבר מתורגם לצער כלפי הבורא או כלפי"
+     },
+     {
+      "field": "content",
+      "text": "תלמיד: איך <em>המקובל</em> <em>מרגיש</em> את הצרות של הכלל, איך הוא מצטער עם הציבור מבחינה רגשית, מה הקשר שלו?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "5uFSITtm",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"התכללות\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-10-10",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על הכללה וערבות שעוסק ישירות בשאלה האם המקובל מרגיש את כאב החבר, ומביא את ההבחנה בין הרגשת המקובל לבין הרגשת הזולת.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "What <em>does</em> a <em>Kabbalist</em> have that they don't? In <em>the</em> way they <em>feel</em> <em>the</em> others, I mean.\nM."
+     },
+     {
+      "field": "content",
+      "text": "in happiness I can somehow be a partner of <em>the</em> friend, but how can I carry a <em>pain</em>, <em>the</em> friend's <em>pain</em>"
+     },
+     {
+      "field": "content",
+      "text": "They can <em>feel</em> your <em>pain</em>, they can even describe it to you. They can <em>feel</em> what you're thinking."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-96855",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "שאלות ותשובות, 30.06.2013",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-08-15",
+    "original_language": "he",
+    "reason": "מאמר שאלות ותשובות שעוסק ישירות בכאב של המקובל, כולל ההבחנה בין כאב אמיתי הנובע מהכיוון בחיים (\"ייסורי אהבה\") לבין כאב פיזי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>הכאב</em> האמיתי <em>שמרגיש</em> <em>מקובל</em> נובע מתוך הכיוון שלו בחיים ונקרא \"ייסורי אהבה\"."
+     },
+     {
+      "field": "content.language",
+      "text": "*תשובה:* השימוש <em>בכאב</em> כתיקון מסתיים בכך, <em>שהכאב</em> הזה מוחלף (או ליתר דיוק שמים עליו \"מסך\") <em>בכאב</em> אחר."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>ואם</em> <em>הכאב</em> הפיסי דוחף <em>לכאב</em> הנחוץ, אז הוא משתבץ בתוך שורת האמצעים להתפתחות הרוחנית."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "PEV87rDj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות פ\"ב, שיעור 20",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2007-05-02",
+    "original_language": "he",
+    "reason": "שיעור על הקדמה לתלמוד עשר הספירות שבו נאמר שכל מקובל ירגיש כאב, בהקשר של כאב רוחני ולא פיזי.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לא מדובר על <em>כאב</em> פיזי, כל <em>מקובל</em> שתדקור אותו ירגיש <em>כאב</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת, מתי אדם <em>מרגיש</em> הסתר? הוא <em>מרגיש</em> הסתר ממשהו שהיה מזהה קודם, ועכשיו הוא <em>מרגיש</em> שזה נסתר ממנו."
+     },
+     {
+      "field": "content.language",
+      "text": "כאשר מאיר לאדם קצת, הוא <em>מרגיש</em> את עצמו טוב, <em>ומרגיש</em> שהוא באמת מתקדם למשהו, לאור."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hFeGidcS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "בעל הסולם > שמעתי > אין עוד מלבדו",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור ישיר מכתבי בעל הסולם (\"אין עוד מלבדו\") שבו מתואר הכאב שמרגיש האדם והמקובל בהקשר של הקשר לבורא וללב ולמוח.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ובטח שאין ערך דמיון <em>הרגשת</em> אבר פרטי, בערך כללות קומת האדם, ששם מורגש בעיקר <em>הכאב</em>."
+     },
+     {
+      "field": "content",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Vh7o4Pjs",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיחה עם הרב לייטמן - ערבים זה לזה במחשבה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שיחות על הדרך",
+    "date": "2025-01-29",
+    "original_language": "he",
+    "reason": "שיחה עם לייטמן שעוסקת בשאלה האם מקובל מרגיש, בהקשר של הרגשה רוחנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "האם <em>מקובל</em> כן <em>מרגיש</em>?\nלא, אני לא יודע מה להגיד לך בנוגע <em>למקובל</em>, אבל בסופו של דבר אדם <em>מרגיש</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "\"סוד שמותיו ית'\", \"ישועה וצדקה\")\n\n\nמושי: <em>המקובל</em> <em>מרגיש</em> שהבורא שולח לו את המחשבה?"
+     },
+     {
+      "field": "content.language",
+      "text": "נגיד אני <em>מרגיש</em>, זה נותן לי הנאה לעומת אדם שלא <em>מרגיש</em>?\nזה נותן לך מקום עבודה.\n\nמושי: איזו עבודה?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3S3URVBT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "אין עוד מלבדו",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2025-05-06",
+    "original_language": "he",
+    "reason": "יחידה מתוך שיעורים על \"אין עוד מלבדו\" הכוללת את הקטעים על הכאב והרגשתו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ובטח שאין ערך דמיון <em>הרגשת</em> אבר פרטי, בערך כללות קומת האדם, ששם מורגש בעיקר <em>הכאב</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "MmqT8Z2v",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 2 - החברה היא מקור העוצמה",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-12",
+    "original_language": "he",
+    "reason": "שיעור שבו תלמידה שואלת אם מקובלת שהתפתחה הייתה מרגישה את כאבו של הזולת, והנושא נדון בשיעור.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אני מבינה <em>שאם</em> הייתי מקובלת ומפותחת הייתי מרגישה אותו <em>כאב</em> כמוה, אבל אני לא שם, אז אני תוהה <em>אם</em> ניתן לקיים"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>אם</em> אתה מתחבר איתם, <em>אם</em> אתה <em>מרגיש</em> את הרצונות שלהם, את הדרך שלהם, את המטרה שלהם, ורוצה להיות איתם בזה, אז"
+     },
+     {
+      "field": "content.language",
+      "text": "מאמר 30 \"מה לדרוש מאסיפת חברים\" 1988) \nזאת אומרת, <em>אם</em> אדם ממש מבטל את עצמו, שהוא <em>מרגיש</em> שבשבילו לא כדאי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HXfccSUx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"חורבן כהזדמנות לתיקון\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-08-08",
+    "original_language": "he",
+    "reason": "שיעור בנושא חורבן כהזדמנות לתיקון, הכולל שאלה על הכאב המורגש בלב ובמוח לפי בעל הסולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: בעל הסולם מסביר יפה שאם יש לי איזה איבר שכואב, אז <em>הרגשת</em> <em>הכאב</em> מורגשת בלב ובמוח."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content.language",
+      "text": "לאדם שיש לו <em>כאב</em> באיזה אבר פרטי, <em>והכאב</em> מורגש בעקר בלב ומוח, שהוא כללות האדם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Hfk9PUNu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. הקדמה לתלמוד עשר הספירות, אות קכ\"ב",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-11-07",
+    "original_language": "he",
+    "reason": "שיעור לייטמן על הקדמה לתע\"ס העוסק בצער ובכאב של הציבור ואיך המקובל מרגיש אותו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: מה אני צריך לקבל בצער של הציבור כדי שיהפוך לפעולה רוחנית ולא סתם שאני משתתף בצער, <em>בכאב</em> של מישהו"
+     },
+     {
+      "field": "content",
+      "text": "זאת אומרת, אמנם <em>המקובל</em> בגילוי פנים, וגם במדרגה מאוד גבוהה, מצד אחר, יש בו אהבה לאלה שכרגע נמצאים במצב"
+     },
+     {
+      "field": "content.language",
+      "text": "כנראה שמה שכל אחד ואחד <em>מרגיש</em> בחיים הפרטיים שלו זה אותו החלק שהבורא מגלה בו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "renkETjp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "רב\"ש. מהו שע\"י תורה זוכה האדם לצדקה ולשלום. 3 (1986)  (מוקלט מתאריך 13.01.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-06-09",
+    "original_language": "he",
+    "reason": "שיעור של הרב\"ש (מוקלט על ידי לייטמן) שבו נאמר שגם כשאדם מרגיש כאב, הכאב מתקבל ככאב מטרתי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אפילו שאתה <em>מרגיש</em> <em>כאב</em>, <em>הכאב</em> <em>מקובל</em> <em>ככאב</em> מטרתי."
+     },
+     {
+      "field": "content.language",
+      "text": "הוא <em>מרגיש</em> רוחניות, הם מרגישים את הטבע, הם מרגישים כוחות כאלה עדינים בטבע שאתה לא <em>מרגיש</em>, כי הם עביות שורש"
+     },
+     {
+      "field": "content.language",
+      "text": "אז אתה מתחיל לשפוט את המצב שלך, וכשאתה מתחיל לשפוט את המצב שלך לפי נוכחות ה' בך, כשאתה <em>מרגיש</em> קשר איתו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ppXvrA58",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו  (מוקלט מתאריך 19.09.2021)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-03",
+    "original_language": "he",
+    "reason": "שיעור על בעל הסולם שמדבר על הרגשת הכאב של השכינה ועל ההבדל בין הרגשת כאב פרטי להרגשת כאב כללי, רלוונטי לשאלה על חוויית הכאב של המקובל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     },
+     {
+      "field": "content.language",
+      "text": "ובטח שאין ערך דמיון <em>הרגשת</em> אבר פרטי, בערך כללות קומת האדם, ששם מורגש בעיקר <em>הכאב</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DdqxSuBB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-03-01",
+    "original_language": "he",
+    "reason": "שיעור על בעל הסולם שעוסק בהרגשת הכאב והצער על צער השכינה ובשאלה כיצד מגיעים להרגשת כאב כללי, קשור ישירות לנושא הכאב של המקובל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content.language",
+      "text": "אנחנו צריכים להרגיש את <em>הצער</em> הזה. מה עושה בנו <em>הצער</em> הזה עבור השכינה?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "WwKb4v8J",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-12-23",
+    "original_language": "he",
+    "reason": "שיעור על בעל הסולם שמתייחס לכאב הכללי ולהרגשת הכאב הפרטי, וכולל התייחסות למקובל, לכן הוא רלוונטי לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content",
+      "text": "שעבר איזה עבירה, ובטח שהוא צריך להתחרט ולהצטער על מה שהוא עשה את העברה, גם כאן צריכים לסדר את סדרי <em>הצער</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Kr5qVh2e",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור 4 - אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-01-28",
+    "original_language": "he",
+    "reason": "שיעור על בעל הסולם שעוסק בהרגשת הכאב ובצער השכינה, וכולל שאלה על המעבר ממצב של טענות למצב של כאב, לכן הוא קשור לנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאלה: מה העצה, איך לעבור ממצב של טענות ותביעות, למצב של <em>כאב</em> מדוע אני לא שלם עם הקב\"ה?"
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uCsIWbgt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-12-23",
+    "original_language": "he",
+    "reason": "שיעור על בעל הסולם שעוסק בצער ובכאב הכללי ומציג שאלה על התוספת שמביא מקובל, ולכן הוא קשור לשאלה על הרגשת המקובל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: הרבה אומרים \"אין עוד מלבדו\", מהי התוספת של <em>מקובל</em> שמגיע לטוב ומיטיב?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-174127",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "האם הטבע מרגיש את הכאב שלנו?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-06-09",
+    "original_language": "he",
+    "reason": "פוסט שאלות ותשובות שבו נשאלת השאלה האם הטבע מרגיש את הכאב שלנו, ובמסגרתה מוזכרת תפיסת המקובל את הטבע.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*שאלה:* <em>האם</em> הטבע <em>מרגיש</em> את <em>הכאב</em> שלנו?"
+     },
+     {
+      "field": "content.language",
+      "text": "אתה פשוט לא <em>מרגיש</em> זאת, הרי גם את <em>הכאב</em> של אדם אחר אינך <em>מרגיש</em>.\n\nמתוך שיעור בשפה הרוסית, 12.04.2020"
+     },
+     {
+      "field": "content.language",
+      "text": "---------------------------------------------------------\n*שאלה:* <em>האם</em> <em>מקובל</em> \"תופס\" את הטבע כבעל תבונה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "M1Obo4H2",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי, א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-04-03",
+    "original_language": "he",
+    "reason": "שיעור של לייטמן על טקסט של בעל הסולם (\"אין עוד מלבדו\") שעוסק בכאב ובהרגשתו בלב ובמוח.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ובטח שאין ערך דמיון <em>הרגשת</em> אבר פרטי, בערך כללות קומת האדם, ששם מורגש בעיקר <em>הכאב</em>.\" \nיש כאן עניין."
+     },
+     {
+      "field": "content",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-176574",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "המטרה ההתפתחותית של טראומה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-04-25",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שעוסק בשאלה מה המקובל מרגיש ובהרגשת כאב הזולת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אם אני מבין שאני חייב להרגיש את <em>הכאב</em> של הזולת ולא מרגיש אותו, ובמקום זה אני מרגיש את <em>הכאב</em> של עצמי, זה"
+     },
+     {
+      "field": "content.language",
+      "text": "*\n\n*תשובתי:* <em>הרגשת</em> <em>כאב</em> הזולת."
+     },
+     {
+      "field": "content.language",
+      "text": "מה המטרה של המצבים האלה בחיים של האדם, מנקודת מבטך <em>כמקובל</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "oKYpr9dU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"יום השנה להסתלקותו של  בעל הסולם\"",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2021-09-19",
+    "original_language": "he",
+    "reason": "שיעור ביום השנה להסתלקות בעל הסולם שעוסק בכאב הכללי ובצער, וכולל התייחסות למקובל שמבין את הכאב בצורה אחרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>מקובל</em> מבין את זה בצורה אחרת, גם בצורה הכללית וגם בצורה הפרטית."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-158460",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "לא להרגיש כאב",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-04-12",
+    "original_language": "he",
+    "reason": "מאמר בבלוג שבו נשאלת שאלה ישירה על האופן שבו מקובל מתמודד עם כאב ומרגיש אותו.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*שאלה:* כיצד <em>מקובל</em> מתגבר על <em>הכאב</em>?\n\n*תשובתי:* <em>מקובל</em> יכול לנהל במקצת את <em>הכאב</em>, אבל גם עד גבול מסוים."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>הכאב</em> מעסיק את כל המחשבות והרגשות שלי. ברגע <em>שהכאב</em> מופיע, כולי נשאב לתוכו. האם אפשר לא להרגיש <em>כאב</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "בעיקרון, זה יכול להימשך כך עד כל דרגה, עד שיופיע הלם <em>מכאב</em> או ממאמצים לעלות מעל <em>לכאב</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "aE7JIFIV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. א. אין עוד מלבדו, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-04-27",
+    "original_language": "he",
+    "reason": "שיעור שני על \"אין עוד מלבדו\" שעוסק בהרגשת הכאב ובהשוואתו לכאב הכללי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     },
+     {
+      "field": "content.language",
+      "text": "ובטח שאין ערך דמיון <em>הרגשת</em> אבר פרטי, בערך כללות קומת האדם, ששם מורגש בעיקר <em>הכאב</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "והאדם צריך לצייר לעצמו, כדוגמת שיש לאדם <em>כאב</em> באיזה אבר קטן שהוא, מכל מקום <em>הכאב</em> מורגש בעיקר במוח ולב, שהלב"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Kc1v2T01",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. שמעתי. א. אין עוד מלבדו",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-01-22",
+    "original_language": "he",
+    "reason": "שיעור על \"אין עוד מלבדו\" הכולל התייחסות לכאב, לצער ולהרגשת הכאב הכללי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "התהליך הזה מתקיים ב\"אין עוד מלבדו\" - שאת כל התהליך הכין הכוח העליון עבור האדם כדי שיעבור אותו, ומתוך <em>הרגשת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "ולכן, אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em> <em>הכאב</em> הכללי."
+     },
+     {
+      "field": "content.language",
+      "text": "ובטח שאין ערך דמיון <em>הרגשת</em> אבר פרטי, בערך כללות קומת האדם, ששם מורגש בעיקר <em>הכאב</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Jwijc0Is",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הרב מיכאל לייטמן. מתן תורה - מקוצר, שיעור 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2011-11-06",
+    "original_language": "he",
+    "reason": "שיעור של מיכאל לייטמן על מתן תורה שעוסק בצער השכינה ובהרגשת הכאב הכללי, ומתייחס בעקיפין להרגשת המקובל.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "פרטי מהשכינה הקדושה כי השכינה הקדושה היא כללות נשמת ישראל, ולכן אינו דומה <em>הרגשת</em> <em>הכאב</em> הפרטי בערך <em>הרגשת</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "זאת אומרת שיש <em>צער</em> השכינה בזה שהאיברים מורחקים ממנה ואינה יכולה לפרנס את האיברים שלה, ובזה שחושב <em>הצער</em>"
+     },
+     {
+      "field": "content",
+      "text": "מהשם והיות שהאדם הוא רק איבר פרטי מהשכינה הקדושה כי השכינה הקדושה היא כללות נשמת ישראל, ולכן אינו דומה <em>הרגשת</em>"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 118544,
+    "input_tokens": 117707,
+    "cached_input_tokens": 68795,
+    "cache_write_tokens": 48904,
+    "uncached_input_tokens": 8,
+    "output_tokens": 837,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 8.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00068795,
+    "estimated_cache_write_cost_usd": 0.006113,
+    "estimated_output_cost_usd": 0.00041850000000000004,
+    "estimated_cost_usd": 0.007220250000000001
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 40634,
+    "input_tokens": 33759,
+    "cached_input_tokens": 8565,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 25194,
+    "output_tokens": 6875,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0025193999999999998,
+    "estimated_cached_input_cost_usd": 8.565e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0034375,
+    "estimated_cost_usd": 0.006042550000000001
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 11279,
+     "input_tokens": 9469,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 6614,
+     "output_tokens": 1810,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0006614000000000001,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000905,
+     "estimated_cost_usd": 0.0015949500000000001
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 15264,
+     "input_tokens": 12435,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 9580,
+     "output_tokens": 2829,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.000958,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0014145,
+     "estimated_cost_usd": 0.00240105
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 14091,
+     "input_tokens": 11855,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 9000,
+     "output_tokens": 2236,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0009,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.001118,
+     "estimated_cost_usd": 0.0020465500000000003
+    }
+   ],
+   "rapid_gather_latency_ms": 8903,
+   "rapid_gathered_candidate_count": 48,
+   "rapid_classifier_result_count": 25,
+   "rapid_finalizer_result_count": 25,
+   "total_tokens": 159178,
+   "input_tokens": 151466,
+   "cached_input_tokens": 77360,
+   "cache_write_tokens": 48904,
+   "uncached_input_tokens": 25202,
+   "output_tokens": 7712,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0025202,
+   "estimated_cached_input_cost_usd": 0.0007735999999999999,
+   "estimated_cache_write_cost_usd": 0.006113,
+   "estimated_output_cost_usd": 0.003856,
+   "estimated_cost_usd": 0.013262800000000002
+  }
+ },
+ "query": {
+  "id": "che06",
+  "kind": "idea",
+  "language": "he",
+  "query": "האם המקובל מרגיש כאב",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:31:45"
+}

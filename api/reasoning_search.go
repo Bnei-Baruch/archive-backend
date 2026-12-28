@@ -102,6 +102,8 @@ The summary must say that the user asked for fast results and the answer is base
 const reasoningSearchRapidGatherInstruction = `Rapid search gather mode: use archive tools to collect strong Elasticsearch candidates for the user query.
 Do not create final search results for the user. Return only the JSON object required by the schema.
 Use size=%d for Elasticsearch searches. Use from to request another page only when needed.
+Search in the UI/query language first. Wait for those search results before deciding whether another language is needed; do not issue cross-language searches in the initial tool batch.
+Search another language only when relevant evidence is still missing.
 Prefer Elasticsearch searches that collect varied candidate types. Use AI source/transcript tools only when they can add useful evidence to candidates already found.
 If you conclude that the archive has no relevant results for the query, return no_results=true.
 Set no_results=false in every other case, including uncertainty or incomplete investigation.`
@@ -2190,65 +2192,11 @@ func sortRapidVisibleResults(results []llm.ReasoningSearchResult, classification
 	})
 }
 
-func rapidResultSortScore(result llm.ReasoningSearchResult, uiLanguage string) int {
-	score := 0
-
-	// These are only tie-breakers inside the same classifier relevance bucket.
-	// We slightly prefer user-friendly video chapters, clips, likutim, recent
-	// material, results backed by AI lookup evidence, native-language content,
-	// Baal HaSulam articles, and "Connecting to Source" chapters. "The World"
-	// chapters are de-prioritized outside Spanish UI because that collection is
-	// usually Spanish-oriented.
-	switch result.ContentType {
-	case consts.CT_VIDEO_PROGRAM_CHAPTER:
-		score += 4
-	case consts.CT_LIKUTIM:
-		score += 2
-	case consts.CT_CLIP:
-		score += 4
-	}
-	if len(result.LookupEvidence) > 0 {
-		score += 2
-	}
-	if result.BaalSulamArticle {
-		score += 2
-	}
-	if result.ConnectingSource {
-		score += 2
-	}
-	score += rapidResultDateBoost(result.Date)
-
-	uiLanguage = strings.ToLower(strings.TrimSpace(uiLanguage))
-	if uiLanguage != "" && strings.EqualFold(strings.TrimSpace(result.OriginalLanguage), uiLanguage) {
-		score += 3
-	}
-	if uiLanguage != "" && uiLanguage != consts.LANG_SPANISH && result.CollectionUID == consts.PROGRAM_COLLECTION_EL_MUNDO {
-		score -= 3
-	}
-
-	return score
-}
-
-func rapidResultDateBoost(value string) int {
-	date, err := time.Parse("2006-01-02", strings.TrimSpace(value))
-	if err != nil {
-		return 0
-	}
-	age := time.Now().Year() - date.Year()
-	if age < 0 {
-		age = 0
-	}
-	switch {
-	case age <= 3:
-		return 3
-	case age <= 8:
-		return 2
-	case age <= 15:
-		return 1
-	default:
-		return 0
-	}
-}
+// The tie-breakers and the semantic text are shared with the public MCP server (search/LLM/candidate_ranking.go).
+var (
+	rapidResultSortScore = llm.CandidateSortScore
+	rapidResultDateBoost = llm.CandidateDateBoost
+)
 
 func rapidRelevanceRank(value string) int {
 	switch normalizeRapidRelevance(value) {

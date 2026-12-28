@@ -1,0 +1,22 @@
+{
+ "query": {
+  "id": "lru15",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "музыка Бааль Сулама",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "2s5cegBB",
+   "score": 0,
+   "title": "Мелодии высших миров. Беседа  с музыкантом Микаэлем Айрапетяном",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2014-02-09",
+   "passage": null
+  }
+ ]
+}

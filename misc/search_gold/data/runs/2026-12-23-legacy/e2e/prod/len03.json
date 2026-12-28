@@ -1,0 +1,354 @@
+{
+ "session_id": "ae29fba12d5a9843920888906d907515",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "ae29fba12d5a9843920888906d907515",
+  "cache_hit": false,
+  "query": "congress",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 39687,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_collections"
+  ],
+  "results": [
+   {
+    "mdb_uid": "wBP3zP0S",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"Getting ready for the Congress\"",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Getting ready for the congress",
+    "date": "2013-12-19",
+    "original_language": "en",
+    "reason": "TV program titled \"Getting ready for the Congress\" directly matches the query and introduces the congress to a general audience.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "euc0KZ7A",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Regional Kabbalah Convention \"Awakening from Below\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2026-11-03",
+    "reason": "Regional Kabbalah Convention collection, a congress-type event matching the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "zameGCSq",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס קהילת הלומדים של \"קבלה לעם\"",
+    "description": "כנס קהילת הלומדים של \"קבלה לעם\"",
+    "content_type": "CONGRESS",
+    "date": "2026-06-26",
+    "reason": "Congress of the Bnei Baruch learners community, a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "kjJg1okl",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "World Kabbalah Convention \"Gathering in Tens\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2026-06-01",
+    "reason": "World Kabbalah Convention \"Gathering in Tens\", a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "HtdM6foA",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "World Kabbalah Convention   \"Connecting in the Ten, Adhering to the Creator\" ",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2026-02-26",
+    "reason": "World Kabbalah Convention \"Connecting in the Ten, Adhering to the Creator\", a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "nDiIdEiW",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "World Kabbalah Convention \"In One Prayer\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2025-10-12",
+    "reason": "World Kabbalah Convention \"In One Prayer\", a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "p7Gs3xVt",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "World Kabbalah Convention \"Connecting to There Is None Else Besides Him\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2025-05-29",
+    "reason": "World Kabbalah Convention \"Connecting to There Is None Else Besides Him\", a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "4MjW0WBq",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "World Kabbalah Convention \"Connecting to Lishma\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2025-02-25",
+    "reason": "World Kabbalah Convention \"Connecting to Lishma\", a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "7DPMcz0z",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "World Kabbalah Convention \"Growing Stronger in the Ten\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-09-13",
+    "reason": "World Kabbalah Convention \"Growing Stronger in the Ten\", a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "oYf0d7KX",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "MAK students convention",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2023-01-08",
+    "reason": "MAK students convention, a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "q0QxJBHV",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "World Kabbalah Convention \"Life in the ten\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-01-28",
+    "reason": "World Kabbalah Convention \"Life in the ten\", a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "8NCoFu0Q",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Virtual Congress on Dissemination",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-08-18",
+    "reason": "Virtual Congress on Dissemination, a congress collection whose title matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Virtual <em>Congress</em> on Dissemination"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "YJJkuvss",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Convention in Turkey 2022",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-12-11",
+    "reason": "Convention in Turkey 2022, a convention collection that directly matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "FTflQfDk",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Virtual Congress on Dissemination",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-01-27",
+    "reason": "Virtual Congress on Dissemination, a congress collection whose title matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Virtual <em>Congress</em> on Dissemination"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "hmDBXsF4",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "A ticket for spirituality. Distribution Congress",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-06-26",
+    "reason": "Distribution Congress collection, a congress collection whose title matches the query.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "A ticket for spirituality. Distribution <em>Congress</em>"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "W0BIVvQ0",
+    "origin": "original",
+    "result_type": "units",
+    "title": "TV Program \"Getting ready for the Congress\": Bulgaria",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Getting ready for the congress",
+    "date": "2013-10-27",
+    "original_language": "en",
+    "reason": "Episode of the \"Getting ready for the Congress\" program on Bulgaria, related to congress preparation.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "quEpDLnL",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Congress on Dissemination",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2023-03-31",
+    "reason": "Collection \"Congress on Dissemination\" (2023) is directly about a congress, though it focuses on dissemination.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Congress</em> on Dissemination"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "KgxqShon",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Miracles Happen When We Connect - Unity Day for Hanukkah",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-12-29",
+    "reason": "Unity Day event tagged as a congress-type gathering, a related in-person study event rather than a titled congress.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "2phv3n8N",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "עולים לדרגת בינה - יום עיון על שילוב בינה מלאכותית בהפצה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-11-08",
+    "reason": "Study day tagged as a congress-type event, related to the query though not titled as a congress.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "hpADVDdf",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Ambassadors of Connection 2",
+    "description": "Social Leadership Seminar: Practical Tools for Connection and Bestowal",
+    "content_type": "CONGRESS",
+    "date": "2024-08-09",
+    "reason": "Social leadership seminar tagged as a congress-type event, a related gathering format.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "Hkcr2ePo",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Ambassadors of Connection 1",
+    "description": "Social Leadership Seminar: Practical Tools for Connection and Bestowal",
+    "content_type": "CONGRESS",
+    "date": "2024-07-26",
+    "reason": "Social leadership seminar tagged as a congress-type event, a related gathering format.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "jTy3Lcwp",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Getting ready for the congress",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2013-12-19",
+    "reason": "Collection \"Getting ready for the congress\" groups the congress-preparation programs and matches the query topic.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "len03",
+  "kind": "legacy",
+  "language": "en",
+  "query": "congress",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "כנס",
+  "weight": 1491.5,
+  "comment": "1st result: current congress landing page link. 2nd result onward: chronological listing of complete congress lesson and song packages in chronological order from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/en/events",
+    "result_type": "landing_pages",
+    "uid": "conventions",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:59:27"
+}

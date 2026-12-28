@@ -1,0 +1,754 @@
+{
+ "session_id": "ca67155ba91e24fe3103c55c3a266528",
+ "seconds": 16.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "ca67155ba91e24fe3103c55c3a266528",
+  "cache_hit": false,
+  "query": "что такое человек и что такое животное в духовной работе",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"человек животное духовная работа\",\"size\":12,\"language\":\"ru\"}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"אדם וחיה בעבודה הרוחנית\",\"size\":12,\"language\":\"he\"}"
+     },
+     {
+      "name": "semantic_search",
+      "params": "{\"query\":\"что такое человек и что такое животное в духовной работе, разница между животным и человеческим в человеке\",\"size\":12}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 13595,
+     "input_tokens": 12839,
+     "cached_input_tokens": 2808,
+     "uncached_input_tokens": 4,
+     "output_tokens": 756,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 7802
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 28239,
+     "input_tokens": 28164,
+     "cached_input_tokens": 12835,
+     "uncached_input_tokens": 2,
+     "output_tokens": 75,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1124
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 76170,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search",
+   "semantic_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "ZrivpTTN",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Статьи > Что такое человек и что такое животное в духовной работе",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Прямой источник: статья Рабаша «Что такое человек и что такое животное в духовной работе», точно соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "w5oc5nmU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Что такое человек и что такое животное в духовной работе. 7 (1991) (в записи от 27.01.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-05-27",
+    "original_language": "he",
+    "reason": "Урок Рава по статье «Что такое человек и что такое животное в духовной работе» — точное совпадение с темой запроса.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "и прошла корректуру. Возможны небольшие смысловые неточности.\nЕжедневный урок (Утро), 27 мая 2026 года\nЧасть 1: РАБАШ. Что такое человек и что такое животное в духовной работе. 7 (1991) (в записи от 27.01.2002)\nЧтец: Дорогие друзья, в первой части мы будем изучать урок Рава в записи от 27 января 2002 года. Урок основан на статье «Что такое человек и что такое животное в духовной работе». «Труды РАБАШа», том 2, стр. 1219.\nБудем читать статью вмес"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "jMCBOjWn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Рабаш. Разница между общей и индивидуальной работой (клаль и прат). 16 (1987) (в записи от 18.06.2002)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-07-12",
+    "original_language": "he",
+    "reason": "Урок Рава (РАБАШа) о разнице между работой общего человека и работой индивидуума; в отрывке прямо разбирается, что такое «человек» и «животное» в духовной работе, что соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Но животное, которое родилось, в тот час, когда оно родилось, та же сила, которая есть у него в конце, есть у него и в тот час, когда оно родилось\nИ следует понять, чему учит нас в духовной работе эта разница между животным и человеком. Прежде всего мы должны понять, что такое свойство «человека» в духовной работе и что такое свойство «животного». Что такое человек? Наши мудрецы объяснили (трактат Брахот, 6:2) стих: «\"Послушаем всему заключен"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "GjJryblQ",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Статьи > Разница между общей и индивидуальной работой (клаль и прат)",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья Рабаша прямо отвечает на вопрос «Что такое человек?» и разбирает различие между человеком и животным в духовной работе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Прежде всего мы должны понять, что такое свойство «человека» в <em>духовной</em> <em>работе</em> и что такое свойство «"
+     },
+     {
+      "field": "content.language",
+      "text": "Прежде всего, когда мы говорим о <em>духовной</em> <em>работе</em>, мы должны знать, что такое «рождение»."
+     },
+     {
+      "field": "content.language",
+      "text": "А в отношении <em>духовной</em> <em>работы</em> это учит нас знанию порядка развития человека и <em>животного</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kPtFEutp",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Вера выше знания\", урок 29",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-05-06",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана по 50-му отрывку, разбирающему статью Рабаша «Что такое человек и что такое животное в духовной работе».",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "[РАБАШ, статья 7 (1991) «<em>Что</em> <em>такое</em> «<em>человек</em>» <em>и</em> <em>что</em> <em>такое</em> «<em>животное</em>» <em>в</em> <em>духовной</em> <em>работе</em>»] (03:28)\nМ."
+     },
+     {
+      "field": "content",
+      "text": "[РАБАШ, статья 7 (1991) «<em>Что</em> <em>такое</em> «<em>человек</em>» <em>и</em> <em>что</em> <em>такое</em> «<em>животное</em>» <em>в</em> <em>духовной</em> <em>работе</em>»] (11:51)\nМ."
+     },
+     {
+      "field": "content.language",
+      "text": "в вере выше знания». 50-й отрывок из второго тома трудов РАБАШа «Что <em>такое</em> «человек» и что <em>такое</em> «<em>животное</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2Fvxojsb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Потребность в величии Творца\", урок 5",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2019-07-04",
+    "original_language": "he",
+    "reason": "Урок Лайтмана «Потребность в величии Творца», в котором читается и разбирается цитата из статьи 7 Рабаша о человеке и животном.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Чтец: Мы продолжим с цитаты 12 из статьи РАБАШа «<em>Что</em> <em>такое</em> <em>человек</em> <em>и</em> <em>что</em> <em>такое</em> <em>животное</em> <em>в</em> <em>духовной</em> <em>работе</em>"
+     },
+     {
+      "field": "content",
+      "text": "Статья 7 (1991) «<em>Что</em> <em>такое</em> <em>человек</em> <em>и</em> <em>что</em> <em>такое</em> <em>животное</em> <em>в</em> <em>духовной</em> <em>работе</em>»]\nПовторение отрывка. (02:55"
+     },
+     {
+      "field": "content",
+      "text": "немного удержаться <em>в</em> <em>духовной</em> <em>работе</em>, <em>и</em> затем он приступает к <em>работе</em> <em>в</em> левой линии."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "40jv6i0y",
+    "origin": "original",
+    "result_type": "units",
+    "title": "В чем смысл существования мира и меня в нем",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2020-05-24",
+    "original_language": "ru",
+    "reason": "Вебинар Лайтмана «Человек – духовное существо или животное?»; прямо обсуждает различие человека и животного в нашем мире и на духовном уровне.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "В чем смысл существования мира и меня в нем\nВебинар 24 мая 2020 г.\nЧеловек – духовное существо или животное?\nВопрос: Что такое человек? Это духовное существо или животное?\nМ. Лайтман: Смотря о каком человеке идет речь. Если мы говорим о человеке в нашем мире, то, в принципе, это животное, которое запускается эгоистическим инстинктом. В каждый момент времени он исследует, что для него хорошо, и старается делать только это. В этом отношении он ниче"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "v6XiIQP8",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Статьи > Что означает \"Знает бык владельца своего, а Исраэль не знает\" в духовной работе",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Статья Рава «Что значит „Вол знает владельца своего…“» в духовной работе; сравнивает уровень «человек» и уровень «животное» через веру и знание.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Але ж, коли людина не бачить важливості Творця, а повинна вірити, тут починається робота людини, тобто робота, що належить до рівня «людина». а не до рівня «тварина». Бо віра відноситься до роботи людини, а не до роботи тварини. Однак величина віри повинна бути такою, як знання, яке є у тварини. Інакше це поки що не називається «вірою», якщо існує різниця між вірою та знанням.\nОтже, як зазначено вище, людина повинна бути схожа на тварину. Тобто"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "bRycs76d",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Кентавры",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Крупным планом (полные передачи)",
+    "date": "2010-01-15",
+    "original_language": "ru",
+    "reason": "Беседа Лайтмана на ТВ «Крупным планом» о «животном в человеке» и «человеке в человеке» согласно каббале.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ТВ программа \"Крупным планом\"\nБеседа Михаэля Лайтмана с Еленой Фридман\n15 января 2010 г.\nКентавры\nЧеловек – стремление уподобиться Творцу\nВопрос: Что такое \"животное в человеке\" и \"человек в человеке\" согласно каббале? \"Человек в человеке\" – это мораль, нравственность, может быть, стремление к искусству, поэзии или нечто другое?\nОтвет: Боюсь, что здесь мы с вами разойдемся в наших формулировках, поскольку, согласно"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CxOoVdhP",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Вопросы и ответы по выступлению проф. М. Лайтмана на Форуме в Аросе, урок 4",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2006-02-20",
+    "original_language": "he",
+    "reason": "Ответы на вопросы лекции в Арозе; говорится о различии между животным и человеком как замысле творения и о ступени «человек».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Различие между животным и человеком – это замысел творения, который становится моей собственной мыслью. То есть человек должен скопировать эту часть с Творца  на самого себя.\nПоэтому это не приходит из ничего. Оно приходит из конкретного места, но это место находится выше нашей природы, а не внутри нее. Из природы приходят неживое, растительное и животное. А человек – нет. Поэтому то, что отличает каббалиста от обычного человека, это очень отлича"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fnYz6Mwu",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Шамати 115. О неживом, растительном, животном, говорящем (в записи от 15.12.2021)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-04",
+    "original_language": "he",
+    "reason": "Урок Бааль hа-Сулама (Шамати, 115) о стадиях неживого, растительного, животного и говорящего; раскрывает понятие животного в человеке, но не именно вопрос о человеке.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "(Читает и комментирует первоисточник)\nТак что он нам говорит? Что такое животное в человеке?...животные – как мы видим, у каждого из них есть самостоятельное свойство. То есть не так, как у всех растений одно на всех. И они не находятся в рабстве своего окружения. Но у каждого есть свои собственные ощущения и свойства. И оно, безусловно, в какой-то степени может действовать против желания Хозяина... То есть может действовать уже против желания по"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "NL9emhXX",
+    "origin": "original",
+    "result_type": "units",
+    "title": "О жизни и смерти, часть 1",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "program_name": "Каббала – шаг навстречу",
+    "date": "2007-07-23",
+    "original_language": "ru",
+    "reason": "Беседа Лайтмана о различии между человеком и животным и о животной душе; затрагивает тему запроса в ходе разговора о жизни и смерти.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Е. Литварь: А как же она жила в этой жизни, что ее оживляло?\nМ. Лайтман: Существовал живой организм, который оживляла животная душа, назовите это так, но это – физиологическая субстанция.\nМ. Санилевич: Есть животная душа и человеческая душа?\nМ. Лайтман: Нет. Человеческая душа – это свойство отдачи, которое человек приобретает, работая над собой.\nЕ. Литварь: Мы не говорили сегодня об отдаче, мы ее не понимаем.\nМ. Лайтман: Отдача – это альтруизм, л"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rwwTYL3L",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Вопросы и ответы за круглым столом на тему \"Свобода выбора\"",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2007-08-12",
+    "original_language": "ru",
+    "reason": "Вопросы и ответы, где объясняется, что «человек» — духовный уровень, а до перехода к нему человек находится на уровне «животного».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "ашего мира. Человек обретает его, когда выходит в совершенно иное мироздание, измерение, в другую природу. А до перехода из нашей природы в Высшую он находится на уровне, называемом «животным», потому что он существует только для того, чтобы обслуживать желания своего тела.\nЧеловек обслуживает желания своего тела так же, как это делает любое другое животное. Только у последнего других желаний, кроме телесных, вообще не существует: еда, сон, инсти"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ijSGVWVV",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Статья на окончание книги Зоар",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-04-11",
+    "original_language": "he",
+    "reason": "Урок по Слову о завершении Зоара; обсуждается, в чем разница между Адамом (человеком) и творением, со ссылкой на Рава.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "4. S. (12:41) What is the difference between Adam and the creature?\nR. What's the difference between Adam and the created being? In our world Adam or man is an animal on two legs but Rabash says what's the difference between him and a chicken? Right? It also has two legs. Man is called to the extent of the created being, the will to receive, no matter if he looks like a man or not, in his external form that we grasp.  The will to receive"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TXVKkajA",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Берешит\", урок 7",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-10-27",
+    "original_language": "he",
+    "reason": "Урок по Берешит, где обсуждается разница между человеком и животным в духовной работе и понятие «человек» как взращиваемая форма.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Мы все подобны животным, нет на самом деле никакой разницы между человеком и животным. И поэтому только эта духовная форма, которую мы взращиваем из себя, и назовется человек, а до тех пор мы все буквально животные. Животный уровень, потому что нет у тебя ничего, что отличало бы тебя от животных.\nТо, что ты больше в своем эгоизме, и поэтому ты более развит в своем эгоистическом желании и можешь больше портить мир – в этом, в сущности, разница меж"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TfjQH4Rj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Урок на тему \"Работа в вере выше знания\", урок 38",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2020-11-08",
+    "original_language": "he",
+    "reason": "Урок Лайтмана «Работа в вере выше знания», в котором разбирается статья 7 Рабаша «Что такое человек и что такое животное в духовной работе».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "РАБАШ, статья 7 (1991) «<em>Что</em> <em>такое</em> «<em>человек</em>» <em>и</em> <em>что</em> <em>такое</em> «<em>животное</em>» <em>в</em> <em>духовной</em> <em>работе</em>»]\nЕще раз. [74."
+     },
+     {
+      "field": "content",
+      "text": "РАБАШ, статья 7 (1991) «<em>Что</em> <em>такое</em> «<em>человек</em>» <em>и</em> <em>что</em> <em>такое</em> «<em>животное</em>» <em>в</em> <em>духовной</em> <em>работе</em>»] (23:17-24:27)"
+     },
+     {
+      "field": "content",
+      "text": "<em>И</em> сейчас я хочу ответить ему перед всеми, <em>что</em> это большой подарок, когда <em>человек</em> чувствует, <em>что</em> он пуст"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HpkdeOb9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Новая жизнь 593 - Отношение к животным",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "Новая жизнь",
+    "date": "2015-07-02",
+    "original_language": "he",
+    "reason": "Урок о том, как относиться к животным и что значит быть человеком, в том числе человеком, занимающимся духовной работой.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "קודם כל לפי הגוף שלי אני בדרגת חי, ואם אני <em>אדם</em> שעושה <em>עבודה</em> <em>רוחנית</em> זה נקרא שבכל הכוונות שלי, בכל הרצונות"
+     },
+     {
+      "field": "content.language",
+      "text": "ניצה: יכול מאוד להיות שיותר קל לי להזדהות דווקא עם <em>חיה</em> שהיא חסרת אונים, שהיא תלויה בי, מאשר להתייחס <em>לאדם</em>"
+     },
+     {
+      "field": "content",
+      "text": "אורן: לצורך הדיון נקרא לאדם כזה <em>אדם</em> נאור או <em>אדם</em> מתוקן.\nזה <em>אדם</em> שמגיע לאהבת הזולת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-204147",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "\"Не засевай виноградник семенами разнородными\"",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-03-28",
+    "original_language": "ru",
+    "reason": "Текст сравнивает уровни неживого, растительного и животного и говорит о желаниях, которые еще не исправлены, как о животном уровне.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "А те желания, которые еще не исправлены, находятся на уровне той же свиньи или других <em>животных</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "[Тора, \"Дварим\", \"Ки Тецэ\", 22:09]*\n\nДело в том, что на любом уровне (неживом, растительном, <em>животном</em>"
+     },
+     {
+      "field": "content",
+      "text": "<em>Духовная</em> <em>работа</em> довольно простая. А от нее в нашем мире есть очень много следствий."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-182484",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Герой среди героев",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2016-05-01",
+    "original_language": "ru",
+    "reason": "Текст объясняет, что в духовной работе животное становится человеком, то есть раскрывает разницу между ними в духовном смысле.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "К примеру, я – <em>животное</em>, но в процессе <em>духовной</em> <em>работы</em> во мне возникает человек."
+     },
+     {
+      "field": "content.language",
+      "text": "*Ответ:* Только лишь если ты организуешь вокруг себя общество, которое тоже занимается <em>духовной</em> <em>работой</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "16.12.2015\n\nПредыдущие сообщения на эту тему:\n\nСуд самому себе\n\nБез злого умысла\n\nСохранить в себе человека <em>духовного</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "N0OAF05k",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Жизнь в величии Творца",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2020-02-27",
+    "original_language": "he",
+    "reason": "Урочная подборка, включающая статью 7 Рабаша «Что такое человек и что такое животное в духовной работе» в числе других статей.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Рабаш, статья 7 (1991) \"<em>Что</em> <em>такое</em> \"<em>человек</em>\" <em>и</em> <em>что</em> <em>такое</em> \"<em>животное</em>\" <em>в</em> <em>духовной</em> <em>работе</em>\"\n    Те, кто хотят"
+     },
+     {
+      "field": "content",
+      "text": "Рабаш, статья 6 (1991) \"<em>Что</em> <em>такое</em> \"пастухи стада Авраама <em>и</em> пастухи стада Лота\" <em>в</em> <em>духовной</em> <em>работе</em>\""
+     },
+     {
+      "field": "content",
+      "text": "Рабаш, статья 15 (1989) \"<em>Что</em> означает, <em>что</em> праведники видны благодаря грешникам, <em>в</em> <em>духовной</em> <em>работе</em>\""
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "HgQuYtU3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Вы создали Меня, строим величие Творца",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2020-12-12",
+    "original_language": "he",
+    "reason": "Сборник статей Рабаша, в котором содержится статья 7 «Что такое человек и что такое животное в духовной работе».",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Статья 7 (1991) \"<em>Что</em> <em>такое</em> \"<em>человек</em>\" <em>и</em> <em>что</em> <em>такое</em> \"<em>животное</em>\" <em>в</em> <em>духовной</em> <em>работе</em>\"\nКогда <em>человек</em> хочет работать"
+     },
+     {
+      "field": "content",
+      "text": "Статья 7 (1991) \"<em>Что</em> <em>такое</em> \"<em>человек</em>\" <em>и</em> <em>что</em> <em>такое</em> \"<em>животное</em>\" <em>в</em> <em>духовной</em> <em>работе</em>\"\nИменно те, кто хотят идти"
+     },
+     {
+      "field": "content",
+      "text": "Статья 28 (1987) “<em>Что</em> значит \"не прибавляйте <em>и</em> не убавляйте\" <em>в</em> <em>духовной</em> <em>работе</em>”\nПосле того, как <em>человек</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "54EIkJ0X",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Рабаш > Статьи > Вся Тора есть одно святое имя",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник Рабаша разбирает, что такое «человек» по духовной градации и кто не может называться человеком.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "והטעם הוא, כי כן סדר <em>העבודה</em> האמיתית, שרוצים להראות מלמעלה, <em>שהאדם</em> הוא \"אין ואפס\" עם כל השכל שלו, אלא אם"
+     },
+     {
+      "field": "content.language",
+      "text": "וצריכים לדעת מהו \"בחינת <em>אדם\"</em>, היינו איזה דרגה הוא <em>אדם</em>, שאין העכו\"ם יכולים להיקרא בשם \"<em>אדם\"</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "וזה <em>האדם</em> יכול לעשות בכל דבר שנפשו משתוקקת, שאל יגיד שקבל עכשיו דחיה <em>מעבודה</em>, אלא שיגיד, שמהשמים נתנו לו"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-229368",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Чтобы тело не мешало работать духовно",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-07-03",
+    "original_language": "ru",
+    "reason": "Статья говорит о животном теле и о том, как человек использует животные желания в духовной работе.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Но если человек управляет им и использует <em>животные</em> желания, чтобы успокоить себя и сделать так, чтобы"
+     },
+     {
+      "field": "content.language",
+      "text": "*Вопрос* *:* Можно ли использовать материальные блага как инструмент для <em>духовной</em> <em>работы</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "*Ответ:* Каббалист , находясь в своем <em>животном</em> теле, естественно, желает чувствовать себя комфортно,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "o621j7E9",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Международный конгресс «Каббала для всех  «Собираемся в десятке» Май 2026. Урок № 1. Величие Творца в десятке",
+    "description": "",
+    "content_type": "LIKUTIM",
+    "date": "2026-05-07",
+    "original_language": "he",
+    "reason": "Урок международного конгресса, в котором разбирается статья 7 Рабаша среди других текстов о духовной работе.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "Статья 7 (1991) \"<em>Что</em> <em>такое</em> <em>человек</em> <em>и</em> <em>что</em> <em>такое</em> <em>животное</em> <em>в</em> <em>духовной</em> <em>работе</em>\"\nТе, кто хочет идти <em>в</em> свойстве"
+     },
+     {
+      "field": "content",
+      "text": "Статья 13 (1989) \"<em>Что</em> <em>такое</em> «хлеб недоброжелателя» <em>в</em> <em>духовной</em> <em>работе</em>\"\nМы хотим удостоиться того, чтобы"
+     },
+     {
+      "field": "content",
+      "text": "Статья 15 (1989) \"<em>Что</em> означает, <em>что</em> праведники видны благодаря грешникам, <em>в</em> <em>духовной</em> <em>работе</em>\"\nЕсли намерение"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 41834,
+    "input_tokens": 41003,
+    "cached_input_tokens": 15643,
+    "cache_write_tokens": 25354,
+    "uncached_input_tokens": 6,
+    "output_tokens": 831,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00015643,
+    "estimated_cache_write_cost_usd": 0.00316925,
+    "estimated_output_cost_usd": 0.0004155,
+    "estimated_cost_usd": 0.00374178
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 34336,
+    "input_tokens": 31521,
+    "cached_input_tokens": 6724,
+    "cache_write_tokens": 3362,
+    "uncached_input_tokens": 21435,
+    "output_tokens": 2815,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0021435,
+    "estimated_cached_input_cost_usd": 6.724e-05,
+    "estimated_cache_write_cost_usd": 0.00042025,
+    "estimated_output_cost_usd": 0.0014075000000000001,
+    "estimated_cost_usd": 0.0040384900000000005
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 12682,
+     "input_tokens": 11779,
+     "cached_input_tokens": 0,
+     "cache_write_tokens": 3362,
+     "uncached_input_tokens": 8417,
+     "output_tokens": 903,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0.125,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0008417,
+     "estimated_cached_input_cost_usd": 0,
+     "estimated_cache_write_cost_usd": 0.00042025,
+     "estimated_output_cost_usd": 0.0004515,
+     "estimated_cost_usd": 0.00171345
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 9648,
+     "input_tokens": 8582,
+     "cached_input_tokens": 3362,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 5220,
+     "output_tokens": 1066,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.000522,
+     "estimated_cached_input_cost_usd": 3.362e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000533,
+     "estimated_cost_usd": 0.0010886200000000002
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 12006,
+     "input_tokens": 11160,
+     "cached_input_tokens": 3362,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 7798,
+     "output_tokens": 846,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0007798000000000001,
+     "estimated_cached_input_cost_usd": 3.362e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000423,
+     "estimated_cost_usd": 0.0012364200000000002
+    }
+   ],
+   "rapid_gather_latency_ms": 8926,
+   "rapid_gathered_candidate_count": 38,
+   "rapid_classifier_result_count": 24,
+   "rapid_finalizer_result_count": 24,
+   "total_tokens": 76170,
+   "input_tokens": 72524,
+   "cached_input_tokens": 22367,
+   "cache_write_tokens": 28716,
+   "uncached_input_tokens": 21441,
+   "output_tokens": 3646,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0021441,
+   "estimated_cached_input_cost_usd": 0.00022366999999999998,
+   "estimated_cache_write_cost_usd": 0.0035895000000000002,
+   "estimated_output_cost_usd": 0.0018230000000000002,
+   "estimated_cost_usd": 0.007780270000000001
+  }
+ },
+ "query": {
+  "id": "ct03",
+  "kind": "exact",
+  "language": "ru",
+  "query": "что такое человек и что такое животное в духовной работе",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T17:23:29"
+}

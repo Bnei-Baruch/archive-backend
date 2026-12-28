@@ -1,0 +1,52 @@
+{
+ "query": {
+  "id": "len14",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tree of life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "HujVytxA",
+   "score": 0,
+   "title": "Ari > Etz Chaim (Tree of Life)",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "HujVytxA",
+   "score": 0,
+   "title": "Ari > Etz Chaim (Tree of Life)",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "2DgydMsJ",
+   "score": 0,
+   "title": "Baal HaSulam > Shamati > Lest He Took from the Tree of Life",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "qO7BHtX2",
+   "score": 0,
+   "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. Foreword to the Book “The Tree of Life” (modified)",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

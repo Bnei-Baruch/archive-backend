@@ -1,0 +1,390 @@
+{
+ "session_id": "1d51ab597f025802eec7a7b3e6dbc51d",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "1d51ab597f025802eec7a7b3e6dbc51d",
+  "cache_hit": false,
+  "query": "רב\"ש",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 81107,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search",
+   "get_sources_by_author"
+  ],
+  "results": [
+   {
+    "mdb_uid": "mALPFlKy",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"יום השנה להסתלקותו של הרב\"ש\" (מוקלט מתאריך 03.10.2019)",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-16",
+    "original_language": "he",
+    "reason": "שיעור ייעודי ליום ההזכרה של רב\"ש, המתמקד בדמותו ובפעילותו, ולכן מתאים מאוד לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Lesson on the topic of \"Memorial Day for Rav <em>Baruch</em> <em>Shalom</em> Halevi <em>Ashlag</em> (<em>Rabash</em>)\" (03.10.2019)"
+     },
+     {
+      "field": "content.language",
+      "text": "All we need is to implement <em>Rabash</em> in our inner work, and through our inner work on <em>Rabash</em> to understand"
+     },
+     {
+      "field": "content.language",
+      "text": "Question (Moscow):  Why, after the departure of <em>Rabash</em>, the <em>Rabash</em> group did not survive after him?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2XezxBXC",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור בנושא \"ציון יום השנה להסתלקותו של הרב\"ש",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-09-20",
+    "original_language": "he",
+    "reason": "שיעור שעוסק ביום ההזכרה (יאהרצייט) של רב\"ש, עם התייחסות ישירה לדמותו ולקשרו לבעל הסולם.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Rabash</em> is taking part in that, too?\nR. If not <em>Rabash</em> how would we get closer to <em>Baal HaSulam</em>?\n\nS."
+     },
+     {
+      "field": "content.language",
+      "text": "Are these things specific to <em>Rabash</em>?\nR. Specifically to <em>Rabash</em>.\n\nS."
+     },
+     {
+      "field": "content.language",
+      "text": "In contrast, <em>Rabash</em> kind of caresses you and gives you a path."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rF8gIgIJ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "לימוד מעמיק של מאמרי הרב\"ש",
+    "description": "",
+    "content_type": "VIRTUAL_LESSONS",
+    "date": "2026-12-15",
+    "reason": "אוסף ייעודי של לימוד מעמיק במאמרי הרב\"ש, ולכן מתאים ישירות לחיפוש לפי שם המחבר.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "h4yZttSo",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "הרב\"ש - מאמרי החברה",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "reason": "אוסף \"הרב\"ש - מאמרי החברה\" שמרכז את מאמריו של הרב\"ש, ולכן מתאים ישירות לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "VrgqBjuq",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מקובלים גדולים - הרב\"ש",
+    "description": "",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2016-10-09",
+    "original_language": "ru",
+    "reason": "תוכנית ייעודית על רב\"ש (הרב ברוך שלום הלוי אשלג) כחלק מסדרת 'הקבלנים הגדולים', ומתאימה ישירות לחיפוש לפי שם המחבר.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "<em>Baruch</em> <em>Shalom</em> HaLevi <em>Ashlag</em> (<em>Rabash</em>) was our closest link from the chain of the great kabbalists, through"
+     },
+     {
+      "field": "description.language",
+      "text": "through in order to reach adhesion with the Upper Force, are explained in such a structured manner as in <em>Rabash’s</em>"
+     },
+     {
+      "field": "description.language",
+      "text": "About 500 of <em>Rabash’s</em> articles describe in detail the order of the spiritual work: how a person should"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "6T0Qt773",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיטת הרב\"ש",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "ברוח הזמן",
+    "date": "2025-08-26",
+    "original_language": "he",
+    "reason": "יחידה בשם \"שיטת הרב\"ש\" שעוסקת בשיטתו של הרב\"ש, ולכן קשורה ישירות לשם המחבר.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "msfbYCf4",
+    "origin": "original",
+    "result_type": "units",
+    "title": "ועניין הכנעה לא נקרא אהבה של שלימות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "איש ואישה - שכינה ביניהם",
+    "date": "2024-03-19",
+    "original_language": "ru",
+    "reason": "שיעור יומי שדן בקטע מכתביו של רב\"ש, ומציג את הגותו בצורה נגישה יחסית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "Today's episode discusses an excerpt from Kabbalist <em>Baruch</em> <em>Shalom</em> HaLevi <em>Ashlag</em> (<em>RABASH</em>)."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ub16XPmI",
+    "origin": "original",
+    "result_type": "units",
+    "title": "גן עדן וגיהנום • נשמה • מציאות רוחנית • הלימוד בשיעור הרב\"ש • אהבת הזולת",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שאל את המקובל",
+    "date": "2010-09-15",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן שמסביר מדוע הלימוד מבוסס על כתביהם של בעל הסולם ורב\"ש, וכולל התייחסות לספריו של רב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "Hell and Paradise. Ways of teaching Kabbalah. Why is the teaching based on the writings of Baal HaSulam and <em>Rabash</em>? Feelings of this world. Love for neighbor"
+     },
+     {
+      "field": "description.language",
+      "text": "Why is the training built only on the basis of the Works of <em>Baal HaSulam</em> and <em>Rabash</em>?"
+     },
+     {
+      "field": "description.language",
+      "text": "What books were studied in <em>Rabash's</em> classes?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "csoXWfCb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "הקלטה רב״ש על תלמוד עשר הספירות, חלק ד, פרק א', אות ה'",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2025-10-20",
+    "original_language": "he",
+    "reason": "הקלטה של הרב\"ש על תלמוד עשר הספירות, חלק ד', פרק א'. זהו מקור ישיר מדבריו, אך כפריט בודד ולא ספר שלם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "002_heb_o_rb_bs-tes-04_1\n\n\n\n<em>בעל הסולם</em>. תלמוד עשר הספירות. כרך א'. חלק ד'."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>רב\"ש</em>: שהכתר הוא דוגמת (החומר) הנקרא...\n\nתלמיד: החומר."
+     },
+     {
+      "field": "content.language",
+      "text": "בזה יש הבחן בין התחתון לעליון לא כל אחד רואה מה שיש לקבל אבל כאן מדברים באופן <em>ש</em>..."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9nbi5LFj",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בעל הסולם. אחור וקדם צרתני",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-02-24",
+    "original_language": "he",
+    "reason": "שיעור שמדגיש את הקשר בין רב\"ש לבעל הסולם וכיצד אי אפשר להבין את אחד בלי השני, ולכן רלוונטי לחיפוש על רב\"ש.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "It feels to me that just as we can’t understand <em>Baal HaSulam</em> without <em>Rabash</em> we can’t understand <em>Rabash</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "What is the difference between the tending of <em>Rabash</em> and the tending of <em>Baal HaSulam</em>?\nR."
+     },
+     {
+      "field": "content.language",
+      "text": "S. (13:01) It's amazing how you can’t understand <em>Baal HaSulam</em> without the <em>Rabash</em>."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "sfIs6mxE",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "קבלה מעשית",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2024-04-11",
+    "reason": "סדרת שיחות של הרב ד\"ר מיכאל לייטמן על מאמרי החברה של הרב\"ש. זהו שיעור על כתביו ולא המאמרים עצמם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "סדרת שיחות קצרה עם <em>הרב</em> ד\"ר <em>מיכאל לייטמן</em> על מאמרי החברה של <em>הרב\"ש</em> (<em>הרב ברוך שלום הלוי אשלג</em>)."
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "2-299825",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Shortest Path to the Correction of the Soul",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2024-02-04",
+    "original_language": "en",
+    "reason": "פוסט בבלוג שעוסק במאמריו של הרב״ש ובאופן קריאתם, ומזכיר אותו בהקשר אישי. זהו תוכן כתוב ולא מקור ראשי.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Sefirot (TES)\n\nRelated Material:\nArticles As Deep as Infinity\nThe Articles Of <em>Rabash</em>\n<em>Rabash’s</em> Articles"
+     },
+     {
+      "field": "content",
+      "text": "experience, and all the aspirations that need to be directed toward our connection.*\n\nI remember how <em>Rabash</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "//laitman.com/wp-content/gallery/headshots_100-300/laitman_209.jpg ) We should read the articles of <em>Rabash</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "hKeLshzT",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "שלבי הסולם",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2015-06-01",
+    "reason": "אוסף בשם \"שלבי הסולם\" שמופיע בתוצאות לשאילתה על הרב\"ש. ייתכן שהוא קשור לכתביו, אך המטא-דאטה אינו מאשר זאת במלואו.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "b8SHlrfH",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > אגרות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קטגוריית המקור ״אגרות״ כוללת את אגרותיו של הרב״ש, ולכן היא קשורה ישירות לחיפוש לפי שמו.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rQ6sIUZK",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מאמרים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קטגוריית המקור ״מאמרים״ כוללת את מאמריו של הרב״ש, ולכן היא מתאימה לחיפוש לפי שמו.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2GAdavz0",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "קטגוריית המקור ״רשומות״ קשורה לכתביו של הרב״ש ומתאימה לחיפוש לפי שמו.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "CkyOE05Q",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > מהסתר לגילוי",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "הספר ״מהסתר לגילוי״ נמצא בארכיון כמקור קשור לכתיבה של הרב״ש ויכול להעשיר את החיפוש.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe17",
+  "kind": "legacy",
+  "language": "he",
+  "query": "רב\"ש",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "מקובל",
+  "weight": 52.6,
+  "comment": "group - mekorot",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/sources",
+    "result_type": "landing_pages",
+    "uid": "library",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/cu/5i0S9RMc?language=he",
+    "result_type": "units",
+    "uid": "5i0S9RMc",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs?topic=0db5BBS3_ssPpRE7p_NreYiGEg",
+    "result_type": "tags",
+    "uid": "NreYiGEg",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:53:27"
+}

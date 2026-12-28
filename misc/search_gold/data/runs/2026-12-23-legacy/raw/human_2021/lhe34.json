@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lhe34",
+  "kind": "legacy",
+  "language": "he",
+  "query": "בדרך לאמת",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "Lr4KE54F",
+   "score": 0,
+   "title": "בדרך לאמת - חטאו של העם הנבחר",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2015-01-01",
+   "passage": "על רקע משבר עולמי רב-תחומי הולך ומחריף, ומול גל אנטישמי ואנטי-ישראלי הולך ומתעצם, אדם אחד מציע דרך לפתרון בלתי סביר, ואולי הכי הגיוני שיש. \"בדרך לאמת\" הוא סרט שכל מי שאכפת לו מישראל או העם היהודי צריך לראות היום. חמש שנים של תיעוד בלעדי, שובר מוסכמות וחוצה גבולות, בעקבות מסעותיו של מורה הקבלה ד\"ר מי"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "20RhF76H",
+   "score": 0,
+   "title": " בדרך לאמת - חטאו של העם הנבחר",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2020-04-20",
+   "passage": null
+  }
+ ]
+}

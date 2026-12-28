@@ -1,0 +1,217 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-358444",
+    "title": "Внешнее должно соответствовать внутреннему",
+    "content_type": null,
+    "date": "2026-06-29",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.687
+   },
+   {
+    "result_type": "tweets",
+    "mdb_uid": "351959918133248002",
+    "title": null,
+    "content_type": null,
+    "date": "2013-07-02",
+    "description": "Все происходящее в отношениях с внешним миром: от нас к нему и от него к нам–каждого и всех вместе,проходит только через наше соединение.",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.585
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-33744",
+    "title": "Скажи мне, кто ты, – и я скажу, каков твой мир",
+    "content_type": null,
+    "date": "2011-01-26",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.563
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-16071",
+    "title": "Зачем мне весь этот мир?",
+    "content_type": null,
+    "date": "2010-06-25",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.538
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-14843",
+    "title": "Психологическое изменение, переворачивающее мир",
+    "content_type": null,
+    "date": "2010-05-28",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.537
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-116774",
+    "title": "Мобилизоваться как спецназ",
+    "content_type": null,
+    "date": "2013-09-15",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.493
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-273231",
+    "title": "Каждый отвечает за исправление всего мира",
+    "content_type": null,
+    "date": "2020-11-01",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.492
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-86891",
+    "title": "Группа интегрального воспитания и внешний мир (клип)",
+    "content_type": null,
+    "date": "2012-08-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.488
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "H1Xp3Fcj",
+    "title": "Обязанность Исраэля по отношению к человечеству",
+    "content_type": "LIKUTIM",
+    "date": "2019-12-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "3"
+    ],
+    "similarity": 0.478
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-285895",
+    "title": "Разбиение – возможность действовать самостоятельно",
+    "content_type": null,
+    "date": "2021-08-08",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.475
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-111157",
+    "title": "Взгляд на цель творения без иллюзий",
+    "content_type": null,
+    "date": "2013-06-30",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.473
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-127341",
+    "title": "Внешнее кольцо из несколько миллионов",
+    "content_type": null,
+    "date": "2014-02-13",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.469
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-135661",
+    "title": "Ответ через группу",
+    "content_type": null,
+    "date": "2014-05-23",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "2"
+    ],
+    "similarity": 0.462
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-90340",
+    "title": "Мгновенная фотография внутренних отношений",
+    "content_type": null,
+    "date": "2012-10-15",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.458
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "2NRdhv8N",
+    "title": "Каббала захватывает мир",
+    "content_type": "CLIP",
+    "date": "2010-10-31",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "1"
+    ],
+    "similarity": 0.458
+   }
+  ]
+ },
+ "seconds": 10.03,
+ "tool": "gather",
+ "arguments": {
+  "query": "как относиться ко внешнему миру",
+  "language": "ru",
+  "size": 15,
+  "alternative_queries": [
+   "отношение к внешнему миру",
+   "внешний мир и группа",
+   "отношение к человечеству"
+  ],
+  "semantic": false
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 60
+}

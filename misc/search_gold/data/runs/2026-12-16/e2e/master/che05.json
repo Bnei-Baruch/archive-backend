@@ -1,0 +1,455 @@
+{
+ "session_id": "cbac8c4c3c84afbb75b6cd63cfc214d0",
+ "seconds": 22.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "cbac8c4c3c84afbb75b6cd63cfc214d0",
+  "cache_hit": false,
+  "query": "האם ניתן לשחזר מידע מגלגול קודם?",
+  "summary": null,
+  "reasoning_summary": [
+   {
+    "number": 1,
+    "thoughts": "",
+    "tool_calls": [
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"גלגול קודם\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"לשחזר מידע מגלגולים קודמים\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"reincarnation previous gilgul memory\",\"size\":12}"
+     },
+     {
+      "name": "elasticsearch_search",
+      "params": "{\"query\":\"גלגולים\",\"size\":12,\"language\":\"he\"}"
+     }
+    ],
+    "usage": {
+     "total_tokens": 11936,
+     "input_tokens": 11407,
+     "cached_input_tokens": 11308,
+     "uncached_input_tokens": 4,
+     "output_tokens": 529,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 5464
+   },
+   {
+    "number": 2,
+    "thoughts": "",
+    "tool_calls": [],
+    "usage": {
+     "total_tokens": 23849,
+     "input_tokens": 23728,
+     "cached_input_tokens": 11403,
+     "uncached_input_tokens": 2,
+     "output_tokens": 121,
+     "reasoning_tokens": 0
+    },
+    "latency_ms": 1021
+   }
+  ],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 54034,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "qpFkCipe",
+    "origin": "original",
+    "result_type": "units",
+    "title": " גלגול נשמות",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "העולם",
+    "date": "2022-08-25",
+    "original_language": "he",
+    "reason": "שיעור וידאו של הרב ד\"ר מיכאל לייטמן על גלגול נשמות, ובו שאלה ישירה על האפשרות לזכור גלגולים קודמים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "האם אפשר לזכור <em>גלגולים</em> קודמים? כמה <em>גלגולים</em> עלינו לעבור ומה קובע אותם? שיחה עם הרב ד\"ר מיכאל לייטמן"
+     },
+     {
+      "field": "description",
+      "text": "<em>גלגולים</em> הם מצבים שעוברות הנשמות בעולמינו. כמו גלגל מסתובב, כך גם הנשמות מתקדמות על ידי גלגול."
+     },
+     {
+      "field": "description.language",
+      "text": "היכן נמצאת הנשמה בין <em>הגלגולים</em> בזמן מות הגוף הפיזי? איך מתחלקות הנשמות באוכלוסיית העולם?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-172923",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "האם ניתן לשחזר מידע מגלגול קודם?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-02-18",
+    "original_language": "he",
+    "reason": "המאמר נושא את אותה השאלה בדיוק - האם ניתן לשחזר מידע מגלגול קודם - ומציג תשובה ישירה בהקשר של לימוד חכמת הקבלה, לפיה הידע שנרכש בעבר חוזר במהירות ככל שלומדים.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>האם</em> <em>ניתן</em> <em>לשחזר</em> <em>מידע</em> <em>מגלגול</em> <em>קודם</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמד את \"חכמת הקבלה\" אז כל <em>הידע</em> שרכשת <em>קודם</em> לכן יחזור אליך במהרה ותתחיל להרגיש ולתפוס אותו כאמת שמובנת"
+     },
+     {
+      "field": "content",
+      "text": "-----------------------------------------------\n\n*תשובתי:* אם תלמד את \"חכמת הקבלה\" אז כל הידע שרכשת <em>קודם</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-2274",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "גלגול נשמות וזיכרון מגלגולים קודמים",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-09-26",
+    "original_language": "he",
+    "reason": "מאמר בבלוג בנושא גלגול נשמות וזיכרון מגלגולים קודמים, שמתאים ישירות לשאלה.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "xFCDqblT",
+    "origin": "original",
+    "result_type": "units",
+    "title": "בגלגול הקודם היינו אחד...",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2008-04-10",
+    "original_language": "he",
+    "reason": "שיעור בנושא הגלגול הקודם, המתייחס לקשר בין גלגולים שונים. הוא עוסק בנושא כללי ולא ישירות באפשרות לשחזר מידע.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "lNKA6xT0",
+    "origin": "original",
+    "result_type": "units",
+    "title": "נשמה אחת, חמישה גלגולים",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2018-09-20",
+    "original_language": "he",
+    "reason": "שיעור של הרב ד\"ר מיכאל לייטמן על נשמה אחת שעוברת חמישה גלגולים, נושא קרוב לשאלה על מידע מגלגולים קודמים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "נשמה אחת, חמישה <em>גלגולים</em> \n\"והנה ברצון עליון זכיתי לעיבור נשמת האר\"י."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-176926",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מה זו נשמה?",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-06-03",
+    "original_language": "he",
+    "reason": "מאמר בלוג שעונה ישירות על השאלה האם ניתן לדעת מידע על גלגול קודם, וקובע שאין אמת באנשים שטוענים שהם יודעים מה היו בגלגול קודם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*שאלה: מה לגבי אנשים שאומרים שהם יודעים מה הם היו <em>בגלגול</em> <em>קודם</em>?*\n\n*תשובתי:* אין בכך אמת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mVaOdua5",
+    "origin": "original",
+    "result_type": "units",
+    "title": "זוהר לעם. דברים, פרשת כי תצא, פסקה 29, שיעור 3",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2013-04-11",
+    "original_language": "he",
+    "reason": "שיעור מתוך הזוהר לעם שמסביר את עניין הגלגול והעוונות שהנשמה נושאת מגלגול קודם, ומתאים להבנת הרקע לשאלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואותו שד שהוא בעל חובו, שהוא כוח העוונות שבגוף <em>מהגלגול</em> <em>הקודם</em>, כתוב בו, והוא ייצא בגפו, שייצא בלי תיקון"
+     },
+     {
+      "field": "content.language",
+      "text": "שהנשמה אינה מוצאת בו מנוח, מחמת העוונות <em>שבגלגול</em> <em>הקודם</em>, והיצה\"ר רודף אחריה, להיכנס בגוף, שהוא שפחה אל"
+     },
+     {
+      "field": "content.language",
+      "text": "ולפעמים הנשמה הולכת <em>בגלגול</em>, מחמת שהאדם חטא עימה <em>בגלגול</em> <em>הקודם</em>, אז כמ\"ש, ולא מצאה היונה מנוח לכף רגלה,"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "TQckRTXo",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ד' > יתרו > אנוכי ה' אלקיך - ב'",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מהזוהר לעם על ארבעה גלגולים של נשמה אחת ועל השפעת הגלגולים הקודמים, ולכן הוא מקור סמכותי לנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כי אב ובן ושלישי ורביעי, ארבעה <em>גלגולים</em> אלו, אחד הוא, שהם נשמה אחת, כשלא נתקן ולא דאג להיתקן."
+     },
+     {
+      "field": "content.language",
+      "text": "וכן להפך מזה, כשנתקן כראוי במשך זמן <em>הגלגולים</em> ועומד על קיומו, אז כתוב עליו, ועושה חסד."
+     },
+     {
+      "field": "content.language",
+      "text": "וע\"כ נענש על <em>הגלגולים</em> הראשונים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Cf8fJmUS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > מפה ולמעלה אינו נבחן לבחינת כלי",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מכתבי הרב\"ש שמציין שהמקבל אינו יודע מהגלגולים שעברו לפני שקיבל את המתנה, ולכן רלוונטי לשאלה על מידע מגלגול קודם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אבל המקבל אינו יודע מכל אלה <em>הגלגולים</em>, שעברו מטרם שהוא מקבל את המתנה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "puuMXb1j",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ח' > כי תצא > ולו תהיה לאישה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מהזוהר לעם העוסק בגלגול הנשמה ובעוונות שנישאים מגלגול קודם, והוא רלוונטי להבנת ההשפעה של הגלגול הקודם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ואותו שד שהוא בעל חובו, שהוא כוח העוונות שבגוף <em>מהגלגול</em> <em>הקודם</em>, כתוב בו, והוא ייצא בגפו, שייצא בלי תיקון"
+     },
+     {
+      "field": "content.language",
+      "text": "אז כמ\"ש, ולא מצאה היונה מנוח לכף רגלה, שהנשמה אינה מוצאת בו מנוח, מחמת העוונות <em>שבגלגול</em> <em>הקודם</em>, והיצה\"ר"
+     },
+     {
+      "field": "content.language",
+      "text": "כוח העוונות שיש בגוף הזה <em>מהגלגול</em> <em>הקודם</em>, נבחן שהוא שפחה אל יצה\"ר. והוא שד יהודי, הכפוף ליצה\"ר."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "I1GLAQqK",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ג' > וישב > בוא אל אשת אחיך ויבם אותה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מהזוהר לעם על הגלגול כאמצעי תיקון לנשמה, שמסביר את מטרת הגלגולים הקודמים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "וכאשר ייתקן אח\"כ כראוי ע\"י <em>הגלגול</em> הנזכר, הם משובחים בעוה\"ב, כי הקב\"ה חפץ בהם."
+     },
+     {
+      "field": "content.language",
+      "text": "וכתוב, ובכן ראיתי רשעים קבורים, שבאו <em>בגלגול</em> להיתקן. משום שהקב\"ה עושה חסד, ואינו רוצה לכלות העולם."
+     },
+     {
+      "field": "content.language",
+      "text": "כמה מרחם הקב\"ה על מעשיו, שמביא אותו <em>לגלגול</em> להיתקן, משום שרוצה שייתקן ולא יאבד מאותו עוה\"ב.\n\n170."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ],
+  "debug": {
+   "enabled": false,
+   "model": "",
+   "reasoning_effort": "",
+   "rapid_gather_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "high",
+    "total_tokens": 35785,
+    "input_tokens": 35135,
+    "cached_input_tokens": 22711,
+    "cache_write_tokens": 12418,
+    "uncached_input_tokens": 6,
+    "output_tokens": 650,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0.125,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 6.000000000000001e-07,
+    "estimated_cached_input_cost_usd": 0.00022710999999999999,
+    "estimated_cache_write_cost_usd": 0.00155225,
+    "estimated_output_cost_usd": 0.000325,
+    "estimated_cost_usd": 0.0021049600000000003
+   },
+   "rapid_classifier_model_usage": {
+    "model": "claude-haiku-5-5",
+    "reasoning_effort": "low",
+    "total_tokens": 18249,
+    "input_tokens": 14838,
+    "cached_input_tokens": 8565,
+    "cache_write_tokens": 0,
+    "uncached_input_tokens": 6273,
+    "output_tokens": 3411,
+    "reasoning_tokens": 0,
+    "pricing_configured": true,
+    "input_per_1m_tokens_usd": 0.1,
+    "cached_input_per_1m_tokens_usd": 0.01,
+    "cache_write_per_1m_tokens_usd": 0,
+    "output_per_1m_tokens_usd": 0.5,
+    "estimated_input_cost_usd": 0.0006273000000000001,
+    "estimated_cached_input_cost_usd": 8.565e-05,
+    "estimated_cache_write_cost_usd": 0,
+    "estimated_output_cost_usd": 0.0017055,
+    "estimated_cost_usd": 0.00241845
+   },
+   "rapid_classifier_model_runs": [
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 3459,
+     "input_tokens": 3309,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 454,
+     "output_tokens": 150,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 4.5400000000000006e-05,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 7.5e-05,
+     "estimated_cost_usd": 0.00014895000000000002
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 6970,
+     "input_tokens": 5223,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 2368,
+     "output_tokens": 1747,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.0002368,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.0008735,
+     "estimated_cost_usd": 0.00113885
+    },
+    {
+     "model": "claude-haiku-5-5",
+     "reasoning_effort": "low",
+     "total_tokens": 7820,
+     "input_tokens": 6306,
+     "cached_input_tokens": 2855,
+     "cache_write_tokens": 0,
+     "uncached_input_tokens": 3451,
+     "output_tokens": 1514,
+     "reasoning_tokens": 0,
+     "pricing_configured": true,
+     "input_per_1m_tokens_usd": 0.1,
+     "cached_input_per_1m_tokens_usd": 0.01,
+     "cache_write_per_1m_tokens_usd": 0,
+     "output_per_1m_tokens_usd": 0.5,
+     "estimated_input_cost_usd": 0.00034510000000000004,
+     "estimated_cached_input_cost_usd": 2.855e-05,
+     "estimated_cache_write_cost_usd": 0,
+     "estimated_output_cost_usd": 0.000757,
+     "estimated_cost_usd": 0.00113065
+    }
+   ],
+   "rapid_gather_latency_ms": 6486,
+   "rapid_gathered_candidate_count": 23,
+   "rapid_classifier_result_count": 11,
+   "rapid_finalizer_result_count": 11,
+   "total_tokens": 54034,
+   "input_tokens": 49973,
+   "cached_input_tokens": 31276,
+   "cache_write_tokens": 12418,
+   "uncached_input_tokens": 6279,
+   "output_tokens": 4061,
+   "reasoning_tokens": 0,
+   "pricing_configured": true,
+   "input_per_1m_tokens_usd": 0,
+   "cached_input_per_1m_tokens_usd": 0,
+   "cache_write_per_1m_tokens_usd": 0,
+   "output_per_1m_tokens_usd": 0,
+   "estimated_input_cost_usd": 0.0006279000000000001,
+   "estimated_cached_input_cost_usd": 0.00031276,
+   "estimated_cache_write_cost_usd": 0.00155225,
+   "estimated_output_cost_usd": 0.0020305,
+   "estimated_cost_usd": 0.00452341
+  }
+ },
+ "query": {
+  "id": "che05",
+  "kind": "idea",
+  "language": "he",
+  "query": "האם ניתן לשחזר מידע מגלגול קודם?",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "base": "local",
+ "at": "2026-12-16T16:40:56"
+}

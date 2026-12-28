@@ -1,0 +1,170 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "Kr1yMVlL",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-09-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "WORVvPRF",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-30",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "vsLz7LdD",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-25",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "awy0PrfE",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-18",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "jf4kfI8x",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-08-17",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "uxgnv7um",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "UdS8RLIe",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-21",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "DILPql7I",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "l2LJoRc9",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-07-05",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "QIQXAjBY",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-06-30",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "R3hPQiJg",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-06-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "COnh4zVP",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-06-23",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Z8LrrKBg",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-06-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "JMALHpNJ",
+    "title": "Мировая ешиват хаверим",
+    "content_type": "FRIENDS_GATHERING",
+    "date": "2019-06-02",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.5,
+ "tool": "search",
+ "arguments": {
+  "query": "ешиват",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

@@ -1,0 +1,313 @@
+{
+ "session_id": "ae9f3c5dd29574c41941ab9fae5708a5",
+ "seconds": 304.3,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "ae9f3c5dd29574c41941ab9fae5708a5",
+  "cache_hit": false,
+  "query": "חיים חדשים",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 54928,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "9ivBlvGo",
+    "origin": "original",
+    "result_type": "units",
+    "title": "חיים החדשים לישראל",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2018-04-22",
+    "original_language": "he",
+    "reason": "שיחה 1001 בשם \"חיים חדשים לישראל\" עם הרב לייטמן ואורן לוי, והיא מתמקדת במושג \"חיים חדשים\" מנקודת מבט של חכמת הקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "אורן: כשאתה מדבר על <em>חיים</em> <em>חדשים</em> לישראל, אתה רואה אותם כמודל שאפשר יהיה לייצא אותו מפה לשאר מדינות העולם"
+     },
+     {
+      "field": "content.language",
+      "text": "לכן זה שאני מצפה <em>לחיים</em> <em>חדשים</em> לישראל, כן. מה הם <em>החיים</em> האלה?"
+     },
+     {
+      "field": "content",
+      "text": "<em>חיים</em> <em>חדשים</em>\n\nשיחה 1001\n\n<em>חיים</em> <em>חדשים</em> למדינת ישראל\n\nשיחה עם הרב ד\"ר מיכאל לייטמן 22.04.2018 – אחרי עריכה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "DebNHJ9f",
+    "origin": "original",
+    "result_type": "units",
+    "title": " לצאת מעצמי לחיים חדשים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2015-11-10",
+    "original_language": "he",
+    "reason": "שיחה 648 עם הרב לייטמן בשם \"לצאת מעצמי לחיים חדשים\", וכותרת המשנה בתוצאה היא \"חיים חדשים\", כלומר זו שיחה ישירה על הנושא בתוכנית \"חיים חדשים\".",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>חיים</em> <em>חדשים</em>\n\nשיחה 648\n\nלצאת מעצמי <em>לחיים</em> <em>חדשים</em>\n\nשיחה עם הרב ד\"ר מיכאל לייטמן 10.11.15 – אחרי עריכה\n\nאורן"
+     },
+     {
+      "field": "content.language",
+      "text": "ואז ביניהם, מתחילים לחיות את <em>החיים</em> <em>החדשים</em>.\n\nאורן: <em>והחיים</em> האלה לא נגמרים? \nלא."
+     },
+     {
+      "field": "content.language",
+      "text": "יש לפני כל אדם ואדם, את האפשרות להיכנס לחיי נצח, <em>לחיים</em> טובים, במשך <em>החיים</em> האלה."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "zf4lLwyI",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "חיים חדשים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2021-12-19",
+    "reason": "זוהי תוכנית \"חיים חדשים\" עצמה, סדרת השיחות עם הרב ד\"ר מיכאל לייטמן, ולכן היא התאמה ישירה לחיפוש.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "FUP7KVBT",
+    "origin": "original",
+    "result_type": "units",
+    "title": " חיים חדשים למדינת ישראל",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים (קטעים נבחרים)",
+    "date": "2018-05-01",
+    "original_language": "he",
+    "reason": "שיעור מתוך הסדרה \"חיים חדשים\" בשם \"חיים חדשים למדינת ישראל\" בהנחיית אורן לוי ומיכאל לייטמן, ולכן הוא קשור ישירות לתוכנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>חיים</em> <em>חדשים</em> למדינת ישראל"
+     },
+     {
+      "field": "description.language",
+      "text": "מתוך \"<em>חיים</em> <em>חדשים\"</em>, בהנחיית אורן לוי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "vakNgZIO",
+    "origin": "original",
+    "result_type": "units",
+    "title": " החיים החדשים שבפתח",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "חיים חדשים",
+    "date": "2018-04-22",
+    "original_language": "he",
+    "reason": "פרק בשם \"החיים החדשים שבפתח\" עם הרב לייטמן, שעוסק ישירות בחיים החדשים ובמשמעותם מנקודת מבט של חכמת הקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description",
+      "text": "בעתיד, ומשמעות החיים שאנחנו אמורים לגלות ▪ שאלות נבחרות מתוך הפרק: מנקודת מבט של חכמת הקבלה, איך יראו <em>חיים</em>"
+     },
+     {
+      "field": "description.language",
+      "text": "נבחרות מתוך הפרק: מנקודת מבט של חכמת הקבלה, איך יראו <em>חיים</em> <em>חדשים</em> באנושות?"
+     },
+     {
+      "field": "description.language",
+      "text": "מה יש במשמעות <em>החיים</em> <em>החדשים</em>, שנותן לאדם את התחושה שלחייו יש ערך, שכדאי לו לחיות, כשהוא קם בבוקר עם אור"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Y7aNASmR",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מאמר מבוסס על \"חיים חדשים\" 224",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2026-10-08",
+    "original_language": "he",
+    "reason": "מאמר מבוסס על \"חיים חדשים\" (פרק 224), ולכן הוא מתאים למי שמחפש תכנים מהסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מאמר מבוסס על \"<em>חיים</em> <em>חדשים</em>\" 224"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Un6lfJVf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מאמר מבוסס על \"חיים חדשים\" 217",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2026-09-22",
+    "original_language": "he",
+    "reason": "מאמר מבוסס על \"חיים חדשים\" (פרק 217), ולכן הוא מתאים למי שמחפש תכנים מהסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מאמר מבוסס על \"<em>חיים</em> <em>חדשים</em>\" 217"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "yNFpBOqs",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מאמר המבוסס על \"חיים חדשים\" 201",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2026-09-19",
+    "original_language": "he",
+    "reason": "מאמר המבוסס על \"חיים חדשים\" (פרק 201), ולכן הוא מתאים למי שמחפש תכנים מהסדרה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "מאמר המבוסס על \"<em>חיים</em> <em>חדשים</em>\" 201"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "AC8TwUD3",
+    "origin": "original",
+    "result_type": "units",
+    "title": "חיים חדשים למדינת ישראל",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2018-04-22",
+    "original_language": "he",
+    "reason": "מאמר בשם \"חיים חדשים למדינת ישראל\" שנכתב בהשראת הסדרה, והוא מציג את רעיון \"חיים חדשים\" במאמר קריא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>חיים</em> <em>חדשים</em> למדינת ישראל\n70 שנה כבר מאחורינו, האופק לפנינו, לאיזה מקום היינו חולמים לקחת את חיינו וחיי"
+     },
+     {
+      "field": "content.language",
+      "text": "&gt; נכתב בהשראת דברי הרב ד\"ר מיכאל לייטמן בתכניתנו\n<em>חיים</em> <em>חדשים</em> 1001 – bit.ly/2x8NRCM"
+     },
+     {
+      "field": "content.language",
+      "text": "הרהורים על <em>חיים</em> <em>חדשים</em> בישראל המתבגרת."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "suS7S4KN",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "מאמרים על בסיס \"חיים חדשים\"",
+    "description": "",
+    "content_type": "ARTICLES",
+    "date": "2026-10-08",
+    "reason": "אוסף מאמרים שמבוססים על הסדרה \"חיים חדשים\", ולכן הוא קשור ישירות לנושא החיפוש.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "G30TMsPn",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "חיים חדשים (קטעים נבחרים)",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2020-03-12",
+    "reason": "לקט קטעים נבחרים מתוך הסדרה \"חיים חדשים\", וכך מתאים למי שמחפש את התוכנית בצורה מרוכזת ומקוצרת.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "לקט קטעים נבחרים מתוך הסדרה \"<em>חיים</em> <em>חדשים\"</em>."
+     },
+     {
+      "field": "description.language",
+      "text": "(\"<em>חיים</em> <em>חדשים\"</em> היא סדרת שיחות עם הרב ד\"ר מיכאל לייטמן שמטרתן ליצור תשתית לקדם כל אדם, ארגון, חברה או מדינה"
+     },
+     {
+      "field": "title",
+      "text": "<em>חיים</em> <em>חדשים</em> (קטעים נבחרים)"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "KSrUn3bZ",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "חיים חדשים (קליפ) ",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2021-08-29",
+    "reason": "אוסף קטעי וידאו קצרים מתוך הסדרה \"חיים חדשים\", המתאים להיכרות מהירה עם התוכנית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "אוסף קטעי וידאו קצרים מתוך הסדרה \"<em>חיים</em> <em>חדשים\"</em>."
+     },
+     {
+      "field": "description.language",
+      "text": "(\"<em>חיים</em> <em>חדשים\"</em> היא סדרת שיחות עם הרב ד\"ר מיכאל לייטמן שמטרתן ליצור תשתית לקדם כל אדם, ארגון, חברה או מדינה"
+     },
+     {
+      "field": "title",
+      "text": "<em>חיים</em> <em>חדשים</em> (קליפ)"
+     }
+    ],
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe02",
+  "kind": "legacy",
+  "language": "he",
+  "query": "חיים חדשים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "חיים חדשים",
+  "weight": 528.6666667,
+  "comment": "groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/zf4lLwyI",
+    "result_type": "collections",
+    "uid": "zf4lLwyI",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T12:38:13"
+}

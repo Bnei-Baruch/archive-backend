@@ -1,0 +1,631 @@
+{
+ "session_id": "2c4fc6bec978bd11607e8abcd6f72d48",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "2c4fc6bec978bd11607e8abcd6f72d48",
+  "cache_hit": false,
+  "query": "музыка Бааль Сулама",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 110758,
+  "reasoning_iterations": 3,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "xF5mCxBv",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Музыка Бааль Сулама",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2019-03-10",
+    "original_language": "ru",
+    "reason": "Единица «Музыка Бааль Сулама» с лектором Михаэлем Лайтманом точно соответствует теме запроса.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Музыка</em> <em>Бааль</em> <em>Сулама</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4rKJWoLb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Виртуальный урок",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2021-08-23",
+    "original_language": "he",
+    "reason": "Программа о музыке Бааль Сулама и о силе заключенного в ней влияния, с участием музыканта Дани Вицфельда. Содержание соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "הנושאים המרכזיים בשיחה: יצירותיו המוזיקליות של <em>בעל</em> <em>הסולם</em> והכוח הטמון בהן; <em>המוזיקה</em> של <em>בעל</em> <em>הסולם</em> בלימוד"
+     },
+     {
+      "field": "description.language",
+      "text": "ועד ימינו; <em>המוזיקה</em> כענף של השורשים העליונים; הקבלת <em>סולם</em> התווים לעשר הספירות; השימושים <em>במוזיקה</em> בימינו"
+     },
+     {
+      "field": "description.language",
+      "text": "חכמת הקבלה; השימוש שעשו המקובלים <em>במוזיקה</em> כאמצעי לעלייה רוחנית; ההיסטוריה של <em>המוזיקה</em> מימי האדם הקדמון"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-247834",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Музыка Бааль Сулама (клип)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-06-15",
+    "original_language": "ru",
+    "reason": "Запись «Музыка Бааль Сулама (клип)» напрямую посвящена музыке Бааль Сулама и соответствует запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Музыка</em> <em>Бааль</em> <em>Сулама</em> (клип)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-214963",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Мелодии Бааль Сулама",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-10-23",
+    "original_language": "ru",
+    "reason": "Вопросы и ответы «Мелодии Бааль Сулама» объясняют, почему Бааль Сулам писал музыку и как его мелодии используются в группе.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Поэтому <em>Бааль</em> Сулам сочинил свои <em>мелодии</em> и обучил учеников, чтобы они не пели чужие мотивы на слова из"
+     },
+     {
+      "field": "content.language",
+      "text": "*Вопрос:* Эти <em>мелодии</em> и их текст могут как-то повлиять на человека, если человек слушает их?"
+     },
+     {
+      "field": "content",
+      "text": "*Ответ:* В группе <em>Бааль</em> <em>Сулама</em> было меньше десяти человек, и все – выходцы из разных мест."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-170762",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "בעל הסולם &#8211; מוזיקאי ומלחין",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2019-07-04",
+    "original_language": "he",
+    "reason": "Статья о Бааль Саламе как музыканте и композиторе, которая напрямую отвечает на запрос.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "יש לו <em>מוזיקה</em> <em>על</em> הטקסטים של פרקי תהילים של דוד המלך שנכתבו כמעט לפני 3000 שנה, וגם <em>על</em> הטקסטים של תקופת"
+     },
+     {
+      "field": "content",
+      "text": "-------------------------------------------------------------------\n*שאלה:* יש סרטוני וידאו רבים עם <em>מוזיקה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "<em>לבעל</em> <em>הסולם</em> הייתה תקופה, אמנם קצרה מאוד, שבה הוא כתב הרבה מנגינות. אבל איך הוא העביר אותן?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XyOdw9Vt",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Статья",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2020-06-21",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана о музыке, в котором упоминается, что Бааль Сулам написал около двадцати мелодий за месяц. Тема совпадает с запросом.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "אחד מהם היה הרב <em>יהודה אשלג</em> – <em>בעל</em> <em>הסולם</em>, אביו של מורי הרב\"ש, שבהתפרצות חד-פעמית הלחין תוך חודש ימים כעשרים"
+     },
+     {
+      "field": "content.language",
+      "text": "ברגע אחד היא מכניסה אותך פנימה אל תוך הרגשות העמוקים ביותר שלך, מוציאה אותך מהמרחב הצר שלך – <em>מוזיקה</em> זו"
+     },
+     {
+      "field": "content.language",
+      "text": "למעט אותו חודש, <em>בעל</em> <em>הסולם</em> לא חיבר <em>מוזיקה</em> מימיו."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-123151",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "קונצרט ניגונים של בעל הסולם, באולם רחמנינוב ברוסיה",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2014-07-22",
+    "original_language": "he",
+    "reason": "Новость о концерте ниггунов Бааль Сулама в зале Рахманинова в России. Прямо относится к музыке Бааль Сулама.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*בתאריך 23.08.2014 באולם רחמנינוב ברוסיה, אחד האולמות הטובים של רוסיה, יתקיים קונצרט של <em>ניגוני</em> <em>בעל</em> <em>הסולם</em>"
+     },
+     {
+      "field": "content.language",
+      "text": ".*\n\nהקונצרט הזה יוקדש במלואו לביצוע הראשון בדרגה כזאת של מחזוריות \"<em>ניגוני</em> העולמות הרוחניים\" של <em>בעל</em> <em>הסולם</em>"
+     },
+     {
+      "field": "content",
+      "text": "ממשלת מוסקבה והנהלת הקונסרבטוריון.\n\n2014-07-21_kontzert_w\n\nידיעות קודמות בנושא:\n\n<em>מוזיקה</em> של <em>בעל</em> <em>הסולם</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-162685",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "ניגונים של בעל הסולם",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2017-10-24",
+    "original_language": "he",
+    "reason": "Статья о мелодиях (ниггунах) Бааль Сулама и причинах, по которым он начал писать музыку. Прямое соответствие запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לכן, <em>בעל</em> <em>הסולם</em> חיבר <em>ניגונים</em> משלו ולימד את התלמידים, כדי שהם לא ישירו תפילות זרות <em>על</em> מילים מהסידור, אלא"
+     },
+     {
+      "field": "content.language",
+      "text": "---------------------------------------------\n*שאלה:* מה הסיבה <em>שבעל</em> <em>הסולם</em> החל לכתוב <em>מוזיקה</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "---------------------------------------------\n\n*תשובתי:* בקבוצה של <em>בעל</em> <em>הסולם</em> היו פחות מעשרה אנשים, והם"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-97601",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מוזיקה של בעל הסולם, בפסטיבל הבינלאומי &quot;אוספים חברים&quot;",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-08-29",
+    "original_language": "he",
+    "reason": "Статья о концерте произведений Бааль Сулама из цикла «Музыка духовных миров» на фестивале «Собираем друзей». Прямое соответствие запросу.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "התלמיד שלי, הפסנתרן הנודע מיכאל אירפטיאן, ביצע בחלק הראשון של הקונצרט יצירות של <em>בעל</em> <em>הסולם</em> מתוך המחזור"
+     },
+     {
+      "field": "content",
+      "text": "צ'איקובסקי, במסגרת הפסטיבל המוזיקלי הבינלאומי השנתי \"אוספים חברים\", התקיים קונצרט של <em>מוזיקה</em> לפסנתר, תחת"
+     },
+     {
+      "field": "content.language",
+      "text": "ב – 27 באוגוסט 2013 במוסקבה, באולם <em>על</em> שם רחמנינוב של הקונסרבטוריון הלאומי של מוסקבה <em>על</em> שם פ. י."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "9iaTQNsd",
+    "origin": "original",
+    "result_type": "units",
+    "title": "מחשבת ישראל",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "מחשבת ישראל",
+    "date": "2023-01-06",
+    "original_language": "he",
+    "reason": "Программа о музыке «Кабалы ле-ам», включающая рассказ о проекте «Ниггуны Бааль Сулама». Связана с запросом.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "דוכין ועוד; סיפורו של דני וייצפלד - תיאור דרכו מקריירה בינלאומית <em>למוזיקה</em> קבלית, פרויקט \"<em>ניגוני</em> <em>בעל</em> <em>הסולם\"</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>מוזיקה</em> מבית \"קבלה לעם\". עם מיטב המוזיקאים, המלחינים והיוצרים מבית \"קבלה לעם\" - מוטי מור, ז'ק דוייב, דני וסיון ויצפלד"
+     },
+     {
+      "field": "description",
+      "text": "בשיחה: סיפור דרכם של אורחי התוכנית ליצירת <em>מוזיקה</em> קבלית; שיתוף בחוויות יצירה עם מוזיקאים ידועים כגון ארקדי"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-233781",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Музыка Бааль Сулама: Кель мистатер (клип)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-10-01",
+    "original_language": "ru",
+    "reason": "Клип с мелодией Бааль Сулама «Кель мистатер» в исполнении учеников по теме запроса.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Мелодия</em> <em>Бааль</em> <em>Сулама</em> \"Кель мистатер\". Исполняют мои ученики Дани Вейнсфельд и Владимир Гру"
+     },
+     {
+      "field": "title",
+      "text": "<em>Музыка</em> <em>Бааль</em> <em>Сулама</em>: Кель мистатер (клип)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-233778",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Музыка Бааль Сулама: Кирву Ли (клип)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-09-25",
+    "original_language": "ru",
+    "reason": "Клип с мелодией Бааль Сулама «Кирву Ли» в исполнении ученика по теме запроса.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Мелодия</em> <em>Бааль</em> <em>Сулама</em> \"Кирву Ли\". Исполняет мой ученик Дани Вейнсфельд"
+     },
+     {
+      "field": "title",
+      "text": "<em>Музыка</em> <em>Бааль</em> <em>Сулама</em>: Кирву Ли (клип)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-226805",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Музыка Бааль Сулама в исполнении Дани Вайцфельда",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2018-05-15",
+    "original_language": "ru",
+    "reason": "Материал о музыке Бааль Сулама в исполнении Дани Вайцфельда, с упоминанием сайта, посвящённого его музыке.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Дани также создал сайт на 4 языках, который полностью посвятил <em>музыке</em> <em>Бааль</em> <em>Сулама</em> - http://sulammusic.webflow.io"
+     },
+     {
+      "field": "title",
+      "text": "<em>Музыка</em> <em>Бааль</em> <em>Сулама</em> в исполнении Дани Вайцфельда"
+     },
+     {
+      "field": "content.language",
+      "text": "Дани Вайцфельд, талантливый гитарист, выступавший со многими звездами американской эстрады, исполняет <em>мелодию</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-261070",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Илькай Олгункан: мелодия Бааль Сулама \"Хамоль аль маасеха\" (клип)",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2020-03-04",
+    "original_language": "ru",
+    "reason": "Клип, где ученик исполняет мелодию Бааль Сулама «Хамоль аль маасеха» на конгрессе, соответствует теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Мой ученик из Турции Илькай Олгункан исполняет на каббалистическом конгрессе 2020 <em>мелодию</em> <em>Бааль</em> <em>Сулама</em>"
+     },
+     {
+      "field": "title",
+      "text": "Илькай Олгункан: мелодия <em>Бааль</em> <em>Сулама</em> \"Хамоль аль маасеха\" (клип)"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "AhwsJadS",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Статьи > Свойство памяти",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Фрагмент статьи самого Бааль Сулама «Свойство памяти», в котором говорится о музыке. Первоисточник по теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Иначе с тем, у кого нет врожденного стремления к <em>музыке</em>, и он чувствует себя в состоянии насыщения этой"
+     },
+     {
+      "field": "content.language",
+      "text": "И даже, если соберутся все специалисты в <em>музыке</em> и пении, они не смогут найти звука для возбуждения его"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "1-115714",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "Музыка Бааль Сулама – на международном фестивале \"Собираем друзей\"",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2013-08-28",
+    "original_language": "ru",
+    "reason": "Материал о концерте фортепианной музыки Бааль Сулама на фестивале «Собираем друзей» соответствует теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "рамках Международного ежегодного музыкального фестиваля \"Собираем друзей\" состоялся концерт фортепианной <em>музыки</em>"
+     },
+     {
+      "field": "title",
+      "text": "<em>Музыка</em> <em>Бааль</em> <em>Сулама</em> – на международном фестивале \"Собираем друзей\""
+     },
+     {
+      "field": "content.language",
+      "text": "В первом отделении, во время исполнения <em>мелодий</em> <em>Бааль</em> <em>Сулама</em>, зал плакал."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VBHjIBFB",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Шамати, 209. Три условия молитвы",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2023-05-06",
+    "original_language": "he",
+    "reason": "Урок Михаэля Лайтмана о Бааль Сулами, где обсуждаются ниггуны Бааль Сулама и их связь с молитвой и стремлением к духовному. Музыка здесь затрагивается в контексте вопроса ученицы, а не как основная тема.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "לפני שאני הולכת לישון אני מבקשת מהבורא שבזמן השינה אני גם אתפלל, ולפעמים אני שומעת <em>ניגוני</em> בעל הסולם."
+     },
+     {
+      "field": "content.language",
+      "text": "תלמידה: האם <em>ניגוני</em> בעל הסולם הן תפילות? הם תמיד מעוררים בנו רצון חזק לתפילה כשאני מאזינה להם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "fhSMjS2s",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Предисловие к книге \"Паним меирот у-масбирот\", пункт 15",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2022-07-30",
+    "original_language": "he",
+    "reason": "Урок по предисловию Бааль Сулама к «Паним меирот у-масбирот» (пункт 15), в котором есть отдельный раздел о музыке.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Ну и <em>музыка</em>.\n<em>Музыка</em> (37:37-38:38)\n\nНабор: Команда синхронного набора\nВидеофайл в Медиа Архиве:"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "s3uuoPjJ",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Музыка Бааль Сулама в современной обработке, Midi версия",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2012-01-15",
+    "original_language": "he",
+    "reason": "Единица «Музыка Бааль Сулама в современной обработке, Midi версия» напрямую относится к запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Музыка</em> <em>Бааль</em> <em>Сулама</em> в современной обработке, Midi версия"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ZbOJedvx",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Учение каббалы и его суть, урок 11",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2015-09-20",
+    "original_language": "he",
+    "reason": "Урок Бааль Сулама о сути учения каббалы, в котором обсуждаются его песни и связь музыки с каббалистическими понятиями.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "תלמיד: זאת אומרת אם מקובל היה מכיר את המושגים של פיזיקה, כימיה, <em>מוזיקה</em> ומה לא, הוא כביכול יכול היה לפתור"
+     },
+     {
+      "field": "content.language",
+      "text": "אני זוכר, עד כמה רציתי בעצמי, להתעסק בפיזיקה, במיוחד באותן השנים, בשנות השישים, זה היה פיזיקה או <em>מוזיקה</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "תלמיד: למה לפעמים מקובלים משתמשים בשפות האלה בשביל עצמם, למשל בעל הסולם כתב <em>מוזיקה</em> וניגונים?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "AuTn9mNY",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Kонгресс в Нью-Джерси, Собрание Единства",
+    "description": "",
+    "content_type": "EVENT_PART",
+    "date": "2011-04-03",
+    "original_language": "en",
+    "reason": "Съезд в Нью-Джерси с программой «Единство», в которой дети и подростки исполняют ниггуны Бааль Сулама. Это прямое выступление с музыкой Бааль Сулама, но в составе концертной программы съезда.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "description.language",
+      "text": "בשילוב קטע מיוחד בו מופיעים ילדים ובני נוער עם <em>ניגוני</em> <em>בעל</em> <em>הסולם</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "RmNXT0Kp",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Бааль Сулам > Шамати > Два состояния",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Источник Бааль Сулама «Шамати», урок 50 «Два состояния», содержит рассуждения о мелодии как выражении страданий. Это авторитетный первоисточник по теме.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": ", которые выражает эта <em>мелодия</em>, тогда это [действительно] называется «<em>мелодией</em>», и всем нравится ее слушать"
+     },
+     {
+      "field": "content.language",
+      "text": "Ведь все <em>мелодии</em> подобны языку речи, и <em>мелодия</em> объясняет те слова, которые он хотел бы высказать."
+     },
+     {
+      "field": "content.language",
+      "text": "И если эта <em>мелодия</em> впечатляет людей, которые ее слушают, до слез, и каждый плачет из-за тех страданий"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "3bdi5b8I",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Бааль Сулам. Раскрытие пяди и скрытие двух, урок 2",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2009-10-01",
+    "original_language": "he",
+    "reason": "Урок Лайтмана «Бааль Сулам. Раскрытие пяди и скрытие двух» содержит раздел «Музыка высшего постижения» о том, почему каббалисты писали музыку.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>Музыка</em> высшего постижения\nВопрос: Почему многие каббалисты писали <em>музыку</em>?"
+     },
+     {
+      "field": "content.language",
+      "text": "Ответ: И <em>музыка</em>, и театр, и танец – средства для выражения духовного постижения."
+     },
+     {
+      "field": "content",
+      "text": "которые в прошлом человек должен был постичь, прежде чем приступить к изучению науки каббала, были <em>музыка</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-261",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "מוזיקה קבלית",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-02-18",
+    "original_language": "he",
+    "reason": "Статья о кабалистической музыке Бааль Сулама и ее стиле. Соответствует запросу.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "*שאלה:* <em>המוזיקה</em> הקבלית של <em>בעל</em> <em>הסולם</em> היא באמת מיוחדת, אבל למה הסגנון שלה הוא כל כך מזרח-אירופאי?"
+     },
+     {
+      "field": "content.language",
+      "text": "*תשובה:* <em>בעל</em> <em>הסולם</em> נולד בפולין, וודאי שכתב <em>מוזיקה</em> אירופאית עם מוטיבים סלאביים."
+     },
+     {
+      "field": "content.language",
+      "text": "האזנה <em>למוזיקה</em> קבלית – <em>ניגוני</em> העולם הבא\nשירת העולמות"
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lru15",
+  "kind": "legacy",
+  "language": "ru",
+  "query": "музыка Бааль Сулама",
+  "source": "data/search/ru.recall.csv (human expectations, 2021)",
+  "bucket": "Music",
+  "weight": 115.0,
+  "comment": "תאור קיים רק בעברית",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/ru/programs/cu/2s5cegBB",
+    "result_type": "units",
+    "uid": "2s5cegBB",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:29:00"
+}

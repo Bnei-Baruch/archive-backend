@@ -1,0 +1,231 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "9vja7Y7Y",
+    "title": "פרשת השבוע",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 1
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "yjvHgSdc",
+    "title": "דברים",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.57
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "EY97KSCU",
+    "title": "וירא",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.567
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "mmnCkYgm",
+    "title": "בראשית",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.562
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "nfrYkE1S",
+    "title": "עקב",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.528
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "x7KSdDwM",
+    "title": "בלק",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.503
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "nfrYkE1S",
+    "title": "Moses > Torah > Dvarim > Ekev",
+    "content_type": "SOURCE",
+    "date": "1980-01-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "פרשת עקב"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.49
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "670UzT2C",
+    "title": "מסעי",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.485
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "R6YnMZZW",
+    "title": "פנחס",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.479
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "7smJ1Uzr",
+    "title": "שלח",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.469
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "4Av053ug",
+    "title": "Moses > Torah > Bereshit > VaYetze",
+    "content_type": "SOURCE",
+    "date": "1980-01-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "פרשת ויצא"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.468
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "6p9i2oLI",
+    "title": "Moses > Torah > VaYikra > BeHukotai",
+    "content_type": "SOURCE",
+    "date": "1980-01-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "פרשת בחקתי"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.46
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "k8OGIDxO",
+    "title": "Moses > Torah > Bereshit > VaYishlach",
+    "content_type": "SOURCE",
+    "date": "1980-01-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "פרשת וישלח"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.458
+   },
+   {
+    "result_type": "sources",
+    "mdb_uid": "SzC09yex",
+    "title": "Moses > Torah > Shmot > VaEra",
+    "content_type": "SOURCE",
+    "date": "1980-01-01",
+    "description": "",
+    "highlights": [
+     {
+      "text": "פרשת וארא"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.458
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "EtjFb5Ws",
+    "title": "נח",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.454
+   }
+  ]
+ },
+ "seconds": 1.41,
+ "tool": "gather",
+ "arguments": {
+  "query": "פרשת השבוע",
+  "language": "he",
+  "size": 15
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 31
+}

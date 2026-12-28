@@ -1,0 +1,557 @@
+{
+ "session_id": "78be548759b8feddedaab42c223bb8a5",
+ "seconds": 304.6,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "78be548759b8feddedaab42c223bb8a5",
+  "cache_hit": false,
+  "query": "נשים",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 77071,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "lEHHgqDn",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-03-28",
+    "original_language": "he",
+    "reason": "שיעור בוקר של הרב מיכאל לייטמן מסדרת \"שיעור נשים\", המיועד לתלמידות ומתייחס ישירות לנושא הנשים בלימוד הקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיעור נשים28.03.2021 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\nחג פסח תשפ\"א\n\nשיעור <em>נשים</em> (ח') - פסח - קטעים"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: בשיעור <em>נשים</em> האחרון דיברת על זה <em>שנשים</em> לא יכולות להתחבר, אבל אנחנו יודעות <em>שלנשים</em> יש את החיסרון הכי"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: דיברת על הכוח של <em>הנשים</em>, על הרצון של <em>הנשים</em>, על החשיבות שצריך הרבה <em>נשים</em> והגברים הם המשפיעים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ngMdQq6m",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-03-27",
+    "original_language": "he",
+    "reason": "שיעור נשים של הרב מיכאל לייטמן בנושא פסח, שעוסק בתפקיד הנשים בתיקון ובקטעים מהמקורות.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ערב פסח תשפ\"א\n\nשיעור <em>נשים</em> - פסח - קטעים נבחרים מהמקורות\n\nשיעור בוקר 27.03.2021 - הרב ד\"ר מיכאל לייטמן"
+     },
+     {
+      "field": "content.language",
+      "text": "לכן כתוב ש\"בזכות <em>נשים</em> צדקניות יוצאים ממצרים\", זאת אומרת אם <em>נשים</em> מסוגלות קצת יותר להיות קרובות זו לזו,"
+     },
+     {
+      "field": "content",
+      "text": "שאלה: התחלנו לקרוא תהילים יחד, ומכיוון שהעשירייה שלנו מאוד רגשית ומאוד מגוונת, יש לנו גם <em>נשים</em> יהודיות"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "rFkqAWsf",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים ״נשים לחיבור העם״",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2019-06-16",
+    "original_language": "he",
+    "reason": "שיעור נשים של הרב מיכאל לייטמן בנושא \"נשים לחיבור העם\", המתמקד בתפקיד הנשים בקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור <em>לנשים</em> עם רב מיכאל לייטמן – 16.06.19 – אחרי עריכה\n\n<em>נשים</em> לחיבור העם\n\n\nאני שמח מאוד שיש לנו מפגש"
+     },
+     {
+      "field": "content.language",
+      "text": "אני רואה שיש לנו נושא, והוא \"<em>נשים</em> לחיבור העם\". נגיד כך, שאין לנו על מי לסמוך, אלא רק על <em>נשים</em>."
+     },
+     {
+      "field": "title",
+      "text": "שיעור <em>נשים</em> ״<em>נשים</em> לחיבור העם״"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "pHEcdp6Z",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים \"הנהגת נשים בעולם החדש\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-05-02",
+    "original_language": "he",
+    "reason": "שיעור נשים של הרב מיכאל לייטמן בנושא \"הנהגת נשים בעולם החדש\", המתמקד בנשים ובתפקידן.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "שיעור ערב 02.05.2020 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\nשיעור <em>נשים</em> – הנהגת <em>נשים</em> בעולם החדש\n\nמה אני"
+     },
+     {
+      "field": "title",
+      "text": "שיעור <em>נשים</em> \"הנהגת <em>נשים</em> בעולם החדש\""
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: בשבוע שעבר בסוף שיעור <em>הנשים</em> הזכרת את סדר העדיפויות בחיים של <em>נשים</em> והתחלת לדבר על בריאות."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Eyz4Wf9f",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים \"נשים בונות עולם חדש\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2020-04-11",
+    "original_language": "he",
+    "reason": "שיעור נשים של הרב מיכאל לייטמן בנושא \"נשים בונות עולם חדש\", המתמקד בתפקיד הנשים בהפצת החכמה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור 11.04.20  - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\nשיעור <em>נשים</em> - \"<em>נשים</em> בונות עולם חדש\"\n\n\nמנחה: השיעור"
+     },
+     {
+      "field": "title",
+      "text": "שיעור <em>נשים</em> \"<em>נשים</em> בונות עולם חדש\""
+     },
+     {
+      "field": "content",
+      "text": "באיזו צורה <em>נשים</em> יכולות בזמן וירוס הקורונה לעשות הפצה בחכמת הקבלה, להביא לעולם את שיטת התיקון, להסביר"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4SThUQPD",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים \"חיבור נשים סביב אירופה\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2019-10-31",
+    "original_language": "he",
+    "reason": "שיעור נשים של הרב מיכאל לייטמן בנושא \"חיבור נשים סביב אירופה\", המתמקד בנשים בקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור <em>לנשים</em> עם הרב מיכאל לייטמן – 31.10.2019 – אחרי עריכה\n\n\nשיעור <em>נשים</em> - \"חיבור <em>נשים</em> סביב אירופה\""
+     },
+     {
+      "field": "title",
+      "text": "שיעור <em>נשים</em> \"חיבור <em>נשים</em> סביב אירופה\""
+     },
+     {
+      "field": "content.language",
+      "text": "ובדרך מדובר על חיבור בין גברים <em>לנשים</em>.\nכן, ודאי.\n\nתלמידה: איך מתבצע החיבור הזה, בין גברים <em>לנשים</em>?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "niu8YM4M",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים \"דאגת נשים לאיחוד העם\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2019-07-25",
+    "original_language": "he",
+    "reason": "שיעור נשים של הרב מיכאל לייטמן בנושא \"דאגת נשים לאיחוד העם\", המתמקד בנשים בקבלה.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שיעור ערב 25.07.2019 - הרב ד\"ר מיכאל לייטמן - אחרי עריכה\n\n\nשיעור <em>נשים</em> - \"דאגת <em>נשים</em> לאיחוד העם\"\n\n\nשלום"
+     },
+     {
+      "field": "title",
+      "text": "שיעור <em>נשים</em> \"דאגת <em>נשים</em> לאיחוד העם\""
+     },
+     {
+      "field": "content.language",
+      "text": "אני רואה אותן <em>נשים</em> ששואלות כל הזמן, ואותם דברים. זה לא נורמלי, אותם דברים, אותן <em>נשים</em>, בשביל מה?"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "ycTdKt8n",
+    "origin": "original",
+    "result_type": "units",
+    "title": "שיעור נשים \"עיבור\"",
+    "description": "",
+    "content_type": "WOMEN_LESSON",
+    "date": "2021-08-07",
+    "original_language": "he",
+    "reason": "שיעור נשים של הרב מיכאל לייטמן בנושא \"עיבור\", המתמקד בהתפתחות הנשים בתיקון.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "שיעור <em>נשים</em> \"עיבור\""
+     },
+     {
+      "field": "content.language",
+      "text": "מה הפער הזה שבין שיעור הגברים לשיעור <em>הנשים</em>."
+     },
+     {
+      "field": "content.language",
+      "text": "קודם כל אני מאוד שמח שיש לנו <em>נשים</em> שנמצאות איתנו בשיעור."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2v7UzleG",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "נשים בעולם החדש",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2020-08-30",
+    "reason": "אוסף בשם «נשים בעולם החדש» עוסק ישירות בנושא הנשים בהקשר של הלימוד והעולם הרוחני, ולכן הוא ההתאמה החזקה ביותר לשאילתה הכללית «נשים».",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>נשים</em> בעולם החדש"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "e2kN9ggm",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רב\"ש > רשומות > ענין נשים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מאת רב\"ש (רשומות, 216) בשם «ענין נשים» מגדיר את המושג הקבלי «נשים» כבחינת הרצון לקבל ולעבודה שלא לשמה. זהו מקור סמכותי ישיר למונח.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "ענין <em>נשים</em> היינו הרצון לקבל, שהוא בחינת שלא לשמה. ואיזו זכות יש להאדם אם עובד שלא לשמה."
+     },
+     {
+      "field": "content.language",
+      "text": "נמצא <em>שנשים</em>, היינו אלו שהן בחינת שלא לשמה, משום \"דמנטרי לגבריא\". גבר הוא בחינת משפיע."
+     },
+     {
+      "field": "content.language",
+      "text": "ענין <em>נשים</em>\n\"<em>נשים</em> במאי קא זכין... דנטרי לגבריא\" (ברכות י\"ז ע\"א)."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "NRKGlxjb",
+    "origin": "original",
+    "result_type": "units",
+    "title": "קבלה לנשים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2008-02-14",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן בשם \"קבלה לנשים\", המתאים לחיפוש על נשים ולימוד קבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>קבלה</em> <em>לנשים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "XH2CVV1T",
+    "origin": "original",
+    "result_type": "units",
+    "title": "לימוד קבלה לנשים",
+    "description": "",
+    "content_type": "CLIP",
+    "date": "2007-07-12",
+    "original_language": "he",
+    "reason": "שיעור של הרב מיכאל לייטמן בשם \"לימוד קבלה לנשים\", המתאים לחיפוש על נשים בלימוד הקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "לימוד <em>קבלה</em> <em>לנשים</em>"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mUpmH9OE",
+    "origin": "original",
+    "result_type": "units",
+    "title": " \"אין אדם לומד תורה אלא ממקום שלבו חפץ\" • גלגול נשמות • מצוות ומנהגים • סיפורי התנ\"ך • לימוד קבלה לנשים",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "program_name": "שאל את המקובל",
+    "date": "2007-07-12",
+    "original_language": "he",
+    "reason": "הרצאה של הרב מיכאל לייטמן בשם \"לימוד קבלה לנשים\", הכוללת שאלות ותשובות על לימוד נשים בקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "\"אין אדם לומד תורה אלא ממקום שלבו חפץ\" • גלגול נשמות • מצוות ומנהגים • סיפורי התנ\"ך • לימוד <em>קבלה</em> <em>לנשים</em>"
+     },
+     {
+      "field": "description.language",
+      "text": "האם יש הבדל בין לימוד חכמת <em>הקבלה</em> לגברים <em>ולנשים</em>? מה צריך לעשות באופן מעשי כדי להגיע לגמר התיקון?"
+     },
+     {
+      "field": "content.language",
+      "text": "שאלה: באחת מהרצאותיך הבנתי שרק לאחר שייבנה בית המקדש, <em>לנשים</em> תהיה זכות ללמוד בשוויון עם הגברים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "K23yncva",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "אירוע לרגל יום האישה הבינלאומי - \"נשים משנות מציאות\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2024-03-09",
+    "reason": "אירוע קולקטיבי ליום האישה הבינלאומי בשם \"נשים משנות מציאות\", המתאים לחיפוש על נשים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "אירוע לרגל יום האישה הבינלאומי - \"<em>נשים</em> משנות מציאות\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "4-217",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "פרויקט חדש יוצא לדרך – קבלה לנשים!",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-02-12",
+    "original_language": "he",
+    "reason": "פוסט מ-2008 על פרויקט \"קבלה לנשים\", העוסק בהפצת הקבלה לנשים ובסבלן בעולם.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "כל מי שרוצה להשתתף בפרויקט החדש \"<em>קבלה</em> <em>לנשים\"</em> (כתיבת מאמרים, ספרים, תוכניות טלוויזיה, עיתון, מגזין, שיטת"
+     },
+     {
+      "field": "content.language",
+      "text": "אני סבור שאנו חייבים לפתוח ערוץ הפצת \"<em>קבלה</em> <em>לנשים\"</em>.\n\nהרי דווקא הסבל הנשי מצוי ביסוד העולם ושולט בו."
+     },
+     {
+      "field": "title",
+      "text": "פרויקט חדש יוצא לדרך – <em>קבלה</em> <em>לנשים</em>!"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "4-1150",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "קבלה, נשים וגברים",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2008-05-11",
+    "original_language": "he",
+    "reason": "פוסט בשם \"קבלה, נשים וגברים\", העוסק בתיקון של נשים ובהבדלים מגברים.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>קבלה</em>, נשים וגברים"
+     },
+     {
+      "field": "content.language",
+      "text": "תשובה : אני מדבר על כך שהרצון של <em>נשים</em> לתיקון ניתן להן ביותר קלות מאשר לגברים."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "mlDsrPjp",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס נשים: תפקיד האישה בתיקון העולם ללשמה",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2022-11-13",
+    "reason": "כנס נשים בנושא תפקיד האישה בתיקון העולם, המתאים לחיפוש על נשים בהקשר של הקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס <em>נשים</em>: תפקיד האישה בתיקון העולם ללשמה"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "z9GNvMVm",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "כנס נשים וירטואלי \"סביבה טובה\"",
+    "description": "",
+    "content_type": "CONGRESS",
+    "date": "2019-01-13",
+    "reason": "כנס נשים וירטואלי בשם \"סביבה טובה\", המתאים לחיפוש על נשים בקהילת התלמידות.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "כנס <em>נשים</em> וירטואלי \"סביבה טובה\""
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "uVsbzE6k",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ו' > ויקרא > נשים שולטות בעולם",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך הזוהר לעם בשם «נשים שולטות בעולם» עוסק במעמד הנשים ובתפקידן הרוחני, ומתאים לשאילתה הכללית.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "<em>נשים</em> שולטות בעולם\n[נשין שלטין בעלמא]\n\n325. ביום שנולד אדם הצטוו על עצה\"ד ועברו על מצוות אדונם."
+     },
+     {
+      "field": "content.language",
+      "text": "כמ\"ש, עַמִי נוֹגשָׂיו מעולֵל <em>ונשים</em> מָשלו בו.\n\n326. ואלו <em>הנשים</em> נקראות להט החרב המתהפכת."
+     },
+     {
+      "field": "content.language",
+      "text": "מכאן והלאה, בכל זמן שהגברים נמצאים חייבים לפני הקב\"ה, <em>הנשים</em>, שהן מצד דין הקשה, עתידות לשלוט עליהם."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "0sgf5Bx4",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך ז' > שלח לך > נשים דעתן קלה",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך הזוהר לעם בשם «נשים דעתן קלה» עוסק במהות הדעת של הנשים ומתאים לנושא הנשים בקבלה.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "והטעם <em>שנשים</em> דעתן קלה, שאין בהן אלא דין קל של המפתחא, וזהו משום שהדעת דז\"א בא בשש מדרגות."
+     },
+     {
+      "field": "content.language",
+      "text": "<em>נשים</em> דעתן קלה, כי בדעת של הנוקבא אין מציאות הארת המנעולא כלל, כמו בדעת דז\"א, אלא ממלכות דמפתחא לבדה."
+     },
+     {
+      "field": "title",
+      "text": "רשב\"י &gt; זוהר לעם &gt; כרך ז' &gt; שלח לך &gt; <em>נשים</em> דעתן קלה"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Tehg1w85",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "רשב\"י > זוהר לעם > כרך יב > גברים ונשים",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "מקור מתוך הזוהר לעם בשם «גברים ונשים» דן ביחס בין נשים לגברים ובתפקיד הנשים במצוות ובברכה, וכך הוא קשור ישירות לנושא.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "שאע\"פ <em>שהנשים</em> אינן זוכות בתורה, הרי הגברים זוכים בתורה, ומאירים לנר ההוא <em>שהנשים</em> מתקנות במצווה הזו."
+     },
+     {
+      "field": "content.language",
+      "text": "כמ\"ש, עַמִי נוֹגשׂיו מעולֵל <em>ונשים</em> מָשלו בו.\n\n326. ואלו <em>הנשים</em> נקראות להט החרב המתהפכת."
+     },
+     {
+      "field": "content.language",
+      "text": "כי הזכרים צריכים להתברך מתחילה ואח\"כ <em>הנשים</em>, <em>שנשים</em> אינן מתברכות אלא מברכתם של זכרים."
+     }
+    ],
+    "is_grouping_result": false
+   }
+  ]
+ },
+ "query": {
+  "id": "lhe29",
+  "kind": "legacy",
+  "language": "he",
+  "query": "נשים",
+  "source": "data/search/he.recall.csv (human expectations, 2021)",
+  "bucket": "נשים",
+  "weight": 26.0,
+  "comment": "מדור נשים groups",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/he/lessons/women",
+    "result_type": "landing_pages",
+    "uid": "women_lessons",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/he/programs/c/Mx6yjJ5F",
+    "result_type": "collections",
+    "uid": "Mx6yjJ5F",
+    "missing": false
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T13:08:40"
+}

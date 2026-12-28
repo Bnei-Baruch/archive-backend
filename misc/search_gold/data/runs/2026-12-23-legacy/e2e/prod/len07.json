@@ -1,0 +1,213 @@
+{
+ "session_id": "8f28e060ed29eebae9165cf97d42016f",
+ "seconds": 304.4,
+ "state": "completed",
+ "result_status": 200,
+ "result": {
+  "session_id": "8f28e060ed29eebae9165cf97d42016f",
+  "cache_hit": false,
+  "query": "music",
+  "summary": null,
+  "reasoning_summary": [],
+  "max_followups": 7,
+  "followups_used": 0,
+  "followups_remaining": 7,
+  "used_tokens": 33945,
+  "reasoning_iterations": 2,
+  "used_tools": [
+   "elasticsearch_search"
+  ],
+  "results": [
+   {
+    "mdb_uid": "AVnYzRe1",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-09",
+    "original_language": "he",
+    "reason": "Lesson (Part 2) titled 'Music, Melody, and Song in the Wisdom of Kabbalah' by Michael Laitman, directly on the query topic, with excerpts from the sources on music.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "that will take place this coming Thursday and Friday, selected excerpts from the sources on the topic: <em>Music</em>"
+     },
+     {
+      "field": "content.language",
+      "text": "Question (Petah Tikva Center):  From <em>musical</em> notes, we get a <em>melody</em> that's coming through an instrument"
+     },
+     {
+      "field": "content",
+      "text": "Student: I'm asking because at the Convention, we'll have an event of <em>music</em> and we want to prepare ourselves"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "VsNRVDan",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+    "description": "",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-06",
+    "original_language": "he",
+    "reason": "Lesson titled 'Music, Melody, and Song in the Wisdom of Kabbalah' by Michael Laitman, directly on the query topic, with discussion of music and melody.",
+    "relevance": "highly_relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "Reader: We are studying selected excerpts from the sources on the topic of “<em>Music</em>, <em>Melody</em>, and Song and"
+     },
+     {
+      "field": "content.language",
+      "text": "Student: What is it about the <em>melody</em> that for me a <em>melody</em>, is that we sing together and connect."
+     },
+     {
+      "field": "content.language",
+      "text": "Because there's the <em>music</em> that we hear and connect, there's <em>music</em> that the friends wrote."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "kzhM2p2p",
+    "origin": "original",
+    "result_type": "sources",
+    "title": "Baal HaSulam > A Sage’s Fruit - Talks (heb) > The Pleasantness of Songs and Melodies",
+    "description": "",
+    "content_type": "SOURCE",
+    "date": "",
+    "reason": "Baal HaSulam source from 'A Sage's Fruit - Talks' titled 'The Pleasantness of Songs and Melodies', an authoritative source text on music.",
+    "relevance": "highly_relevant",
+    "highlights": null,
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "uAJqj1iU",
+    "origin": "original",
+    "result_type": "units",
+    "title": "Can music be used in education?",
+    "description": "",
+    "content_type": "ARTICLE",
+    "date": "2023-01-28",
+    "original_language": "en",
+    "reason": "Lesson 'Can music be used in education?' by Michael Laitman, matching the query term with a specific angle on music.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content.language",
+      "text": "More importantly, however, than using <em>music</em> to better learn within the current educational frameworks"
+     },
+     {
+      "field": "content.language",
+      "text": "There are numerous examples of how <em>music</em> and songs are used in education in order to let students absorb"
+     },
+     {
+      "field": "content.language",
+      "text": "Moreover, by learning various subjects through <em>music</em>, the students themselves learn how to teach others"
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "2-232682",
+    "origin": "original",
+    "result_type": "posts",
+    "title": "The Power Of Music",
+    "description": "",
+    "content_type": "BLOG_POST",
+    "date": "2021-02-25",
+    "original_language": "en",
+    "reason": "Blog post 'The Power Of Music', an accessible introduction to music's effects and role, from KabTV news content.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "content",
+      "text": "What is there in <em>music</em> that heals and cleanses and raises?\n\n*Answer:* <em>Music</em> affects the ear."
+     },
+     {
+      "field": "content",
+      "text": "And the classics will not understand contemporary <em>music</em>."
+     },
+     {
+      "field": "content",
+      "text": "He must understand this <em>music</em>. The Papuans will not understand Bach."
+     }
+    ],
+    "is_grouping_result": false
+   },
+   {
+    "mdb_uid": "Cnaq8C6l",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Music Clips",
+    "description": "",
+    "content_type": "CLIPS",
+    "date": "2021-04-23",
+    "reason": "Collection titled 'Music Clips', a grouping of music content that matches the query broadly.",
+    "relevance": "relevant",
+    "highlights": [
+     {
+      "field": "title",
+      "text": "<em>Music</em> Clips"
+     }
+    ],
+    "is_grouping_result": true
+   },
+   {
+    "mdb_uid": "ujh4ebbR",
+    "origin": "original",
+    "result_type": "collections",
+    "title": "Melodies of the Heart",
+    "description": "",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2011-07-11",
+    "reason": "Collection titled 'Melodies of the Heart', a grouping of music-related content matching the query.",
+    "relevance": "relevant",
+    "highlights": null,
+    "is_grouping_result": true
+   }
+  ]
+ },
+ "query": {
+  "id": "len07",
+  "kind": "legacy",
+  "language": "en",
+  "query": "music",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "מוזיקה",
+  "weight": 398.0,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "http://www.kabbalah.info/engkab/kabbalah-music/melodies-of-baal-hasulam",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "http://www.kabbalah.info/engkab/mmedia.htm",
+    "unresolved": "other site"
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?topic=VUpFlBnu_jwqdSTx0_Xq4Ixfow",
+    "result_type": "tags",
+    "uid": "Xq4Ixfow",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/programs?topic=VUpFlBnu_jwqdSTx0_Xq4Ixfow",
+    "result_type": "tags",
+    "uid": "Xq4Ixfow",
+    "missing": false
+   },
+   {
+    "raw": "http://www.kabbalah.info/engkab/kabbalah-music/music-inspired-by-kabbalah",
+    "unresolved": "other site"
+   }
+  ]
+ },
+ "base": "https://kabbalahmedia.info/backend",
+ "at": "2026-12-23T14:04:31"
+}

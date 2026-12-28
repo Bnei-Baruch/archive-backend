@@ -1,0 +1,52 @@
+{
+ "query": {
+  "id": "lhe06",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שבת",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "tags",
+   "uid": "nU31MQX5",
+   "score": 0,
+   "title": "מסורת ישראל > מנהגי ישראל > שבת",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "Il2LP4Z4",
+   "score": 0,
+   "title": " מנהגי שבת",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2016-03-08",
+   "passage": "איזו משמעות רוחנית יש לשבת ולמנהגים הנהוגים בה, למה מתכוונים בשיר \"שלום עליכם\" ומהו באמת עונג שבת?"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "ofPjKepN",
+   "score": 0,
+   "title": " שבת מנוחה",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2016-03-08",
+   "passage": "מהו מקורו של יום השבת, כיצד הוא קושר אותנו אל המצב בו הקשר בינינו מתוקן ומהן הפעולות מהן נמנעים ביום זה לפי חכמת הקבלה?"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "9SMgzyOn",
+   "score": 0,
+   "title": " יום שבת הרוחנית",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "date": "2016-05-03",
+   "passage": "מה מקורו של יום השבת, מה הוא מסמל בעבודת התיקון הפנימי באדם וכיצד נחזור להרגיש את השבת הרוחנית? קטעים נבחרים מתוך \"חיים חדשים\", בהנחיית אורן לוי"
+  }
+ ]
+}

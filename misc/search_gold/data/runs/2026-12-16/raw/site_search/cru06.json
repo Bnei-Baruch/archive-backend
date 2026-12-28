@@ -1,0 +1,13 @@
+{
+ "query": {
+  "id": "cru06",
+  "kind": "idea",
+  "language": "ru",
+  "query": "как проводить выяснения в десятке и не поругаться",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "source": "site_search",
+ "seconds": 0.23,
+ "total": 0,
+ "hits": []
+}

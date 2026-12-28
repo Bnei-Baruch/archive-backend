@@ -1,0 +1,181 @@
+{
+ "query": {
+  "id": "len08",
+  "kind": "legacy",
+  "language": "en",
+  "query": "women",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נשים",
+  "weight": 343.0,
+  "comment": "After sources, should have all women's lessons and conversations organized from most recent to oldest.",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/lessons/women",
+    "result_type": "landing_pages",
+    "uid": "women_lessons",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/e2kN9ggm",
+    "result_type": "sources",
+    "uid": "e2kN9ggm",
+    "missing": false
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.3,
+ "total": 3664,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "landing_pages",
+   "uid": "women_lessons",
+   "score": 3000,
+   "title": "landing page: women_lessons",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 2,
+   "result_type": "tags",
+   "uid": "N8sNVBuE",
+   "score": 209.728,
+   "title": "Kabbalah in our world - Women - Connection between women",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "tags",
+   "uid": "Uf4wMks7",
+   "score": 208.999,
+   "title": "Kabbalah in our world - Women - Women and career",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "tags",
+   "uid": "LGZCVGnC",
+   "score": 184.492,
+   "title": "Kabbalah in our world - Women",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 5,
+   "result_type": "tags",
+   "uid": "LGZCVGnC",
+   "score": 184.492,
+   "title": "Kabbalah in our world - Women",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "sources",
+   "uid": "e2kN9ggm",
+   "score": 161.608,
+   "title": "Rabash > Assorted Notes > 216. Concerning Women",
+   "date": null,
+   "group": null,
+   "passage": "Concerning Women “Women, how do they become worthy? … by watching over the men” (Berachot 17a). … “Women” is the will to receive, which is regarded as Lo Lishma [not for Her sake]. … It follows that women, those who are Lo Lishma, because they watch over the men, and a man means bestowing"
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "uVsbzE6k",
+   "score": 139.343,
+   "title": "Rashbi > Zohar for All > Vol. 6 > VaYikra > Women Rule the World",
+   "date": null,
+   "group": null,
+   "passage": "Women Rule the World 325) On the day when Adam was born, they were commanded in regards to the tree of … written, “And he shall rule over you,” henceforth, whenever men are guilty before the Creator, the women … of harsh Din will rule over them, as it is written, “As for My people, a babe is their master, and women"
+  },
+  {
+   "rank": 8,
+   "result_type": "sources",
+   "uid": "0sgf5Bx4",
+   "score": 139.343,
+   "title": "Rashbi > Zohar for All > Vol. 7 > Shlach Lecha > Women Are Light-Minded",
+   "date": null,
+   "group": null,
+   "passage": "Women Are Light-Minded 241. … Women, what is the reason that they are light-minded?” … Women are light-minded since in Daat [reason/mind] of the Nukva, there is no illumination of the lock"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "PrxxDvLY",
+   "score": 130.363,
+   "title": "Rashbi > Zohar for All > Vol. 3 > Chayei Sara > Types of Witchcraft – in Women",
+   "date": null,
+   "group": null,
+   "passage": "Types of Witchcraft – in Women 80) Why are all types of witchcraft and magic in women? … This is why witchcraft is in women. 81) Balaam learned all those charms that he did from his father. … Hence, the filth had ceased from women. Thus, why are charms primarily in women?"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "K23yncva",
+   "score": 129.728,
+   "title": "An Event on Honor of International Women's Day - \"Women Change Reality\"",
+   "date": "2024-03-09",
+   "group": null,
+   "passage": "An Event on Honor of International Women's Day - \"Women Change Reality\""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "mlDsrPjp",
+   "score": 128.903,
+   "title": "Women's Congress: The Women's Role In Correcting The World to Lishma",
+   "date": "2022-11-13",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "sources",
+   "uid": "6njZExfE",
+   "score": 122.471,
+   "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Midrash Ruth > They Took for Themselves Moabite Women",
+   "date": null,
+   "group": null,
+   "passage": "They Took for Themselves Moabite Women 145. “And they took for themselves Moabite women.” … After all, it is written about them, “and the people began to commit harlotry with the women of Moab, … This is why the men are certainly forbidden and the women are permitted."
+  },
+  {
+   "rank": 13,
+   "result_type": "sources",
+   "uid": "mqOX65Wm",
+   "score": 122.471,
+   "title": "Rashbi > Zohar for All > Vol. 10 > New Zohar, Midrash Ruth > There Are More Sorcerers among Women",
+   "date": null,
+   "group": null,
+   "passage": "There Are More Sorcerers among Women 295. … What is the reason that there are more sorcerers among women than among men, as it is written, “You shall … Once, Rabbi Nahum passed between two women."
+  },
+  {
+   "rank": 14,
+   "result_type": "collections",
+   "uid": "2v7UzleG",
+   "score": 121.042,
+   "title": "Women in the New World",
+   "date": "2020-08-30",
+   "group": null,
+   "passage": "Women in the New World"
+  },
+  {
+   "rank": 15,
+   "result_type": "sources",
+   "uid": "Dwtl7k1W",
+   "score": 111.626,
+   "title": "Rashbi > Zohar for All > Vol. 7 > Balak > And He Saw the Women and the Children",
+   "date": null,
+   "group": null,
+   "passage": "And He Saw the Women and the Children 321. … “And he raised his eyes and saw the women and the children, and he said, ‘Who are these to you?’ … That wicked one looked at the women, and because of him, Jacob made his corrections."
+  }
+ ]
+}

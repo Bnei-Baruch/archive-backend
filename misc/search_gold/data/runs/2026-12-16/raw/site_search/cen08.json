@@ -1,0 +1,54 @@
+{
+ "query": {
+  "id": "cen08",
+  "kind": "idea",
+  "language": "en",
+  "query": "how to ovecome obstacles in our work",
+  "source": "chronicles 2025-10..2026-10"
+ },
+ "source": "site_search",
+ "seconds": 0.22,
+ "total": 4,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "ONF8ueuk",
+   "score": 0.565,
+   "title": "Rabash > Letters > Letter 36",
+   "date": null,
+   "group": null,
+   "passage": "But where there is a deficiency, there are always movements in order to seek advice how to satisfy the … than this, and our sages said, “There is no cure to his plight.” … The Zohar, the Tikkunim, and by our sages: There is an organ in man with which it is forbidden to work"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "BMnRtMWY",
+   "score": 0.178,
+   "title": "Rabash. Letter 36",
+   "date": "2024-06-18",
+   "group": null,
+   "passage": "The Zohar, the Tikkunim, and by our sages: There is an organ in man with which it is forbidden to work … This requires a lot of work and toil to overcome all the obstacles and all the alien views and thoughts … What is it in our work, a situation where there is Torah but no work?"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "M02RTOI7",
+   "score": 0.076,
+   "title": "Rabash. Letter 36",
+   "date": "2024-10-18",
+   "group": null,
+   "passage": "This requires a lot of work and toil to overcome all the obstacles and all the alien views and thoughts … of our work? … What is the waste of our work today in the Ten? M."
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "WoclWMSX",
+   "score": 0.04,
+   "title": "Lesson on the topic of \"Pesach (Passover)\"",
+   "date": "2021-03-17",
+   "group": null,
+   "passage": "But people come here only in order to work in our center. But it is not that we study here. … and this is our work. … In this way we need to start our work of connection and that's how we will advance."
+  }
+ ]
+}

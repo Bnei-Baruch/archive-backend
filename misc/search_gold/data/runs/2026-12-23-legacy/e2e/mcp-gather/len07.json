@@ -1,0 +1,258 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "PSm9413t",
+    "title": "Music",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.946
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "plofKLaL",
+    "title": "Music",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.946
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "d4QpAyaJ",
+    "title": "Classical music",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.758
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "Cnaq8C6l",
+    "title": "Music Clips",
+    "content_type": "CLIPS",
+    "date": "2021-04-23",
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.744
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "Xq4Ixfow",
+    "title": "Kabbalistic music",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": [
+     "0"
+    ],
+    "similarity": 0.64
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "xgbIpZB1",
+    "title": "TV Program \"Rungs of the Ladder\": Between music and spirituality",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2009-08-21",
+    "description": "",
+    "highlights": [
+     {
+      "text": "זאת אומרת, במוזיקה יש מין הרמוניה שבאה מרמות מאוד גבוהות של הנשמה, ולכן אנחנו לא יכולים שלא להתפעל מזה. יש מוזיקה שיכולה להרגיע את האדם, יש מוזיקה שיכולה לעורר אותו, ויש מוזיקה שיכולה להחדיר באדם פחד. למשל האמריקאים במלחמת עיראק השתמשו במוזיקת רוק כבד, זה ידוע. זו מוסיקה שמכניסה את האדם למתח ולפחד, וכן הלאה. אנחנו יודעים שמצלילים אפשר להשתגע ואפשר ממש לרפא.\nיואב: בדיוק על זה אני רוצה לשאול, כי יש גם ויזואליה, שהיא כביכול הרבה יותר חזקה משמיעה. שמיעה היא כביכול משהו מופשט, איזה גלי קול שבאוויר, אתה לא רואה אותם.\nאבל אם זה בא בהרמוניה זה משפיע על צורת קליטה הרבה יותר עמוקה מויזואליות.\nיואב: לָמה?\nכי ויזואליות זה מידע, היא יכולה להיות מאוד מדויקת, אבל ההתפעלות ממנה יותר שטחית. מה שאין כן במוזיק…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.614
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "DdlC2Fo9",
+    "title": "Newspaper \"Kabbalah Today\" in English,  issue 21",
+    "content_type": "LESSON_PART",
+    "date": "2009-07-23",
+    "description": "",
+    "highlights": [
+     {
+      "text": "by Beth Shillington\nMusic can name the unnamable and communicate the unknowable\n– Leonard Bernstein\nMusic expresses a wide range of emotions, feelings and ideas with varying rhythms, melodies, instruments and vocalizations. Historically, music has highlighted our celebrations with joyful passion; has intimately professed our romantic love in ballads or dejectedly bemoaned its lack; has stalwartly sent troops marching to war and bugled them into battle; music has added pomp to the circumstances requiring such grandeur; and has lamented the loss of loved ones in dirges. Music is capable of conveying deep and complex emotions that are understood and felt by the listeners.\nTrue music must repeat…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.614
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Ih1SXPXL",
+    "title": "Global Chip Shortage: Is the world capable of taking a step back from globalization? • The Hunter Biden Affair: Who rules America? • World Health Day: Why do old diseases suddenly reappear and strike us again? • Enter into Harmony: How does music affect the body’s health?",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2022-04-03",
+    "description": "",
+    "highlights": [
+     {
+      "text": "М. Лайтман: Материальная. Мы не говорим о каббалистах, которые занимаются построением намерения и объединением. А воздействие музыки вообще на всех людей – физическое явление. Набором нот музыкант воздействует на слуховой аппарат человека, на его сердечный ритм и на всевозможные сокращения мышц. Это приводит к внутренней гармонизации человека, и тогда, у него возникает природная связь с другими людьми, и, в общем, с природой. Музыка очень помогает.\nВедущая: Вы говорите, что та гармония, которая существует в нотах и ​​звуках, входит в человека и тем создает в нем некую гармонию?\nМ. Лайтман: Конечно.\nВедущая: И это конкретно влияет на внутреннее равновесие?\nМ. Лайтман: Это происходит через наш…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.599
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "QXiDWg0n",
+    "title": "New Life 359 – The Effect Of Music On People",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2014-04-27",
+    "description": "",
+    "highlights": [
+     {
+      "text": "מוזיקה היא שפה שמבטאת את הרגשות הפנימיים ביותר. יכולה לשנות מצב רוח\nמוזיקה מיד מזכירה לאדם משהו, מכניסה אותו לרגש מיוחד, כאילו מדלגת על השכל\nמוזיקה זו שפה רגשית. היא שונה משפה רגילה שדורשת הבנה, שכל, זיכרון, השוואה\nכשאני שומע צלילים, הרגשות שלי מתחילים לעבוד בקצב הצלילים. הם שולטים בי\nיש לנו הבנה והרגשה. ראייה פועלת על ההבנה, שמיעה פועלת על ההרגשה\nכדי לשמוע טוב, לעיתים עוצמים עיניים, שהראייה לא תפריע לנו להתרכז במוזיקה\nשמיעה שייכת להתבוננות פנימית\nהצלילים שמגיעים אליי, מפעילים בי הרגשת הרמוניה. איזון. אני נהנה מהשלמות שבהם\nבהרמוניה מוזיקלית יש משהו שדומה לשלמות העליונה שבטבע. לכן מוזיקה מרוממת\nמוזיקה אינה מאיימת, מביאה שמחה שקטה, דמעות, משהו מאוד פנימי, אישי ועמוק\nהטבע כולו מנגן. ומוזיקה יכו…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.593
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "IaZv4U33",
+    "title": "Article based on \"New Life\" 359",
+    "content_type": "ARTICLE",
+    "date": "2022-03-07",
+    "description": "",
+    "highlights": [
+     {
+      "text": "השפעתה של המוזיקה על האדם\nלמה מוזיקה משפיעה עלינו בעוצמה כל כך חזקה? מה ההבדל בין ראייה לבין שמיעה? מה הקשר בין ההרמוניה המוזיקלית לבין הרמוניה שבבריאה?\nמוזיקה היא שפה שיכולה לבטא את הרגשות הכי פנימיים ועמוקים. היא יכולה לרגש, להרים את האדם, לשנות לו את מצב הרוח ואת קווי המחשבה, לקחת אותו ממקום למקום.\nבשונה משפה מדוברת שעוברת דרך השכל ודורשת הפעלה של מנגנוני זיכרון והשוואה, הבנה של המילים, של הקשר ביניהן ושל משמעות הדברים, המוזיקה מיד מעלה בנו רגשות. היא לא מבקשת רשות להיכנס, אלא פשוט חודרת לתוכנו ומפעילה ישירות את מיתרי הרגש הפנימיים.\nאנחנו שומעים את הצלילים של המוזיקה, והרגשות שלנו מתחילים לעבוד יחד איתם, לנוע בקצב שלהם. לאט לאט הצלילים מתחילים לשלוט בנו כביכול, ובהתאם להם מתרחשים בנו שינו…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.588
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "t72C8SyR",
+    "title": "Clip from TV Program \"Crossroads\": Moby",
+    "content_type": "CLIP",
+    "date": "2009-05-15",
+    "description": "",
+    "highlights": [
+     {
+      "text": "www.kabbalah.info\nAnd with music, I mean music to me, what’s remarkable about music is it does not exist; you cannot touch it. You can touch a CD, you can touch….\nHost: It’s not tangible in that way.\nMoby: There is nothing physical. The moment it’s made, it doesn’t exist anymore. And there is a lot to be learned from that: the impermanence of music, the power of music that doesn’t exist. I mean people use music at weddings; people use music in concerts; people use music to get militaries marching. I mean it’s incredibly powerful, but it doesn’t exist.\nAnd for me that’s why music often times is the embodiment of spirit because spirit, also you can’t touch it. And it drives us, as humans, it d…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.586
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "lGM47U66",
+    "title": "Lesson on the topic of \"From Love of Friends to Love of the Creator\" (14.06.2013)",
+    "content_type": "LESSON_PART",
+    "date": "2026-07-25",
+    "description": "",
+    "highlights": [
+     {
+      "text": "M. Laitman: A choir, of course. Let them start to try to feel each other. That's why I actually love Georgian choirs.\nStudent: We actually constantly deal with choirs and bands. In terms of music, there are these forms of work that already exist.\nM. Laitman: Music, it's actually, it's an individual activity. So, only if it's an orchestra or a choir, but if it's just one person playing, well, maybe a quartet, but if just one playing, I don't understand how it could be integral.\nStudent: No, the lessons of music lessons at school, educational lessons. In other words, to explain the laws of music from the point of view of integral education. Can we use this type of method, this foundation?\nM. L…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.586
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "AVnYzRe1",
+    "title": "Music, Melody, and Song in the Wisdom of Kabbalah",
+    "content_type": "LESSON_PART",
+    "date": "2024-09-09",
+    "description": "",
+    "highlights": [
+     {
+      "text": "The transcript has been transcribed and edited from English simultaneous interpretation, thus there may be potential semantic inaccuracies within it.\nDaily Lesson (Morning), August 9, 2024.\nPart 2: Music, Melody, and Song in the Wisdom of Kabbalah,\nWe are reading, as a preparation for the Congress that will take place this coming Thursday and Friday, selected excerpts from the sources on the topic: Music, Playing, Singing. We are Excerpt Number Two. Baal HaSulam writes,\nReading:  2. Baal HaSulam, Shamati, Article No. 50, \"Two States\" Twice\nThe Shechina is clothed in the whole world, and then the Creator is considered to be filling the world. Then the world is called “Shechina,” who receives…"
+     },
+     {
+      "text": "Part 2: Music, Melody, and Song in the Wisdom of Kabbalah, \nWe are reading, as a preparation for the"
+     },
+     {
+      "text": "that will take place this coming Thursday and Friday, selected excerpts from the sources on the topic: Music"
+     }
+    ],
+    "found_by": [
+     "0",
+     "semantic"
+    ],
+    "similarity": 0.586
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "wYKvS5wX",
+    "title": "Newspaper \"Kabbalah Today\" in English,  issue 24",
+    "content_type": "LESSON_PART",
+    "date": "2009-12-07",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Tracing back the steps, my course must have been determined when I began studying piano. My teacher’s unabashed excitement and love for classical music simply rubbed off on me. Soon enough, under her tutelage I began to hear patterns and forms that were the very foundations of music. What was hidden before gradually became clear to me, as if materializing out of a fog.\nHow did she coax my initial interest in music into a passion equal to hers? She started me with Mozart and Beethoven—music whose tunes and harmonies could be appreciated on the surface, even by my uneducated ear. Working from there, she led me deeper and showed me the subtleties that I missed, opening my ears and mind to new p…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.585
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "3k4nonEC",
+    "title": "Lesson on topic \"The Hardening of the Heart At The Entrance to Ibur (Conception)\" (Preparation for the Convention in Arava 2017), part 2",
+    "content_type": "LESSON_PART",
+    "date": "2017-11-18",
+    "description": "",
+    "highlights": [
+     {
+      "text": "אני נגד זה שמשהו מכני ממלא את המקום שאני צריך למלאות.\nשאלה: לגבי עניין המוזיקה, לא מדובר על זמן השיעורים, אבל לדוגמה בזמן שעושים מדורה, האם תהיה שם מוזיקה או לא?\nלא. למה במדורה צריכה להיות מוזיקה? אנחנו צריכים לשיר. נשב בינינו, נעמוד ליד המדורה ונשיר ביחד. דווקא בזמן המדורה לא צריכה להיות מוזיקה, כלי הנגינה רק יקלקלו את המצב.\nתלמיד: כדי שלא יהיו ספקות, מה לגבי פלייבקים?\nלא, חס ושלום, רק אקפלה. תורנות אקפלות. יש לנו מספיק שירים טובים ויפים בלי כלי נגינה, כאלה שיצאו מתוך האדם. אדם, ואתה יכול לשאול מוזיקאים, כולל בתוכו את כל כלי הנגינה, זה נמצא בתוך האדם, אין אף כלי נגינה שאין באדם.\nתלמיד: בכנסים האחרונים כשאתה מבקש פתאום איזה שיר עם מילים, אני מרגיש שזה מעורר את הלב, זה מחבר בין החברים.\nכן, וכ…"
+     }
+    ],
+    "found_by": [
+     "semantic"
+    ],
+    "similarity": 0.584
+   }
+  ]
+ },
+ "seconds": 1.42,
+ "tool": "gather",
+ "arguments": {
+  "query": "music",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": "similarity",
+ "notes": null,
+ "total_candidates": 29
+}

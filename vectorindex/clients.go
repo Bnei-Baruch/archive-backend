@@ -332,18 +332,31 @@ type SegmentReplay struct {
 	Share  float64 `json:"share"`
 }
 
-// Segments is the lesson cut by meaning in lang; nil without markup in that language (404).
+// Segments is the lesson cut by meaning in lang; nil without markup in that language (archive-stt's JSON 404).
+// Any other 404 (an archive-stt without /segments answers its router's plain "404 page not found") is an error:
+// taken for "no markup", it would leave every lesson heard only out of the index without a word.
 func (s *STT) Segments(ctx context.Context, uid, lang string, target, max int) (*Segments, error) {
 	q := url.Values{"lang": {lang}, "target_words": {strconv.Itoa(target)}, "max_words": {strconv.Itoa(max)}}
 	var out Segments
 	err := doJSON(ctx, s.client, "archive-stt", http.MethodGet, s.base+"/cus/"+url.PathEscape(uid)+"/segments?"+q.Encode(), nil, nil, &out)
 	if he, ok := err.(*httpError); ok && he.Status == 404 {
-		return nil, nil
+		if isNoMarkup(he.Body) {
+			return nil, nil
+		}
+		return nil, fmt.Errorf("archive-stt: GET /cus/{uid}/segments: 404 %q: is this archive-stt older than /segments?", he.Body)
 	}
 	if err != nil {
 		return nil, err
 	}
 	return &out, nil
+}
+
+// isNoMarkup: archive-stt's own 404, {"detail": "..."}, not a missing route.
+func isNoMarkup(body string) bool {
+	var v struct {
+		Detail *string `json:"detail"`
+	}
+	return json.Unmarshal([]byte(body), &v) == nil && v.Detail != nil
 }
 
 // Untranscribed is GET /cus?lang=: the units whose markup has no transcript (heard words only).

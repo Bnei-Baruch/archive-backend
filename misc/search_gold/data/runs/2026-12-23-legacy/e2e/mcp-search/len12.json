@@ -1,0 +1,154 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "tags",
+    "mdb_uid": "z8wvL3MA",
+    "title": "Rabash Memorial Day",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "tags",
+    "mdb_uid": "NreYiGEg",
+    "title": "Rabash (Baruch Shalom HaLevi Ashlag)",
+    "content_type": null,
+    "date": null,
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "h4yZttSo",
+    "title": "Rabash - The Social Writings",
+    "content_type": "VIDEO_PROGRAM",
+    "date": "2023-11-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "mALPFlKy",
+    "title": "Lesson on the topic of \"Memorial Day for Rav Baruch Shalom Halevi Ashlag (Rabash)\" (03.10.2019)",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-16",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Rabash more kind of scrutinized, clarified."
+     },
+     {
+      "text": "Whereas Rabash gives us a key."
+     },
+     {
+      "text": "All we need is to implement Rabash in our inner work, and through our inner work on Rabash to understand"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "7g9vluQT",
+    "title": "Kabbalist Dr. Michael Laitman will discuss what is a yearning for spirituality according to the wisdom of Kabbalah.",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2022-10-13",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Kabbalist Baruch Ashlag (Rabash), in Letter 21, writes the following: “Baal HaSulam said that everything"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "GUENwW7O",
+    "title": "Rabash Memorial Day",
+    "content_type": "LESSON_PART",
+    "date": "2026-09-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "msfbYCf4",
+    "title": "Man, woman and the Shechina [Divinity] between them",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2024-03-19",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Today's episode discusses an excerpt from Kabbalist Baruch Shalom HaLevi Ashlag (RABASH)."
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "VrgqBjuq",
+    "title": "The Great Kabbalists: RABASH",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2016-10-09",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Baruch Shalom HaLevi Ashlag (Rabash) was our closest link from the chain of the great kabbalists, through"
+     },
+     {
+      "text": "Rabash explains to us the entire process which we have to carry out, the reaction towards it, and the"
+     },
+     {
+      "text": "About 500 of Rabash’s articles describe in detail the order of the spiritual work: how a person should"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "UkWxhmRg",
+    "title": "Rabash Memorial Day  (Yahrzeit)",
+    "content_type": "LESSON_PART",
+    "date": "2025-09-27",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Zhx2dPsg",
+    "title": "Rabash - The Social Writings",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-11-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.48,
+ "tool": "search",
+ "arguments": {
+  "query": "rabash",
+  "language": "en",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

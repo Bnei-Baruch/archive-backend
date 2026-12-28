@@ -1,0 +1,237 @@
+{
+ "query": {
+  "id": "len14",
+  "kind": "legacy",
+  "language": "en",
+  "query": "tree of life",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "ספר קבלה",
+  "weight": 212.7,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/HujVytxA",
+    "result_type": "sources",
+    "uid": "HujVytxA",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=ar_HujVytxA",
+    "result_type": "sources",
+    "uid": "HujVytxA",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/2DgydMsJ",
+    "result_type": "sources",
+    "uid": "2DgydMsJ",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/sources/qO7BHtX2",
+    "result_type": "sources",
+    "uid": "qO7BHtX2",
+    "missing": false
+   }
+  ]
+ },
+ "source": "archive_chunks_v2",
+ "seconds": 0.03,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "units",
+   "uid": "wK0nOfUg",
+   "score": 0.6218,
+   "title": "Древо жизни",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "ru",
+   "date": "2022-06-14",
+   "chunking": "paragraphs",
+   "words": 276,
+   "passage": "ТВ программа \"Духовные состояния\" 14 июня 2022 г. Древо жизни Древо жизни с точки зрения материи Вопрос: Что символизирует Древо жизни? М. Лайтман: В нашем мире дерево – это символ того, что произрастает из земли (из неживой природы), поднимается и продолжает свое развитие, вплоть до расцвета и появления плодов. Поэтому дерево символизирует то, что оно передает от неживого уровня к животному и человеческому. То есть Древо жизни оживляет и питает всю природу. Хотя оно получает от неживой природы всего лишь воду, минералы и другие питательные вещества, но то, что оно производит, – это уже растит"
+  },
+  {
+   "rank": 2,
+   "result_type": "units",
+   "uid": "KEFTGB35",
+   "score": 0.6117,
+   "title": "Newspaper \"Kabbalah for the Nation\",  issue 10",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2007-01-26",
+   "chunking": "paragraphs",
+   "words": 285,
+   "passage": "The story of the Garden of Eden presents two trees: The Tree of Life and The Tree of Knowledge. Both trees conceal within them the manual for the right contact between humanity and the Creator. “Of every tree of the garden thou mayest freely eat; but of the tree of the knowledge of good and evil, thou shalt not eat of it; for in the day that thou eatest thereof thou shalt surely die” (Genesis 2:16-17). Pleasure, prohibition, life, death, and sin, punishment, the Tree of Life, and the Tree of Knowledge. All the classic elements of drama exist in the mysterious story of the Garden of Eden. Nothi"
+  },
+  {
+   "rank": 3,
+   "result_type": "units",
+   "uid": "O10AG1W8",
+   "score": 0.5944,
+   "title": "עץ החיים",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "pt",
+   "date": "2022-04-26",
+   "chunking": "paragraphs",
+   "words": 263,
+   "passage": "Norma: Muito obrigada Dr. Laitman. Hoje queremos conversar sobre um conceito mencionado em muitas religiões, crenças, culturas, incluindo culturas nativas na América Latina. Estamos falando da Árvore da Vida. Portanto, para começar, queremos saber o que é a Árvore da Vida de acordo com a Sabedoria da Cabalá? Rav: A Sabedoria da Cabalá divide a totalidade da realidade em quatro níveis: o inanimado, o vegetativo, o animado e o falante. Quatro níveis de desenvolvimento. E verifica-se que o vegetativo é muito especial, porque o inanimado é inanimado, ainda não tem movimento, não tem desenvolviment"
+  },
+  {
+   "rank": 4,
+   "result_type": "units",
+   "uid": "qhVJ7Dvw",
+   "score": 0.5928,
+   "title": "Newspaper \"Kabbalah Today\" in English,  issue 1",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2007-02-12",
+   "chunking": "paragraphs",
+   "words": 259,
+   "passage": "“There is not a blade of grass that does not have a lot above that strikes it and tells it, ‘Grow’” (Midrash Raba 10:6). Surprising as it may be, our leisurely gardening pastimes reflect our own spiritual roots, and we can relate to them by sheer reflection using the wisdom of Kabbalah. And God said: 'Let the earth put forth grass, herb yielding seed, and fruit-tree bearing fruit after its kind. --Genesis 1:11 The symbol most associated with the wisdom of Kabbalah is the Tree of Life. Kabbalah and all the ancient writings are replete with examples from the plant kingdom. Ancient Hebrew Scriptu"
+  },
+  {
+   "rank": 5,
+   "result_type": "units",
+   "uid": "ohddl6sJ",
+   "score": 0.5893,
+   "title": "Глава Ки теце, часть 1",
+   "content_type": "VIDEO_PROGRAM_CHAPTER",
+   "language": "ru",
+   "date": "2016-09-26",
+   "chunking": "paragraphs",
+   "words": 249,
+   "passage": "Так и мы все время находимся под бомбардировкой мелких проблем, и с их помощью исправляемся. Кроме того, исправление связано с нашим животным, растительным и неживым уровнем. \"Повесить человека на дереве\" – значит дать желанию возможность следующего роста. Под деревом подразумевается \"Древо жизни\". После того как желание умирает, оно обязано получить питание от Древа жизни и снова возродить себя. Иными словами, тело (желание) предается земле (общему желанию), начинает получать новое намерение и таким образом снова расти. Так происходит непрерывный кругооборот в исправлении наших желаний. Эгоис"
+  },
+  {
+   "rank": 6,
+   "result_type": "units",
+   "uid": "dGSN2qhb",
+   "score": 0.5852,
+   "title": "Зоар, Ваикра, глава Мецора, пункт 20, урок 2",
+   "content_type": "LESSON_PART",
+   "language": "ru",
+   "date": "2010-02-07",
+   "chunking": "paragraphs",
+   "words": 270,
+   "passage": "Изучаем Зоар 7 февраля 2010 г. Древо жизни 20) \"Древо жизни она для придерживающихся ее, и поддерживающие ее счастливы\". Древо жизни – это Тора, высшее дерево, большое и сильное. Оно называется Торой, учением, потому что обучает и раскрывает то, что было непонятно и неведомо. Она называется жизнью, потому что вся высшая жизнь включена в нее и из нее исходит. \"Тора\" в науке каббала означает свет, возвращающий к источнику. Каббала – это внутренняя часть Торы, потому что она привлекает свет, который приходит и воздействует на нас изнутри, на наше желание, вернее, на его намерение. Свет меняет наш"
+  },
+  {
+   "rank": 7,
+   "result_type": "units",
+   "uid": "aFFBc4op",
+   "score": 0.5842,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 244,
+   "passage": "The Tree of Knowledge 778. It was an actual tree, and there were two: 1) the one that gives life to man, 2) the one that he who eats from it will know good and bad, know the good and straight path that will qualify a person, and the bad way, in which man will be corrupted. For this reason, the Creator commanded him not to eat from it lest he rejects the good and holds on to the bad. 779. This is why it is written, “From all the trees of the garden, you shall surely eat.” This is the tree of life, from which the man was to eat. But he sinned in the tree of knowledge of good and evil, of which h"
+  },
+  {
+   "rank": 8,
+   "result_type": "units",
+   "uid": "kvwJoxe0",
+   "score": 0.5802,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 275,
+   "passage": "The Tree of Life and the Tree of Knowledge 91. The tree of knowledge of good and evil, which is prohibition and permission, impurity and purity, will no longer rule over Israel, since our nourishment will be only from the side of the tree of life, where there is neither a question, which is from the side of the bad, nor a dispute from the spirit of impurity, as it is written, “And I will remove the spirit of impurity from the land.” 92. So that disciples of the wise are not nourished by regular people, but from the side of the good, who eat pure, kosher, permitted, and not from the mixed multi"
+  },
+  {
+   "rank": 9,
+   "result_type": "units",
+   "uid": "ALRo7gQa",
+   "score": 0.5758,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 262,
+   "passage": "3) See how people should consider the work of the Creator and delve in the Torah day and night, so as to know and to observe His work, for the Torah declares before man every day and says, “Whoever is naive, let him turn in here.” 4) And when a person engages in the Torah and clings to it, he is rewarded with strengthening in the tree of life, ZA. And when a person is strengthened in the tree of life in this world, he strengthens in it for the next world. And when the souls depart this world, the degrees of the next world will be corrected for them. 5) The tree of life divides into several deg"
+  },
+  {
+   "rank": 10,
+   "result_type": "units",
+   "uid": "gheMxyPf",
+   "score": 0.5752,
+   "title": "Zohar for All, VaYikra, chapter Metzorah, item 1, lesson 1, evening",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2010-02-06",
+   "chunking": "paragraphs",
+   "words": 261,
+   "passage": "3) See how people should consider the work of the Creator and delve in the Torah day and night, so as to know and to observe His work, for the Torah declares before man every day and says, “Whoever is naive, let him turn in here.” 4) And when a person engages in the Torah and clings to it, he is rewarded with strengthening in the tree of life, ZA. And when a person is strengthened in the tree of life in this world, he strengthens in it for the next world. And when the souls depart this world, the degrees of the next world will be corrected for them. 5) The tree of life divides into several deg"
+  },
+  {
+   "rank": 11,
+   "result_type": "units",
+   "uid": "B2uHYQcz",
+   "score": 0.5752,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 205,
+   "passage": "247. There are two brothers after him, gripping one another. These are the tree of life and the tree of knowledge. One, the tree of life, accepts guests and shows life. One who eats at his table lives forever. And one, the tree of knowledge, accepts guests and does not accept, and shows life and shows death; there are good and bad in it. One who eats at his table falls and dies, he has no salvation; there is no one to help him. After the tree of life and the tree of knowledge there are loved ones. They are a delight to the eye, and pleasant to come near to, and everyone praises them. These are"
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "tP7bURiA",
+   "score": 0.5741,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "",
+   "chunking": "paragraphs",
+   "words": 262,
+   "passage": "3) See how people should consider the work of the Creator and delve in the Torah day and night, so as to know and to observe His work, for the Torah declares before man every day and says, “Whoever is naive, let him turn in here.” 4) And when a person engages in the Torah and clings to it, he is rewarded with strengthening in the tree of life, ZA. And when a person is strengthened in the tree of life in this world, he strengthens in it for the next world. And when the souls depart this world, the degrees of the next world will be corrected for them. 5) The tree of life divides into several deg"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "NslF3LJh",
+   "score": 0.5732,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 272,
+   "passage": "425) Why is it written, “And the tree of life inside the garden, and the tree of knowledge of good and evil,” if the tree of knowledge is not in the middle of the garden? Rather, the tree of life is 500 years away, and all the waters of Beresheet divide under it. It is 500 years away because the tree of life is right in the middle of the garden, regarded as the middle line, hence it includes and imparts of the five Sefirot in Bina—each of which is a hundred—to the garden, Malchut, year. This is the meaning of the tree of life being 500 years away, that it walks and gives the five Sefirot KHB T"
+  },
+  {
+   "rank": 14,
+   "result_type": "units",
+   "uid": "dvoIxLeD",
+   "score": 0.5732,
+   "title": "",
+   "content_type": "SOURCE",
+   "language": "en",
+   "date": "1980-01-01",
+   "chunking": "paragraphs",
+   "words": 205,
+   "passage": "247. There are two brothers after him, gripping one another. These are the tree of life and the tree of knowledge. One, the tree of life, accepts guests and shows life. One who eats at his table lives forever. And one, the tree of knowledge, accepts guests and does not accept, and shows life and shows death; there are good and bad in it. One who eats at his table falls and dies, he has no salvation; there is no one to help him. After the tree of life and the tree of knowledge there are loved ones. They are a delight to the eye, and pleasant to come near to, and everyone praises them. These are"
+  },
+  {
+   "rank": 15,
+   "result_type": "units",
+   "uid": "YsHtYpov",
+   "score": 0.5704,
+   "title": "Lesson on the topic of \"The Seven Ushpizin\"",
+   "content_type": "LESSON_PART",
+   "language": "en",
+   "date": "2024-10-21",
+   "chunking": "paragraphs",
+   "words": 222,
+   "passage": "Reading: It is written, the fruit of citrus tree branches of palm trees, the fruit of the citrus tree is a citron, but does a citron come from the citrus tree, after all, there are several thorns surrounding it in the citron tree, however, it is written, the Lord God fashioned into a woman, the rib, which he took from the man. And brought her to the man, and also, this is now bone of my bones and flesh of my flesh, and this is the fruit of a citrus tree for man is called a tree. The inner meaning of the words, the Lord fashioned into a woman, the rib, concerns Zerantin and Malchut, which were "
+  }
+ ]
+}

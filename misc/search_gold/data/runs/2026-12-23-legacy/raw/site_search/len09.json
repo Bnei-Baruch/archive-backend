@@ -1,0 +1,185 @@
+{
+ "query": {
+  "id": "len09",
+  "kind": "legacy",
+  "language": "en",
+  "query": "arvut",
+  "source": "data/search/en.recall.csv (human expectations, 2021)",
+  "bucket": "נושא בקבלה",
+  "weight": 328.3,
+  "comment": "",
+  "expected": [
+   {
+    "raw": "https://kabbalahmedia.info/sources/itcVAcFn",
+    "result_type": "sources",
+    "uid": "itcVAcFn",
+    "missing": false
+   },
+   {
+    "raw": "https://kabbalahmedia.info/lessons?source=bs_qMeV5M3Y_itcVAcFn",
+    "result_type": "sources",
+    "uid": "itcVAcFn",
+    "missing": false
+   },
+   {
+    "raw": "Excerpts on topic: Arvut",
+    "unresolved": "text"
+   }
+  ]
+ },
+ "source": "site_search",
+ "seconds": 0.31,
+ "total": 2477,
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "sources",
+   "uid": "YtJx4Tii",
+   "score": 150.304,
+   "title": "Various > Connecting to the Source > Arvut",
+   "date": null,
+   "group": null,
+   "passage": "Various > Connecting to the Source > Arvut"
+  },
+  {
+   "rank": 2,
+   "result_type": "sources",
+   "uid": "itcVAcFn",
+   "score": 132.232,
+   "title": "Baal HaSulam > Articles > The Arvut (Mutual Guarantee)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 3,
+   "result_type": "sources",
+   "uid": "6zlJ4KJH",
+   "score": 122.793,
+   "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. The Arvut (modified)",
+   "date": null,
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 4,
+   "result_type": "sources",
+   "uid": "itcVAcFn",
+   "score": 119.244,
+   "title": "Baal HaSulam > Articles > The Arvut (Mutual Guarantee)",
+   "date": null,
+   "group": null,
+   "passage": "The Arvut [Mutual Guarantee] (Continued from “Matan Torah”) “All of Israel are responsible for one another … This is to speak of the Arvut [mutual guarantee], when all of Israel became responsible for one another … This qualified them to receive the above Arvut, and then they were given the Torah."
+  },
+  {
+   "rank": 5,
+   "result_type": "collections",
+   "uid": "YaN1gpXt",
+   "score": 116.391,
+   "title": "Baal HaSulam. The Arvut (Mutual Guarantee)",
+   "date": "2026-09-06",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 6,
+   "result_type": "collections",
+   "uid": "tEhuOH6h",
+   "score": 116.024,
+   "title": "Arvut on the Way to Lishma",
+   "date": "2025-01-08",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 7,
+   "result_type": "sources",
+   "uid": "6zlJ4KJH",
+   "score": 111.559,
+   "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. The Arvut (modified)",
+   "date": null,
+   "group": null,
+   "passage": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. The Arvut (modified)"
+  },
+  {
+   "rank": 8,
+   "result_type": "collections",
+   "uid": "0CnTOfyc",
+   "score": 85.434,
+   "title": "As One Man In Arvut - Virtual Congress",
+   "date": "2018-12-16",
+   "group": null,
+   "passage": "As One Man In Arvut - Virtual Congress"
+  },
+  {
+   "rank": 9,
+   "result_type": "sources",
+   "uid": "IILb9nI3",
+   "score": 80.451,
+   "title": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. The Giving of the Torah. The Arvut (modified) (3)",
+   "date": null,
+   "group": null,
+   "passage": "Michael Laitman > Summaries of articles and letters of Baal HaSulam > Baal HaSulam. The Giving of the Torah. The Arvut (modified) (3)"
+  },
+  {
+   "rank": 10,
+   "result_type": "collections",
+   "uid": "STDyAh9X",
+   "score": 77.686,
+   "title": "Preparation for the congress \"Connecting in the Ten, Adhering to the Creator,\"  Lesson 4: Arvut in the Ten",
+   "date": "2026-02-02",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 11,
+   "result_type": "collections",
+   "uid": "VPyBfGW0",
+   "score": 73.96,
+   "title": "Michael Laitman. Baal HaSulam. The Arvut (modified)",
+   "date": "2011-11-23",
+   "group": null,
+   "passage": ""
+  },
+  {
+   "rank": 12,
+   "result_type": "units",
+   "uid": "WRdWlcuV",
+   "score": 72.236,
+   "title": "Arvut In The Ten",
+   "date": "2025-09-24",
+   "group": null,
+   "passage": "Arvut In The Ten"
+  },
+  {
+   "rank": 13,
+   "result_type": "units",
+   "uid": "WplihQSr",
+   "score": 70.83,
+   "title": "Mutual guarantee (Arvut)",
+   "date": "2022-07-17",
+   "group": null,
+   "passage": "Mutual guarantee (Arvut)"
+  },
+  {
+   "rank": 14,
+   "result_type": "posts",
+   "uid": "2-328337",
+   "score": 70.179,
+   "title": "Thirst for Arvut",
+   "date": "2025-05-31",
+   "group": null,
+   "passage": "*938.07 ( https://laitman.com/wp-content/gallery/informal-900/laitman_938_07.jpg ) Arvut ( http://laitman.com … opinion of the group ( http://laitman.com/category/group-work/ ).* *Question:* But how can one come to Arvut … *Answer:* In myself and in the group there is no power to accept this force called Arvut."
+  },
+  {
+   "rank": 15,
+   "result_type": "posts",
+   "uid": "2-327918",
+   "score": 70.145,
+   "title": "Thinking about Arvut",
+   "date": "2025-05-21",
+   "group": null,
+   "passage": "spoke about those who have studied Kabbalah for many years and still don’t hear that the main thing is Arvut … That is Arvut. All the laws of the Torah are here, within. … *Answer:* They affect those who hear only if they are capable of reaching Arvut but are lazy."
+  }
+ ]
+}

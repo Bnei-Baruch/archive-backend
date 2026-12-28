@@ -1,0 +1,181 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "WcsBFVly",
+    "title": "Не пропускать утренний урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2025-11-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "pPozLI0M",
+    "title": "Новости распространения •Утренний урок •Как пользоваться Архивом",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2023-12-17",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "posts",
+    "mdb_uid": "1-259129",
+    "title": "Средство объединения: утренний урок",
+    "content_type": null,
+    "date": "2020-01-25",
+    "description": "",
+    "highlights": [
+     {
+      "text": "*Вопрос:* Одним из средств объединения в группе является утренний урок."
+     },
+     {
+      "text": "*Вопрос:* Значит, когда на утренний урок собираются несколько тысяч человек по всему миру, происходит"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "xOCm1d53",
+    "title": "Впечатляться молитвами каббалистов",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2025-06-14",
+    "description": "",
+    "highlights": [
+     {
+      "text": "Что значит по-настоящему включиться в утренний урок?"
+     }
+    ],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "Ef1YPBeL",
+    "title": "Трапеза: Утренний урок по пятницам",
+    "content_type": "MEAL",
+    "date": "2015-08-28",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "2wqKQaG9",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "LNHLWT0u",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-08",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "ukB94Pnu",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-07",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "DTYYZ0lA",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-06",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "wsCaLFZr",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-05",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "NNFkcQhc",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-02",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "aqdVzdUD",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-02-01",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "kRQpQzpx",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-01-31",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "0VhdI4BT",
+    "title": "Утренний урок в сокращённом варианте",
+    "content_type": "LESSON_PART",
+    "date": "2012-01-30",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.54,
+ "tool": "search",
+ "arguments": {
+  "query": "утренний урок",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}

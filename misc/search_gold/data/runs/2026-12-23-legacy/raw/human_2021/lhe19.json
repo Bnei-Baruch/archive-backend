@@ -1,0 +1,32 @@
+{
+ "query": {
+  "id": "lhe19",
+  "kind": "legacy",
+  "language": "he",
+  "query": "שיחות",
+  "source": "data/search/he.recall.csv (human expectations, 2021)"
+ },
+ "source": "human_2021",
+ "hits": [
+  {
+   "rank": 1,
+   "result_type": "collections",
+   "uid": "YvPmFc3Z",
+   "score": 0,
+   "title": "שיחות",
+   "content_type": "VIDEO_PROGRAM",
+   "date": null,
+   "passage": "שיחות שונות עם הרב ד״ר מיכאל לייטמן"
+  },
+  {
+   "rank": 2,
+   "result_type": "landing_pages",
+   "uid": "lectures",
+   "score": 0,
+   "title": "landing page: lectures",
+   "content_type": null,
+   "date": null,
+   "passage": null
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "result": {
+  "results": [
+   {
+    "result_type": "units",
+    "mdb_uid": "0Pu5jaZY",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-10-11",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "hNP0hZ5v",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-10-04",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "j8cIyG84",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-09-13",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "rYDYbElY",
+    "title": "Виртуальный урок",
+    "content_type": "VIRTUAL_LESSON",
+    "date": "2021-09-03",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "SpfSch1b",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-08-30",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "4rKJWoLb",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-08-23",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "IOgZ66Re",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-08-16",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "s3uPMmM9",
+    "title": "Виртуальный конгресс 2018",
+    "content_type": "CONGRESS",
+    "date": "2018-10-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "eKKG5AQN",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-08-09",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "2dNy2vHr",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-08-02",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "IsCkJU0u",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-07-26",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "PKsOdPSY",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-07-19",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "units",
+    "mdb_uid": "L3n1zH6l",
+    "title": "Виртуальный урок",
+    "content_type": "VIDEO_PROGRAM_CHAPTER",
+    "date": "2021-07-12",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   },
+   {
+    "result_type": "collections",
+    "mdb_uid": "DIXbgkE5",
+    "title": "Виртуальный конгресс “Новый мир”",
+    "content_type": "CONGRESS",
+    "date": "2020-08-15",
+    "description": "",
+    "highlights": [],
+    "found_by": null,
+    "similarity": null
+   }
+  ]
+ },
+ "seconds": 0.7,
+ "tool": "search",
+ "arguments": {
+  "query": "виртуальный урок",
+  "language": "ru",
+  "size": 15
+ },
+ "ranking": null,
+ "notes": null,
+ "total_candidates": null
+}
