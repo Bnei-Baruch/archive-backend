@@ -46,6 +46,8 @@ func mcpFn(cmd *cobra.Command, args []string) {
 	viper.SetDefault("mcp.semantic-search-per-minute", 20)
 	viper.SetDefault("mcp.gather-per-minute", 10)
 	viper.SetDefault("mcp.gather-concurrent", 4)
+	viper.SetDefault("mcp.workshop-lineup-per-minute", 5)
+	viper.SetDefault("mcp.workshop-lineup-concurrent", 2)
 	viper.SetDefault("mcp.semantic-search-concurrent", 4)
 	viper.SetDefault("mcp.archive-stt-url", "")
 	viper.SetDefault("mcp.archive-stt-timeout", 5*time.Second)
@@ -98,6 +100,11 @@ func mcpFn(cmd *cobra.Command, args []string) {
 			"gather": {
 				CallsPerMinute: viper.GetInt("mcp.gather-per-minute"),
 				Concurrent:     viper.GetInt("mcp.gather-concurrent"),
+			},
+			// Up to three gather calls and two dozen transcripts per call.
+			"workshop_lineup": {
+				CallsPerMinute: viper.GetInt("mcp.workshop-lineup-per-minute"),
+				Concurrent:     viper.GetInt("mcp.workshop-lineup-concurrent"),
 			},
 		},
 	})

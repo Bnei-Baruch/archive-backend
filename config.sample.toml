@@ -73,6 +73,8 @@ semantic-search-per-minute=20 # calls per client IP per minute; 0 disables
 semantic-search-concurrent=4 # calls running at once in this process; 0 disables
 gather-per-minute=10 # gather: several searches and embeddings per call; calls per client IP per minute; 0 disables
 gather-concurrent=4 # gather calls running at once in this process; 0 disables
+workshop-lineup-per-minute=5 # workshop_lineup: up to three gathers and two dozen transcripts per call; calls per client IP per minute; 0 disables
+workshop-lineup-concurrent=2 # workshop_lineup calls running at once in this process; 0 disables
 # Reading tools (get_lesson_outline, read_text, find_in_text): texts from [assets_service] (doc2html); lesson
 # chapters, speakers, times and annotations from archive-stt's public API. Empty: texts without markup.
 archive-stt-url="" # e.g. "http://archive_stt:8770" (archive-docker, docker-compose-stt.yml)

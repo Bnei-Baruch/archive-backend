@@ -117,10 +117,13 @@ func NewPublicArchiveTools(deps PublicArchiveToolsDeps) ([]llm.ReasoningTool, er
 		tools = append(tools, tool)
 	}
 	// gather merges search and semantic_search; listed first, as the start of research.
-	tools = append([]llm.ReasoningTool{NewArchiveGatherTool(deps.DB, search, semantic, embedder)}, tools...)
-	tools = append(tools, NewArchiveUnitsTool(deps.DB, links))
+	gather := NewArchiveGatherTool(deps.DB, search, semantic, embedder)
+	units := NewArchiveUnitsTool(deps.DB, links)
+	tools = append([]llm.ReasoningTool{gather}, tools...)
+	tools = append(tools, units)
 	if deps.Documents != nil {
 		tools = append(tools, ArchiveReadingTools(deps.DB, deps.Documents, deps.LessonMarkup, links)...)
+		tools = append(tools, NewArchiveLineupTool(deps.DB, deps.Documents, links, gather, units, embedder))
 	}
 	return tools, nil
 }

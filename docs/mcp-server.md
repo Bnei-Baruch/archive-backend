@@ -337,6 +337,21 @@ Input: `uid` (required), `query` (1–200 characters, required), `language`, `ma
   within a window, the exact phrase ranked first; no time, `text_url` only.
 - No match is `matches: []`, not an error.
 
+### `workshop_lineup` — "Workshop lineup" (2026-12-23)
+
+A lineup is a short workshop: one clip to watch and one question to discuss in the ten, 15 minutes by default. The
+tool gives the parts (`search/LLM/tools/archive_lineup_tool.go`), the client's model or the user picks one of each.
+Principle: the archive collects real material with links and writes nothing; no model runs here.
+
+- Input: `topic` (required), `hebrew_topic`, `minutes` (5–60, default 15), `language`.
+- Clips: `gather` over `CLIP`, 30 seconds to a third of the time, those with media in `language` first; at most 5,
+  each with the minutes it leaves for the workshop.
+- Questions: up to 6, word for word from transcripts. `gather` for "סדנה / семинар / workshop + topic", 12 transcripts
+  per language, then the marks of the transcripts: a paragraph "סדנה" (the question follows), "Вопрос семинара: ..."
+  (the question itself), "Семинар (04:56-07:41)" (the question is in the paragraph before). Ordered by embedding
+  similarity to the topic. The language of the lineup, then Hebrew.
+- Limits: `mcp.workshop-lineup-per-minute` (5), `mcp.workshop-lineup-concurrent` (2).
+
 ### Links (kmedia)
 
 - Media time: `sstart=` / `send=` in `1h2m3s` form (`toHumanReadableTime`, `src/helpers/time.js`).

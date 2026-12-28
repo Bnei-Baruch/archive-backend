@@ -37,6 +37,10 @@ How to read:
   lesson rather than all of it. find_in_text finds where words are said or written in one text.
 - text_source speech_recognition means automatic recognition: quote it with care.
 
+For a workshop lineup (one clip and one question for the ten), call workshop_lineup, then offer one clip and one
+question that fit each other, both with links and the timing. Its questions were asked in real workshops: keep their
+words; say so when you translate one or write your own.
+
 When answering, cite the url of each item you use, so the user can open it on the site. Lecturers are given only
 when known; do not infer them from titles or from the author of a studied text.
 The research prompt of this server holds the full search strategy.
