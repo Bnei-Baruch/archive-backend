@@ -175,7 +175,7 @@ func askArchionSearchModel(ctx context.Context, runtime *llm.Runtime, tool *llmt
 
 // showsLanguage tells if the model can see the visitor's language from the words. It can not when they are a number or a
 // few words in Latin letters, such as a name or a term. The same goes for a few words in Cyrillic letters when the site
-// is open in one of the languages that use them: "страх" is a word of three of them. The instruction explains the line
+// is open in one of the languages that use them: a word can be the same in several. The instruction explains the line
 // that is added then. It must not be added to other questions: the model tends to take the language of the site for the
 // language of the visitor.
 func showsLanguage(question string, siteLanguage string) bool {

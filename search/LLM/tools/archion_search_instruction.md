@@ -15,8 +15,8 @@ Never send the visitor's words as they are.
 **Write `dense_query` and `exact_terms` in the language you put in `language`.** Hebrew text for `he`, Russian text for `ru`, in every search, also when you rewrite the query. Your text is compared with the passages directly, so an English sentence sent with `he` is a mistake and the server returns an error.
 
 **`dense_query`**: one to three sentences in living language that show the situation the way a person lives it. Not a list of keywords.
-- Weak, `ru`: «пустота после достижения цели смысл жизни»
-- Strong, `ru`: «Человек добился всего, к чему шёл годами, — и внутри стало пусто. Почему успех не наполняет и что это за пустота, которая приходит именно после достижения?»
+- Weak, `en`: "emptiness after reaching a goal meaning of life"
+- Strong, `en`: "A person has achieved everything they worked toward for years, and it feels empty inside. Why does success not fill us, and what is this emptiness that comes right after the goal is reached?"
 - Strong, `he`: «אדם השיג את כל מה שרצה, ופתאום ריק לו בפנים. למה ההצלחה לא ממלאת, ומהי הריקנות הזאת שבאה דווקא אחרי שמגיעים למטרה?»
 
 If the question continues an earlier one ("and what if it doesn't pass?"), write a query that is clear without the earlier one.

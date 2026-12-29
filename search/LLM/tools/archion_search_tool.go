@@ -31,7 +31,7 @@ const (
 	archionSearchMinQuoteWords = 4 // fewer common words in a row may be a coincidence
 
 	// Version of archion_search_instruction.md. The service logs it to tell which instruction a query came from.
-	archionSearchMethodVersion = "1.3.2-web.3"
+	archionSearchMethodVersion = "1.3.2-web.4"
 )
 
 // The instruction is written and tested by the Archion team against their query set. Take changes from them and
@@ -345,7 +345,7 @@ func archionTextWords(text string) []archionTextWord {
 	start := 0
 	for _, token := range strings.SplitAfter(text, " ") {
 		end := start + len(strings.TrimSuffix(token, " "))
-		// One token can have several words, such as "так,что".
+		// One token can have several words, such as "so,that".
 		for _, word := range strings.Fields(archionWords(token)) {
 			words = append(words, archionTextWord{word: word, start: start, end: end})
 		}
@@ -374,7 +374,7 @@ func cutAtSentenceEnd(text string, maxRunes int) string {
 		return text
 	}
 	cut := string(runes[:maxRunes])
-	if end := strings.LastIndexAny(cut, ".!?"); end > len(cut)/2 { // not after "1." or "т. е."
+	if end := strings.LastIndexAny(cut, ".!?"); end > len(cut)/2 { // not after "1." or "i. e."
 		return cut[:end+1]
 	}
 	if end := strings.LastIndex(cut, " "); end > 0 {
