@@ -184,6 +184,17 @@ func initLLMRuntime() {
 			utils.Must(err)
 		}
 	}
+	archionConfig, err := llm.ArchionSearchConfigFromConfig()
+	utils.Must(err)
+	var archion integration.ArchionService
+	if archionConfig != nil {
+		archion, err = integration.NewArchionService(viper.GetString("archion.url"), viper.GetString("archion.token"))
+		utils.Must(err)
+		if _, ok := services[archionConfig.Provider]; !ok {
+			services[archionConfig.Provider], err = llm.NewServiceForProviderWithProgress(archionConfig.Provider, nil)
+			utils.Must(err)
+		}
+	}
 	var postgreSQLToolCacheTTL *time.Duration
 	if viper.IsSet("llm.postgresql-tool-cache-ttl") {
 		ttl := viper.GetDuration("llm.postgresql-tool-cache-ttl")
@@ -219,6 +230,8 @@ func initLLMRuntime() {
 		AIToolsConfig:  aiToolsConfig,
 		DraftConfig:    draftConfig,
 		RapidConfig:    rapidConfig,
+		Archion:        archion,
+		ArchionConfig:  archionConfig,
 	}
 }
 

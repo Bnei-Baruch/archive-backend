@@ -74,10 +74,19 @@ Replay-provider sessions use `chat_reasoning_sessions.go`.
 - Model-facing ES output includes `lecturers_by_uid`; PostgreSQL unit tools and rapid/draft/finalizer candidate inputs carry `lecturers`. Resolve lecturer UIDs/names with one batched SQL query per result page using public published units and the `LECTURER` role, with localized names falling back to English/Hebrew. Frontend results do not expose this metadata. Never infer lecturers from source authors or lesson titles.
 - `elasticsearch_search` defaults to and caps `size` at 50 results per call; the model can page with `from`. This tool-specific cap does not change regular-search pagination.
 
+## Archion Search
+- `GET /search?provider=archion` (`api/archion_search.go`) searches Archion, a semantic index of the archive kept outside this backend, and answers in the regular search format. Opt-in with `llm.archion-search-enabled`; without `provider`, regular search is unchanged.
+- The model has one tool, `archion_search` (`search/LLM/tools/archion_search_tool.go`). It is request-scoped and not registered in the shared tool manager: it keeps the search count and the passages of one request.
+- The index is updated separately from MDB. Every passage must pass the access check (public unit with a public Word file in the same language, or an unfiltered blog post) before the model sees it.
+- Highlights are words of the archive: the model's quote is found in a passage by its words, and a quote that is not there as a whole is replaced by the passage itself.
+- Runs go through `RunGuard` and share its limits with reasoning search. When the index refuses because the limit of the key is reached, the visitor gets 429 with `Retry-After`.
+- `archion_search_instruction.md` is maintained by the Archion team. Change it together with `archionSearchMethodVersion`.
+
 ## Configuration
 - `[llm].provider` defaults to `openai`. Exact keys, defaults, fallback rules, and validation live in `search/LLM/service_factory.go` and `config.sample.toml`.
 - Stage provider selection uses `llm.reasoning-search-<stage>-provider`: planning, verification, draft, rapid-gather, rapid-classifier, rapid-finalizer. Enable flags are under `[llm]`; draft provider falls back to `llm.ai-tools-provider`.
 - Provider-stage settings follow `<provider>.reasoning-search-<stage>-{model,effort,max-output-tokens}`; main reasoning uses `<provider>.reasoning-search-*`. Unset draft model/effort/token settings fall back to AI-tools settings.
+- Archion search uses `<provider>.archion-search-{model,effort,max-output-tokens,max-iterations}`; the model is required. `[archion]` holds the address and the key of the index.
 - Unset rapid classifier/finalizer effort is `low` for OpenRouter, Ollama, Z.AI; other providers omit it. Preserve provider/model-specific effort validation.
 - xAI Grok 4 fast: no effort; keep reasoning/planning effort empty.
 - Arcee: optional `minimal/low/medium/high`; do not send effort to `trinity-large-thinking`.

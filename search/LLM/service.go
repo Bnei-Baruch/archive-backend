@@ -1,6 +1,10 @@
 package llm
 
-import "context"
+import (
+	"context"
+
+	"github.com/Bnei-Baruch/archive-backend/integration"
+)
 
 // Service defines a provider-agnostic LLM contract used by the backend.
 // Implementations may target OpenAI or any other LLM vendor.
@@ -46,4 +50,6 @@ type Runtime struct {
 	AIToolsConfig  *AIToolsConfig
 	DraftConfig    *ReasoningSearchDraftConfig
 	RapidConfig    *ReasoningSearchRapidConfig
+	Archion        integration.ArchionService // nil unless llm.archion-search-enabled
+	ArchionConfig  *ArchionSearchConfig       // nil unless llm.archion-search-enabled
 }
