@@ -38,6 +38,11 @@ const (
 	defaultReasoningSearchRapidGatherMaxTokens       = 2000
 	defaultReasoningSearchRapidClassifierMaxTokens   = 2500
 	defaultReasoningSearchRapidFinalizerMaxTokens    = 4000
+	defaultArchionSearchMaxTokens                    = 16000
+	// Four searches, a few corrections and the answer, with a margin: the last iteration goes without tools, and Claude
+	// models with preserved thinking may reject a request whose tools have changed.
+	defaultArchionSearchMaxIterations = 10
+	defaultArchionSearchTimeout       = 90 * time.Second
 )
 
 type ReasoningSearchConfig struct {
@@ -87,6 +92,16 @@ type ReasoningSearchRapidStageConfig struct {
 	Effort        string
 	MaxTokens     int
 	MaxIterations int
+}
+
+// ArchionSearchConfig configures GET /search?provider=archion.
+type ArchionSearchConfig struct {
+	Provider      string
+	Model         string
+	Effort        string
+	MaxTokens     int
+	MaxIterations int
+	Timeout       time.Duration
 }
 
 type AIToolsConfig struct {
@@ -1374,6 +1389,49 @@ func ReasoningSearchDraftConfigFromConfig() (*ReasoningSearchDraftConfig, error)
 		Effort:    effort,
 		MaxTokens: maxTokens,
 	}, nil
+}
+
+// ArchionSearchConfigFromConfig returns nil when the search is disabled.
+func ArchionSearchConfigFromConfig() (*ArchionSearchConfig, error) {
+	if !viper.GetBool("llm.archion-search-enabled") {
+		return nil, nil
+	}
+	provider := strings.ToLower(strings.TrimSpace(viper.GetString("llm.archion-search-provider")))
+	if provider == "" {
+		provider = ProviderFromConfig()
+	}
+	model := strings.TrimSpace(viper.GetString(provider + ".archion-search-model"))
+	if model == "" {
+		return nil, fmt.Errorf("%s.archion-search-model is empty", provider)
+	}
+	effort := strings.TrimSpace(viper.GetString(provider + ".archion-search-effort"))
+	if effort == "" && (provider == ProviderOpenRouter || provider == ProviderOllama || provider == ProviderZAI) {
+		effort = defaultAIToolsEffort
+	}
+	if err := validateReasoningSearchDraftEffort(provider, model, effort); err != nil {
+		return nil, fmt.Errorf("%s.archion-search-effort: %w", provider, err)
+	}
+	config := &ArchionSearchConfig{
+		Provider:      provider,
+		Model:         model,
+		Effort:        effort,
+		MaxTokens:     viper.GetInt(provider + ".archion-search-max-output-tokens"),
+		MaxIterations: viper.GetInt(provider + ".archion-search-max-iterations"),
+		Timeout:       viper.GetDuration("llm.archion-search-timeout"),
+	}
+	if config.MaxTokens <= 0 {
+		config.MaxTokens = defaultArchionSearchMaxTokens
+	}
+	if config.MaxIterations <= 0 {
+		config.MaxIterations = defaultArchionSearchMaxIterations
+	}
+	if config.Timeout <= 0 {
+		config.Timeout = defaultArchionSearchTimeout
+	}
+	if config.Timeout < time.Second {
+		return nil, fmt.Errorf("llm.archion-search-timeout needs a unit, such as 90s: %s is too short", config.Timeout)
+	}
+	return config, nil
 }
 
 func validateReasoningSearchDraftEffort(provider string, model string, effort string) error {

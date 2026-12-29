@@ -707,6 +707,16 @@ func SearchStatsHandler(c *gin.Context) {
 }
 
 func SearchHandler(c *gin.Context) {
+	switch c.Query("provider") {
+	case "":
+	case archionSearchProvider:
+		ArchionSearchHandler(c)
+		return
+	default:
+		abortSearch(c, http.StatusBadRequest, "unknown_provider", "unknown search provider")
+		return
+	}
+
 	log.Debugf("Language: %s", c.Query("language"))
 	log.Infof("Query: [%s]", c.Query("q"))
 	query := search.ParseQuery(c.Query("q"))

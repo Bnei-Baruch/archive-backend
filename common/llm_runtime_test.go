@@ -10,6 +10,53 @@ import (
 	"github.com/stretchr/testify/require"
 )
 
+func TestInitLLMRuntimeArchionSearch(t *testing.T) {
+	oldRuntime, oldDB, oldAssets := LLM_RUNTIME, DB, ASSETS
+	t.Cleanup(func() {
+		LLM_RUNTIME, DB, ASSETS = oldRuntime, oldDB, oldAssets
+		viper.Reset()
+	})
+	for _, tc := range []struct {
+		name    string
+		enabled bool
+		archion map[string]interface{}
+		invalid bool
+	}{
+		{name: "disabled"},
+		{name: "enabled", enabled: true, archion: map[string]interface{}{"url": "https://archion.test/search", "token": "test-token"}},
+		{name: "enabled-without-token", enabled: true, archion: map[string]interface{}{"url": "https://archion.test/search"}, invalid: true},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			viper.Reset()
+			LLM_RUNTIME, DB, ASSETS = nil, &sql.DB{}, integration.NewAssetsService("http://assets.test")
+			viper.Set("llm", map[string]interface{}{
+				"enabled": true, "provider": "stub", "archion-search-enabled": tc.enabled, "archion-search-provider": "claude",
+			})
+			viper.Set("stub.model", "test-model")
+			viper.Set("claude", map[string]interface{}{"token": "test-token", "archion-search-model": "test-model"})
+			viper.Set("archion", tc.archion)
+			if tc.invalid {
+				require.Panics(t, initLLMRuntime)
+				return
+			}
+			initLLMRuntime()
+			t.Cleanup(func() {
+				require.NoError(t, LLM_RUNTIME.Progress.Close())
+				require.NoError(t, LLM_RUNTIME.Workflow.Close())
+			})
+			if !tc.enabled {
+				require.Nil(t, LLM_RUNTIME.Archion)
+				require.Nil(t, LLM_RUNTIME.ArchionConfig)
+				require.Len(t, LLM_RUNTIME.Services, 1)
+				return
+			}
+			require.NotNil(t, LLM_RUNTIME.Archion)
+			require.Equal(t, "claude", LLM_RUNTIME.ArchionConfig.Provider)
+			require.IsType(t, &llm.ClaudeService{}, LLM_RUNTIME.Services["claude"])
+		})
+	}
+}
+
 func TestInitLLMRuntimeIsOptIn(t *testing.T) {
 	oldRuntime, oldDB, oldAssets := LLM_RUNTIME, DB, ASSETS
 	t.Cleanup(func() {
