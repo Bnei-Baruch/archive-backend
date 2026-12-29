@@ -195,13 +195,19 @@ func (t *ArchionSearchTool) startSearch() bool {
 	return true
 }
 
-// searchFailed is called with mu locked. The run goes on when there is something to answer with, or when another search
-// may still find it.
+// searchFailed is called with mu locked. After an outage the run goes on when there is something to answer with, or when
+// another search may still find it. When the limit of the key is reached, the run always stops: the next searches would be
+// refused too, and the visitor has to know when to come back.
 func (t *ArchionSearchTool) searchFailed(ctx context.Context, err error) (string, error) {
 	var failure *integration.ArchionError
-	if errors.As(err, &failure) && failure.StatusCode == http.StatusBadRequest {
-		t.searches-- // nothing was searched
-		return "", llm.NewRecoverableToolError(archionSearchToolName, failure.Message, "Correct the arguments and search again.")
+	if errors.As(err, &failure) {
+		switch failure.StatusCode {
+		case http.StatusBadRequest:
+			t.searches-- // nothing was searched
+			return "", llm.NewRecoverableToolError(archionSearchToolName, failure.Message, "Correct the arguments and search again.")
+		case http.StatusTooManyRequests:
+			return "", err
+		}
 	}
 	if ctx.Err() != nil || len(t.passages) == 0 && t.running == 0 {
 		return "", err

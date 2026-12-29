@@ -309,13 +309,24 @@ func TestArchionSearchFailures(t *testing.T) {
 }
 
 func TestArchionSearchLimitOfTheIndex(t *testing.T) {
-	router, _, _ := archionTestServer(t, func(context.Context, integration.ArchionSearchRequest) ([]integration.ArchionPassage, error) {
-		return nil, &integration.ArchionError{StatusCode: http.StatusTooManyRequests, RetryAfter: "3600", Message: "secret service details"}
-	}, nil, archionTestToolCall(`{"dense_query":"d","language":"en"}`))
-	response := getArchionSearch(router, "love", "")
-	require.Equal(t, http.StatusTooManyRequests, response.Code)
-	require.Equal(t, "3600", response.Header().Get("Retry-After"))
-	require.JSONEq(t, `{"status":"error","code":"search_limit_reached","error":"too many searches, try again later"}`, response.Body.String())
+	search := archionTestToolCall(`{"dense_query":"d","language":"en"}`)
+	for _, allowed := range []int{0, 1} { // the limit can be reached in the middle of a question
+		t.Run(fmt.Sprintf("after-%d", allowed), func(t *testing.T) {
+			searches := 0
+			router, _, asked := archionTestServer(t, func(context.Context, integration.ArchionSearchRequest) ([]integration.ArchionPassage, error) {
+				searches++
+				if searches > allowed {
+					return nil, &integration.ArchionError{StatusCode: http.StatusTooManyRequests, RetryAfter: "3600", Message: "secret service details"}
+				}
+				return []integration.ArchionPassage{{MDBUID: "unituid1", ResultType: "units", Language: "en", Text: "Love is a law."}}, nil
+			}, archionTestDB{{"unituid1", "en"}}, search, search, archionTestAnswer(`{"results":[{"mdb_uid":"unituid1","quote":"Love is a law.","reason":"r"}],"note":""}`))
+			response := getArchionSearch(router, "love", "")
+			require.Equal(t, http.StatusTooManyRequests, response.Code)
+			require.Equal(t, "3600", response.Header().Get("Retry-After"))
+			require.JSONEq(t, `{"status":"error","code":"search_limit_reached","error":"too many searches, try again later"}`, response.Body.String())
+			require.Len(t, *asked, allowed+1, "the model must not be asked again")
+		})
+	}
 }
 
 func TestArchionSearchReleasesRunSlots(t *testing.T) {
