@@ -87,7 +87,7 @@ reasoning-search-verification-enabled=false
 reasoning-search-verification-provider="openai" # "openai", "openrouter", "ollama", "xai", "zai", "arcee", "deepseek", "claude", "cohere", "stub"; defaults to llm.provider when empty
 reasoning-search-verification-max-input-tokens=20000 # skip verification when accumulated reasoning/planning tokens are >= this value
 archion-search-enabled=false # GET /search?provider=archion: a model searches the Archion semantic index; requires llm.enabled and [archion]
-archion-search-provider="claude" # optional; defaults to llm.provider. The instruction was tested with claude-haiku-5-5
+archion-search-provider="claude" # optional; defaults to llm.provider. The instruction was tried with claude-haiku-5-5 and claude-sonnet-5-6
 archion-search-timeout="90s" # one request with all its model calls and searches; a proxy in front of the backend has to wait longer
 
 [openai]

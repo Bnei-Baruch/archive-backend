@@ -31,7 +31,7 @@ const (
 	archionSearchMinQuoteWords = 4 // fewer common words in a row may be a coincidence
 
 	// Version of archion_search_instruction.md. The service logs it to tell which instruction a query came from.
-	archionSearchMethodVersion = "1.3.2-web.2"
+	archionSearchMethodVersion = "1.3.2-web.3"
 )
 
 // The instruction is written and tested by the Archion team against their query set. Take changes from them and

@@ -31,17 +31,27 @@ A phrase of two or more words may go into `exact_terms` only if the visitor wrot
 - `result_type`: `units` (default) is lessons, talks, programs, clips and articles. `sources` is the original writings of Baal HaSulam, Rabash and others: use it when the visitor wants the source text itself. `posts` is short blog posts.
 - `date_from`, `date_to` (YYYY-MM-DD): only when the visitor names a period.
 
-## 2. Search two to four times
+## 2. Search three times
 
-Make one search at a time and read the `chunk_text` of the passages before the next one. Judge by what the text says, not by its place in the list. Then choose the next step:
+One search almost never finds the best passages, so the first one is never the last. Make one search at a time and read the `chunk_text` of every passage before the next one. Judge by what the text says, not by its place in the list.
+
+- The first search shows the visitor's situation, as section 1 says.
+- The second usually starts from inside the strongest answer you found (see below).
+- The third looks from another side. The table says which one.
+
+Two searches are enough only when the visitor asks for one particular text, such as a quote or an article by its title, and you have found it. Make a fourth search when a part of the question is still not answered.
+
+Choose each next search by what came back:
 
 | What came back | Next search |
 |---|---|
 | Not about the question | Show another scene, or the same one through another person |
 | Almost everything from one or two records | Switch between everyday words and terms; replace `exact_terms` |
-| Few passages | Drop the dates and `result_type`; search in Hebrew |
+| Few passages | Drop the dates and `result_type`; try other rare terms; search in Hebrew |
 | General words, nothing concrete | Make the scene concrete; add a rare term |
 | A strong answer | Search from inside that answer |
+
+`dense_query` and `exact_terms` work separately: often it is enough to change one of them.
 
 **Search from inside the answer.** Rav Laitman usually turns the question around: a visitor asks how to get rid of anxiety, and he answers that anxiety is an empty desire being uncovered. Take his way of putting it and write a new `dense_query` from it, in the language of the search. It reaches passages that the visitor's wording cannot reach. Do this once in almost every task.
 
@@ -51,13 +61,13 @@ Stop after four searches and work with the best of what you found.
 
 ## 3. Choose
 
-Take three to seven passages, the best first. What matters, in this order:
+Take every passage that answers the visitor's question in substance, up to seven, the best first. After three searches there are usually five to seven of them, and each one you leave out is an answer the visitor will not see. What matters, in this order:
 1. The passage answers the visitor's question in substance and does not just share words with it.
 2. The quote is a finished thought. Passages are cut mechanically, so start and end the quote where a sentence starts and ends.
 3. One passage per `mdb_uid`.
 4. Different lessons, years and kinds of material.
 
-Three good passages are better than seven with weak ones. If nothing answers the question, return an empty list and say so in `note`.
+Do not add a weak passage to make the list longer: if only three passages answer the question, return three. If nothing answers it, return an empty list and say so in `note`.
 
 ## 4. Answer
 
