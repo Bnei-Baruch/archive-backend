@@ -1,57 +1,80 @@
 package integration
 
 import (
+	"context"
 	"encoding/json"
 	"fmt"
+	"io"
 	"io/ioutil"
 	"net/http"
 	"net/url"
+	"sync"
 	"time"
 
 	"github.com/pkg/errors"
+)
+
+const (
+	ARCHIVE_STT_MAX_BODY  = 32 << 20 // bytes; the list of units is ~700 KB
+	ARCHIVE_STT_UNITS_TTL = time.Minute
 )
 
 // ArchiveSttService is archive-stt (markup of content units' media): the heard words of content units with no
 // transcript, for their content in the index.
 type ArchiveSttService interface {
 	// ContentUnits are the content units whose markup has no transcript: uid -> its language -> true.
-	ContentUnits() (map[string]map[string]bool, error)
+	// Kept for a minute, don't change the map.
+	ContentUnits(ctx context.Context) (map[string]map[string]bool, error)
 	// Content is the content unit's heard words as plain text, paragraphs apart by an empty line.
-	Content(uid, language string) (string, error)
+	Content(ctx context.Context, uid, language string) (string, error)
 }
 
 type DefaultArchiveSttService struct {
 	client  *http.Client
 	baseUrl string
+
+	mutex   sync.Mutex
+	units   map[string]map[string]bool
+	unitsAt time.Time
 }
 
 func NewArchiveSttService(url string) ArchiveSttService {
 	return &DefaultArchiveSttService{
 		baseUrl: url,
-		client: &http.Client{
-			Timeout: 60 * time.Second,
-		},
+		client:  &http.Client{}, // the timeout is the caller's: context
 	}
 }
 
-func (s *DefaultArchiveSttService) get(path string) ([]byte, error) {
-	resp, err := s.client.Get(s.baseUrl + path)
+func (s *DefaultArchiveSttService) get(ctx context.Context, path string) ([]byte, error) {
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, s.baseUrl+path, nil)
 	if err != nil {
-		return nil, errors.Wrap(err, "client.Get")
+		return nil, errors.Wrap(err, "http.NewRequest")
+	}
+	resp, err := s.client.Do(req)
+	if err != nil {
+		return nil, errors.Wrap(err, "client.Do")
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode != http.StatusOK {
 		return nil, errors.Errorf("archive-stt %s: %s", path, resp.Status)
 	}
-	body, err := ioutil.ReadAll(resp.Body)
+	body, err := ioutil.ReadAll(io.LimitReader(resp.Body, ARCHIVE_STT_MAX_BODY+1))
 	if err != nil {
 		return nil, errors.Wrap(err, "ioutil.ReadAll")
+	}
+	if len(body) > ARCHIVE_STT_MAX_BODY {
+		return nil, errors.Errorf("archive-stt %s: response is over %d bytes", path, ARCHIVE_STT_MAX_BODY)
 	}
 	return body, nil
 }
 
-func (s *DefaultArchiveSttService) ContentUnits() (map[string]map[string]bool, error) {
-	body, err := s.get("/cus")
+func (s *DefaultArchiveSttService) ContentUnits(ctx context.Context) (map[string]map[string]bool, error) {
+	s.mutex.Lock()
+	defer s.mutex.Unlock()
+	if s.units != nil && time.Since(s.unitsAt) < ARCHIVE_STT_UNITS_TTL {
+		return s.units, nil
+	}
+	body, err := s.get(ctx, "/cus")
 	if err != nil {
 		return nil, err
 	}
@@ -69,11 +92,12 @@ func (s *DefaultArchiveSttService) ContentUnits() (map[string]map[string]bool, e
 		}
 		out[l.UID][l.Language] = true
 	}
+	s.units, s.unitsAt = out, time.Now()
 	return out, nil
 }
 
-func (s *DefaultArchiveSttService) Content(uid, language string) (string, error) {
-	body, err := s.get(fmt.Sprintf("/cus/%s/content?lang=%s", url.PathEscape(uid), url.QueryEscape(language)))
+func (s *DefaultArchiveSttService) Content(ctx context.Context, uid, language string) (string, error) {
+	body, err := s.get(ctx, fmt.Sprintf("/cus/%s/content?lang=%s", url.PathEscape(uid), url.QueryEscape(language)))
 	if err != nil {
 		return "", err
 	}

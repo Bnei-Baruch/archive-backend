@@ -148,6 +148,7 @@ func (suite *IndexerSuite) SetupSuite() {
 	}
 	suite.server = httptest.NewServer(http.HandlerFunc(handler))
 	viper.Set("elasticsearch.unzip-url", suite.server.URL)
+	viper.Set("elasticsearch.archive-stt-url", suite.server.URL+"/archive-stt")
 
 	// Set package db and esc variables.
 	common.InitWithDefault(suite.DB, nil)
