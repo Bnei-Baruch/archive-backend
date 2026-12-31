@@ -101,6 +101,8 @@ The summary must say that the user asked for fast results and the answer is base
 const reasoningSearchRapidGatherInstruction = `Rapid search gather mode: use archive tools to collect strong Elasticsearch candidates for the user query.
 Do not create final search results for the user. Return only the JSON object required by the schema.
 Use size=%d for Elasticsearch searches. Use from to request another page only when needed.
+Search in the UI/query language first. Wait for those search results before deciding whether another language is needed; do not issue cross-language searches in the initial tool batch.
+Search another language only when relevant evidence is still missing.
 Prefer Elasticsearch searches that collect varied candidate types. Use AI source/transcript tools only when they can add useful evidence to candidates already found.
 If you conclude that the archive has no relevant results for the query, return no_results=true.
 Set no_results=false in every other case, including uncertainty or incomplete investigation.`
@@ -2126,6 +2128,21 @@ func sortRapidVisibleResults(results []llm.ReasoningSearchResult, classification
 	})
 }
 
+const (
+	rapidVideoProgramChapterBoost = 4
+	rapidLikutimBoost             = 2
+	rapidClipBoost                = 4
+	rapidLookupEvidenceBoost      = 2
+	rapidBaalSulamArticleBoost    = 5
+	rapidConnectingSourceBoost    = 2
+	rapidLanguageBoost            = 3
+	rapidElMundoPenalty           = 3
+
+	rapidDateBoostUpTo3Years  = 3
+	rapidDateBoostUpTo8Years  = 2
+	rapidDateBoostUpTo15Years = 1
+)
+
 func rapidResultSortScore(result llm.ReasoningSearchResult, uiLanguage string) int {
 	score := 0
 
@@ -2137,29 +2154,29 @@ func rapidResultSortScore(result llm.ReasoningSearchResult, uiLanguage string) i
 	// usually Spanish-oriented.
 	switch result.ContentType {
 	case consts.CT_VIDEO_PROGRAM_CHAPTER:
-		score += 4
+		score += rapidVideoProgramChapterBoost
 	case consts.CT_LIKUTIM:
-		score += 2
+		score += rapidLikutimBoost
 	case consts.CT_CLIP:
-		score += 4
+		score += rapidClipBoost
 	}
 	if len(result.LookupEvidence) > 0 {
-		score += 2
+		score += rapidLookupEvidenceBoost
 	}
 	if result.BaalSulamArticle {
-		score += 2
+		score += rapidBaalSulamArticleBoost
 	}
 	if result.ConnectingSource {
-		score += 2
+		score += rapidConnectingSourceBoost
 	}
 	score += rapidResultDateBoost(result.Date)
 
 	uiLanguage = strings.ToLower(strings.TrimSpace(uiLanguage))
 	if uiLanguage != "" && strings.EqualFold(strings.TrimSpace(result.OriginalLanguage), uiLanguage) {
-		score += 3
+		score += rapidLanguageBoost
 	}
 	if uiLanguage != "" && uiLanguage != consts.LANG_SPANISH && result.CollectionUID == consts.PROGRAM_COLLECTION_EL_MUNDO {
-		score -= 3
+		score -= rapidElMundoPenalty
 	}
 
 	return score
@@ -2176,11 +2193,11 @@ func rapidResultDateBoost(value string) int {
 	}
 	switch {
 	case age <= 3:
-		return 3
+		return rapidDateBoostUpTo3Years
 	case age <= 8:
-		return 2
+		return rapidDateBoostUpTo8Years
 	case age <= 15:
-		return 1
+		return rapidDateBoostUpTo15Years
 	default:
 		return 0
 	}

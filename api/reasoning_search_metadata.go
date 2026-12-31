@@ -454,7 +454,8 @@ func loadReasoningSearchSourceMetadata(db *sql.DB, r BaseRequest, uids []string)
 
 	for leafUID, leaf := range leafByUID {
 		names := []string{}
-		baalSulamArticle := false
+		// Articles under SRC_ARTICLES_BAAL_SULAM and the SRC_NONE_ELSE_BESIDE_HIM article (that is not a child of SRC_ARTICLES_BAAL_SULAM) get a boost in the rapid reasoning search results under the same relevance type (e.g. highly_relevant).
+		baalSulamArticle := leafUID == consts.SRC_NONE_ELSE_BESIDE_HIM
 		connectingSource := false
 		for current := leaf; current != nil; {
 			if current.UID == consts.SRC_ARTICLES_BAAL_SULAM {
