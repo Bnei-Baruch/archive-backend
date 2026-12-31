@@ -5,6 +5,7 @@ import (
 	"database/sql"
 	"encoding/json"
 	"fmt"
+	"io"
 	"strings"
 	"time"
 
@@ -29,13 +30,58 @@ func MakeContentUnitsIndex(namespace string, indexDate string, db *sql.DB, esc *
 	cui.db = db
 	cui.esc = esc
 	cui.assetsService = integration.NewAssetsService(unzipUrl)
+	if archiveSttUrl != "" {
+		cui.archiveSttService = integration.NewArchiveSttService(archiveSttUrl)
+	}
 	return cui
 }
 
 type ContentUnitsIndex struct {
 	BaseIndex
-	Progress      uint64
-	assetsService integration.AssetsService
+	Progress          uint64
+	assetsService     integration.AssetsService
+	archiveSttService integration.ArchiveSttService // nil: not configured
+	heard             *heardWords                   // from RemoveFromIndex to AddToIndex of one event (events are handled one by one)
+}
+
+// takeHeardWords are the heard words prepared by RemoveFromIndex for the same event.
+func (index *ContentUnitsIndex) takeHeardWords(scope Scope) *heardWords {
+	heard := index.heard
+	index.heard = nil
+	if heard == nil || heard.scope != scope {
+		heard = makeHeardWords(index.archiveSttService, scope, STT_EVENT_TIMEOUT, STT_EVENT_MAX_FAILURES)
+	}
+	return heard
+}
+
+// heardDocs are the documents of the scope that have no transcript, with their content: words heard by archive-stt.
+func (index *ContentUnitsIndex) heardDocs(elasticScope elastic.Query) []heardDoc {
+	query := elastic.NewBoolQuery().Filter(elasticScope).
+		MustNot(elastic.NewPrefixQuery("typed_uids", KeyValue(consts.ES_UID_TYPE_FILE, "")))
+	source := elastic.NewFetchSourceContext(true).Include("mdb_uid", "content")
+	docs := []heardDoc{}
+	for _, lang := range consts.ALL_KNOWN_LANGS {
+		scroll := index.esc.Scroll(index.IndexName(lang)).Query(query).FetchSourceContext(source).Size(100)
+		for {
+			res, err := scroll.Do(context.TODO())
+			if err != nil {
+				if err != io.EOF {
+					log.Errorf("Content Units Index - Reading heard words from index %s: %+v", index.IndexName(lang), err)
+				}
+				break
+			}
+			for _, hit := range res.Hits.Hits {
+				var result Result
+				if err := json.Unmarshal(*hit.Source, &result); err != nil {
+					log.Errorf("Content Units Index - Heard words of document %s: %+v", hit.Id, err)
+					continue
+				}
+				docs = append(docs, heardDoc{uid: result.MDB_UID, language: lang, content: result.Content})
+			}
+		}
+		scroll.Clear(context.TODO())
+	}
+	return docs
 }
 
 func defaultContentUnit(cu *mdbmodels.ContentUnit) bool {
@@ -73,11 +119,12 @@ func defaultContentUnitSql() string {
 
 func (index *ContentUnitsIndex) ReindexAll() error {
 	log.Info("Content Units Index - Reindex all.")
+	heard := makeHeardWords(index.archiveSttService, Scope{}, STT_REINDEX_TIMEOUT, STT_REINDEX_MAX_FAILURES)
 	_, indexErrors := index.RemoveFromIndexQuery(index.FilterByResultTypeQuery(index.resultType))
 	if err := indexErrors.CheckErrors(LANGUAGES_MAX_FAILURE, DOCUMENT_MAX_FAILIRE_RATIO, "ContentUnitsIndex"); err != nil {
 		return err
 	}
-	return indexErrors.Join(index.addToIndexSql(defaultContentUnitSql()), "").CheckErrors(LANGUAGES_MAX_FAILURE, DOCUMENT_MAX_FAILIRE_RATIO, "ContentUnitsIndex")
+	return indexErrors.Join(index.addToIndexSql(defaultContentUnitSql(), heard), "").CheckErrors(LANGUAGES_MAX_FAILURE, DOCUMENT_MAX_FAILIRE_RATIO, "ContentUnitsIndex")
 }
 
 func (index *ContentUnitsIndex) RemoveFromIndex(scope Scope) (map[string][]string, error) {
@@ -122,7 +169,7 @@ func (index *ContentUnitsIndex) addToIndex(scope Scope, removedUIDs []string) *I
 		quoted[i] = fmt.Sprintf("'%s'", uid)
 	}
 	sqlScope = fmt.Sprintf("%s AND cu.uid IN (%s)", sqlScope, strings.Join(quoted, ","))
-	return indexErrors.Join(index.addToIndexSql(sqlScope), fmt.Sprintf("Failed adding to index: %+v", sqlScope))
+	return indexErrors.Join(index.addToIndexSql(sqlScope, index.takeHeardWords(scope)), fmt.Sprintf("Failed adding to index: %+v", sqlScope))
 }
 
 func (index *ContentUnitsIndex) removeFromIndex(scope Scope) (map[string][]string, *IndexErrors) {
@@ -159,6 +206,10 @@ func (index *ContentUnitsIndex) removeFromIndex(scope Scope) (map[string][]strin
 		}
 		elasticScope := index.FilterByResultTypeQuery(index.resultType).
 			Filter(elastic.NewTermsQuery("typed_uids", typedUidsI...))
+		if index.archiveSttService != nil {
+			index.heard = makeHeardWords(index.archiveSttService, scope, STT_EVENT_TIMEOUT, STT_EVENT_MAX_FAILURES)
+			index.heard.prepare(index.heardDocs(elasticScope))
+		}
 		uids, removeIndexErrors := index.RemoveFromIndexQuery(elasticScope)
 		return uids, indexErrors.Join(removeIndexErrors, fmt.Sprintf("Failed removing from index: %+v", elasticScope))
 	} else {
@@ -167,7 +218,7 @@ func (index *ContentUnitsIndex) removeFromIndex(scope Scope) (map[string][]strin
 	}
 }
 
-func (index *ContentUnitsIndex) bulkIndexUnits(bulk OffsetLimitJob, sqlScope string) *IndexErrors {
+func (index *ContentUnitsIndex) bulkIndexUnits(bulk OffsetLimitJob, sqlScope string, heard *heardWords) *IndexErrors {
 	indexErrors := MakeIndexErrors()
 	var units []*mdbmodels.ContentUnit
 	if err := mdbmodels.NewQuery(
@@ -190,7 +241,7 @@ func (index *ContentUnitsIndex) bulkIndexUnits(bulk OffsetLimitJob, sqlScope str
 	}
 	i18nMap := make(map[string][]Result)
 	for _, unit := range units {
-		i18nUnit, unitIndexErrors := index.prepareIndexUnit(unit, indexData)
+		i18nUnit, unitIndexErrors := index.prepareIndexUnit(unit, indexData, heard)
 		for lang, result := range i18nUnit {
 			i18nMap[lang] = append(i18nMap[lang], result)
 		}
@@ -229,7 +280,7 @@ type OffsetLimitJob struct {
 	Total  int
 }
 
-func (index *ContentUnitsIndex) addToIndexSql(sqlScope string) *IndexErrors {
+func (index *ContentUnitsIndex) addToIndexSql(sqlScope string, heard *heardWords) *IndexErrors {
 	indexErrors := MakeIndexErrors()
 	var count int
 	err := mdbmodels.NewQuery(
@@ -262,7 +313,7 @@ func (index *ContentUnitsIndex) addToIndexSql(sqlScope string) *IndexErrors {
 	for w := 1; w <= 10; w++ {
 		go func(tasks <-chan OffsetLimitJob, errs chan<- *IndexErrors) {
 			for task := range tasks {
-				errs <- index.bulkIndexUnits(task, sqlScope)
+				errs <- index.bulkIndexUnits(task, sqlScope, heard)
 			}
 		}(tasks, errChan)
 	}
@@ -271,6 +322,7 @@ func (index *ContentUnitsIndex) addToIndexSql(sqlScope string) *IndexErrors {
 	for a := 1; a <= tasksCount; a++ {
 		indexErrors.Join(<-errChan, "")
 	}
+	heard.report()
 
 	return indexErrors
 }
@@ -291,7 +343,7 @@ func collectionsTypedUids(collectionsContentUnits mdbmodels.CollectionsContentUn
 	return ret
 }
 
-func (index *ContentUnitsIndex) prepareIndexUnit(cu *mdbmodels.ContentUnit, indexData *IndexData) (map[string]Result, *IndexErrors) {
+func (index *ContentUnitsIndex) prepareIndexUnit(cu *mdbmodels.ContentUnit, indexData *IndexData, heard *heardWords) (map[string]Result, *IndexErrors) {
 	indexErrors := MakeIndexErrors()
 	// Create documents in each language with available translation
 	i18nMap := make(map[string]Result)
@@ -360,18 +412,20 @@ func (index *ContentUnitsIndex) prepareIndexUnit(cu *mdbmodels.ContentUnit, inde
 			if val, ok := indexData.MediaLanguages[cu.UID]; ok {
 				unit.FilterValues = append(unit.FilterValues, KeyValues(consts.FILTER_MEDIA_LANGUAGE, val)...)
 			}
-			if byLang, ok := indexData.Transcripts[cu.UID]; ok {
-				if val, ok := byLang[i18n.Language]; ok {
-					var err error
-					unit.Content, err = index.assetsService.Doc2Text(context.Background(), val[0])
-					if unit.Content == "" {
-						log.Warnf("Content Units Index - Transcript empty: %s", val[0])
-					}
-					indexErrors.DocumentError(i18n.Language, err, fmt.Sprintf("Content Units Index - Error parsing docx: %s", val[0]))
-					if err == nil {
-						unit.TypedUids = append(unit.TypedUids, KeyValue(consts.ES_UID_TYPE_FILE, val[0]))
-					}
+			if val, ok := indexData.Transcripts[cu.UID][i18n.Language]; ok {
+				var err error
+				unit.Content, err = index.assetsService.Doc2Text(context.Background(), val[0])
+				if unit.Content == "" {
+					log.Warnf("Content Units Index - Transcript empty: %s", val[0])
 				}
+				indexErrors.DocumentError(i18n.Language, err, fmt.Sprintf("Content Units Index - Error parsing docx: %s", val[0]))
+				if err == nil {
+					unit.TypedUids = append(unit.TypedUids, KeyValue(consts.ES_UID_TYPE_FILE, val[0]))
+				}
+			} else {
+				// No transcript: the heard words from archive-stt. No file typed uid -- that is how a client tells
+				// them from a transcript (no text tab; the time of a highlight: archive-stt /locate).
+				unit.Content = heard.content(cu.UID, i18n.Language)
 			}
 
 			i18nMap[i18n.Language] = unit

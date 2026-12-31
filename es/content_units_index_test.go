@@ -164,6 +164,37 @@ func (suite *UnitsIndexerSuite) TestContentUnitsIndex() {
 	r.Nil(indexer.DeleteIndexes())
 }
 
+// Heard words of a unit with no transcript stay in the index when archive-stt fails on an event.
+func (suite *UnitsIndexerSuite) TestContentUnitsHeardWords() {
+	r := require.New(suite.T())
+	esc, err := common.ESC.GetClient()
+	r.Nil(err)
+
+	cuUID := suite.ucu(ContentUnit{Name: "משהוא"}, consts.LANG_HEBREW, true, true)
+	contentKey := fmt.Sprintf("/archive-stt/cus/%s/content?lang=he", cuUID)
+	suite.serverResponses["/archive-stt/cus"] = fmt.Sprintf(`[{"uid":"%s","language":"he"}]`, cuUID)
+	suite.serverResponses[contentKey] = "heard"
+	defer delete(suite.serverResponses, "/archive-stt/cus")
+	defer delete(suite.serverResponses, contentKey)
+
+	indexNameHe := es.IndexName("test", consts.ES_RESULTS_INDEX, consts.LANG_HEBREW, "test-date")
+	indexer, err := es.MakeIndexer("test", "test-date", []string{consts.ES_RESULT_TYPE_UNITS}, common.DB, esc)
+	r.Nil(err)
+	r.Nil(indexer.ReindexAll(esc))
+	suite.validateContentUnitFiles(indexNameHe, indexer, null.IntFrom(len("heard")))
+
+	suite.serverResponses[contentKey] = "heard again"
+	r.Nil(indexer.ContentUnitUpdate(cuUID))
+	suite.validateContentUnitFiles(indexNameHe, indexer, null.IntFrom(len("heard again")))
+
+	delete(suite.serverResponses, contentKey) // 500
+	r.Nil(indexer.ContentUnitUpdate(cuUID))
+	suite.validateContentUnitFiles(indexNameHe, indexer, null.IntFrom(len("heard again")))
+
+	r.Nil(deleteContentUnits([]string{cuUID}))
+	r.Nil(indexer.DeleteIndexes())
+}
+
 func (suite *UnitsIndexerSuite) TestContentUnitsCollectionIndex() {
 	fmt.Printf("\n\n\n--- TEST CONTENT UNITS COLLECTION INDEX ---\n\n\n")
 	// Show all SQLs
